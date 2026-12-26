@@ -1,0 +1,33 @@
+
+### One real Fourier reading suffices for every antipodal layout of twice prime length
+
+Instead of selecting individual spatial motifs, form a coherent sum of them. This eliminates the need to supply any pair counts. On the missing-hop image from tick 5, numbered by coarse slots, take the unnormalized transform F(k)=Σ X_j exp(2πijk/(2p)). Assume p is an odd prime and X_j+X_(j+p)=1. Define
+
+    Q = F(1)² conjugate(F(2−p) F(p)).
+
+**Re Q + Im Q determines the layout up to translation.** This is one real output requiring three Fourier channels, signed phase calibration and exact arithmetic in the general theorem. The four factors have net frequency zero, so the output does not require registering an origin. The antipodal markers produce four-point information directly, even in the case where all triple correlations fail.
+
+Here are the details.
+
+1. Q lies in K=Q(exp(2πi/p)). Equal real outputs imply equal complex Q. Otherwise a nonzero difference would have ratio to its conjugate equal to −i, impossible since i is outside K (adjoining i doubles the degree by the cyclotomic degree formula). The same argument works for any nonzero rational weight on Im Q.
+2. F(p) is an odd integer. Shift each layout one site if necessary to make it positive. The DC component is p, the other even frequencies vanish, and the primitive odd frequencies form one Galois orbit. Thus Q=0 forces the alternating layout. For Q nonzero, each odd unit u supplies the conjugate identity for F(u)² conjugate(F(2u−p) F(p)) by applying the automorphism sending the primitive root to its u-th power.
+3. Compare two layouts with equal Q, writing a,b for their positive F(p). Let r_u be the second-to-first modulus ratio at primitive u. Then r_u² r_(2u−p)=a/b. Since u→2u−p permutes these units, iterating around each cycle in logarithms gives r_u=(a/b)^(1/3). By Parseval the sums of primitive powers are p²−a² and p²−b², so a²(p²−a²)³=b²(p²−b²)³. If a<b, coprimality after reducing b/a gives a=d s³, b=d r³ with integers r>s≥1. Substitution gives p²=d²(r²+s²)(r⁴+s⁴). Both factors in parentheses exceed one and the second is strictly larger, impossible for the square of a prime. Hence a=b.
+4. The complex ratios now have unit modulus, with z_(2u−p)=z_u². Following the cycle from 1 shows that z₁ is an odd-order root of unity in K. Its order divides p by the cyclotomic degree formula. Every conjugate z_u therefore equals z₁^u. These are precisely the phases of an even shift, preserving F(p). Fourier inversion completes the reconstruction.
+
+**A small extension handles any binary layout on 2p slots.** Read the marker count and the two complex bispectrum coefficients F(2)² conjugate(F(4)) and F(1)² conjugate(F(2)), again compressing each to real plus imaginary. If F(2) vanishes the antipodal sums are constant, so the count identifies empty, full or the case above requiring Q. Otherwise the first coefficient, under all conjugations, gives modulus ratios r_u² r_(2u)=1 on the nonzero frequencies modulo p. The same doubling argument aligns all even modes by translation. The second coefficient then fixes F(1) up to sign, removable by a shift of p, aligning every primitive odd frequency. The only possible residual discrepancy is at p, an alternating offset in space. Some antipodal pair has sum zero or two because the pair sums are nonconstant. Both entries there are fixed and the offset must vanish. Thus at most three real readings with branching suffice including the count. The count matters, for instance adding an entire empty parity sublattice changes only frequencies 0 and p.
+
+**Resolution with 26 slots.** Enumerating the 316 layouts gives the following worst separations in unnormalized Fourier units for unit projections of (Re Q, Im Q).
+
+|Projection|Smallest gap|
+|---|---:|
+|Real part alone|0|
+|(1,1)/√2|0.0001632991…|
+|Optimal, approximately (0.77174849523, 0.63592787336)|0.01729743792…|
+
+For the lead bounded layout A and winding layout B the optimal readings are respectively 37.2997817167… and −77.7654435888…. More generally an absolute scalar error below 0.0086487 suffices for the entire family at the specified optimal axis. This is a tolerance on the combined output. It assumes the marker image is acquired correctly.
+
+**How the continuum optimum was certified.** Use the order of words in optimal.json. Regard Q as a planar vector. Set g=Q₈−Q₈₈ and h=Q₁₃₉−Q₃₀₈. The optimal unit vector v is the first-quadrant normal to g−h. These two projected differences agree identically. Sort the projected readings and check every adjacent gap. For the converse it suffices to cover the first quadrant by symmetry under reversal and axis negation. For each of 181 successive angular intervals a named pair has absolute projected difference no greater than |g·v| throughout. Consecutive pair vectors are oriented to positive real part and the common endpoint is normal to their sum, with positive imaginary coordinate. At the two extremes use the coordinate axes. Check determinants for angular order. For each pair difference d the determinants with both endpoint directions have the same strict sign, so its signed projection is monotone through the interval. Both endpoint magnitudes lie below the bound except the exact common equality at v. This certifies all directions without an angular grid assumption.
+
+After optimal.py run `python3 onefour.py`, `python3 projection.py`, `python3 projectedcheck.py`. onefour.json stores exact coefficients modulo Φ₂₆. projection.json supplies only the pair order for certification, selected by a floating angular sweep. projectedcheck.txt records the independent 05 GaussianBall/TernaryBall check at scale 96. It isolates cos(π/13) by bisecting the sole root in (0.9,1) of Φ₂₆(t)/t⁶ as a polynomial in (t+1/t)/2 and uses the positive square root for sine. The first checker (projected_first.py) unnecessarily demanded a strict sign for a zero endpoint projection. The corrected bound takes the maximum of both signed upper endpoints, including zero.
+
+For comparison, the [selective bispectrum construction](https://www.proceedings.com/content/079/079017-3674open.pdf) treats reconstruction from selected coefficients with nonvanishing transform hypotheses. Here half the nonconstant modes vanish, and the binary antipodal constraint and field of definition permit a single fourth-order output. A [broader four-deck reconstruction claim](https://vibemathed.com/problem/pebody-s-even-cyclic-four-deck-reconstruction-conjecture) is listed as awaiting review. The calculation above uses only the stated prime-length argument. Priority for this specific sparse Fourier measurement has not been established.

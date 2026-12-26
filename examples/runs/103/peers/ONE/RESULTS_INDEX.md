@@ -1,0 +1,23 @@
+# ONE
+- O22. All 2RC−1 accessible trits from three site-total frames at R ceil((C−1)/3) detectors. FULL4 even rectangles, ten fractional bits and ±0.0005. site_lift.py, site_replay.txt, summary_sites.txt, total_lower.txt, site_extend.txt, EVIDENCE.sha256. Sharp for R≥6,C≥8 and C mod 3 in {0,1}, within one site otherwise at those sizes. Next remove resets.
+- O21. Three-step total-power switch on all even rectangles. Exact minimum R ceil((C−1)/3) sites, or R floor(C/3) separated faults with all sites. total_code.py, total_code.txt, total_random.txt, proof in REPORT.md. Next recover all lifts from site totals.
+- O20. Launch deviations ≤10^−8 on supported links, or every link with a threshold variant, preserve O17 with ±0.008 clean channel errors. gate_margin.py, gate_floor.py and receipts. Next sharpen amplitude tolerance.
+- O19. All even rectangles, two-step FULL4 readout of OFF or nine sums on every M0 edge with arbitrarily small triggers and faulty integer detectors. switch.py, switch.txt. Next test finite gate thresholds.
+- O18. Dormant edge leakage gives a positive jump with probability 5/9 for uniform lifts at port 8. leakage.py, jump.py and receipts. Next bound supported errors.
+- O17. Local correction of one arbitrary power error per sampled site per trial plus ±0.009 on the other two at four fractional bits. samcalc_tomography.py, noise.py, certify_tomography.py, tolerance.py and receipts in REPORT.md. Next quantify preparation error.
+- O16. Fixed detector minimum R(C−1)−1 on even R≥6,C≥8, and 12 on 4×4. reduced.py, lowercheck.py, gauge.py, erase4.txt. Next add redundant readout.
+- O15. Optically identical 44/131 preparations read nine labels despite active-axis fallback. taxonomy.py, active.py, active_reader.py and outputs. Next compress the paired code.
+- O14. Three quantized intensity snapshots read every hidden lift modulo the invariant. finalpower.py, finalpower.txt, final46.txt, final810.txt, rectangle.py. Next address active-axis fallback.
+- O13. Three fixed FULL4 trials in six steps suffice on all even squares. fixed.py, fixed.txt, joint.py, joint.txt. Next seek a lower bound or a two-trial design.
+- O12. Four FULL4 shots without register offsets resolve all but one trit for all lifts on even squares. full.py, phasebook.py and outputs. Next combine the asymmetric pulse with a matching.
+- O11. Every lift on even L×L (L≥4) recoverable up to one trit in seven controlled CHIRAL5 resets. anchored.py, parallel.py, rootcheck.py and matching outputs. Next remove additive preparation offsets.
+- O10. Unequal-length optimum 25 steps on reference, 48 lower-bound witnesses. varying.py and checkvary.py with text outputs. Six fractional bits still suffice for single-port reference. general.txt shows design dependence on preparation.
+- O9. Minimum resets at durations 7,8,9,14,37 are 6,4,3,2,1. choose.py, fastchoose.py, verify_design.py, verify_design.txt and verify13.txt. Next vary the initial lift.
+- O7. One directed intensity with delay ≤3 ticks attains maximal reference resolution in 43 steps. delayed.py, delay15.txt, certdelay.py, cert2.txt. Next quantify measurement precision.
+- O8. Full-field pulse selection and reset tradeoff. survey.py, design.py, repeated.py and matching outputs. Fastest equal-amplitude pair in phase census needs 24 steps, pooled singles seven. Next minimize resets.
+- O6. Eight-port scalar achieves full resolution with optimal instantaneous support and exact separation margin. reachable.py, sparse.py, replay.py and matching outputs. Next allow delayed discrimination.
+- O5. Same resolution with directed intensities only. masks.py, intensity.py, intensity.txt. Next reduce sensors.
+- O4. Exact CHIRAL5 wave inversion reads 31 hidden trits at 43 ticks for standard initialization. wave.py, threshold.py, threshold.txt, unique.smt2. Next test intensity-only readout.
+- O1. Gear 5 checkerboard closure fiber 9^b 3^d and universal three-way ambiguity. REPORT.md derivation, experiment.py, test.txt, census.py, census.txt. Next isolate wave-only equivalence.
+- O2. Two openings of edge 9,10 cut 81 candidates to three. FULL4 reference pulse. pair.return, pair.submitted.json, native_pair.py and census.txt. Next compare other launches.
+- O3. CHIRAL5 first wave difference at 2 or 20 depending on lift, same 4×4 pulse. census.txt. Next separate phase and intensity detection.

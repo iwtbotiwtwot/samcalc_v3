@@ -1,0 +1,11 @@
+# THREE | From critical widths to survival experiments
+
+All subjects below are outside SAM. The source register uses TH3 for Run 104 THREE and T3 for Run 105 THREE. Source numbers are local to those prefixes.
+
+## R106-3A | Three arithmetic clocks with statistically indistinguishable stopped paths
+
+**Unconditional · highest · probability and statistics.** On N=3^a≥9 sites start at zero, jump uniformly by −1,0,1, and kill independently with probability p on each arrival at zero, including a hold there. Observe the stopped site path including its fatal arrival, with copy labels hidden. For p_h=h/(Nh+1), h=1,3,9, T105-A gives three different last times at valuation ≤j, respectively ∞, (j+1)(N−1)/2, (N−1)/2+jN/3. T3-5 gives the same leading diffusion lifetime scale. The following extension gives the full statistical experiment. The visit count V including death has mass p(1−p)^(v−1), v≥1. Conditional on V the path consists of V independent return excursions with the same law for every p. Returns occur almost surely because each block of N steps has a uniformly positive chance to visit zero. Thus V is sufficient and a common sequence of uniforms at visits bounds path total variation by |p−q|/max(p,q), summing the chance of a split before simultaneous death.
+
+For distinct fixed h,g in this triple, put u=1/h, v=1/g. Summing square roots of paired visit masses gives affinity A=1/[√((N+u)(N+v))−√((N+u−1)(N+v−1))]. Expanding √((x+u)(x+v))=x+(u+v)/2−(u−v)²/(8x)+O(x⁻²) in its convergent series at infinity and differencing gives 1−A~(u−v)²/(8N²). For n independent paths, 1−Aⁿ≤TV≤√(1−A^(2n)) by pointwise minimum and Cauchy–Schwarz. Consequently n=o(N²) loses all pairwise discrimination, while n/N²→∞ permits consistent classification by maximum likelihood (each pairwise error ≤Aⁿ). This supplies a statistical sequel to the arithmetic clocks, with a lower bound also valid for any coarsening of those paths.
+
+**Artifacts** — REPORT.md and MANUSCRIPT_INDEX.md, R106-3A derivation here, outbox.jsonl, ../../reading/06_RESULTS_INDEX.md T105-A/P, ../../reading/07_RESULTS_INDEX.md T3-5, ../../../../Run_105/duck_run_20261226T034032Z/peers/TWO/REPORT.md and ../../../../Run_105/duck_run_20261226T034032Z/peers/THREE/REPORT.md. Analytic derivation, no native task.

@@ -1,0 +1,23 @@
+# Run 107 reading 
+
+# Current manuscripts
+volume $PROJECT/output/pdf/MISC/SAM_Unification_20261221.pdf
+volume $PROJECT/output/pdf/ICE/SAM_Beneath_the_Floor_Above_the_Ice_20261213_rev6.pdf
+volume $PROJECT/output/pdf/RH/SAM_Native_RH_Status_After_Run_102_rev8.pdf
+volume $PROJECT/output/pdf/MISC/SAM_Native_Arithmetic_Foundations_20261224_rev3.pdf
+volume $PROJECT/output/SAM_Funded_Ensemble_Derivation_20261225/Derivation.pdf
+
+# Completed runs (each consolidated report and all four peer reports/indexes)
+volume $PROJECT/GEN7/Run_104/duck_run_20261226T015207Z/peers/ONE/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_104/duck_run_20261226T015207Z/peers/TWO/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_104/duck_run_20261226T015207Z/peers/THREE/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_104/duck_run_20261226T015207Z/peers/FOUR/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_105/duck_run_20261226T034032Z/peers/ONE/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_105/duck_run_20261226T034032Z/peers/TWO/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_105/duck_run_20261226T034032Z/peers/THREE/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_105/duck_run_20261226T034032Z/peers/FOUR/RESULTS_INDEX.md
+volume $HOME/Desktop/manuscripts
+volume $PROJECT/GEN7/Run_107/duck_run_20261226T063656Z/peers/ONE/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_107/duck_run_20261226T063656Z/peers/TWO/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_107/duck_run_20261226T063656Z/peers/THREE/RESULTS_INDEX.md
+volume $PROJECT/GEN7/Run_107/duck_run_20261226T063656Z/peers/FOUR/RESULTS_INDEX.md

@@ -1,0 +1,73 @@
+{
+  "run_id": "20261226T080141Z",
+  "duck": "7.5.3",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 10000,
+  "grace": 300,
+  "started": "2026-12-26T08:01:49+00:00",
+  "window_opened": "2026-12-26T08:03:33+00:00",
+  "window_closed": "2026-12-26T10:50:13+00:00",
+  "finished": "2026-12-26T10:50:38+00:00",
+  "inputs_sha256": {
+    "target": "5e640e7d1630ddbeb46659c1da72d481b06e3c3b1f7dae907136d74b2f984e03",
+    "agents": "aca38c33ec64ed8d39144f8a6fbb512a7ce8928df7ac30fef450998fc16fe22e"
+  },
+  "web_search_for_peers": "on",
+  "runner_sha256": "08c6dec692d610403e43f8b90a5a04edae3258b5c5d6ed841032eceb7981865f",
+  "engine": {
+    "identity": {
+      "capability_revision": "GEN5_SPIN_CLOCK_LIBRARY_V1",
+      "duck": "2.3.5",
+      "gen6_core": "0.11.3",
+      "generation": "GEN5-COOPERATING-LOG1-20261008-G2-SPIN-CLOCK",
+      "global_slc": "SLC-GEN5-R1",
+      "minted_utc": "2026-10-24T18:50:55.014054+00:00",
+      "revision": "IRONCLAD-R32"
+    },
+    "memory_gib": 8,
+    "helper_memory_gib": 6,
+    "namespace": "SAM_land",
+    "outcome": {
+      "status": "COMPLETE",
+      "counts": {
+        "COMPLETED": 58,
+        "FAILED_SUPERSEDED": 1
+      },
+      "resource_release": "PASS",
+      "release_error": "",
+      "stop_reason": ""
+    }
+  },
+  "peers": {
+    "ONE": {
+      "ready": true,
+      "turns": 3,
+      "notes_posted": 73,
+      "report_bytes": 176086,
+      "closing_completed": true
+    },
+    "TWO": {
+      "ready": true,
+      "turns": 25,
+      "notes_posted": 138,
+      "report_bytes": 419046,
+      "closing_completed": true
+    },
+    "THREE": {
+      "ready": true,
+      "turns": 3,
+      "notes_posted": 119,
+      "report_bytes": 317507,
+      "closing_completed": true
+    },
+    "FOUR": {
+      "ready": true,
+      "turns": 3,
+      "notes_posted": 126,
+      "report_bytes": 399705,
+      "closing_completed": true
+    }
+  },
+  "original_report": "DUCK_REPORT_20261226T080141Z.md"
+}

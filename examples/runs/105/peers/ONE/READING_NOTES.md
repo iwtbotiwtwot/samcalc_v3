@@ -1,0 +1,12 @@
+# Run 105 ONE | Reading pointers under ../../reading
+
+01_samcalc_v3_0.py — 1025 balanced_product preserves order. 2559 solve_verified bounds infinity error via inverse residual, 2592 lambda_min_bound uses symmetric perturbation. 2764–2791 recover_decays requires supplied count, rational grid in (0,1], ≥2k consecutive observations from zero and checks positivity and all samples. 3526/3561 convolution/square use ascending coefficients.
+02_README.md — examples 39–49, precision 54–58 (rebuild inputs on refinement), solver contracts 62–68 (defect <1, symmetric eigenvalue bounds, quadrature and RK4 error responsibility). Provenance 84–90.
+03_science.py — 14–34 loaded digest and walk checks, 35–42 Hilbert solution containment and width, 43–60 independent recurrence and central trinomial coefficient checks.
+04_test_v3.py — 49–82 cancellation, absolute zero and float rejection. 85–118 signed convolution and structured products. 133–156 eigenvalue and residual controls. 167–174 twelve close decays from 24 exact samples, inconsistent extra rejected.
+05_RESULTS_INDEX.md — Run 104 ONE-04 sharp 2k+1 local fit test, ONE-33 delayed threshold identification under affine independence, ONE-06/07 heterogeneous Hankel corner and calibration, ONE-38/44/46 invisible weights, adjacent readings and blind gain (lines 5–8,15–18,55–63,75–88).
+06_RESULTS_INDEX.md — Run 104 TWO T2-A/L cyclic p-power minimal storage and enumeration, T2-BA correction to eight trits. T2-V/AG/AH/AI distinguish rare surviving directions from mixing via clipped branching and normalized moments.
+07_RESULTS_INDEX.md — Run 104 THREE TH3-11 logarithmic crossover log(1+δ/ε)/δ, TH3-14 closed moment transport, TH3-25/34 balanced summation and packed error bound 2wL+nw². TH3-28/29 infer missing offspring from a total-size law.
+08_RESULTS_INDEX.md — Run 104 FOUR F1 transmission invariant under repeated block reversal. F61–63 Hermite offsets and continuous singular-mode zeros for extra Fourier samples, F67/69 placement loss and displacement, F47 interval Gram residual checks.
+09_REPORT.md — lines 8–13 stress results distinguish pivot failures, time limits and enclosure widths. Squared endpoint checks and rationalization for tiny root differences at line 11. Replay and seeds 15–24.
+10_REPORT.md — lines 5–11 repeated powers and adjacent balanced products preserve ordered histories. Quaternion reversal changes the endpoint. Lines 15–17 precision and representation effects for determinants, rare events and logistic recurrence. Replay line 21.

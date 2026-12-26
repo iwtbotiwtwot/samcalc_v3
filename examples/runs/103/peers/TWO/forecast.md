@@ -1,0 +1,3 @@
+# Forecast before 4/11 run
+
+New potential scale v=3/2 and mean 4/11, parents 1/3 and 3/8. The balanced cycle λ=λmax crosses the two-by-two transfer trace of the 11-letter period at 2. The upper defect predicted from the parent trace relation crosses it at √(4+v²)=5/2. At successive right Farey approximants (4k+3)/(11k+8) the excess over that defect should decay by factor 2 per k eventually. On the left at (4k+1)/(11k+3), the deficit from the base value should scale as π²/(k² z'(λ)), z the trace polynomial. At fixed 11k sites and budget 4k+1 the defect limit should still be the 5/2 point by monotonicity. This tests a property of optimal placements in the cycle potential problem.

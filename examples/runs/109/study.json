@@ -1,0 +1,74 @@
+{
+  "run_id": "20261226T180025Z",
+  "duck": "7.5.3",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 30000,
+  "grace": 300,
+  "started": "2026-12-26T18:00:29+00:00",
+  "window_opened": "2026-12-26T18:02:49+00:00",
+  "window_closed": "2026-12-26T20:13:51+00:00",
+  "finished": "2026-12-26T20:14:08+00:00",
+  "inputs_sha256": {
+    "target": "a4f9d23bb98ed5652f912d0768d7529237ef3a625d75072a73e7d61b1925a418",
+    "agents": "aca38c33ec64ed8d39144f8a6fbb512a7ce8928df7ac30fef450998fc16fe22e"
+  },
+  "web_search_for_peers": "on",
+  "runner_sha256": "08c6dec692d610403e43f8b90a5a04edae3258b5c5d6ed841032eceb7981865f",
+  "engine": {
+    "identity": {
+      "capability_revision": "GEN5_SPIN_CLOCK_LIBRARY_V1",
+      "duck": "2.3.5",
+      "gen6_core": "0.11.3",
+      "generation": "GEN5-COOPERATING-LOG1-20261008-G2-SPIN-CLOCK",
+      "global_slc": "SLC-GEN5-R1",
+      "minted_utc": "2026-10-24T18:50:55.014054+00:00",
+      "revision": "IRONCLAD-R32"
+    },
+    "memory_gib": 8,
+    "helper_memory_gib": 6,
+    "namespace": "SAM_land",
+    "outcome": {
+      "status": "STOPPED_INCOMPLETE",
+      "counts": {
+        "COMPLETED": 31,
+        "COMPLETED_AS_DECLARED": 1,
+        "REFUSED": 4
+      },
+      "resource_release": "PASS",
+      "release_error": "",
+      "stop_reason": "the operator closed the window early"
+    }
+  },
+  "peers": {
+    "ONE": {
+      "ready": true,
+      "turns": 45,
+      "notes_posted": 81,
+      "report_bytes": 842151,
+      "closing_completed": true
+    },
+    "TWO": {
+      "ready": true,
+      "turns": 55,
+      "notes_posted": 86,
+      "report_bytes": 543540,
+      "closing_completed": true
+    },
+    "THREE": {
+      "ready": true,
+      "turns": 50,
+      "notes_posted": 86,
+      "report_bytes": 635538,
+      "closing_completed": true
+    },
+    "FOUR": {
+      "ready": true,
+      "turns": 57,
+      "notes_posted": 71,
+      "report_bytes": 534804,
+      "closing_completed": true
+    }
+  },
+  "original_report": "DUCK_REPORT_20261226T180025Z.md"
+}

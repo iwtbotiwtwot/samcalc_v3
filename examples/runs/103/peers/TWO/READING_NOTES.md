@@ -1,0 +1,143 @@
+# Run 103 · TWO · reading locators relative to ../../reading
+- text/01_SAM_Beneath_the_Floor_Above_the_Ice_20261213_rev5.pdf.txt p6 — octahedral register, six vertices, eight faces and twelve edges, hexagonal section and rewrite constraint.
+- text/02_Space_Accumulation_Dark_Energy_PDU_20261215_rev5.pdf.txt p8 near (15)–(18) — fixed and redrawn orientations agree in one-contact frequencies and differ in diagonal correlations.
+- text/03_Derivation.pdf.txt p3 “A volume proof of rate four” — homothetic eight-dimensional aperture yields exp(−4u) with scale-invariant angular weights.
+- 04_sam_native_arithmetic_v.tex L73,86,124,147,155 — localized Gaussian unitaries, CRT tower, period 162, 1D and toroidal propagation.
+- 05_samcalc_v2_1.py L1441/1564 register and bond, L2540–2599 LDLᵀ stops on lo ≤ 0 and both searches lower hi on failure, L2685 brick wall, L3175 H8 example.
+- 06_sam_arith_v_2d_brickwall.py Implementation anchors — L70 class BrickWall2DTorus, L165 def run, L400 def _strip_fractions, L404 def main
+- 07_samcalc_v2.py Implementation anchors — L41 def pow3, L52 def floor_div, L61 def ceil_div, L70 def isqrt_floor, L76 def isqrt_ceil, L85 def icbrt_floor, L103 def int_to_trits, L120 def trits_to_int, L132 def format_trits, L138 def parse_trits, L153 class TernaryBall, L430 def _atan_inv_int, L460 def native_pi, L471 def native_ln2, L499 def _exp_point_fast, L553 def native_exp, L562 def _log_point_fast, L604 def native_log, L615 def _sin_cos_point_fast, L655 def native_sin_cos, L690 def native_sin, L694 def native_cos, L699 class GaussianInt, L768 class GaussianBall, L833 class QuaternionBall, L877 def balanced_product, L894 def native_simpson, L913 def native_simpson_zones, L925 class LinearRecurrence, L960 class F3i, L1008 class Base54Wheel, L1067 def _rot_pt, L1078 def _build_axis_rings, L1096 class OctahedronTile, L1190 class WorkRegister, L1270 class HeisenbergGate, L1330 class ConjugateAccount, L1405 class ReceiverState, L1413 def step, L1431 class ReciprocalClock, L1555 def sieve_primes, L1567 def sieve_mobius_omega, L1589 def build_block_pairing, L1606 class PairedPrimeEngine, L1989 class FactoredGaussianKernel, L2051 class BallMatrix, L2109 def ldlt_certify, L2141 def lambda_min_bound, L2188 def with_adaptive_scale, L2207 def native_rk4_integrate, L2237 def hankel_scattering_hs_norm_sq, L2271 class ReceiptLog, L2305 def run_verification, L2530 def run_repl, L2620 def main
+- 08_samcalc.py Implementation anchors — L41 def pow3, L52 def floor_div, L61 def ceil_div, L70 def isqrt_floor, L76 def isqrt_ceil, L85 def int_to_trits, L102 def trits_to_int, L114 def format_trits, L120 def parse_trits, L135 class TernaryBall, L375 def _atan_inv_int, L405 def native_pi, L416 def native_ln2, L444 def _exp_small_point, L466 def native_exp, L494 def native_log, L545 def _sin_cos_point_small, L593 def native_sin_cos, L629 def native_sin, L633 def native_cos, L638 class GaussianInt, L707 class GaussianBall, L751 class LinearRecurrence, L786 class F3i, L834 class Base54Wheel, L893 def _rot_pt, L904 def _build_axis_rings, L922 class OctahedronTile, L1016 class WorkRegister, L1096 class HeisenbergGate, L1156 class ConjugateAccount, L1231 class ReceiverState, L1239 def step, L1257 class ReciprocalClock, L1381 def sieve_primes, L1393 def sieve_mobius_omega, L1415 def build_block_pairing, L1432 class PairedPrimeEngine, L1739 class BallMatrix, L1798 def native_rk4_integrate, L1828 def hankel_scattering_hs_norm_sq, L1862 class ReceiptLog, L1896 def run_verification, L2093 def run_repl, L2183 def main
+- 09_benchmark_general.py Implementation anchors — L24 def bench_rump_cancellation, L71 def bench_hilbert_linear_algebra, L115 def bench_kepler_orbit, L186 def bench_dft_parseval, L259 def bench_transcendental_roots, L314 def main
+- 10_benchmark_rev6_kernel.py Implementation anchors — L29 def audit_zero_float, L50 def mp_fourier_ref, L68 def float64_translated_deriv, L97 def bench_appendix_h2, L156 def bench_higher_order_cancellation, L208 def bench_rev6_readings, L288 def main
+- 11_sam_arithmetic_v_gears.py Implementation anchors — L66 class GQ, L102 def is_pure_3_5, L124 def _l_norm_sq, L149 def bal3, L154 def f3i_to_I9, L158 def decode_ideal_trits, L172 def encode_bond_feedback, L194 def recover_4trit_from_I81, L214 def step_crt, L226 def verify_tower_and_lossless_w8, L265 def run_2tile_gear_comparison, L393 def build_ladder, L424 def run_brickwall_gear, L621 def main
+- 12_sam_cd_anatomy.py Implementation anchors — L56 class FactoredGaussianKernel, L120 def _format_sci_from_ball, L161 def analyze_order_d, L357 def run_cd_anatomy, L415 def main
+- 13_sam_coincidence_waveguide.py Implementation anchors — L67 def run_directed_2d, L249 def fmt, L253 def main
+- 14_sam_eq22_microscope.py Implementation anchors — L50 def make_weights, L62 def ip_int_fast, L77 def apply_pair, L90 def build_pairing, L146 def evaluate_pairing, L243 def eq22_global_swap_search, L362 def section13_continuous_anatomy, L492 def run_eq22_microscope, L572 def main
+- 15_sam_four_rank_renewal.py Implementation anchors — L111 def phase_weighted_reach_p3, L139 def _l_norm_sq, L192 def load_mesh, L203 def load_starts, L223 def _cond_reset_u, L240 def run_four_rank_launch, L630 def _worker_4rank, L636 def _cbrt_inv_ball, L641 def aggregate_4rank_arm, L727 def run_four_rank_suite, L817 def main
+- 16_sam_funded_closure.py Implementation anchors — L62 def sin_bearing_pos_p3, L80 def _l_norm_sq, L124 def _load_mesh, L135 def _conditional_rank_step, L153 def run_funded_launch, L527 def _worker_launch, L533 def aggregate_arm, L590 def run_ablation_experiment, L668 def main
+- 17_sam_funded_closure_v2.py Implementation anchors — L85 def sin_bearing_pos_p3, L104 def _l_norm_sq, L183 def load_mesh, L194 def load_starts, L224 def _conditional_rank_step, L242 def _choose_active_axis, L269 def run_funded_launch_v2, L730 def _worker_v2, L736 def _moments_and_tv16, L770 def _tv_uniform, L779 def _cbrt_inv_ball, L784 def _project_expansion_from_empirical, L821 def aggregate_arm_v2, L927 def run_v2_suite, L1039 def main
+- 18_sam_funded_expansion.py Implementation anchors — L31 def l_norm_sq, L42 def verify_octahedral_sign_law, L106 def cbrt_inv_ball, L112 def eval_4group_reserve_model, L143 def verify_all_six_expansion_models, L183 def verify_desi_dr2_covariance_chi2, L258 def main
+- 19_sam_gaussian_kernel.py Implementation anchors — L28 class NativeGaussianKernel, L180 def prime_power_reading_native, L207 def squarefree_cofactor_reading_native
+- 20_sam_multicofactor_bd.py Implementation anchors — L47 class FactoredGaussianKernel, L109 def select_cofactors_mod54, L138 def _eval_single_cofactor, L259 def _compute_T_for_order, L283 def run_multicofactor_phase_diagram, L405 def main
+- 21_sam_port_native_gate_v3.py Implementation anchors — L89 def _build_36_int_thresholds, L138 def _l_norm_sq, L185 def load_mesh, L196 def load_starts, L216 def _admit_native, L228 def run_port_native_launch, L634 def _worker_port, L640 def aggregate_port_arm, L698 def run_port_native_suite, L777 def main
+- 22_sam_port_native_gate_v8.py Implementation anchors — L76 def _build_36_int_thresholds, L119 def _l_norm_sq, L166 def load_mesh, L177 def load_starts, L196 def _admit_native_v5, L212 def run_port_native_v8, L636 def _worker_v8, L642 def aggregate_v8, L700 def run_v8_suite, L781 def main
+- 23_sam_port_native_gate_v9.py Implementation anchors — L88 def _build_54_int_thresholds, L137 def _l_norm_sq, L192 def load_mesh, L203 def load_starts, L222 def _admit_native_54, L229 def run_port_native_v9, L632 def _worker_v9, L638 def _cbrt_inv_ball, L643 def native_comoving_distance_table, L700 def aggregate_v9, L772 def run_v9_suite, L860 def main
+- 24_sam_ring27_bond.py Implementation anchors — L68 def _l_norm_sq, L91 def bal3, L97 def f3i_to_I9, L102 def I9_to_f3i, L112 def step_ring27_mod108, L127 def invert_ring27_mod108, L135 def verify_part1_arithmetic_iv_equivalence, L240 def run_bond_trajectory, L323 def verify_part2_beyond_arithmetic_iv, L523 def main
+- 25_sam_ring_sweep.py Implementation anchors — L64 def is_prime_int, L79 def precompute_receiver_trajectory, L111 def generate_ring_init, L136 def _build_rate_tables, L165 def _run_segment_fast, L349 def find_candidate_groups, L390 def exact_rotation_reference_dist, L412 def run_single_simulation, L547 def _worker_task, L551 def certify_ring_against_ternary_ball, L665 def run_ring_sweep, L836 def main
+- 26_sam_sec13_pole_cancelled.py Implementation anchors — L47 def make_weights, L58 def ip_int_fast, L72 def build_consecutive_pairs, L79 def analyze_raw_and_pole_cancelled, L273 def analyze_dyadic_scale_path, L346 def run_pole_cancelled_suite, L396 def main
+- 27_sam_sec13_trough.py Implementation anchors — L51 def _icbrt_floor, L67 def make_weights, L78 def ip_int_fast, L92 def build_consecutive_pairs, L99 def dissect_system, L289 def run_sec13_trough, L333 def main
+- 28_sam_shared_growth_isw.py Implementation anchors — L54 class CR036Inventory, L87 def _softplus, L94 def make_background, L161 def integrate_growth_profile, L260 def compute_critical_smoothing, L309 def run_shared_growth_isw, L524 def main
+- 29_sam_spectral_positivity.py Implementation anchors — L53 def certified_ldlt, L89 def _sci_fraction, L125 def certify_lambda_min_adaptive, L202 def build_hilbert_matrix, L209 def _even_legendre_moment, L239 def build_run100_legendre_operator, L304 def build_omega_gram_matrix, L344 def build_gaussian_prime_log_matrix, L362 def run_positivity_suite, L454 def main
+- 30_sam_two_wave_substrate.py Implementation anchors — L77 def _l_norm_sq, L102 def bal3, L107 def f3i_to_I9, L111 def I9_to_f3i, L118 def step_ring27_mod108, L123 def build_ladder, L155 def run_substrate_waves, L402 def main
+- 31_sam_unified_w9_square.py Implementation anchors — L79 def _l_norm_sq, L111 def bal3, L116 def f3i_to_I9, L120 def I9_to_f3i, L127 def step_ring27_mod108, L132 def _build_36_thresholds, L166 def admit36_wheel, L177 def simulate_wave_ring_square, L454 def _ensemble_worker, L494 def aggregate_pdu_ensemble, L544 def main
+- 32_test_samcalc.py Implementation anchors — L15 class TestZeroFloatPurity, L44 class TestLayer0BallsAndGaussian, L74 class TestLayer1ReceiverCensus, L111 class TestLayer2PrimesExtended, L142 class TestCLIAndREPL
+- 33_README.md Sections — L1 # SAM-Native Arithmetic Calculator Package (`samcalc`) / L9 ## File Manifest / L11 ### Core Calculator & Test Suite / L19 ### SAM Research Modules / L25 ### Benchmarks (Compare `samcalc` vs. IEEE-754 `float64` / `mpmath`) / L29 ### Data & Verification Receipts / L37 ## Quick Start / L43 # 1. Verify core calculator + interactive REPL / L48 # 2. Run Revision 6 translated-Gaussian kernel & Derivation.pdf verifiers / L52 # 3. Run the 24-receiver ring sweep (use --rings 64 for full 768-sim sweep) / L55 # 4. Run the 4-arm funded-transfer closure ablation on mesh8.json / L58 # 5. Run the general non-SAM benchmark suite (requires numpy for float64 comparison) | # SAM-Native Arithmetic Calculator Package (`samcalc`) Zero-float, arbitrary-precision Python arithmetic engine and SAM verification / research suite. Every core SAM module (`samcalc.py`, `sam_gaussian_kernel.py`, `sam_ring_sweep.py`, `sam_funded_expansion.py`, `sam_funded_closure.py`) is statically AST-audited to contain **0
+- 34_README_4rank.md Sections — L1 # `sam_four_rank_renewal.py` — Active Four-Rank Interruption & Single-Renewal Loop / L5 ## Mechanism / L11 ## Usage on the NucBox / L17 # 12-launch test (~2s on 8 cores): / L20 # Full 192-launch sweep (~25-30s on 8 cores): | # `sam_four_rank_renewal.py` — Active Four-Rank Interruption & Single-Renewal Loop Zero-float, zero-external-RNG active closure engine built on `samcalc.py`. ## Mechanism - Drives all 8 travelers on the exact IV.7 258-site mesh (`mesh8.json` +
+- 35_README_four_targets.md Sections — L1 # SAM Four-Target Frontier Suite (`sam_four_targets_suite.zip`) / L8 ## Included Scripts / L28 ## Quick Run on Your 8-Core NucBox / L34 # 1. Multi-cofactor Rev 6 phase diagram through d = 28 (L = 16 cofactors, m <= 300): / L37 # 2. Pole-cancelled Section 13 path through X = 65,536: / L40 # 3. Certified spectral positivity certificates (Hilbert through H_32, Bochner N=24): / L43 # 4. Full 192-launch synchronized local port router v9 + native D_C(z): | # SAM Four-Target Frontier Suite (`sam_four_targets_suite.zip`) Drop-in, 100% pure-native zero-float Python suite built on `samcalc.py` covering all four high-significance targets. Every `.py` file passed a strict AST zero-float audit (0 float literals,
+- 36_README_microscope.md Sections — L1 # SAM Theorem-Finding Microscope (`sam_theorem_microscope.zip`) / L13 ## Run on Your NucBox / L19 # 1. Scale Eq. (22) + Sec. 13 microscope up to X = 16384: / L22 # 2. Push Rev 6 C_d anatomy through d = 24, 28, 32 and wider m_max = 1000: | # SAM Theorem-Finding Microscope (`sam_theorem_microscope.zip`) Drop-in zero-float suite for `samcalc_package/` targeting Opportunity #3: 1. **`sam_eq22_microscope.py`** — *Foundations Rev. 3*, Sections 12–14: - Cross-scale vs. local Eq. (22) adaptive prime-pairing sweep (`consecutive`, `interleaved`,
+- 37_README_trough.md Sections — L1 # `sam_sec13_trough.py` — Section 13 Trough & Selberg–Delange Recovery Microscope / L6 ## Usage on the NucBox / L12 # Scale to X = 65,536 (~25s on NucBox): | # `sam_sec13_trough.py` — Section 13 Trough & Selberg–Delange Recovery Microscope Zero-float, `TernaryBall`-certified dissection of the $p > \sqrt{X}$ trough in *Foundations of SAM-Native Arithmetic (Rev. 3)*, Section 13 (Eq. 23). ## Usage
+- 38_README_v2.md Sections — L1 # `sam_funded_closure_v2.py` — 7-Arm Closure Diagnostic Upgrade / L5 ## What's New in v2 / L18 ## Usage on the NucBox / L26 # 1. Run all 7 arms on the included 12-launch subset (~3 seconds on 8 cores): / L29 # 2. Run all 7 arms across the FULL 192-launch archive from Drive (~35-45 seconds on 8 cores): | # `sam_funded_closure_v2.py` — 7-Arm Closure Diagnostic Upgrade Drop-in zero-float upgrade for `samcalc_package/` built on `samcalc.py`. ## What's New in v2 1. **Auto-detects full 192-launch Drive `starts.json`** (or falls back to `starts_12.json`), parsing
+- 39_README_v3.md Sections — L1 # `sam_port_native_gate_v3.py` — Port-Native Four-Rank Gate v3 (Option A) / L6 ## Fixes in v3 | # `sam_port_native_gate_v3.py` — Port-Native Four-Rank Gate v3 (Option A) Zero-float, zero-external-RNG, strictly local port-routing implementation of the four-rank single-renewal gate on `mesh8.json` (built on `samcalc.py`). ## Fixes in v3 1. **Self-hit guard:**
+- 40_README_v8.md Sections — L1 # `sam_port_native_gate_v8.py` — Port-Native Four-Rank Gate v8 (Option A: Closed) / L6 ## Four Root Causes Resolved (v3 -> v8) / L16 ## Run on the NucBox / L22 # 12-launch check (~2s on 8 cores): / L25 # Full 192-launch sweep (~25-30s on 8 cores): | # `sam_port_native_gate_v8.py` — Port-Native Four-Rank Gate v8 (Option A: Closed) Pure-native, 100% zero-float, zero-external-RNG, strictly LOCAL port-routing implementation of the four-rank single-renewal gate on `mesh8.json` (built on `samcalc.py`). ## Four Root Causes
+- 41_SHA256SUMS.txt Reproduction hashes L1–16 for README.md, benchmark_general.py, benchmark_rev6_kernel.py, mesh8.json, receipts/benchmark_general_receipt.json, receipts/funded_expansion_receipt.json, receipts/rev6_kernel_receipt.json, receipts/ring_sweep_receipt.json, receipts/samcalc_receipt.json, sam_funded_closure.py, sam_funded_expansion.py, sam_gaussian_kernel.py, sam_ring_sweep.py, samcalc.py, starts_12.json, test_samcalc.py
+- 42_SHA256SUMS_4rank.txt Reproduction hashes L1–3 for README_4rank.md, four_rank_renewal_12_receipt.json, sam_four_rank_renewal.py
+- 43_SHA256SUMS_four_targets.txt Reproduction hashes L1–9 for sam_port_native_gate_v9.py, README_four_targets.md, sam_sec13_pole_cancelled.py, multicofactor_bd_smoke_receipt.json, port_native_gate_v9_12_receipt.json, sam_spectral_positivity.py, sam_multicofactor_bd.py, sec13_pole_cancelled_smoke_receipt.json, spectral_positivity_smoke_receipt.json
+- 44_SHA256SUMS_microscope.txt Reproduction hashes L1–5 for README_microscope.md, cd_anatomy_receipt.json, eq22_microscope_receipt.json, sam_cd_anatomy.py, sam_eq22_microscope.py
+- 45_SHA256SUMS_trough.txt Reproduction hashes L1–3 for README_trough.md, sam_sec13_trough.py, sec13_trough_16384_receipt.json
+- 46_SHA256SUMS_v2.txt Reproduction hashes L1–3 for README_v2.md, funded_closure_v2_4launch_receipt.json, sam_funded_closure_v2.py
+- 47_SHA256SUMS_v3.txt Reproduction hashes L1–3 for README_v3.md, port_native_gate_v3_12_receipt.json, sam_port_native_gate_v3.py
+- 48_SHA256SUMS_v8.txt Reproduction hashes L1–3 for README_v8.md, port_native_gate_v8_12_receipt.json, sam_port_native_gate_v8.py
+- 49_arith_v_2d_brickwall_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 50_arithmetic_v_gears_full_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 51_arithmetic_v_gears_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 52_cd_anatomy_d28_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 53_cd_anatomy_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 54_coincidence_waveguide_20t_receipt.json Receipt fields — all_passed=True, checks_total=5, engine, entries, sha256, title, zero_float_core=True
+- 55_coincidence_waveguide_receipt.json Receipt fields — all_passed=True, checks_total=5, engine, entries, sha256, title, zero_float_core=True
+- 56_eq22_microscope_16384_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 57_eq22_microscope_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 58_four_rank_renewal_12_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 59_four_rank_renewal_192_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 60_funded_closure_receipt.json Receipt fields — all_passed=True, checks_total=3, engine, entries, sha256, title, zero_float_core=True
+- 61_funded_closure_v2_192_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 62_funded_closure_v2_4launch_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 63_funded_closure_v2_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 64_mesh8.json Receipt fields — id=117, adj
+- 65_multicofactor_bd_d28_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 66_multicofactor_bd_smoke_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 67_port_native_gate_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 68_port_native_gate_v3_12_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 69_port_native_gate_v8_12_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 70_port_native_gate_v8_192_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 71_port_native_gate_v8_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 72_port_native_gate_v9_12_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 73_port_native_gate_v9_192_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 74_benchmark_general_receipt.json Receipt fields — all_passed=True, checks_total=5, engine, entries, sha256, title, zero_float_core=True
+- 75_funded_expansion_receipt.json Receipt fields — all_passed=True, checks_total=3, engine, entries, sha256, title, zero_float_core=True
+- 76_rev6_kernel_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 77_ring_sweep_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 78_samcalc_receipt.json Receipt fields — all_passed=True, checks_total=8, engine, entries, sha256, title, zero_float_core=True
+- 79_ring27_bond_2000_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 80_ring27_bond_receipt.json Receipt fields — all_passed=True, checks_total=2, engine, entries, sha256, title, zero_float_core=True
+- 81_samcalc_v2_1_verify_receipt.json Receipt fields — all_passed=True, checks_total=8, engine, entries, sha256, title, zero_float_core=True
+- 82_sec13_pole_cancelled_65536_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 83_sec13_pole_cancelled_smoke_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 84_sec13_trough_16384_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 85_sec13_trough_65536_receipt.json Receipt fields — all_passed=True, checks_total=1, engine, entries, sha256, title, zero_float_core=True
+- 86_shared_growth_isw_highres_receipt.json Receipt fields — all_passed=True, checks_total=5, engine, entries, sha256, title, zero_float_core=True
+- 87_spectral_positivity_full_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 88_spectral_positivity_smoke_receipt.json Receipt fields — all_passed=True, checks_total=4, engine, entries, sha256, title, zero_float_core=True
+- 89_starts_12.json Receipt fields — array [0] ['dispersed', 0, 0, [{'v': 26, 'b': 67, 'k': 20, 'odd': 0, 'phase': '0.36968507431447506', 'speed': '0.9568782
+- 90_two_wave_substrate_full_receipt.json Receipt fields — all_passed=True, checks_total=3, engine, entries, sha256, title, zero_float_core=True
+- 91_two_wave_substrate_receipt.json Receipt fields — all_passed=True, checks_total=3, engine, entries, sha256, title, zero_float_core=True
+- 92_unified_w9_square_256_receipt.json Receipt fields — all_passed=True, checks_total=3, engine, entries, sha256, title, zero_float_core=True
+- 93_unified_w9_square_receipt.json Receipt fields — all_passed=True, checks_total=3, engine, entries, sha256, title, zero_float_core=True
+- 94_H002760_2026-10-21_SPIN_VERIFY_1_RUN.md Sections — L11 # spin_verify_1: five spin results verified with everything given; the grid explanation corrected | --- entry_id: H002760 entry_date: 2026-10-21 entry_type: RUN_RECORD status: IMMUTABLE_HISTORY supersedes: none affects_live: - SAM_LIVE/00_CURRENT.md --- # spin_verify_1: five spin results verified with everything given; the grid explanation corrected Sean Brady's direction of
+
+## Comparison points
+05 L2621 RK4, 07 L2141/2207 equivalent interfaces, 08 L1739/1798 earlier matrix and integrator. 29 L125–151 escalates scale on uncertain initial pivots. 94 Corrected paragraph reports opposite grid errors and reversal on 26/60 grids.
+
+## Receipt lookup by volume · entries[].check → data
+- 49 samcalc 2.1 1_8x8_propagation_tower_invariance_anisotropy, 2_8x8_2d_matter_scar_lensing, 3_6x6_2d_orthogonal_90deg_crossing, 4_6x6_2d_head_on_collision
+- 50 samcalc 2.0 1_tower_homomorphism_and_lossless_w8, 2_two_tile_bond_census_and_p162, 3_brickwall_2x6_and_torus_comparison, 4_head_on_collisions_2x8_gear3_vs_gear5
+- 51 samcalc 2.0 1_tower_homomorphism_and_lossless_w8, 2_two_tile_bond_census_and_p162, 3_brickwall_2x6_and_torus_comparison, 4_head_on_collisions_2x8_gear3_vs_gear5
+- 52 samcalc 1.0 cd_anatomy_orders
+- 53 samcalc 1.0 cd_anatomy_orders
+- 54 samcalc 2.1 1_bipartite_subfloor_transparency_theorem, 2_coincidence_lithography_and_gate, 3_coincidence_written_lens_focusing, 4_nondestructive_subfloor_tomography, 5_self_written_waveguide_channel
+- 55 samcalc 2.1 1_bipartite_subfloor_transparency_theorem, 2_coincidence_lithography_and_gate, 3_coincidence_written_lens_focusing, 4_nondestructive_subfloor_tomography, 5_self_written_waveguide_channel
+- 56 samcalc 1.0 eq22_and_section13_microscope
+- 57 samcalc 1.0 eq22_and_section13_microscope
+- 58 samcalc 1.0 1_targets, 2_three_arm_results
+- 59 samcalc 1.0 1_targets, 2_three_arm_results
+- 60 samcalc 1.0 1_baseline_exact_replay_check, 2_theoretical_targets, 3_four_arm_ablation_summary
+- 61 samcalc 1.0 1_config_and_baseline_check, 2_seven_arm_diagnostics
+- 62 samcalc 1.0 1_config_and_baseline_check, 2_seven_arm_diagnostics
+- 63 samcalc 1.0 1_config_and_baseline_check, 2_seven_arm_diagnostics
+- 65 samcalc 1.0 multicofactor_bd_phase_diagram
+- 66 samcalc 1.0 multicofactor_bd_phase_diagram
+- 67 samcalc 1.0 1_targets, 2_three_arm_port_native
+- 68 samcalc 1.0 1_targets, 2_three_arm_port_native
+- 69 samcalc 1.0 1_targets, 2_three_arm_v8
+- 70 samcalc 1.0 1_targets, 2_three_arm_v8
+- 71 samcalc 1.0 1_targets, 2_three_arm_v8
+- 72 samcalc 1.0 1_targets, 2_three_arm_v9_and_DCz
+- 73 samcalc 1.0 1_targets, 2_three_arm_v9_and_DCz
+- 74 samcalc 1.0 1_rump_cancellation, 2_hilbert_linear_algebra, 3_kepler_two_body_orbit, 4_dft32_parseval, 5_transcendental_roots
+- 75 samcalc 1.0 1_octahedral_four_sign_law, 2_six_reserve_transition_models, 3_desi_dr2_13x13_covariance_chi2
+- 76 samcalc 1.0 1_zero_float_ast_audit, 2_appendix_h2_replication, 3_higher_order_cancellation, 4_sec15_and_sec17_readings
+- 77 samcalc 1.0 1_ternary_ball_certification, 2_section_4f_persistence_vs_correction, 3_section_4g_matched_groups, 4_section_4h_gaussian_norms
+- 78 samcalc 1.0 layer0_ternary_balls, sec2_3_displays_and_eq7_bijection, sec1_3_4_f3i_wheel_heisenberg, sec4a_4o_receiver_mechanics, sec4c_4e_four_bearing_and_case375, sec4i_4q_accounts_and_delays, sec5_14_paired_primes_and_energy, layer3_general_native_models
+- 79 samcalc 2.0 1_part_I_arithmetic_iv_compatibility, 2_part_II_beyond_arithmetic_iv
+- 80 samcalc 2.0 1_part_I_arithmetic_iv_compatibility, 2_part_II_beyond_arithmetic_iv
+- 81 samcalc 1.0 layer0_ternary_balls, sec2_3_displays_and_eq7_bijection, sec1_3_4_f3i_wheel_heisenberg, sec4a_4o_receiver_mechanics, sec4c_4e_four_bearing_and_case375, sec4i_4q_accounts_and_delays, sec5_14_paired_primes_and_energy, layer3_general_native_models
+- 82 samcalc 1.0 sec13_pole_cancelled
+- 83 samcalc 1.0 sec13_pole_cancelled
+- 84 samcalc 1.0 sec13_trough_anatomy
+- 85 samcalc 1.0 sec13_trough_anatomy
+- 86 samcalc 2.0 1_exact_kink_identities, 2_global_amplitudes, 3_redshift_profile, 4_tomographic_isw_bands, 5_rsd_kink_contrast_and_critical_pool
+- 87 samcalc 1.0 1_hilbert_certificates, 2_run100_scattering_certificate, 3_sec13_omega_gram_certificate, 4_bochner_prime_log_certificate
+- 88 samcalc 1.0 1_hilbert_certificates, 2_run100_scattering_certificate, 3_sec13_omega_gram_certificate, 4_bochner_prime_log_certificate
+- 90 samcalc 2.0 1_single_wave_propagation_2x10, 2_side_by_side_waves_2x4, 3_head_on_collisions_2x10
+- 91 samcalc 2.0 1_single_wave_propagation_2x10, 2_side_by_side_waves_2x4, 3_head_on_collisions_2x10
+- 92 samcalc 2.0 1_local_vs_uniform_lift_controls, 2_w8_w9_w8_lifecycle_trace, 3_wave_lifted_brickwall_pdu_reserve
+- 93 samcalc 2.0 1_local_vs_uniform_lift_controls, 2_w8_w9_w8_lifecycle_trace, 3_wave_lifted_brickwall_pdu_reserve

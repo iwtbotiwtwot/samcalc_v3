@@ -1,0 +1,74 @@
+{
+  "run_id": "20261226T001407Z",
+  "duck": "7.5.3",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 4000,
+  "grace": 300,
+  "started": "2026-12-26T00:14:24+00:00",
+  "window_opened": "2026-12-26T00:15:55+00:00",
+  "window_closed": "2026-12-26T01:22:35+00:00",
+  "finished": "2026-12-26T01:23:18+00:00",
+  "inputs_sha256": {
+    "target": "1353cc9431fb94f0e576e359eab544aad91cb99f1aeac58edf7d64238799e1c7",
+    "briefing": "a9bb829ba9096f9b025855103d98a58d01175c0e0ff3bb91e50ad8e5fc6c2c06",
+    "method": "686f0e494a565fc68555280f474b72cc0bdbc3d573078d21792a3e4cc264e99e",
+    "agents": "aca38c33ec64ed8d39144f8a6fbb512a7ce8928df7ac30fef450998fc16fe22e"
+  },
+  "web_search_for_peers": "on",
+  "runner_sha256": "08c6dec692d610403e43f8b90a5a04edae3258b5c5d6ed841032eceb7981865f",
+  "engine": {
+    "identity": {
+      "capability_revision": "GEN5_SPIN_CLOCK_LIBRARY_V1",
+      "duck": "2.3.5",
+      "gen6_core": "0.11.3",
+      "generation": "GEN5-COOPERATING-LOG1-20261008-G2-SPIN-CLOCK",
+      "global_slc": "SLC-GEN5-R1",
+      "minted_utc": "2026-10-24T18:50:55.014054+00:00",
+      "revision": "IRONCLAD-R32"
+    },
+    "memory_gib": 8,
+    "helper_memory_gib": 6,
+    "namespace": "SAM_land",
+    "outcome": {
+      "status": "COMPLETE",
+      "counts": {
+        "COMPLETED": 17
+      },
+      "resource_release": "PASS",
+      "release_error": "",
+      "stop_reason": ""
+    }
+  },
+  "peers": {
+    "ONE": {
+      "ready": true,
+      "turns": 3,
+      "notes_posted": 35,
+      "report_bytes": 81044,
+      "closing_completed": true
+    },
+    "TWO": {
+      "ready": true,
+      "turns": 3,
+      "notes_posted": 24,
+      "report_bytes": 113975,
+      "closing_completed": true
+    },
+    "THREE": {
+      "ready": true,
+      "turns": 24,
+      "notes_posted": 49,
+      "report_bytes": 130481,
+      "closing_completed": true
+    },
+    "FOUR": {
+      "ready": true,
+      "turns": 3,
+      "notes_posted": 39,
+      "report_bytes": 101455,
+      "closing_completed": true
+    }
+  },
+  "original_report": "DUCK_REPORT_20261226T001407Z.md"
+}

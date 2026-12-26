@@ -1,0 +1,3937 @@
+
+## 01_SAM_Unification_20261221.pdf
+- p. 1  ·  Arithmetic, Information and the Accumulation B  —  Arithmetic, Information and the Accumulation Boundary A Unified Mathematical Theory of the Substrate Accumulation Model Technical first draft Sean Brady 21 December 2026 Abstract We develop a common mathematical formulation of the Substrate Accumulation Model (SAM) in which arithmetic histories are represented by phase-bearing records, their coherent combinations
+- p. 2  ·  5 From arithmetic survival to physical work 5.  —  14 14 14 14 15 10 The arithmetic boundary and the Riemann hypothesis 10.1 The normalized completed energy .
+- p. 3  ·  1 The common mathematical object The basic pro  —  Here the integer factors specify arithmetic operations, the matrices transport their phase-bearing records, the times specify service and waiting, the occupations specify allowed moves, and the last two entries carry the retained information and the resource ledger.
+- p. 4  ·  The notation Q+ = Q>0 denotes positive rationa  —  3 Directional arithmetic and finite phase carriers 3.1 The Base-54 wheel The unit group of the residue ring modulo 54 has 18 elements and is cyclic.
+- p. 5  ·  Then S 9 = −I, S 18 = I. This realizes the res  —  With equal component weights a single relative phase corruption modifies a nine-component overlap by at most 2/9; correct comparisons remain above threshold, and a wrong comparison remains at or below the threshold.
+- p. 6  ·  4 Arithmetic histories, cancellation and stabi  —  4 Arithmetic histories, cancellation and stability 4.1 Marked factorization histories Let F be a matrix record on the positive integers with F (1) = I.
+- p. 7  ·  All coefficients on the right are positive. In  —  This theorem connects persistence of the ideal arithmetic source to rigidity of the phase representation.
+- p. 8  ·  prime-power interference analysis gives the ex  —  The exact arithmetic cancellation and this Gram law together identify where source integrity is lost.
+- p. 9  ·  The overlap of the two arms is exactly 2 C= W   —  (8) This supplies the physical interpretation of the finite address bounds.
+- p. 10  ·  6 Paid quantum transfer 6.1 Matched receiving   —  The threshold projection P = 1X>1/12 has limits zero and P∞ = 1H+ >Hw /12 , since the continuous energy spectrum has no mass at the intervening ratio.
+- p. 11  ·  6.3 Quantum packets and the role of spectral i  —  If a record remains coherent, its pairwise Gram factors are essential in the probability.
+- p. 12  ·  7.2 A common ledger For each realized sequence  —  If Bℓ is the initial supply of inventory type ℓ, and Dℓ includes the applicable expiry and protection convention, then a legal history satisfies Dℓ ≤ Bℓ with the appropriate remaining stock at each decision.
+- p. 13  ·  8.2 The single-grant law and exact multiple-gr  —  The kernel A ∗ R1 has mass at most ρ, so iteration gives a unique finite positive solution.
+- p. 14  ·  9 From active history to rendered distance 9.1  —  If the detector response is measured across an open set of s values, analytic uniqueness determines every count tail at that horizon.
+- p. 15  ·  ± ± Theorem 9.1 (Sharp receipt interval at fix  —  Differentiation in distributions recovers A3 = (∂u + 4)Hg , extending by zero to negative times.
+- p. 16  ·  10 The arithmetic boundary and the Riemann hyp  —  10 The arithmetic boundary and the Riemann hypothesis 10.1 The normalized completed energy R At the field boundary, for a real compact smooth logarithmic profile f , define Cf (s) = f (u)f (u − R s)du.
+- p. 17  ·  The explicit formula supplies the absolutely c  —  The required unbounded one-sided estimate concerns the actual source in (25); establishing it is the remaining implication needed for this SAM route to RH.
+- p. 18  ·  11 A single formulation of the interfaces The   —  The accompanying stability theorem supplies the criterion for rigidity of a finite-group arithmetic operator.
+- p. 19  ·  12 Conclusion The unified model can be express  —  The technical formulation gives SAM a common language of phase records, work and accumulated histories across its arithmetic, quantum and cosmological constructions, and gives a precise direction for the remaining substrate dynamics and infinite-scale arithmetic estimate.
+- p. 20  ·  References [1] A Stability Dichotomy for Multi  —  References [1] A Stability Dichotomy for Multiplicative Arithmetic Operators, first draft, 21 December 2026.
+
+## 02_SAM_Beneath_the_Floor_Above_the_Ice_20261213_rev6.pdf
+- p. 1  ·  Substrate Accumulation Model SAM Beneath the F  —  The physical realization of the scale action and the all-width arithmetic estimate remain open.
+- p. 2  ·  1 Three Primitives and the Grammar of 3D Binar  —  Native mechanical tests (Runs 82–83 [10, 11]) confirm that the outward share f = Θ/R2 = 18/144 = 1/8 is not merely a combinatorial ratio: it is pinned by three independent mechanical constraints—Run 82’s two-sided pinch between third-rail lift (f ≥ 1/8) and eight-sweep bank capacity (f ≤ 1/8, terminating at tick 1152), plus Run 83’s exact minimum energy (W0 /4 = 
+- p. 3  ·  photon-road delay (∆tA = 1c Γ A ds), and quant  —  Run 93 shows exactly how a retained record distinguishes work histories with the same expansion.
+- p. 4  ·  transformed energy measure carries the factor   —  Both directions now lock together on D0 : in the forward direction, Alpöge’s line theorem implies that the normalized infimum of Qξ over all widths is zero, making A0 = 1/(12π) the sharp all-width positivity threshold (Theorem 1 of The Sharp Accumulation Floor After Alpöge), while at any finite log-diameter L compactness yields a strictly positive cushion cL > 0 
+- p. 5  ·  prime (+2357.86), mixed prime–semiprime (−3376  —  Run 82 further compressed the RH positive operator 40× to [E/125, 39E] and supplied a compact two-height positive-clock criterion (FOUR_82_HIGH) whose ratio tends to 1 when both ζ and χ4 satisfy their critical-line assertions and to 0 when the joint edge exceeds 1/2 [10], while the unbounded subpower estimate CJ ≤ 2o(J) remains the honest open arithmetic target.
+- p. 6  ·  3.2 Arithmetic at the reciprocal floor Prime p  —  Blank-record theorem.
+- p. 7  ·  3.3 Arithmetic at the reciprocal floor Which r  —  2 An orthogonal record restores half the unsigned intensity.
+- p. 8  ·  4 The Octahedral Floor, Holographic Ice Shavin  —  • The overflow carrier Θ = 18, paying zero rest lift.
+- p. 9  ·  however, simultaneous overlap is not the sole   —  Signed departing work selects an adjacent phase-vacancy host—drawing 63.33% of receiving capacity from clear phase-vacant substrate and 36.67% from material-marked substrate—hitting exact β = 1/π natively on a single immediate service bank with a local admission barrier (0/1 W0 initial vs.
+- p. 10  ·  comparing against the mean work per edge (W/n)  —  Downstream on the nonuniform H002445 exchange road, a single localized impulse delivers 8.8%–12.9% across the three open lanes (03, 13, 23) in finite windows while keeping the three closed lanes (01, 02, 12) uniformly below 1.02 × 10−33 for all time (ONE_83_GAP, ONE_83_SHUTTER) [11].
+- p. 11  ·  4.2 A feedback bit repairs an entire block Run  —  p(E) 2 sin g g g + δg2 /4 An output-energy difference δg −δp lets an unresolved simultaneous park branch change this dynamics.
+- p. 12  ·  4.4 Exchange on the octahedral coordinates Fou  —  A bound uniform on the interval 0 ≤ s ≤ 4 consequently holds even when the record dimension and its initial state are unknown.
+- p. 13  ·  4.5 Exchange on the octahedral coordinates Rea  —  The calibration and simultaneous energy-reflection ambiguity remain.
+- p. 14  ·  5 Horizon Closure (A = 1), Two-Sided Ledgers,   —  • Cosmological reset (Volume I §8): Every completed A = 1 boundary may re-index as the fresh A0 floor of a child universe (“Not one universe and many black holes.
+- p. 15  ·  Bridging Continuum Horizon Closure to Interact  —  Bridging Continuum Horizon Closure to Interacting Spin Substrates GEN7 Run 74 demonstrated that this horizon picture is not restricted to qualitative prose; it translates directly into natively verified theorems across continuum strong-field optics (Volume I) and interacting discrete spin heatbaths (Volume II/III): Horizon Phenomenon Continuum Geometry (Volume I,
+- p. 16  ·  clears out. In this picture, interior observer  —  The model reads that inventory as the thermodynamic receipt of exterior matter equilibrating across the boundary.
+- p. 17  ·  Ledger capacity (G, ℏ, c) and gentle spin (a∗   —  This fixes the exact boundary of discrete backwards playback: • A single Theta18 snapshot cannot uniquely rewind an arbitrary history.
+- p. 18  ·  • Calibrated Starbreaker receiver (Run 70): As  —  45 129,600 (11) Executed locally on frozen CR005d scenario REF_0025 (yz component, 325 samples, regenerated peak 10.893155991295448 matching the published peak 10.893155991295885 to 4 × 10−14 relative), this exact operator recovered the underlying quadrupole source S(t) to relative RMS error 6.37 × 10−7 (0.64 parts per million), while the shifted-QNM wrong contro
+- p. 19  ·  6.3 The Foot Race Thought Experiment: Timeless  —  6.4 An aligned return with a different signed history The finite S006 solution closes all mechanical coordinates at H = 24π and tf = rH = 202.31466425 .
+- p. 20  ·  6.5 Access to the record The optimal hidden-re  —  In the two-program experiment the null is coherent and the test must have zero false alarms for every allowed phase.
+- p. 21  ·  6.6 From the contact to cosmological work Whic  —  Can a transfer that occupies a finite time produce exactly this curve?
+- p. 22  ·  6.7 Exterior observations and interior time Di  —  Then countably many finite schedules with pairwise disjoint sets of inspection times reproduce every specified moment and the exact transverse integral [24, F94.3].
+- p. 23  ·  6.8 Synthesis The information retained by the   —  In the horizon proposal the corresponding task is to identify which ordered operations remain accessible after the boundary is formed.
+- p. 24  ·  7 Epistemic Ledger: Results and Open Programs   —  Register What Stands Here Concrete Scope & Verification Locked Algebra & Native Computations Seven substrate atoms from {ĥ = 2, dˆ = 3, π}; closure axiom 32 = 23 + 1; reciprocal equivalence A ≥ A0 ⇐⇒ 1/(πA) ≤ R; Weil perturbation QA = Qξ + log(A/A0 )∥h∥22 , Theorem 1 (under Alpöge’s line theorem), and its Run 62R all-width converse implying the zeta critical-lin
+- p. 25  ·  7.1 Results and remaining derivations through   —  The readout thresholds in Section 3.1 distinguish conditional exact identification from unconditional finite gaps.
+- p. 26  ·  7.2 Results through Run 94 What the next obser  —  [26] Exact Minimax Detection of Hidden Records with Unknown Phases, 16 December 2026.
+- p. 27  ·  Taken as a whole, the model stops looking like  —  Filtered arithmetic degree and signed shell bounds.
+
+## 03_SAM_Native_RH_Status_After_Run_102_rev8.pdf
+- p. 1  ·  SUBSTRATE ACCUMULATION MODEL REVISION 8 SAM-Na  —  SUBSTRATE ACCUMULATION MODEL REVISION 8 SAM-Native Arithmetic and the Riemann Hypothesis Binary Histories and Positive Octahedral Pairs 𝑟 = 1, .
+- p. 2  ·  SAM / Arithmetic Contents Contents Abstract .   —  Arithmetic spectral recovery .
+- p. 3  ·  SAM / Arithmetic Abstract Abstract How much of  —  This arithmetic upper bound remains open.
+- p. 4  ·  SAM / Arithmetic Guide Reader’s guide Two ways  —  Which independent bounds remain open?
+- p. 5  ·  SAM / Arithmetic The binary criterion Main the  —  SAM / Arithmetic The binary criterion Main theorem.
+- p. 6  ·  SAM / Arithmetic The binary criterion Tracking  —  The next step uses the specific arithmetic identity of the Möbius function.
+- p. 7  ·  SAM / Arithmetic The binary criterion A finite  —  SAM / Arithmetic The binary criterion A finite bound for each zero Set 𝑋 = 𝑅 2 and 𝑃 𝑋 (𝑠) = ∑ 𝑛≤𝑋 𝜇(𝑛)𝑛 −𝑠 .
+- p. 8  ·  SAM / Arithmetic The binary criterion The uppe  —  The Gaussian makes the left bound 𝑂 𝜂 (log(2+ |𝑡|)) uniformly in the boundary ordinate, and the right bound is constant.
+- p. 9  ·  SAM / Arithmetic Fixed charge 1. Fixed SAM sou  —  This connects arithmetic zero exclusion to the fixed SAM source and its causal reconstruction.
+- p. 10  ·  SAM / Arithmetic Reconstruction ( √ ) 1 ∑ 2𝜋 2  —  Arithmetic reconstruction of the original causal space 2.1 The defect is an arithmetic projection Write 𝜌 = 𝛽 + 𝑖𝛾 for a nontrivial zero, 𝑚 𝜌 for its multiplicity, and M for the orthogonal complement of the closed span of all nonnegative translates of the fixed SAM source 𝑓 from Section 1.1.
+- p. 11  ·  SAM / Arithmetic Reconstruction have square-su  —  In particular, for the arithmetic synthesis operator 𝐴𝑒 𝑛 = 𝑎 𝑛 defined on finitely supported rows in ℓ 2 , the multivalued part of its graph closure is exactly UM.
+- p. 12  ·  SAM / Arithmetic Reconstruction 2.3 Finite-del  —  There is an exact converse at finite delay for the positive generator 𝑘.
+- p. 13  ·  SAM / Arithmetic Accumulation the full critica  —  The coefficient 𝑚 2𝜌 arises from the inverse Hilbert block, whose first diagonal entry is the sum of squared normalized shifted Legendre values at zero.
+- p. 14  ·  SAM / Arithmetic Accumulation 3.3 Universal on  —  Extending bounded energy to arbitrarily large fixed 𝑟 via an independent arithmetic estimate is sufficient for RH.
+- p. 15  ·  SAM / Arithmetic Arithmetic inversion 4. Contr  —  P29–P36 give uniform block-energy and signed correlation laws for the inverse.
+- p. 16  ·  SAM / Arithmetic Arithmetic inversion 4.3 Mini  —  For a bounded inverse at fixed 𝑟, THREE P41 requires exactly the following moment conditions.
+- p. 17  ·  SAM / Arithmetic Scattering 5. Certified causa  —  Certified causal scattering and finite exclusion 5.1 A finite tail certificate from exact causal reconstruction FOUR F14 returns to the positive record underlying 𝑘 in Section 2.1.
+- p. 18  ·  SAM / Arithmetic Scattering has unit modulus t  —  On positive time the inverse Fourier kernel is 𝜅(𝑥) = ∑ 𝑎 𝑗𝑒 − (2 𝑗+1/2) 𝑥 𝑗 ≥1 , ( )3 2(−1) 𝑗 (2𝜋) 2 𝑗 −2 𝑗 .
+- p. 19  ·  SAM / Arithmetic Spectral recovery 6. Arithmet  —  The positive shear energy (Section 11.1) is comparable to the averaged squared interval mass of the odd-reflected signed row, uniformly in the phase scale.
+- p. 20  ·  SAM / Arithmetic Sparse observations 6.3 Rank,  —  Its zero limit on RH and its positive limit for all sufficiently large 𝑞 if a right zero exists agree with the defect reconstruction in Section 2.
+- p. 21  ·  SAM / Arithmetic Sparse observations violation  —  Positive pairing against the causal record of Section 5.1 recovers either sign of each zero contribution, including arbitrary multiplicity.
+- p. 22  ·  SAM / Arithmetic Prime geometry 8. Exact prime  —  The dimension of the zero-readout space is exactly max(0, 𝑘 − 1).
+- p. 23  ·  SAM / Arithmetic Prime products 8.3 Coding and  —  The reverse implication applies uniform critical zero-wave estimates and finite interval certificates.
+- p. 24  ·  SAM / Arithmetic Prime products THREE P47 and   —  FOUR F19 uses a finite certificate through 230 in its universal ratio theorem.
+- p. 25  ·  SAM / Arithmetic Quantitative repair 10. Quant  —  1 + log(1 + 𝑍 (𝑋)) The uniform rough-integer sieve of T32 establishes 𝐻 (𝑛) = 𝑜(𝑛), localizing the remaining arithmetic work to a final interval of relative width tending to zero.
+- p. 26  ·  SAM / Arithmetic Rational projection The estim  —  | 0 |𝑢 ≥𝑣 𝑛 Here the reflected kernel accounts for the boundary at zero.
+- p. 27  ·  SAM / Arithmetic Rational projection For 𝐻 = 4  —  11.3 A finite certificate for a bounded zero region O42 gives a rational positive-semidefinite certificate.
+- p. 28  ·  SAM / Arithmetic Coupled carries 12. Binary-wi  —  On RH it holds eventually by the uniform triangular prime-window estimate.
+- p. 29  ·  SAM / Arithmetic Folded dilation 13. Folded Mö  —  13.1 The common arithmetic source The four-radius primitive first harmonic in Run 99 TWO T1 is represented, apart from the original normalization, by ( √ ) ∑ 𝑆(𝑦, 𝑡) = 𝑏(𝑛) sin 2𝜋𝑡 (𝑦/𝑛) 2 − 1 , 𝑦 = 6𝑅𝑥, 𝑡 = 𝑥 −2 , 𝑛≤ 𝑦 with the fixed signed integer row ∑ 𝑟 𝜇(𝑟)𝜇(𝑛/𝑟), 𝑏(𝑛) = 𝐵(𝑠) = (1 − 21−𝑠 ) (1 − 31−𝑠 ).
+- p. 30  ·  SAM / Arithmetic Folded dilation Let 𝑎 𝑛 be th  —  The dominated zero weight forces a corresponding lower estimate for their sum.
+- p. 31  ·  SAM / Arithmetic Folded dilation A second cons  —  The independent subexponential estimate remains the arithmetic objective.
+- p. 32  ·  SAM / Arithmetic Folded dilation This is a com  —  A directed count through height 100 gives exactly 29 positive-height simple zeros, all on the critical line within the verified region.
+- p. 33  ·  SAM / Arithmetic Folded dilation Original resu  —  FOUR F15–F16 FOUR F17, F21 TWO T42–T48 / ONE O44b These connections identify common pole and energy mechanisms through the fixed SAM arithmetic source.
+- p. 34  ·  SAM / Arithmetic Signed doubling 14. Signed do  —  Signed doubling and joint arithmetic histories 14.1 Which terms doubling removes The distinction between keeping separate records and accumulating their amplitudes can be written exactly.
+- p. 35  ·  SAM / Arithmetic Signed doubling A full unit o  —  14.3 Ranges obtained from the arithmetic calculation The height-1024 calculation in source 12 counts 668 zeros of positive ordinate, with multiplicity.
+- p. 36  ·  SAM / Arithmetic Signed doubling For two parti  —  Keeping the distinguished primes 𝑝, 𝑝 ′ visible gives a uniform bound 𝑒 𝑜 (𝑇 ) on the sum of absolute pattern contributions at each fixed difference 𝑝 ′ − 𝑝.
+- p. 37  ·  SAM / Arithmetic The Gaussian multiplier 15. G  —  Gaussian folding and the signed block mean 15.1 A real kernel with finite translations Keep 𝐵(𝑠) = (1 − 21−𝑠 ) (1 − 31−𝑠 ) and 𝐽 = −𝜁 ′ /𝜁 from Section 13.
+- p. 38  ·  SAM / Arithmetic The Gaussian multiplier and t  —  Take a fixed critical zero, for example the least positive-height zero from the directed finite count in the prime-ordering study, and denote its ordinate by 𝛾0 .
+- p. 39  ·  SAM / Arithmetic The Gaussian multiplier To ch  —  The normalized contour and finite cutoff remainders also tend to zero exponentially in 𝑑, since 𝜏𝑘 = 𝑜(𝑎 𝑘 ) and 𝑅 𝑘 ≥ 𝑐 𝜌 𝑒 −𝐶𝜌 𝜏𝑘 .
+- p. 40  ·  SAM / Arithmetic The Gaussian multiplier 15.6   —  If a right zero exists, normalization by the growing 𝑅 𝑘𝑑 of Section 15.4 preserves the positive block mean.
+- p. 41  ·  SAM / Arithmetic The Base-54 wheel 16. The Bas  —  SAM / Arithmetic The Base-54 wheel 16.
+- p. 42  ·  SAM / Arithmetic The Base-54 wheel 16.2 Two ch  —  All estimates are uniform for 𝑇 − 1 ≤ 𝑡 ≤ 𝑇 with the appropriate total time.
+- p. 43  ·  SAM / Arithmetic The Base-54 wheel This identi  —  The finite terms satisfy the same bound.
+- p. 44  ·  SAM / Arithmetic The Base-54 wheel 16.6 The sm  —  In the two alternatives of the signed block criterion of Section 15, the comparisons tend to zero uniformly on RH, or there is a violation growing without bound in every sufficiently late block.
+- p. 45  ·  SAM / Arithmetic Squarefree energy 17. A squar  —  SAM / Arithmetic Squarefree energy 17.
+- p. 46  ·  SAM / Arithmetic Squarefree energy Consequentl  —  These shifts concern the kernel at finite integers and require no shift of 1/𝐹𝑦 through zeros.
+- p. 47  ·  SAM / Arithmetic Squarefree energy Set 𝑊𝜌,𝑦 (𝑣  —  SAM / Arithmetic Squarefree energy Set 𝑊𝜌,𝑦 (𝑣) = ∑ 𝜇(ℎ)ℎ −1/2𝑊𝜌 (𝑣 − log ℎ).
+- p. 48  ·  SAM / Arithmetic Squarefree energy 17.7 The re  —  SAM / Arithmetic Squarefree energy 17.7 The remaining signed squarefree pairs One explicit choice suffices.
+- p. 49  ·  SAM / Arithmetic The remaining estimate 18. Wh  —  The arithmetic step still needed is an upper bound for the signed pairs that remain after both exclusions.
+- p. 50  ·  SAM / Arithmetic The remaining estimate 18.2 O  —  Source Independent arithmetic objective O13, O19 Terminal minor or regularized determinant inequality for each sufficiently large 𝑞 along an unbounded sequence Vanishing rational dilation quotient or 𝑢𝑍 2 ≤ Δ2 at unbounded 𝑢 One admissible rational PSD certificate at each member of an unbounded sequence of exclusion scales 𝐸 (𝑌 , 1) ≤ 𝑌 1+𝑜(1) on one unbounded se
+- p. 51  ·  SAM / Arithmetic Finite reconstruction 19. Rec  —  Recovering the original readings from the signs 19.1 The causal projection Two histories can have equal growth exponents and very different finite readings.
+- p. 52  ·  SAM / Arithmetic Finite reconstruction 19.3 Un  —  SAM / Arithmetic Finite reconstruction 19.3 Uniform error at the original endpoints By (B3), the prefix error 𝐷 𝑦 (𝑥) = ∑ 𝑎 𝑦 (𝑛)) satisfies 𝑛≤ 𝑥 (𝑎 𝑦 (𝑛) − ˆ |𝐷 𝑦 (𝑥)| ≤ ∑ ˆ (𝑥/ℎ)| 𝑞 𝑦 (ℎ)|𝑀 (𝑥/ℎ) − 𝑀 ℎ≤ 𝑥 √ √ ∏ √ ≤5 𝑥 (1 − 𝑝 −1/2 ) −1 ≤ 5 𝑥 𝑒𝐶 𝑦 .
+- p. 53  ·  SAM / Arithmetic Finite reconstruction 19.4 Th  —  SAM / Arithmetic Finite reconstruction 19.4 The energy and the signed pairs For B̂𝑑 = 𝑑 −1 ∑ ˆ 2 𝑗<𝑑 | 𝐵 𝑗 | , the reverse triangle inequality in the normalized Euclidean norm gives 1/2 |√ | B𝑑 − √ | ⎛1 ∑ ˆ𝑗 | 2 ⎞⎟ B̂𝑑 | ≤ ⎜ |𝐵 𝑗 − 𝐵 𝑑 ⎝ 𝑗<𝑑 ⎠ ≪ 5−𝑑 .
+- p. 54  ·  SAM / Arithmetic Integer moments 20. Counting   —  Retain only the number of sufficiently large moments in a specified band.
+- p. 55  ·  SAM / Arithmetic Integer moments 20.2 Error al  —  This slack permits bounded error even when 𝑝 𝑋, 𝑗 tends to zero.
+- p. 56  ·  SAM / Arithmetic Integer moments 20.4 Where a   —  If the zero lies outside the disk, apply the three-circles theorem with the original center, the original radius, an intermediate radius reaching 𝜌 and a sufficiently large fixed outer radius.
+- p. 57  ·  SAM / Arithmetic Integer moments 20.5 From the  —  If Θ > 1/2, every sufficiently narrow such band has zero limiting fraction of rounded zeros.
+- p. 58  ·  SAM / Arithmetic Related comparisons 21. Prime  —  A different use of binary arithmetic in Run 102 bounds the number of digits of a product.
+- p. 59  ·  SAM / Arithmetic Related comparisons 21.2 Four  —  F50 reports the four inequalities through 𝑘 ≤ 2.5 · 1023 using the finite verification in source 21.
+- p. 60  ·  SAM / Arithmetic Related comparisons 21.4 Posi  —  21.5 The remaining arithmetic statement The main theorem gives a direct formulation with no spectral input in the definition of the test.
+- p. 61  ·  SAM / Arithmetic Positive pairs 22. Positive p  —  Positive-pair theorem.
+- p. 62  ·  SAM / Arithmetic Positive pairs 22.3 Growth of  —  SAM / Arithmetic Positive pairs 22.3 Growth of the positive reading √ Write 𝜆 for the left side of (27).
+- p. 63  ·  SAM / Arithmetic Positive pairs 22.5 Which par  —  Remaining arithmetic estimate.
+- p. 64  ·  SAM / Arithmetic Four-scale shear Appendix A.   —  The Landau one-sided argument excludes those poles if the lower bound holds.
+- p. 65  ·  SAM / Arithmetic Single-radius observations Ap  —  The full restricted harmonic energy also has the exact exponent 𝐼6 (𝑅) = 𝑅 2Θ−2+𝑜 (1) at every late radius.
+- p. 66  ·  SAM / Arithmetic Single-radius observations √   —  It is sufficient because The √ independent upper target is 𝐽 (𝑅) ≤ 𝑅 𝑞 𝑅 ∼ 𝑅, and necessary on the critical-line branch.
+- p. 67  ·  SAM / Arithmetic Determinants Appendix C. Run   —  Run 99 TWO, determinant and prime-power cancellation C.1 Signed integer source and exact exponent T17 defines the balanced displacement of the actual Möbius rows by 1 ≤ 𝑛 ≤ 𝑁, 𝑁 < 𝑛 ≤ 2𝑁, otherwise.
+- p. 68  ·  SAM / Arithmetic Determinants C.3 Singular-val  —  The triangle inequality for the positive interval-energy norm gives the lower deletion cost 𝑁 Θ−𝑜 (1) in the supercritical case.
+- p. 69  ·  SAM / Arithmetic Determinants 𝑉𝐻 (𝑋) = 𝑋 1+(1−  —  C.5 Logarithmic energy and inverse observation T11–T12 obtain the sharp 𝑁 3/2 -order observation radius for recovering arbitrary bounded arithmetic prefixes in the specified weighted observation, with signed integer counterexamples at shorter uniform radii.
+- p. 70  ·  SAM / Arithmetic Geometric compensation Append  —  D.2 Growing GCD weights and positive prime-axis shells For a bounded causal kernel 𝑘 vanishing below 1, define for squarefree 𝑞 𝐹𝑞 (𝑦) = 𝑞 −1/2 ∑ ∫ 𝑋 𝜇(𝑛) gcd(𝑛, 𝑞)𝑘 (𝑦/𝑛), 𝐻𝑞 (𝑋) = ∥𝐹𝑞 (𝑦) ∥ 2 0 𝑛≤ 𝑦 𝑑𝑦 .
+- p. 71  ·  SAM / Arithmetic Geometric compensation THREE   —  A subpower upper estimate for the maximum on any unbounded sequence is sufficient for RH.
+- p. 72  ·  SAM / Arithmetic Reciprocal isometry Appendix   —  F18 derives the exact exponent uniformly for every subpower phase and width, 𝑣 −1 + |𝜔| = 𝑋 𝑜 (1) , lim 𝑋→∞ log 𝑈𝑋 (𝑣, 𝜔) = 2Θ − 2.
+- p. 73  ·  SAM / Arithmetic Reciprocal isometry ∑ 𝑤(𝑟)𝑤(𝜆  —  The distributional identity 𝑓 ′ −2 𝑓 /𝑦 = 𝑃′ and the exact integral inverse relate its origin regularity to the arithmetic source.
+- p. 74  ·  SAM / Arithmetic Reciprocal isometry F8 shows   —  This agreement across Fourier and primitive-triangle representations gives complementary finite routes to the critical bound.
+- p. 75  ·  SAM / Arithmetic Geometric bounds Appendix F.   —  O19 localizes potential supercritical growth of the undifferenced shear to indices smaller than every fixed positive power of 𝑅 in the stated radial/logarithmic moment norms.
+- p. 76  ·  SAM / Arithmetic Retained calculations The rat  —  The finite GCD order calculation and exact Farey discriminant coefficients establish agreement of independent arithmetic representations at their recorded operands.
+- p. 77  ·  SAM / Arithmetic Later calculations Appendix H  —  Checks on the later constructions H.1 Finite ranges and sign conventions For the gamma multiplier the directed computation in source 12 uses 160-bit real and complex ball arithmetic.
+- p. 78  ·  SAM / Arithmetic Binary checks Appendix I. Che  —  Checking the binary reconstruction I.1 Exact integer record The independent calculation in source 22 uses a signed sieve through 𝑋 = 40962 = 16,777,216.
+- p. 79  ·  SAM / Arithmetic Binary checks I.3 Summation a  —  Summing the 25 translated terms of Section 15.1 gives the finite kernel.
+- p. 80  ·  SAM / Arithmetic Sources Source register Paths  —  The zero-free estimate uses the classical region as recorded in the companion paper.
+- p. 81  ·  SAM / Arithmetic Sources [10] Run 101 manuscri  —  Its introduction and main theorem specify the intermediate arithmetic tensor estimates used by that argument.
+- p. 82  ·  SAM / Arithmetic Sources The binary history an  —  This finite verification enters the interval results identified in Section 21.
+
+## 04_SAM_Native_Arithmetic_Foundations_20261224_rev3.pdf
+- p. 1  ·  SUBSTRATE ACCUMULATION MODEL REVISION 3 Founda  —  SUBSTRATE ACCUMULATION MODEL REVISION 3 Foundations of SAM-Native Arithmetic Quarter turns, reciprocal clocks and funded circulation ×11 11 1 ×5 5 13 25 35 17 𝑖 31 7 𝜔 = 𝑖𝐴 −1 1 23 47 −𝑖 37 19 29 41 49 53 43 Multiplication by 5 and the receiver’s reverse step modulo 54 Sean Brady 25 December 2026
+- p. 2  ·  SAM / Native arithmetic Overview What a quarte  —  SAM / Native arithmetic Overview What a quarter turn can record Two octahedral displays can hold exactly the same energy and have the same residue modulo 54 while exchanging the costs of their next two switches.
+- p. 3  ·  SAM / Native arithmetic The octahedron 1. Four  —  For finite arithmetic one may reduce each coordinate modulo 3.
+- p. 4  ·  SAM / Native arithmetic The receiver 2. From s  —  The model fixes the dwell.
+- p. 5  ·  SAM / Native arithmetic Base 54 3. The wheel a  —  This records two different phases over each unit residue.
+- p. 6  ·  SAM / Native arithmetic Phase and order 4. Wha  —  SAM / Native arithmetic Phase and order 4.
+- p. 7  ·  SAM / Native arithmetic Operational time 4A. W  —  The reversibility statement in (7) concerns a receiver with the specified record precision.
+- p. 8  ·  SAM / Native arithmetic Three signals 4B. How   —  The face readings resolved the remaining difference.
+- p. 9  ·  SAM / Native arithmetic Reciprocal readings 4C  —  (C6) √ Writing 𝑣 𝑖 = 1 − A𝑖 gives the exact rate difference 𝑣𝑌 − 𝑣 𝑋 = 𝜎𝜖 (𝑞 𝑋 𝑓𝑌 − 𝑞𝑌 𝑓 𝑋 ) − 𝛿 .
+- p. 10  ·  SAM / Native arithmetic Phase prediction 4D. P  —  SAM / Native arithmetic Phase prediction 4D.
+- p. 11  ·  SAM / Native arithmetic Paired clocks 4E. Two   —  Both fractional phases began at zero.
+- p. 12  ·  SAM / Native arithmetic Receiver groups 4F. Wh  —  Compare internal timing differences with an undisturbed branch.
+- p. 13  ·  SAM / Native arithmetic Collective alignment 4  —  SAM / Native arithmetic Collective alignment 4G.
+- p. 14  ·  SAM / Native arithmetic Gaussian norms 4H. Whi  —  SAM / Native arithmetic Gaussian norms 4H.
+- p. 15  ·  SAM / Native arithmetic Partition and depth 4I  —  The positive observed branch is respectively 0 and 143/8.
+- p. 16  ·  SAM / Native arithmetic The returning receiver  —  Let 𝑠 𝑗 denote bit 𝑗 of the eight-bit sign record, indexed from zero.
+- p. 17  ·  SAM / Native arithmetic Clock response 4K. Aft  —  Accounts that begin positive remain live in both branches.
+- p. 18  ·  SAM / Native arithmetic The closed surface 4L.  —  This is a dimensionless accumulation model.
+- p. 19  ·  SAM / Native arithmetic Event order 4M. Which   —  At sample 37 the branches first differ in both observed positions and signs.
+- p. 20  ·  SAM / Native arithmetic Reciprocal exchange 4N  —  The choice of energy and coupling fixes the model time scale.
+- p. 21  ·  SAM / Native arithmetic Ordered arithmetic 4O.  —  If a block has zero total difference and partial difference 𝐻 before a depth step, the remaining difference is weighted by 1/12.
+- p. 22  ·  SAM / Native arithmetic Two tests of order 4P.  —  Of 552 consecutive nonzero pairs spanning depth changes, 278 in 144 launches have opposite differences and exactly one depth step.
+- p. 23  ·  SAM / Native arithmetic Funded successors 4Q.   —  The drive and latch costs remain unspecified.
+- p. 24  ·  SAM / Native arithmetic Circulation and locali  —  Whether a localized pattern can maintain active Writes, recover after displacement and pay for readiness remains open.
+- p. 25  ·  SAM / Native arithmetic Paired primes 5. A pri  —  (9) Only finitely many trits are nonzero.
+- p. 26  ·  SAM / Native arithmetic Coefficient comparison  —  The factors at 2 and 3 have bounded cost.
+- p. 27  ·  SAM / Native arithmetic Energy 7. A common ene  —  SAM / Native arithmetic Energy 7.
+- p. 28  ·  SAM / Native arithmetic Signed overlap 8. The   —  Deriving the lower bound directly from the arithmetic remains open.
+- p. 29  ·  SAM / Native arithmetic Finite inequality 9. W  —  A truncated integral allows the energy to control the boundary estimate without a pointwise value of 𝑀 (𝑋).
+- p. 30  ·  SAM / Native arithmetic Upper rate 10. The upp  —  The Gaussian bounds the left boundary by 𝑂 𝜂 (log(2 + |𝑡|)) uniformly in its ordinate and the right boundary by a constant.
+- p. 31  ·  SAM / Native arithmetic Binary histories 11. R  —  The two energy calculations use different finite weights.
+- p. 32  ·  SAM / Native arithmetic Changing partners 12.   —  A difference estimate alone misses a common contribution.
+- p. 33  ·  SAM / Native arithmetic Common weight 13. Intr  —  Differentiating the energy All the operators commute.
+- p. 34  ·  SAM / Native arithmetic Finite checks 14. Fini  —  The useful estimate would bound the accumulated negative contribution after positive terms are included.
+- p. 35  ·  SAM / Native arithmetic References 15. Sources  —  Prime coordinates, the signed shift on nine entries, the phase lift, the matched work comparison and the record environment.
+- p. 36  ·  SAM / Native arithmetic Calculation record 16.  —  The receiver calculations add no estimate to the open overlap bound of Section 8.
+- p. 37  ·  SAM / Native arithmetic Sources and replay 17.  —  SAM / Native arithmetic Sources and replay 17.
+
+## 05_Derivation.pdf
+- p. 1  ·  SAM / Native arithmetic Funded contacts and ex  —  SAM / Native arithmetic Funded contacts and expansion From octahedral signs to single renewal Sean Brady 25 December 2026 The question Can a receiver built from the eight settled signs of an octahedron produce the initial slope and the finite reserve in the space-accumulation model?
+- p. 2  ·  SAM / Native arithmetic Funded contacts and ex  —  Why the contact selection matters If a fraction 𝑓 of the sampled axes instead includes the alternating ring, the same balanced procedure gives adjacent correlation − 𝑓 /2, diagonal correlation 𝑓 − 1/2 and fourfold moment zero.
+- p. 3  ·  SAM / Native arithmetic Funded contacts and ex  —  Thus the normalized squared radius is uniform on [0, 1], independent of the angle.
+- p. 4  ·  SAM / Native arithmetic Funded contacts and ex  —  Only branches of positive probability are used.
+- p. 5  ·  SAM / Native arithmetic Funded contacts and ex  —  Native verification and 192-launch closure tests To test arithmetic sensitivity and concrete closure rules on the operating surface, the sign census, the six reserve models of Section 3, the 13×13 DESI DR2 covariance solve, and the full 192-launch IV.7 event solver were re-implemented in samcalc, a pure-integer Python engine using outward-rounded 3−𝑘 intervals (T
+- p. 6  ·  SAM / Native arithmetic Funded contacts and ex  —  Conditioning on 𝐽 > 0 recovers the exact four-sign law, and live IV.7 contact times supply sufficient mixing for Section 3’s conditional reset, 𝑈𝑐 /𝑉1 rescaling, and single-receipt replenishment to generate 𝑆1 , 𝑆2 ≈ 𝑒 −4𝑢 , 𝐹 (𝑢) ≈ 𝑒 −𝑢 (1 + 4𝑢/𝜋), and the finite-reserve scale 𝑧𝑇 ≈ 0.643 with zero floating-point operations and no external random generator.
+- p. 7  ·  SAM / Native arithmetic Arm (192 launches) Exa  —  [4] SAM-Native Arithmetic Calculator (samcalc 1.0), pure-integer zero-float verification suite, 25 December 2026.
+
+## 06_RESULTS_INDEX.md
+
+
+- 1 # ONE | Results by significance
+- 5 ### ONE-04 · Sharp local-to-global test [PROVED]
+- 10 ### ONE-05 · Seven measurements replace 108 [CERTIFIED ENCLOSURE]
+- 15 ### ONE-33 · Threshold-only identification [PROVED]
+- 20 ### ONE-35 · Five recovered sources [PROVED]
+- 25 ### ONE-34 · Constructive spectral inversion [PROVED]
+- 30 ### ONE-25 · Cubic shift and higher grid growth [PROVED]
+- 35 ### ONE-29 · Sharp worst erasures [PROVED]
+- 40 ### ONE-31 · 2.79 quadrillion loss patterns [CERTIFIED ENCLOSURE]
+- 45 ### ONE-14 · Divisible precision and the four attainable densities [PROVED]
+- 50 ### ONE-09 · Binary block design [PROVED]
+- 55 ### ONE-06 · Heterogeneous threshold and one-corner test [PROVED]
+- 60 ### ONE-07 · Continuous allocation [PROVED]
+- 65 ### ONE-23 · Quadratic grid growth for k=3 [PROVED]
+- 70 ### ONE-37 · Reciprocal threshold duality [PROVED]
+- 75 ### ONE-38 · Ordered collisions and invisible amplitudes [PROVED]
+- 80 ### ONE-44 · Sliding threshold erasure classification [PROVED]
+- 85 ### ONE-46 · A gain that hides every spacing [PROVED]
+- 90 ### ONE-20 · Finite grid slicing [PROVED]
+- 95 ### ONE-03 · Positive trace exchange [PROVED]
+- 100 ### ONE-12 · Alternating relative protection [PROVED]
+- 105 ### ONE-13 · Theta limit and finite edge term [PROVED]
+- 110 ### ONE-01 · First collapse law [PROVED]
+- 115 ### ONE-08 · Amplitude-independent ordering [PROVED]
+- 120 ### ONE-10 · Relative-error exception [PROVED]
+- 125 ### ONE-02 · Cluster resolution [CERTIFIED ENCLOSURE]
+- 130 ### ONE-15 · Finite parity and theta tests [CERTIFIED ENCLOSURE]
+- 135 ### ONE-16 · Equal cost, different spectra [CERTIFIED ENCLOSURE]
+- 140 ### ONE-21 · Two-source grid complexity [PROVED]
+- 145 ### ONE-22 · Indispensable readings on concrete grids [CERTIFIED ENCLOSURE]
+- 150 ### ONE-24 · 1,024 indispensable measurements [CERTIFIED ENCLOSURE]
+- 155 ### ONE-26 · Large compressed instances [CERTIFIED ENCLOSURE]
+- 160 ### ONE-27 · Grid exponent gap [EMPIRICAL / CONJECTURAL]
+- 165 ### ONE-30 · Grouped erasure branching [PROVED]
+- 170 ### ONE-39 · Certified collision schedule [CERTIFIED ENCLOSURE]
+- 175 ### ONE-41 · Triangular threshold representation [PROVED]
+- 180 ### ONE-42 · A fold and 2^B physical completions [PROVED]
+- 185 ### ONE-43 · 32,768 exact ambiguities [CERTIFIED ENCLOSURE]
+- 190 ### ONE-45 · Four retained landmarks fail [CERTIFIED ENCLOSURE]
+- 195 ### ONE-48 · Gaussian imaging and detector gates [PROVED]
+- 200 ### ONE-17 · Exact pencil cross-check [CERTIFIED ENCLOSURE]
+- 205 ### ONE-11 · Nested growth [EMPIRICAL / CONJECTURAL]
+- 210 ### ONE-36 · Denominator limit and ties [EMPIRICAL / CONJECTURAL]
+- 215 ### ONE-47 · Blind gain controls [CERTIFIED ENCLOSURE]
+- 220 ### ONE-18 · Payload correction [EMPIRICAL / CONJECTURAL]
+- 225 ### ONE-19 · Early failures retained [EMPIRICAL / CONJECTURAL]
+- 230 ### ONE-28 · Resolution of scaled differences [EMPIRICAL / CONJECTURAL]
+- 235 ### ONE-32 · Delayed-start seed [EMPIRICAL / CONJECTURAL]
+- 240 ### ONE-40 · Empty-product correction [EMPIRICAL / CONJECTURAL]
+- 245 ### ONE-49 · Interpreting interval signs [EMPIRICAL / CONJECTURAL]
+
+## 07_RESULTS_INDEX.md
+
+
+- 1 # TWO — probability and combinatorics
+- 5 ### T2-V | Huge mean in a perfectly mixed majority [CERTIFIED ENCLOSURE]
+- 9 ### T2-AG | Finite hierarchy [PROVED]
+- 13 ### T2-AH | Exact second moment normalization [PROVED]
+- 17 ### T2-AI | General leading law [PROVED]
+- 21 ### T2-AJ | Prefix criterion [PROVED]
+- 25 ### T2-AK | Independent level failures [PROVED]
+- 29 ### T2-AL | Hierarchy bounds on 2^130 sites [CERTIFIED ENCLOSURE]
+- 33 ### T2-W | Nested critical law [PROVED]
+- 37 ### T2-Z | Exponentially accurate transfer [PROVED]
+- 41 ### T2-AB | Eighteenth-place ripple [CERTIFIED ENCLOSURE]
+- 45 ### T2-AA | Periodic crossover correction [PROVED]
+- 49 ### T2-AC | Harmonics and full range [CERTIFIED ENCLOSURE]
+- 53 ### T2-AD | All odd orders [PROVED]
+- 57 ### T2-D | Universal occupancy [PROVED]
+- 61 ### T2-F | Sharp binary boundary [PROVED]
+- 65 ### T2-A | Exact minimal scale [PROVED]
+- 69 ### T2-E | Exact coupon clock [PROVED]
+- 73 ### T2-I | Stopping-time collapse [PROVED]
+- 77 ### T2-J | Fixed-exponent exact clock [PROVED]
+- 81 ### T2-P | Simultaneous rank and exponent [PROVED]
+- 85 ### T2-Q | One longer factor [PROVED]
+- 89 ### T2-S | Several long factors [PROVED]
+- 93 ### T2-T | Weighted chart bound [PROVED]
+- 97 ### T2-U | Mixing mechanism transition [PROVED]
+- 101 ### T2-X | Crossover layer [PROVED]
+- 105 ### T2-Y | Subcritical lattice law [PROVED]
+- 109 ### T2-AE | Binary nested law [PROVED]
+- 113 ### T2-AF | Binary partial theta and product [PROVED]
+- 117 ### T2-R | Binary exact rank recursion [PROVED]
+- 121 ### T2-B | Perfect menu design [PROVED]
+- 125 ### T2-G | Savings ladder [PROVED]
+- 129 ### T2-H | Conditional fluctuations [PROVED]
+- 133 ### T2-C | Recurring ternary cancellations [PROVED]
+- 137 ### T2-K | Exceptions and controls [PROVED]
+- 141 ### T2-L | Scale verification [PROVED]
+- 145 ### T2-AM | Arithmetic check of theta minimum [CERTIFIED ENCLOSURE]
+- 149 ### T2-AN | Fast binary mark [PROVED]
+- 153 ### T2-AO | Binary expression comparison [CERTIFIED ENCLOSURE]
+- 157 ### T2-AP | Binary rank probabilities [CERTIFIED ENCLOSURE]
+- 161 ### T2-AQ | Finite clipped brackets [CERTIFIED ENCLOSURE]
+- 165 ### T2-AR | Large crossover experiment [CERTIFIED ENCLOSURE]
+- 169 ### T2-AS | Third correction data [CERTIFIED ENCLOSURE]
+- 173 ### T2-AW | Open higher-block profile [EMPIRICAL / CONJECTURAL]
+- 174 Open / Diagnostic · high. The leading time and finite bounds apply to three growing blocks at fixed exponent. The fine transition profile remains open beyond the cases derived. The shared activation levels and rank dependencies are the specific unresolved calculation.
+- 177 ### T2-M | Outside transition [PROVED]
+- 181 ### T2-N | TV profile data [CERTIFIED ENCLOSURE]
+- 185 ### T2-O | Exact direction mask census [CERTIFIED ENCLOSURE]
+- 189 ### T2-AT | Empirical savings [EMPIRICAL / CONJECTURAL]
+- 193 ### T2-AU | Independent gamma check [CERTIFIED ENCLOSURE]
+- 197 ### T2-AV | Hierarchy controls [PROVED]
+- 201 ### T2-AZ | Raw early-bound obstruction [PROVED]
+- 205 ### T2-AX | Small chart search correction [EMPIRICAL / CONJECTURAL]
+- 206 Open / Diagnostic · low. The initial affine search r=1,D=10 had C=1 so its target crossing from above one was impossible. The revised crossing experiment uses r≥2. This is a corrected input choice.
+- 209 ### T2-AY | Finite search horizon [EMPIRICAL / CONJECTURAL]
+- 210 Open / Diagnostic · low. Search through n=1200 failed to reach the first 95% certificate on 2^72 sites. Extended horizon 2000 found it at 1570. The retained log records the error summary.
+- 214 ### T2-BA | Worked example correction [PROVED]
+
+## 08_RESULTS_INDEX.md
+
+
+- 1 # Peer THREE | Run 104 results by significance
+- 9 ## Highest
+- 11 **TH3-28 | Exactly two tree laws missing counts 4 and 5** [PROVED]  
+- 16 **TH3-29 | Exact criterion for a random family tree** [PROVED]  
+- 21 **TH3-30 | All-order expansion at the asymmetric endpoint** [PROVED]  
+- 26 **TH3-10 | Unequal beta sources, arbitrary independent exponent** [PROVED]  
+- 31 **TH3-9 | Symmetric beta source phase diagram** [PROVED]  
+- 36 **TH3-11 | Universal critical crossover** [PROVED]  
+- 41 **TH3-12 | A probability distribution for critical widths** [PROVED]  
+- 46 **TH3-13 | Endpoint escape of the weaker peak** [PROVED]  
+- 51 **TH3-14 | Three-moment evolution below the grid** [PROVED]  
+- 56 **TH3-1 | Longest transit of a two-barrier rotor** [PROVED]  
+- 61 **TH3-15 | Width of Lorentzian merger** [CERTIFIED ENCLOSURE]  
+- 66 **TH3-16 | Certified general fold solver** [CERTIFIED ENCLOSURE]  
+- 71 ## High
+- 73 **TH3-31 | Two-dimensional exclusion certificate** [CERTIFIED ENCLOSURE]  
+- 78 **TH3-32 | Positivity after finite coefficient checks** [PROVED]  
+- 83 **TH3-33 | Local tail constants** [PROVED]  
+- 88 **TH3-34 | Packing intervals for rare probabilities** [CERTIFIED ENCLOSURE]  
+- 93 **TH3-35 | Three very small endpoint folds** [CERTIFIED ENCLOSURE]  
+- 98 **TH3-36 | Second logarithmic correction** [PROVED]  
+- 103 **TH3-37 | Fractional order at shape 3/4** [PROVED]  
+- 108 **TH3-38 | Independent noninteger-exponent tests** [CERTIFIED ENCLOSURE]  
+- 113 **TH3-2 | Rotor constants** [CERTIFIED ENCLOSURE]  
+- 118 **TH3-4 | Direct angular test** [CERTIFIED ENCLOSURE]  
+- 123 **TH3-17 | Endpoint logarithmic corrections** [PROVED]  
+- 128 **TH3-18 | Matched and general cusp law** [PROVED]  
+- 133 **TH3-19 | Certified small-bias correction** [CERTIFIED ENCLOSURE]  
+- 138 **TH3-20 | Threshold ordering and Gaussian limit** [PROVED]  
+- 143 **TH3-21 | Critical polynomial families** [PROVED]  
+- 148 **TH3-22 | Exponential splitting through cubic order** [PROVED]  
+- 153 **TH3-23 | Resolving a term of order 10^−1304** [CERTIFIED ENCLOSURE]  
+- 158 **TH3-24 | Four extreme crossover cases** [CERTIFIED ENCLOSURE]  
+- 163 **TH3-5 | Symmetric matched family** [PROVED]  
+- 168 **TH3-7 | Asymmetric matched family** [PROVED]  
+- 173 **TH3-25 | Balanced moment summation** [PROVED]  
+- 178 **TH3-26 | Parity and heavy tail** [CERTIFIED ENCLOSURE]  
+- 183 **TH3-27 | Elementary corner law** [PROVED]  
+- 187 ## Medium
+- 189 **TH3-3 | Vanishing first correction** [PROVED]  
+- 194 **TH3-6 | Shape-specific thresholds** [CERTIFIED ENCLOSURE]  
+- 199 **TH3-8 | A matched unequal merger** [CERTIFIED ENCLOSURE]  
+- 204 **TH3-39 | Global pairing and weak-side obstacle** [PROVED]  
+- 209 **TH3-40 | Matched rational identity** [PROVED]  
+- 214 **TH3-41 | Exponent and scale sign reversals** [CERTIFIED ENCLOSURE]  
+- 219 **TH3-42 | Crossover log cancellation** [CERTIFIED ENCLOSURE]  
+- 224 **TH3-43 | Shape 1/2 and 3/4 drift** [CERTIFIED ENCLOSURE]  
+- 229 **TH3-44 | Which offspring count fails first** [PROVED]  
+- 234 **TH3-45 | Ordering of the fold positions** [EMPIRICAL / CONJECTURAL]  
+- 236 All 271 main-grid certificates give w_f strictly decreasing in ν within their respective families. The direction for arbitrary input shapes remains open.  
+- 239 **TH3-56 | Sign scans preceding the two-root certificate** [EMPIRICAL / CONJECTURAL]  
+- 244 ## Low | Corrections and diagnostic records
+- 248 **TH3-46 | Initial rotor bracket** [EMPIRICAL / CONJECTURAL]  
+- 253 **TH3-47 | Superseded asymmetric argument** [EMPIRICAL / CONJECTURAL]  
+- 258 **TH3-48 | Extreme-scale dependency** [EMPIRICAL / CONJECTURAL]  
+- 263 **TH3-49 | Width lost in the cusp calculation** [EMPIRICAL / CONJECTURAL]  
+- 268 **TH3-50 | Principal root and scan failures** [EMPIRICAL / CONJECTURAL]  
+- 273 **TH3-51 | Three inconclusive contraction attempts** [EMPIRICAL / CONJECTURAL]  
+- 278 **TH3-52 | Superseded special-case constants** [EMPIRICAL / CONJECTURAL]  
+- 283 **TH3-53 | Display truncation** [EMPIRICAL / CONJECTURAL]  
+- 288 **TH3-54 | Boundary corner in bivariate exclusion** [EMPIRICAL / CONJECTURAL]  
+- 293 **TH3-55 | Signed recurrence widening** [EMPIRICAL / CONJECTURAL]  
+
+## 09_RESULTS_INDEX.md
+
+
+- 1 # FOUR | Fourier sampling and optical inverse scattering
+- 9 ## Highest priority
+- 11 ### F61 | Asymptotically optimal extra Fourier samples
+- 16 ### F62 | Continuous optimal positions
+- 21 ### F63 | Finite Hermite design
+- 26 ### F64 | Exact finite one-row designs
+- 31 ### F67 | Placement loss
+- 36 ### F68 | Grid rounding tolerance
+- 41 ### F52 | Million-by-million Fourier singular value
+- 46 ### F53 | Positive moment reduction
+- 51 ### F34 | Consecutive Fourier rows maximize inverse singular products
+- 56 ### F37 | Sharp contiguous DFT singular-value asymptotic
+- 61 ### F38 | First correction and Gaussian moments
+- 66 ### F41 | Rectangular Fourier asymptotic
+- 71 ### F42 | Rectangular first correction
+- 76 ### F45 | Macroscopic rectangle rate
+- 81 ### F46 | Arbitrary observation ranks
+- 86 ### F25 | Multifrequency resolution law
+- 91 ### F26 | Frequency tests
+- 96 ### F23 | Two-term dyadic design
+- 101 ### F32 | Erasure-optimal rate
+- 106 ### F33 | One missing frequency
+- 111 ### F8 | Sharp known-length noise limit
+- 116 ### F9 | Optimal peeling
+- 121 ### F10 | Unknown-length minimax
+- 126 ### F14 | Graded mirrors
+- 131 ### F15 | Optimal strength allocation
+- 136 ### F7 | Sharp geometric threshold
+- 141 ### F16 | Critical angle
+- 146 ### F17 | Irregular gaps
+- 151 ### F19 | Global optimal ten-sheet phase
+- 156 ### F21 | Packing-rate optical encoding
+- 161 ### F22 | Information limit and tests
+- 166 ### F27 | Arbitrary q-state arrays
+- 171 ### F29 | Combined tolerance
+- 176 ### F30 | Power-only recovery with two reference settings
+- 181 ### F31 | Detector rounding experiments
+- 186 ### F35 | Exact sharp erasure norm
+- 191 ### F39 | Finite singular-value enclosures
+- 196 ### F49 | Unequal-rectangle prefactor
+- 198 For odd L and interior aspect fractions, the derivation with Geronimo–Liechty (2.26),(2.34) gives σ_d ~ 2√(r/s)(2sin A/cos B)^(1/4) M^(3/4)e^(−MJ)[(4r/s)√(2κM)]^(d−1)/√((d−1)!). Includes an independent norm argument. Imported asymptotic normalization discrepancy remains to reconcile.  
+- 201 ### F50 | Off-arc kernel reduction
+- 203 Under the same monic inputs the dephased edge kernel has analytic limit H f(x)f(y)/(1−τ(x)τ(y)), H=s/(4r)=τ'(0). Determinant over squared Vandermonde tends to H^(d²). F65 treats even L with the same imported inputs. Growing sublinear excess remains open.  
+- 206 ### F56 | All orders at half size
+- 211 ## High priority
+- 213 ### F69 | Optimal-root displacement
+- 218 ### F7a | Stokes growth and separation rate
+- 223 ### F7b | Critical finite enclosures
+- 228 ### F5 | Quarter-turn arithmetic decoder
+- 233 ### F3 | Gaussian residue and noisy recovery
+- 238 ### F4 | Growing transmission ambiguity
+- 243 ### F1 | Repeated-block transposition
+- 248 ### F2 | First nontrivial binary collision
+- 253 ### F24 | Unguarded decoder counterexample
+- 258 ### F28 | Multilevel rounding checks
+- 263 ### F36 | Parity correction
+- 268 ### F43 | Rectangular checks
+- 273 ### F44 | Unequal limiting fractions
+- 275 F45–46 close the exponential rate for p proportional to M. F49–51 and F65–66 give a prefactor with imported monic inputs. Growing sublinear p remains open.  
+- 278 ### F47 | Residual-certified rectangle calculations
+- 283 ### F51 | Independent odd-L enclosures
+- 288 ### F54 | Rescaling and direct controls
+- 293 ### F55 | Second-order residual
+- 298 ### F57 | Factorial upper bound
+- 303 ### F58 | Exact 144-term experiment
+- 308 ### F59 | Large-order candidate and diagnostics
+- 313 ### F60 | Truncation residuals
+- 315 Even M=12..120, direct Perron vs near-minimum-term truncation. At 120 scaled residual in [−4.2964320048,−4.2964320047]. Unscaled power for omitted term widened to include zero at larger M; compensated computation resolves it. Limiting contribution remains open.  
+- 318 ### F65 | Even L continuation
+- 323 ### F66 | Even L numerical checks
+- 328 ### F70 | Arc-norm convention check
+- 330 Eight odd-L Gram checks of h_K/[s exp(2MU₀)] move toward one across the tested sizes. At M=480,K=120,L=241 ratio [0.9977220558,0.9977220559], whereas exp(ℓ) is [0.4753832851,0.4753832852]. External convention remains open in F49.  
+- 333 ## Medium priority
+- 335 ### F6 | Subcritical distances
+- 340 ### F13 | Subcritical sharpness
+- 342 At h=1/2 and z=i exact large-n minimum separation remains open, including persistence of the long common prefix. Phase optimizing full separation unresolved.  
+- 345 ### F18 | Phase optimization grid
+- 350 ### F40 | Underflow diagnostic
+- 355 ### F48 | Recurrence diagnostics
+- 360 ## Low priority
+- 362 ### F11 | Native expression
+- 367 ### F12 | Implementation correction
+- 372 ### F20 | Phase certificate diagnostics
+
+## 10_RESULTS_INDEX.md
+
+
+- 1 # ONE | Run 105 results by significance
+- 7 **ONE-33 | Arbitrary branching from all but one terminal tag**  
+- 8 **Status:** Unconditional  
+- 9 **Summary & key equation(s):** Outside SAM, unknown finite simple unweighted tree, degree ≤D, 2…J junctions. At x=t+1/t, 0<t≤1/√D, exact same-port inverse samples with distinct common stiffnesses u≥0 satisfying x+u≥2√(D−1) and m individually marked terminal junctions omitting at most one reconstruct the tree. (2J+1)(1+2m+binom(m,2)) scalar values suffice usi
+- 10 **Artifacts:** REPORT.md ONE-33, general.md, outbox.jsonl lines 30–31. Worked artifacts ONE-35.  
+- 11 **Priority:** highest
+- 13 **ONE-36 | Two omissions can hide a branch**  
+- 14 **Status:** Unconditional  
+- 15 **Summary & key equation(s):** Outside SAM, ONE-33 allowing two unmarked terminals. Grafting an exterior at either ONE-30 port leaves every exterior response unchanged at every regular frequency, common junction load and exterior tag setting. Degree four suffices for the obstruction.  
+- 16 **Artifacts:** REPORT.md ONE-36/30, general.md, repair.md, outbox.jsonl lines 32.  
+- 17 **Priority:** highest
+- 19 **ONE-34 | Locate the observing vertex**  
+- 20 **Status:** Unconditional  
+- 21 **Summary & key equation(s):** Outside SAM under ONE-33. Leading powers of positive terminal transfers identify the junction projection or connector by minimum excess distance. P_(l−a)/P_l identifies offset and segment length and finite terms distinguish continuing gaps. Sensor recovered up to marked symmetry.  
+- 22 **Artifacts:** REPORT.md ONE-34/31, general.md, repair.md, outbox.jsonl lines 30.  
+- 23 **Priority:** highest
+- 25 **ONE-48 | Pair sweeps reduced to linear size**  
+- 26 **Status:** Unconditional  
+- 27 **Summary & key equation(s):** Outside SAM, ONE-33 with m≥2 under ONE-46 with exact readings. After one complete list at most 2m−3 paired settings per common load suffice. Gij G00/(G0i G0j) constant on each terminal ancestor class.  
+- 28 **Artifacts:** REPORT.md ONE-48, envelope.md, outbox.jsonl lines 36–37.  
+- 29 **Priority:** highest
+- 31 **ONE-57 | Stop without a junction-count ceiling**  
+- 32 **Status:** Unconditional  
+- 33 **Summary & key equation(s):** Outside SAM, ONE-33 with D known and no J bound, full tag settings and exact increasing safe loads. Loewner rank min(r,q) on two disjoint increasing r-lists identifies visible pole count q at first deficiency. 2q+2 samples per pattern suffice.  
+- 34 **Artifacts:** REPORT.md ONE-57, retest.md, loewner.py, loewner.log, continuation.log, sparse.log, hidden.py, tag.py, double.py, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 44.  
+- 35 **Priority:** highest
+- 37 **ONE-37 | One fixed rational readout for arbitrary branching**  
+- 38 **Status:** Unconditional  
+- 39 **Summary & key equation(s):** Outside SAM, ONE-33 assumptions and exact data. Integer x, common and individual stiffnesses depending only on D,J,m retain every marked rooted distinction. The derivative identity ∂_i∂_j R=2G_vi G_ij G_jv permits distinct coding of low-order terms.  
+- 40 **Artifacts:** REPORT.md ONE-37/29, compression.md, double.md, coded.py design/exponents, coded.log exponent lists, triple.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 33.  
+- 41 **Priority:** highest
+- 43 **ONE-30 | Three-junction ambiguity at every drive and common load**  
+- 44 **Status:** Unconditional  
+- 45 **Summary & key equation(s):** Outside SAM, unweighted three-junction chain with gaps k+1, k≥2, two leaves per junction and extra length k−1 at right. Ports distances 1 left and k right of center have identical diagonal inverse for all regular x,u. Native k=2 deleted polynomials match.  
+- 46 **Artifacts:** REPORT.md ONE-30, repair.md, triple.py, triple.log, echoes.py, samcalc_v3_0.py, ONE_TRIPLE_L.json, ONE_TRIPLE_L.submitted.json, ONE_TRIPLE_L.return key ONE_TRIPLE_L, ONE_TRIPLE_R.json, ONE_TRIPLE_R.submitted.json, ONE_TRIPLE_R.return key ONE_TRIPLE_R both returned.characteristic_coefficients, outbox.jsonl lines 25–26.  
+- 47 **Priority:** highest
+- 49 **ONE-31 | One terminal tag repairs arbitrary chain ports**  
+- 50 **Status:** Unconditional  
+- 51 **Summary & key equation(s):** Outside SAM, ONE-28 topology and load conditions, arbitrary port. Add stiffness 0,1,2 at one terminal junction L per common load. R_v(s)=G_vv−sG_vL²/(1+sG_LL) recovers the rooted chain up to marked symmetry from ≤3(2J+1) scalar measurements. All 48 tested ports recovered.  
+- 52 **Artifacts:** REPORT.md ONE-31, repair.md, tag.py, tag.log three case headers, double.py, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 29.  
+- 53 **Priority:** highest
+- 55 **ONE-27 | Two equally loaded junctions at arbitrary port**  
+- 56 **Status:** Unconditional  
+- 57 **Summary & key equation(s):** Outside SAM, finite simple unweighted tree, maximum degree D≥3, at most two junctions, x=t+1/t with 0<t<1 and t²≤1/D. Five exact diagonal inverse values at distinct nonnegative common junction loads u satisfying x+u≥2√(D−1) identify the rooted tree. One exact admissible degree-five load suffices for rational x. Seven cases and 
+- 58 **Artifacts:** REPORT.md ONE-27, double.md, double.py, double.log, matrixcheck.py, matrixcheck.log, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 22.  
+- 59 **Priority:** highest
+- 61 **ONE-40 | Precision cost of common loading**  
+- 62 **Status:** Unconditional  
+- 63 **Summary & key equation(s):** Outside SAM, exactly two junctions, maximum degree D≥3, eccentricity ≤L, x=t+1/t, 0<t²=z≤1/(100D), t>0. With five fixed distinct nonnegative common loads the minimum sup gap is Θ(z^{2L}) for rooted types. Independent five-by-five loads give Θ(z^L) for labeled rooted types.  
+- 64 **Artifacts:** REPORT.md ONE-40/41/42, resolution.md, outbox.jsonl lines 34–35, rate_fixed.py, rate_fixed.log, echoes.py, samcalc_v3_0.py.  
+- 65 **Priority:** highest
+- 67 **ONE-41 | Unequal distances and the parity obstruction**  
+- 68 **Status:** Unconditional  
+- 69 **Summary & key equation(s):** Outside SAM, ONE-40 with interior port p<q. Third centered moment gives a lower gap of order at least z^{2L} when q+3β≤2L, where β is first differing far length. Otherwise the first moment suffices by parity of truncated path-series coefficients.  
+- 70 **Artifacts:** REPORT.md ONE-41, resolution.md, outbox.jsonl lines 35, shiftcheck.py, shiftcheck.log.  
+- 71 **Priority:** highest
+- 73 **ONE-21 | Complete one-port loss decoder**  
+- 74 **Status:** Unconditional  
+- 75 **Summary & key equation(s):** Outside SAM, unknown finite unweighted simple starlike tree, junction c degree 3…D, exact complex diagonal R of (xI−A−iE_cc)⁻¹ at unknown port, x≥(D+1)/√D. Im(x−1/R) identifies junction distance, then greedy deficits recover every length. 12213 exact trials across overlapping catalogs.  
+- 76 **Artifacts:** REPORT.md ONE-21, loss.py, loss.log six cases and three OK rows, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 18–20.  
+- 77 **Priority:** highest
+- 79 **ONE-25 | One real reading by calibrated stiffness**  
+- 80 **Status:** Unconditional  
+- 81 **Summary & key equation(s):** Outside SAM, unknown unweighted finite starlike tree, degree 3…D. Set z=t²≤1/(8D), t>0, x=t+1/t. Add (√(3D)−1)/t at center of xI−A. One real diagonal inverse value at the sensor recovers all lengths and location by alternating tail and count decisions.  
+- 82 **Artifacts:** REPORT.md ONE-25, real.md, realprobe.py, loss.py, echoes.py, samcalc_v3_0.py, realprobe.log, outbox.jsonl lines 21.  
+- 83 **Priority:** highest
+- 85 **ONE-19 | Full starlike inverse classification**  
+- 86 **Status:** Unconditional  
+- 87 **Summary & key equation(s):** Outside SAM, finite simple unweighted trees with exactly one vertex of degree ≥3, arbitrary unknown degree and size. ONE-18 exhausts all inequivalent rooted types with identical adjacency impulse response. With x=t+1/t,z=t² the incident sum divided by t minus two is z^pD/(1−s_pD)−e_A.  
+- 88 **Artifacts:** REPORT.md ONE-19/18, alltrees.md, outbox.jsonl lines 16, twins.py, twins.log, echoes.py, samcalc_v3_0.py.  
+- 89 **Priority:** highest
+- 91 **ONE-16 | Sharp single-drive port localization**  
+- 92 **Status:** Unconditional  
+- 93 **Summary & key equation(s):** Outside SAM, known finite unweighted tree with exactly one junction of degree h≥3, exact diagonal (xI−A)⁻¹ observation. For x≥√z₀+1/√z₀, z₀=1−√((h−2)/(h−1)), the port is identified up to symmetry except ONE-10.  
+- 94 **Artifacts:** REPORT.md ONE-16/10, outbox.jsonl lines 11–13.  
+- 95 **Priority:** highest
+- 97 **ONE-13 | Three families share one deleted difference**  
+- 98 **Status:** Unconditional  
+- 99 **Summary & key equation(s):** Outside SAM, adjacency resolvents on unweighted three-arm trees m≥5. For arms (2,m+2,2),(2,m+3,1),(4,m+5,1) and distances (1,2),(1,3),(2,3) on first two arms, second minus first deleted characteristic equals −χ(1,2,m−4)=−F_m. F_m has simple roots, x=3 separates all.  
+- 100 **Artifacts:** REPORT.md ONE-13/11, atthree.py, atthree.log, defects.py, defects.log, family.py, family.log m=2…10, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 9–10.  
+- 101 **Priority:** highest
+- 103 **ONE-03 | One scalar identifies a whole rooted tree**  
+- 104 **Status:** Unconditional  
+- 105 **Summary & key equation(s):** Outside SAM, network identification. For finite families of simple unweighted trees, uniform synchronous x_v'=1/(b_t−Σ_neighbors x), x(0)=1, generic common b_t>Δ+1 and exact final root observation identify radius-t balls by partial fractions. Worst depth n−1 for sizes ≤n.  
+- 106 **Artifacts:** REPORT.md ONE-03, outbox.jsonl lines 2–3.  
+- 107 **Priority:** highest
+- 109 **ONE-46 | Uniform positive-definiteness correction**  
+- 110 **Status:** Unconditional  
+- 111 **Summary & key equation(s):** Outside SAM, all finite trees of degree ≤D, D≥3, x=t+1/t with 0<t≤1/√D. For u≥0 on all junctions x+u≥2√(D−1) exactly characterizes positive definiteness for every finite order (no order-independent gap required). Supersedes earlier multi-junction assumption in ONE-27/28/31/33.  
+- 112 **Artifacts:** REPORT.md ONE-46, envelope.md, outbox.jsonl lines 38–41.  
+- 113 **Priority:** high
+- 115 **ONE-56 | Recover data obtained outside the positivity range**  
+- 116 **Status:** Unconditional  
+- 117 **Summary & key equation(s):** Outside SAM, ONE-33 fixed x, full pattern list and 2J+1 exact regular common loads per pattern. Interpolate scalar R before positive-branch recovery. At x=5/2 all 45 pilot extrapolations to u=31 matched exactly.  
+- 118 **Artifacts:** REPORT.md ONE-56, retest.md, continuation.py, continuation.log row/terminal box, sparse.py, sparse.log case header, hidden.py, tag.py, double.py, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 43.  
+- 119 **Priority:** high
+- 121 **ONE-55b | Withheld pair predictions**  
+- 122 **Status:** Unconditional  
+- 123 **Summary & key equation(s):** Outside SAM under ONE-48 with x=17/4, D=4, J=15, m=8. The 39-vertex case used 945 settings in place of 1395. All 435 held-out readings agreed and 72 dense terminal intervals enclosed the completed entries. No control_outcome returned.  
+- 124 **Artifacts:** REPORT.md ONE-55, retest.md, sparse_safe.py, sparse_safe.log case/clusters/measured/box/heldout/terminal distances, hidden_safe.py, tag_safe.py, double_safe.py, loss.py, echoes.py, samcalc_v3_0.py.  
+- 125 **Priority:** high
+- 127 **ONE-53 | Moving a terminal actuator**  
+- 128 **Status:** Unconditional  
+- 129 **Summary & key equation(s):** Outside SAM, ONE-36 graft with exterior junction and two leaves, sensor at one leaf. At x=10/3,u=1, k=2,3,4 and extra 1 or 2, moving the actuator from exterior to L separates all tested attachments. No control_outcome returned. Exact local matrix candidates, error zero.  
+- 130 **Artifacts:** REPORT.md ONE-53, exterior.py, exterior.log, triple.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 42.  
+- 131 **Priority:** high
+- 133 **ONE-35 | Hidden path recovery and forced postponement**  
+- 134 **Status:** Unconditional  
+- 135 **Summary & key equation(s):** Outside SAM, ONE-33 pilot under local positivity ONE-54, D=4, J=7, t=1/2, m=3, two 30-site trees, eight port trials with 150 readings each. All recovered, 80 initial verified matrix boxes. Second case requires postponement on w₄+w₂=244/1445.  
+- 136 **Artifacts:** REPORT.md ONE-35, general.md, hidden.py, hidden.log data/box/result, delay.py, delay.log data/box/result, tag.py, double.py, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 30–31.  
+- 137 **Priority:** high
+- 139 **ONE-28 | End reconstruction on junction chains**  
+- 140 **Status:** Unconditional  
+- 141 **Summary & key equation(s):** Outside SAM, ONE-27 load and degree conditions with up to J≥1 junctions forming a nonempty reduced chain, port at one end junction or on an ordinary arm there. The pivot recursion Z_j=u+λ_j−w_d/Z_{j+1} reconstructs all lengths from 2J+1 exact common loads.  
+- 142 **Artifacts:** REPORT.md ONE-28, double.md.  
+- 143 **Priority:** high
+- 145 **ONE-29 | Uniform rational compression across all orders**  
+- 146 **Status:** Unconditional  
+- 147 **Summary & key equation(s):** Outside SAM, finite simple unweighted trees with degree ≤D (D≥3) and ≤J junctions (J≥1), one diagonal inverse with load u at each junction. C=2^(JD+2)[3(D+1)]^J, H=2C², u=H+1,M=1+D+H u^(2J). Evaluating at x=M+1/M retains every distinction of R(x,u) with spacing ≥(M²+1+Mu)^(−2N) up to order N.  
+- 148 **Artifacts:** REPORT.md ONE-29, double.md, outbox.jsonl lines 23.  
+- 149 **Priority:** high
+- 151 **ONE-26 | Stable real decoder**  
+- 152 **Status:** Unconditional  
+- 153 **Summary & key equation(s):** Outside SAM under ONE-25 with eccentricity ≤L and exact load/drive, final absolute error ≤t³z^L/[128D(√(3D)+z)²] suffices. Order z^L necessary at fixed D,t. All 3525 overlapping catalog trials plus six worked cases decode from enlarged outward intervals.  
+- 154 **Artifacts:** REPORT.md ONE-26, real.md, realprobe.py, realprobe.log OK rows and examples, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 21.  
+- 155 **Priority:** high
+- 157 **ONE-23 | Minimax resolution exponent**  
+- 158 **Status:** Unconditional  
+- 159 **Summary & key equation(s):** Outside SAM, fixed D,x under ONE-21, port eccentricity ≤L. Minimum spacing over distinct rooted types is Θ(z^L) where z=t² and x=t+1/t, 0<t<1. Worst-case additive complex error radius must be strictly below half the spacing.  
+- 160 **Artifacts:** REPORT.md ONE-23, outbox.jsonl lines 20.  
+- 161 **Priority:** high
+- 163 **ONE-22 | Optimal universal half-line**  
+- 164 **Status:** Unconditional  
+- 165 **Summary & key equation(s):** Outside SAM, ONE-21 center readout. Comparing D copies of j+1 with j and D−1 copies of 2j+1 gives aliases 1−Dz+(D−z)z^{j+1}=0 with x=√z+1/√z approaching the threshold from below. Opposite signs around predicted normalized shifts for D=3,4,9,16 and j=16,64.  
+- 166 **Artifacts:** REPORT.md ONE-22, boundary.py, boundary.log, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 20.  
+- 167 **Priority:** high
+- 169 **ONE-17 | Exponentially close alias below cutoff**  
+- 170 **Status:** Unconditional  
+- 171 **Summary & key equation(s):** Outside SAM, ONE-16 arms 2p−1,3p and h−2 copies of p, ports p,2p on first two arms, fixed h≥3. A collision at x=√z+1/√z satisfies z=z₀+(K+o(1))z₀^p with K=z₀(1−z₀)(5−3z₀+z₀²)/2 as p→∞. All 16 finite brackets K±10^−6 exhibit a sign change.  
+- 172 **Artifacts:** REPORT.md ONE-17, cutoff.py, cutoff.log h=3,4,8,32 and p=16,32,64,128, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 13.  
+- 173 **Priority:** high
+- 175 **ONE-18 | Different-sized networks with identical complete echoes**  
+- 176 **Status:** Unconditional  
+- 177 **Summary & key equation(s):** Outside SAM, rooted unweighted three-arm trees [distance to junction, tail length, other arms]. [1,k,k,k] and [1,2k+1,k−1,k+1] agree at all times for k≥2. [1,1,1,3] matches [2,5,1,1] and ONE-10 supplies a third type.  
+- 178 **Artifacts:** REPORT.md ONE-18, alltrees.md, twins.py, twins.log, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 14–15.  
+- 179 **Priority:** high
+- 181 **ONE-14 | Periodic exclusion law**  
+- 182 **Status:** Unconditional  
+- 183 **Summary & key equation(s):** Outside SAM, ONE-13 same port scalar unit-drive resolvent off spectrum. Exclude from F_m roots only ±1 for A at 3|m, none for B and P₄ roots for C at m≡4 mod 5. W=F_mG_{m+1}−F_{m+1}G_m is constant in m. At m=9 the blind counts are 7,9,5.  
+- 184 **Artifacts:** REPORT.md ONE-14/13, poles.py, poles.log m=5…25, wronskian.py, wronskian.log, norm.log, factors.py, factors.log, irreducible.py, irreducible.log, outbox.jsonl lines 9–10.  
+- 185 **Priority:** high
+- 187 **ONE-11 | Unique nonautomorphic starlike ambiguity**  
+- 188 **Status:** Unconditional  
+- 189 **Summary & key equation(s):** Outside SAM, on a known finite unweighted simple tree with exactly one vertex of degree ≥3, identical adjacency return sequences imply symmetry except ONE-10. Deleted path polynomials at 2 leave four cases, at 3 three residuals equal −6600. ONE-02 resolves the sole exception.  
+- 190 **Artifacts:** REPORT.md ONE-11/10/02, atthree.py, atthree.log, spider.py, spider.log, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 7–8, ONE_TREE_A.return key ONE_TREE_A and ONE_TREE_B.return key ONE_TREE_B, returned.characteristic_coefficients (task inputs ONE-10).  
+- 191 **Priority:** high
+- 193 **ONE-07 | Superpolynomial real bias collisions**  
+- 194 **Status:** Unconditional  
+- 195 **Summary & key equation(s):** Outside SAM, ONE-03 at tick two on equal-size equal-root-degree depth-two trees. Signed finite differences of orders r+1 and r with spacings 2^r and 1 yield unique first bias above the largest pole with log b₀ ≥ (1/(4 log 2)−o(1)) log² n. All safe second biases tie.  
+- 196 **Artifacts:** REPORT.md ONE-07, resonance.py, resonance.log (all endpoint rows), echoes.py, samcalc_v3_0.py, outbox.jsonl lines 5.  
+- 197 **Priority:** high
+- 199 **ONE-08 | One-shot neighbor histogram decoder**  
+- 200 **Status:** Unconditional  
+- 201 **Summary & key equation(s):** Outside SAM, simple graph maximum degree ≤D, D≥2, uniform reciprocal updates from one, c=D+2 and biases c+1/q,c with q product of primes <D. P=∏_{j=1}^D(1+(c−j)q). Rounding (c−1/y)P/q and residue extraction recover every count for final additive error ≤q/(8c²P).  
+- 202 **Artifacts:** REPORT.md ONE-08, readout.py, readout.log D=3…80, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 6.  
+- 203 **Priority:** high
+- 205 **ONE-09 | Fixed bias census**  
+- 206 **Status:** Unconditional  
+- 207 **Summary & key equation(s):** Outside SAM, synchronous reciprocal updates from one, fixed 17+1/30030, final tick 15 separates 376464 unweighted rooted trees of sizes ≤16. All ticks separate all corresponding colors at 160 trits.  
+- 208 **Artifacts:** REPORT.md ONE-09, deep.py, deep16.log ticks 1–15, readout.py, echoes.py, samcalc_v3_0.py.  
+- 209 **Priority:** high
+- 211 **ONE-04 | Deterministic schedule and finite readout margin**  
+- 212 **Status:** Unconditional  
+- 213 **Summary & key equation(s):** Outside SAM, ONE-03 finite catalog closed under rerooting, Δ≥1. At most (2Δ−1) binom(M,2) bad choices per step for M future colors. 18 then eight 11s distinguish 1205 rooted trees through ten vertices at 128 trits.  
+- 214 **Artifacts:** REPORT.md ONE-04, schedule.py, schedule.log ticks 1–9, reciprocal.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 2.  
+- 215 **Priority:** high
+- 217 **ONE-50 | Eight repeated classes suffice for chains**  
+- 218 **Status:** Unconditional  
+- 219 **Summary & key equation(s):** Outside SAM, ONE-28 chain with arbitrary port and ONE-46 safe loads, assignment excluding equal count vectors on adjacent or one-gap equal-length blocks. Doubling a four-letter abelian-square-free word and labeling parity gives eight control classes. A grid of 2J+1 stiffnesses per class recovers each direction.  
+- 220 **Artifacts:** REPORT.md ONE-50 (Keränen reference), alternatives.md, outbox.jsonl lines 28.  
+- 221 **Priority:** high
+- 223 **ONE-49d | Padded junctions preserve rooted echoes**  
+- 224 **Status:** Unconditional  
+- 225 **Summary & key equation(s):** Outside SAM, two unweighted trees with equal rooted adjacency response. Replace all edges by d≥2 edges and pad original sites to h≥max(3,maximum degree) with length d−1 arms. The same uniform junction load preserves the tie.  
+- 226 **Artifacts:** REPORT.md ONE-49d, alternatives.md, outbox.jsonl lines 24.  
+- 227 **Priority:** high
+- 229 **ONE-42 | A tiny gap and its asymmetric enhancement**  
+- 230 **Status:** Unconditional  
+- 231 **Summary & key equation(s):** Outside SAM, mixed versus pure arm pairs L−2,L−1 on two junctions two edges apart with sensor midway, x=401/20. At L=1024 adding unit load at short side changes gap from 3.839686432600574…×10^−5328 to 1.448688710152600…×10^−2667.  
+- 232 **Artifacts:** REPORT.md ONE-42, resolution.md, rate_fixed.py, rate_fixed.log L=4…1024, echoes.py, samcalc_v3_0.py.  
+- 233 **Priority:** high
+- 235 **ONE-38 | Cost of compressing to one setting**  
+- 236 **Status:** Unconditional  
+- 237 **Summary & key equation(s):** Outside SAM, ONE-30 k=2 with left terminal tagged per ONE-37 at D=4,J=3,m=1. Absolute difference between port values enclosed by [2.828056566495917,2.828056566495918]×10^−4151 using exact difference then 48-trit conversion.  
+- 238 **Artifacts:** REPORT.md ONE-38, compression.md, coded.py, coded.log binary gap exponent and gap, triple.py, echoes.py, samcalc_v3_0.py.  
+- 239 **Priority:** high
+- 241 **ONE-47 | Negative transfer exposes failed positivity premise**  
+- 242 **Status:** Open / Diagnostic  
+- 243 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local 39-site D=4 tree gave negative diagonal at port 4 with x=5/2,u=0. Least eigenvalue in (−0.017,−0.016) and positive at (5/2,1),(17/4,0). ONE-46 corrects the condition.  
+- 244 **Artifacts:** REPORT.md ONE-47, envelope.md, sparse.py, sparse.log, sparse_diag.py, sparse_diag.log, sparse_diag2.py, sparse_diag2.log, safety.py, safety.log evidence rows, hidden.py, tag.py, double.py, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 38–41.  
+- 245 **Priority:** high
+- 247 **ONE-54 | Original pivot recovery**  
+- 248 **Status:** Unconditional  
+- 249 **Summary & key equation(s):** Outside SAM, all 12 original input cases from ONE-27/31/35 have strictly positive exact leaf elimination pivots at x=5/2,u=0, and remain positive definite at nonnegative loads. This resolves applicability after ONE-46.  
+- 250 **Artifacts:** REPORT.md ONE-54, original_pivots.py, original_pivots.log, double.py, double.log, matrixcheck.py, tag.py, tag.log, hidden.py, hidden.log, delay.py, delay.log, loss.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 41.  
+- 251 **Priority:** high
+- 253 **ONE-55 | Corrected sweep protocol**  
+- 254 **Status:** Unconditional  
+- 255 **Summary & key equation(s):** Outside SAM under ONE-46, x=17/4,D=4. All seven ONE-27 cases, 48 ONE-31 ports and eight ONE-35 trials recovered. This corrects the protocol after ONE-47.  
+- 256 **Artifacts:** REPORT.md ONE-55, retest.md, double_safe.py, double_safe.log, matrix_safe.py, matrix_safe.log, tag_safe.py, tag_safe.log, hidden_safe.py, hidden_safe.log, delay_safe.py, delay_safe.log, loss.py, echoes.py, samcalc_v3_0.py.  
+- 257 **Priority:** high
+- 259 **ONE-57b | Pole count varies across settings**  
+- 260 **Status:** Unconditional  
+- 261 **Summary & key equation(s):** Outside SAM, 39-site graph of ONE-47 with 15 junctions, x=5/2,u=1…32. Five, 24 and 16 patterns have 9,12 and 15 visible poles respectively. First-rank-drop design would use 1236 of 1440 readings.  
+- 262 **Artifacts:** REPORT.md ONE-56/57, retest.md, loewner.py, loewner.log, continuation.py, continuation.log, sparse.py, sparse.log, hidden.py, tag.py, double.py, loss.py, echoes.py, samcalc_v3_0.py.  
+- 263 **Priority:** high
+- 265 **ONE-01 | Smallest equal-size root twins**  
+- 266 **Status:** Unconditional  
+- 267 **Summary & key equation(s):** Outside SAM, inverse graph dynamics. Among unweighted undirected rooted trees of known size with adjacency update and root input/output, first identical impulse pair at nine vertices, 285 traces for 286 types. E=1/(1−z Σ E_child).  
+- 268 **Artifacts:** REPORT.md ONE-01, echoes.py, echoes.log (n=1…9), samcalc_v3_0.py, outbox.jsonl lines 1.  
+- 269 **Priority:** medium
+- 271 **ONE-10 | Loaded spectra coincide**  
+- 272 **Status:** Unconditional  
+- 273 **Summary & key equation(s):** Outside SAM, spider 1,2,5, sensors at distances 1,2 on arms 2,5. Same characteristic polynomial for any diagonal load g at the port. Both native returns COMPLETED. CLI trailing path caused Extra data on whole-file JSON parse, coefficients read directly.  
+- 274 **Artifacts:** REPORT.md ONE-10, spectral.py, reciprocal.py, echoes.py, samcalc_v3_0.py, outbox.jsonl lines 7, ONE_TREE_A.json, ONE_TREE_A.submitted.json, ONE_TREE_A.return key ONE_TREE_A, ONE_TREE_B.json, ONE_TREE_B.submitted.json, ONE_TREE_B.return key ONE_TREE_B, both returned.characteristic_coefficients.  
+- 275 **Priority:** medium
+- 277 **ONE-02 | Two ticks for the nine-node twins**  
+- 278 **Status:** Unconditional  
+- 279 **Summary & key equation(s):** Outside SAM, ONE-01 twins under ONE-03 separate for all b₀,b₁>4. At both biases five, 4/17 vs 3/13, sharp closed additive error tolerance ε<1/442.  
+- 280 **Artifacts:** REPORT.md ONE-02, echoes.py, reciprocal.py, reciprocal.log (tick 2 and containment through 4), samcalc_v3_0.py, outbox.jsonl lines 1–3.  
+- 281 **Priority:** medium
+- 283 **ONE-20 | Unknown topology sweep**  
+- 284 **Status:** Unconditional  
+- 285 **Summary & key equation(s):** Outside SAM, exact finite census of noncentral ports of unweighted starlike trees. (degree,size limit,x)=(3,40,3) gave 48060 distinct readings and 10 repeats. (4,30,3),(5,30,4),(6,26,4) had none repeated. Size ≤20 at degree three gave five repeats on each of five tested drives.  
+- 286 **Artifacts:** REPORT.md ONE-18 How the families appeared, alltrees.md, unknown.py, unknown.log, cross.log (console loop), outbox.jsonl lines 14.  
+- 287 **Priority:** medium
+- 289 **ONE-05 | Quadratic bias aliases**  
+- 290 **Status:** Unconditional  
+- 291 **Summary & key equation(s):** Outside SAM, ONE-03 second measurement, k,d≥2 integers, a=k(d−1). Degrees (a,1,…,1) and d repeated k times collide at b=d[1+(k−1)a]−ka when safe, asymptotic to (kd)² as both grow.  
+- 292 **Artifacts:** REPORT.md ONE-05, alias.py, alias.log b=16, allalias.py, allalias.log, outbox.jsonl lines 4.  
+- 293 **Priority:** medium
+- 295 **ONE-32 | Changing the common-load rule**  
+- 296 **Status:** Control / Failed-as-declared  
+- 297 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Locally at x=5/2 changing junction load from one to degree minus two separates ONE-30 pairs at k=2,3,5,10 by disjoint verified intervals.  
+- 298 **Artifacts:** REPORT.md ONE-30 Independent evidence, repair.md, triple.py, triple.log uniform and degree rows, echoes.py, samcalc_v3_0.py.  
+- 299 **Priority:** medium
+- 301 **ONE-49b | Dense safe choices of rational detuning**  
+- 302 **Status:** Unconditional  
+- 303 **Summary & key equation(s):** Outside SAM, bounded D,J as in ONE-29, unloaded. A reduced numerator >H of rational τ or τ² in (0,1) guarantees all distinct unloaded response functions separate at any regular x=τ+1/τ.  
+- 304 **Artifacts:** REPORT.md ONE-49b/29, alternatives.md, double.md, outbox.jsonl lines 17.  
+- 305 **Priority:** medium
+- 307 **ONE-49c | Cubic load**  
+- 308 **Status:** Unconditional  
+- 309 **Summary & key equation(s):** Outside SAM, ONE-21 starlike setting at rational x, exact algebraic real stiffness 2D+∛2. One reading identifies the fractional-linear load function and rooted tree.  
+- 310 **Artifacts:** REPORT.md ONE-49c/27, alternatives.md, double.md, outbox.jsonl lines 18.  
+- 311 **Priority:** medium
+- 313 **ONE-12 | Fixed-bias extension**  
+- 314 **Status:** Open / Diagnostic  
+- 315 **Summary & key equation(s):** Outside SAM, unknown whether repeating ONE-08 first bias separates all rooted radius-t trees of maximum degree D at every tick t.  
+- 316 **Artifacts:** REPORT.md ONE-09, deep.py, deep16.log, readout.py, echoes.py, samcalc_v3_0.py.  
+- 317 **Priority:** medium
+- 319 **ONE-51 | Period-three prefix obstruction**  
+- 320 **Status:** Open / Diagnostic  
+- 321 **Summary & key equation(s):** Outside SAM, repeating classes 012 on a junction chain give identical length-three outward counts about an interior junction. Prefix distinction fails, full recoverability under that rule remains open.  
+- 322 **Artifacts:** REPORT.md ONE-50 first paragraph, alternatives.md, outbox.jsonl lines 27.  
+- 323 **Priority:** medium
+- 325 **ONE-52 | Finite roots in missed short-arm cases**  
+- 326 **Status:** Unconditional  
+- 327 **Summary & key equation(s):** Outside SAM, ONE-24 for j=4 and D=3,4,9,16. f(z)=1−Dz+(D−z)z⁵ strictly decreases and crosses once on [1/D,2/5]. Rational 72-bisection endpoint boxes at 140 trits have opposite signs.  
+- 328 **Artifacts:** REPORT.md ONE-52, short_root.py, short_root.log, echoes.py, samcalc_v3_0.py. Supersedes the bracket in boundary.py, boundary.log j=4 only.  
+- 329 **Priority:** medium
+- 331 **ONE-06 | Missed variable-degree aliases**  
+- 332 **Status:** Open / Diagnostic  
+- 333 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local 128-trit overlap at first biases 11–17 for radius-two trees of order ≤10. Fixed root degree search explained only 16. Allowing different root degrees gives exact aliases for all seven.  
+- 334 **Artifacts:** REPORT.md ONE-04/05, schedule.py, schedule.log unresolved rows, reciprocal.py, echoes.py, samcalc_v3_0.py, alias.py, alias.log, allalias.py, allalias.log, outbox.jsonl lines 4.  
+- 335 **Priority:** medium
+- 337 **ONE-39 | Lost difference under separate conversion**  
+- 338 **Status:** Control / Failed-as-declared  
+- 339 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local ONE-38 readings separately converted at 12,24,48 trits all give unresolved subtraction. Omitting the terminal increment gives an exact tie. ONE-38 resolves the tagged arithmetic.  
+- 340 **Artifacts:** REPORT.md ONE-38, compression.md, coded.py, coded.log raw and unmarked tie rows, triple.py, echoes.py, samcalc_v3_0.py.  
+- 341 **Priority:** medium
+- 343 **ONE-43 | Factor-of-two correction**  
+- 344 **Status:** Open / Diagnostic  
+- 345 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local exact fraction assertion at L=4,u=0 caught incorrect u+2δ numerator factor. ONE-42 replaces it by u+δ and checks through L=64.  
+- 346 **Artifacts:** REPORT.md ONE-42, resolution.md, rate.py, rate.log, rate_fixed.py, rate_fixed.log, echoes.py, samcalc_v3_0.py.  
+- 347 **Priority:** medium
+- 349 **ONE-44 | Raw subtraction loses separation**  
+- 350 **Status:** Control / Failed-as-declared  
+- 351 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local direct 100-trit scaled gap includes zero for L=16 at u=0 and L=64,256,1024 for both settings of ONE-42. Factoring before evaluation resolves every case.  
+- 352 **Artifacts:** REPORT.md ONE-42, resolution.md, rate_fixed.py, rate_fixed.log column 3, echoes.py, samcalc_v3_0.py.  
+- 353 **Priority:** medium
+- 355 **ONE-49a | Endpoint layer stripping**  
+- 356 **Status:** Unconditional  
+- 357 **Summary & key equation(s):** Outside SAM, positive path masses m_j, off-diagonal −1, diagonals 2−m_j y. Full endpoint rational response recovers all m_j from slopes of 1/G_j=2−m_j y−G_{j+1}.  
+- 358 **Artifacts:** REPORT.md ONE-49a, alternatives.md, outbox.jsonl lines 3.  
+- 359 **Priority:** low
+- 361 **ONE-45 | Truncated shift scan**  
+- 362 **Status:** Unconditional  
+- 363 **Summary & key equation(s):** Outside SAM, truncated integer columns of ONE-41 independent modulo 1009 for 1≤r≤50, r<q≤floor(3r/2), q−floor(r/2)≤p≤r. Script prints failures only.  
+- 364 **Artifacts:** REPORT.md ONE-41 Exploratory route, resolution.md, shiftcheck.py, shiftcheck.log (empty).  
+- 365 **Priority:** low
+- 367 **ONE-24 | Early asymptotic bracket misses**  
+- 368 **Status:** Open / Diagnostic  
+- 369 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local path sums at normalized shifts 1−1/D²±10^−6, j=4, D=3,4,9,16 return +,+. The short-arm bracket is repaired by ONE-52.  
+- 370 **Artifacts:** REPORT.md ONE-22, boundary.py, boundary.log j=4, echoes.py, samcalc_v3_0.py.  
+- 371 **Priority:** low
+- 373 **ONE-15 | Residual factor search**  
+- 374 **Status:** Open / Diagnostic  
+- 375 **Summary & key equation(s):** Outside SAM, optional sympy import failed with ModuleNotFoundError. Replaced by small monic polynomial search in y=x² and division, yielding exact W factorizations in ONE-14.  
+- 376 **Artifacts:** REPORT.md ONE-14 Reproduction (console import failure), poles.py, wronskian.py, factors.py, factors.log last eight lines, irreducible.py, irreducible.log.  
+- 377 **Priority:** low
+
+## 11_RESULTS_INDEX.md
+
+
+- 1 # TWO | Results
+- 3 **T105-O | Programmable divisibility clocks**  
+- 4 **Status:** Unconditional  
+- 5 **Summary & key equation(s):** Outside SAM, combinatorics. At m=3^a≥9, r=(m−1)/2, start 0, lazy ±1,0, d≡1 mod 3 copies per jump, any integers B≥1,1≤J≤r. Symmetric arrival retentions w_i≡1 mod 3 can realize V(n)=B max(0,ceil((n−r)/J)) while w_i/d approximate any symmetric survival targets. Even coefficients c₁,…,c_r lift independently from zero mod 3.  
+- 6 **Artifacts:** REPORT.md T105-O Coefficient control, design.py, design.log, design.err, larger.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 8.  
+- 7 **Priority:** highest
+- 9 **T105-Z | Complete bounded dynamic schedules**  
+- 10 **Status:** Unconditional  
+- 11 **Summary & key equation(s):** Outside SAM. m=p^a odd prime power, m≥9 if ternary, p−2 stays and one each ±1, start 0, externally timed positive site retentions ≡1 mod p per choice. First jump N=(m+1)/2. Any bounded positive gains with gaps 1…N−1 for p=3, or gains 1…a with those gaps and gain a+1 with gap N only for p≥5.  
+- 12 **Artifacts:** REPORT.md T105-Z through Z5, dynamic.py, dynamic.log, dynamic.err, controller.py, controller.log, controller.err, probe.py, samcalc_v3_0.py, outbox.jsonl lines 17–19.  
+- 13 **Priority:** highest
+- 15 **T105-AB | All-gain minimum**  
+- 16 **Status:** Unconditional  
+- 17 **Summary & key equation(s):** Outside SAM, T105-AA architecture at m=9 for every gain 1…B and gap 1…4. Least d for B=1…9 is 1120,1927,1927,2527,6631,17386,35074,103702,309586. From B=10 onward d=28·3^(B−1) plus a correction of least period 36.  
+- 18 **Artifacts:** REPORT.md T105-AB through AB4, outbox.jsonl lines 22,24, asym.py, asym.log, asym.err, allgains.py, allgains.log, allgains.err, ripple.py, ripple.log, tinyfast.py, tinyfast.log, tinyfast.err, reset.py, optimize.py, masksB.py, masksB.log, masksB.err, probe.py, samcalc_v3_0.py, T105-AA3 and T105-AB1b.  
+- 19 **Priority:** highest
+- 21 **T105-AA | Sharp controller size**  
+- 22 **Status:** Unconditional  
+- 23 **Summary & key equation(s):** Outside SAM, nine-site T105-Z with symmetric masks only immediately before jumps, ordinary retention d, one common reset ray after every command and separate initial masks from zero. For all 12 gains 1–3 and gaps 1–4, minimum d=1927.  
+- 24 **Artifacts:** REPORT.md T105-AA to AA4, outbox.jsonl lines 21, witness.py, witness.log, witness.err, reset.py, optimize.py, exactreset.py, exactreset.log, exactreset.err, bound.cpp, bound.log, bound.txt, bound2.cpp, bound2.log, bound2.txt, bound3.py, bound3.log, bound3.err, probe.py, samcalc_v3_0.py.  
+- 25 **Priority:** highest
+- 27 **T105-AC | General periodic price law**  
+- 28 **Status:** Unconditional  
+- 29 **Summary & key equation(s):** Outside SAM, T105-AA symmetric reset architecture on m=3^a≥9, command alphabet gains 1…B gaps 1…r. Eventually d_B=C_m·3^B+R_m(B) with computable rational C_m≥(3^(r−1)+1)/(r+2) and bounded periodic R_m.  
+- 30 **Artifacts:** REPORT.md T105-AC, general.py, general.log, general.err, probe.py, samcalc_v3_0.py, outbox.jsonl lines 25.  
+- 31 **Priority:** highest
+- 33 **T105-P | Stopped-path indistinguishability**  
+- 34 **Status:** Unconditional  
+- 35 **Summary & key equation(s):** Outside SAM, probability. T105-O with hidden labels, uniform independent jumps, target with some killing. Total variation of stopped site histories ≤ target mean lifetime times maximum survival probability error. Fixed horizons also work without killing.  
+- 36 **Artifacts:** REPORT.md T105-P.  
+- 37 **Priority:** highest
+- 39 **T105-R2 | Exact staircase characterization**  
+- 40 **Status:** Unconditional  
+- 41 **Summary & key equation(s):** Outside SAM, T105-O hypotheses. Entire staircase iff v₃(c_j)≥B ceil(j/J) with equality at J and strict at larger multiples. L(k)−r is last coefficient index surviving mod 3^(k+1) in the reciprocal determinant.  
+- 42 **Artifacts:** REPORT.md T105-R2, reciprocal.py, density.py, density.log, density.err, larger.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 10.  
+- 43 **Priority:** highest
+- 45 **T105-R1 | Coefficient bijection**  
+- 46 **Status:** Unconditional  
+- 47 **Summary & key equation(s):** Outside SAM, T105-O normalized w₀=1. Other weights ≡1 mod 3 biject to all c_j≡0 mod 3 at every precision K.  
+- 48 **Artifacts:** REPORT.md T105-R1, density.py, density.log, density.err, reciprocal.py, larger.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 9.  
+- 49 **Priority:** highest
+- 51 **T105-R3 | Sharp precision and frequency**  
+- 52 **Status:** Unconditional  
+- 53 **Summary & key equation(s):** Outside SAM, T105-R1 uniform inputs. For the R2 staircase K*=B ceil(r/J)+1_{J divides r} trits are necessary and sufficient in worst case. At K≥K* frequency is 2·3^(−floor(r/J)−Σ(B ceil(j/J)−1)).  
+- 54 **Artifacts:** REPORT.md T105-R3, density.py, density.log, density.err, reciprocal.py, larger.py, probe.py, samcalc_v3_0.py.  
+- 55 **Priority:** highest
+- 57 **T105-Y | Two moments determine clipped delays**  
+- 58 **Status:** Unconditional  
+- 59 **Summary & key equation(s):** Outside SAM, T105-X. First centered antisymmetric moment q−1+e_y through 2q−1 and first nonzero even trace β_y (definitions in T105-Y) give Δ_y(k)=min(kβ_y,(e_y+1)/2) for finite e_y, always after clipping to (q+1)/2, k≥1. Maximal e_y selects a simultaneous center.  
+- 60 **Artifacts:** REPORT.md T105-Y, moments2.py, moments2.log, moments2.err, sample.py, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 15–16.  
+- 61 **Priority:** highest
+- 63 **T105-X | A simultaneous center**  
+- 64 **Status:** Unconditional  
+- 65 **Summary & key equation(s):** Outside SAM, T105-F ternary resonance, fixed losses, no symmetry. One site b maximizes Δ_y(k)=r+kq−L_y(k) for all k. Other delays equal min(max Δ,(gcd(y−b,m)+1)/2). At most one start can beat rate 1/q.  
+- 66 **Artifacts:** REPORT.md T105-X to X5, outbox.jsonl lines 12–14, treeB.py, treeB.log, treeB.err, transfer.py, transfer.log, transfer.err, sample.py, census.py, probe.py, samcalc_v3_0.py.  
+- 67 **Priority:** highest
+- 69 **T105-F | First binomial moment law**  
+- 70 **Status:** Unconditional  
+- 71 **Summary & key equation(s):** Outside SAM, combinatorics. T105-A any point start, fixed losses 3∣h_i everywhere. Let l,c be order and leading coefficient at 1 of Σ(h_i/3d)x^i mod 3, l infinite for zero. L(k)=r+floor(k max(2q,m−1−l)/2) except l=q−1,c=1 where L(k)<r+kq for k>0.  
+- 72 **Artifacts:** REPORT.md T105-F, moment.py, moment.log, probe.py, samcalc_v3_0.py, outbox.jsonl lines 4–5.  
+- 73 **Priority:** highest
+- 75 **T105-A | Three clocks**  
+- 76 **Status:** Unconditional  
+- 77 **Summary & key equation(s):** Outside SAM, combinatorics. Lazy ±1,0 from zero on m=3^a≥9 with d copies per jump, 3∤d, h discarded at zero on arrival (0≤h≤d). Last time common valuation ≤k for integer k≥0 is infinite, (k+1)(m−1)/2, or (m−1)/2+km/3 for v₃(h)=0,1,≥2 respectively.  
+- 78 **Artifacts:** REPORT.md T105-A and Derivation, outbox.jsonl lines 1–2, probe.py, probe.log, samcalc_v3_0.py, ../../reading/06_RESULTS_INDEX.md T2-C.  
+- 79 **Priority:** highest
+- 81 **T105-AD | Prime radius obstruction**  
+- 82 **Status:** Unconditional  
+- 83 **Summary & key equation(s):** Outside SAM, T105-AC with prime r≥13. Initial multipliers require r at all but at most two gaps, only possible exceptional pair {1,r}. C_m≥2r(3^(r−1)+1)/((r+2)(r+5)).  
+- 84 **Artifacts:** REPORT.md T105-AD, exclusion.py, exclusion.log, gtools.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 26.  
+- 85 **Priority:** highest
+- 87 **T105-U | Sharp ceiling at larger odd primes**  
+- 88 **Status:** Unconditional  
+- 89 **Summary & key equation(s):** Outside SAM. For prime p≥5, m=p^a,a≥1, N=(m+1)/2, point start at reflection center, p−2 stay and one each left/right, positive symmetric retained counts ≡1 mod p. Even determinant valuation a+1 caps long-run common valuation rate at (a+1)/N, attained by (a+1)floor(n/N).  
+- 90 **Artifacts:** REPORT.md T105-U, ceiling.py, ceiling.log, ceiling.err, probe.py, samcalc_v3_0.py, outbox.jsonl lines 11.  
+- 91 **Priority:** highest
+- 93 **T105-V | Feasible staircase region**  
+- 94 **Status:** Unconditional  
+- 95 **Summary & key equation(s):** Outside SAM. T105-U assumptions. B max(0,ceil((n−N+1)/J)) for positive integers B,J is attainable iff J=N,B=a+1 or J<N and B ceil(N/J)+1_{J divides N}≤a+1.  
+- 96 **Artifacts:** REPORT.md T105-V and T105-R2.  
+- 97 **Priority:** highest
+- 99 **T105-Z1 | Dynamic ceiling**  
+- 100 **Status:** Unconditional  
+- 101 **Summary & key equation(s):** Outside SAM, T105-Z p≥5. Even and odd determinants have valuations a+1 and a. Gain a+1 iff stripped total is a unit at a jump, forcing gap N. Sharp maximum long-run rate a.  
+- 102 **Artifacts:** REPORT.md T105-Z1 and T105-U, outbox.jsonl lines 19.  
+- 103 **Priority:** highest
+- 105 **T105-Z2 | Steering construction**  
+- 106 **Status:** Unconditional  
+- 107 **Summary & key equation(s):** Outside SAM, T105-Z. With Au supported at zero and u≡1, pre-jump templates u+p^B A^(r−g)e₀ mod p^(B+1) set gain B and gap g≤r. Use u alone for larger-prime maximum. Arbitrarily close site/time target tracking allowed as d increases.  
+- 108 **Artifacts:** REPORT.md T105-Z2, dynamic.py, dynamic.log, dynamic.err, probe.py, samcalc_v3_0.py, outbox.jsonl lines 17.  
+- 109 **Priority:** highest
+- 111 **T105-Z3 | Finite controller existence**  
+- 112 **Status:** Unconditional  
+- 113 **Summary & key equation(s):** Outside SAM, T105-Z bounded commands. Arbitrary survival targets to any fixed positive tolerance need only finite memory using positive reset templates and a finite ordinary-mask grid.  
+- 114 **Artifacts:** REPORT.md T105-Z3, outbox.jsonl lines 18–19.  
+- 115 **Priority:** highest
+- 117 **T105-X2 | Two-channel transfer**  
+- 118 **Status:** Unconditional  
+- 119 **Summary & key equation(s):** Outside SAM, T105-X. In U=x^((m+1)/2)−x^(−(m+1)/2), excess through q reduces to U^m=−3U^q and H^k b_y gives stripped coefficients at n=r+kq−d₀, 1≤d₀≤(q+1)/2.  
+- 120 **Artifacts:** REPORT.md T105-X2, transfer.py, transfer.log, transfer.err, sample.py, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 14.  
+- 121 **Priority:** highest
+- 123 **T105-X3 | Finite selection and stabilization**  
+- 124 **Status:** Unconditional  
+- 125 **Summary & key equation(s):** Outside SAM, T105-X. Maximal Z order in H^(q+1)b_y modulo Z^(q+1) selects a common center. Finite order e gives exact Δ_y(k)=(e+1)/2 for k≥q+1.  
+- 126 **Artifacts:** REPORT.md T105-X3, transfer.py, transfer.log, transfer.err, sample.py, census.py, probe.py, samcalc_v3_0.py.  
+- 127 **Priority:** highest
+- 129 **T105-Y1 | Universal center distribution**  
+- 130 **Status:** Unconditional  
+- 131 **Summary & key equation(s):** Outside SAM, T105-X uniform resonant profile mod 3 for h_i/(3d). E=max e_y obeys Pr(E>j)=3^(number of ternary powers ≤j−ceil(j/2)) for 1≤j≤q. Rate above 1/q requires E infinite, equivalently a q-periodic antisymmetric part mod 3 at some center.  
+- 132 **Artifacts:** REPORT.md T105-Y1, moments2.py, moments2.log, moments2.err, sample.py, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 16.  
+- 133 **Priority:** highest
+- 135 **T105-AB2 | Exact periodic correction**  
+- 136 **Status:** Unconditional  
+- 137 **Summary & key equation(s):** Outside SAM, T105-AB, B≥10. For t≡1 mod 3, t≡4064·3^(B−1) mod 1520, 0≤t<4560, correction min(t,(4560−t)/2) ranges 16…1504. Initial highest-gain unit gap determines optimum.  
+- 138 **Artifacts:** REPORT.md T105-AB2, ripple.py, ripple.log, allgains.py, allgains.log, allgains.err, asym.py, asym.log, asym.err, reset.py, optimize.py, outbox.jsonl lines 22.  
+- 139 **Priority:** highest
+- 141 **T105-AB1 | Finite price reduction**  
+- 142 **Status:** Unconditional  
+- 143 **Summary & key equation(s):** Outside SAM, T105-AB. All seeds with cost ≤32·3^B have mass ≤96, 1325 survive the continuous bound. Unique minimal lower coefficient 28/3 at (2,0,0,1,0), next 32/3. Exact optimization gives the prices for B=4…14.  
+- 144 **Artifacts:** REPORT.md T105-AB1, reset.py, optimize.py, asym.py, asym.log, asym.err, allgains.py, allgains.log, allgains.err.  
+- 145 **Priority:** highest
+- 147 **T105-S1 | Exact label minima**  
+- 148 **Status:** Unconditional  
+- 149 **Summary & key equation(s):** Outside SAM. T105-O m=9,J=1, positive w_i≡1 mod 3, no target profile. Minimum d for B=1…9 is respectively 22,160,1951,17107,145180,1013812,17234665,110811652,1240138651.  
+- 150 **Artifacts:** REPORT.md T105-S1, rows.py, rows89.py, rows.log, rows89.log, rows1.txt, rows2.txt, rows3.txt, rows4.txt, rows5.txt, rows6.txt, rows7.txt, rows8.txt, rows9.txt, design.py, larger.py, probe.py, samcalc_v3_0.py, sweep.cpp, sweep, sweep1.log, sweep2.log, sweep3.log, sweep4.log, sweep5.log, sweep6.log, sweep7.log, split.cpp, split, split1.log, spli
+- 151 **Priority:** highest
+- 153 **T105-I | Odd prime clocks**  
+- 154 **Status:** Unconditional  
+- 155 **Summary & key equation(s):** Outside SAM, combinatorics. For odd p, m=p^a,a≥2, p−2 stay and one each left/right, d copies p∤d, fixed losses p∣h_i per choice, T105-F uses q=m/p,Q=(m−q)/2,C=Σ(h_i/(pd))x^i mod p, W=max(2Q,m−1−l), exception l=q−1,c=−2. T105-H holds for q centered sites with that normalized loss and r+1<2(Q−1), spacing Q. Matched 2472 crossings
+- 156 **Artifacts:** REPORT.md T105-I, primes2.py, primes2.log, primes2.err, probe.py, samcalc_v3_0.py.  
+- 157 **Priority:** highest
+- 159 **T105-B | Moving traps**  
+- 160 **Status:** Unconditional  
+- 161 **Summary & key equation(s):** Outside SAM, combinatorics. T105-A holds for any point start. For externally scheduled site losses divisible by three, middle clock iff summed losses have valuation one at every positive multiple of r=(m−1)/2. Losses divisible by nine everywhere preserve free clock.  
+- 162 **Artifacts:** REPORT.md T105-B, verify.py, verify.log, probe.py, samcalc_v3_0.py.  
+- 163 **Priority:** highest
+- 165 **T105-H | Resonant block switch**  
+- 166 **Status:** Unconditional  
+- 167 **Summary & key equation(s):** Outside SAM, combinatorics. In T105-F m≥27 with h/(3d)≡1 mod 3 on q centered consecutive sites and zero elsewhere, point start y≠0 gives L(k)=r+kq−min(k,(gcd(y,m)+1)/2), center gives r+k(q−1). All 1624 direct crossings matched.  
+- 168 **Artifacts:** outbox.jsonl lines 6, REPORT.md T105-H Odd mode and Even mode, symmetric.py, symmetric.log, probe.py, samcalc_v3_0.py.  
+- 169 **Priority:** highest
+- 171 **T105-E | Two-trap separation clock**  
+- 172 **Status:** Unconditional  
+- 173 **Summary & key equation(s):** Outside SAM, combinatorics. T105-A start zero with two traps 0,b, 0<b<m, losses each of valuation one summing to a multiple of nine. Last time V≤k equals r+max(kq,floor(k(r−gcd(b,m)/2))) for r=(m−1)/2,q=m/3. Sweep m=9,27,81 with losses 3,6 of 10.  
+- 174 **Artifacts:** REPORT.md T105-E including Weighted reduction and Reflection channels, pair.py, pair.log, probe.py, samcalc_v3_0.py, outbox.jsonl lines 3.  
+- 175 **Priority:** highest
+- 177 **T105-L | All 729 resonant nine-site schedules**  
+- 178 **Status:** Unconditional  
+- 179 **Summary & key equation(s):** Outside SAM, T105-F resonance with d=10, m=9, h_i∈{0,3,6}, start 0. 702 asymmetric slope 1/3. Symmetric slopes 1/2,2/3,3/4 with counts 25,1,1. Direct k≤60 groups 24 patterns.  
+- 180 **Artifacts:** REPORT.md T105-L, certify.py, certify.log, certify.err, certificates.jsonl, census.py, census.log, probe.py, samcalc_v3_0.py, outbox.jsonl lines 7.  
+- 181 **Priority:** highest
+- 183 **T105-AA2 | 24 exact masks**  
+- 184 **Status:** Unconditional  
+- 185 **Summary & key equation(s):** Outside SAM, T105-AA. Seed (1,0,1,1,0) yields X=(47,47,47,44,41). All 24 masks gave the required output ratios and valuations.  
+- 186 **Artifacts:** REPORT.md T105-AA2 table, witness.py, witness.log, witness.err, optimize.py, reset.py, probe.py, samcalc_v3_0.py.  
+- 187 **Priority:** highest
+- 189 **T105-AA3 | Exhaustive obstruction below 1927**  
+- 190 **Status:** Unconditional  
+- 191 **Summary & key equation(s):** Outside SAM, T105-AA. Mass bound s≤214 leaves 20066071 primitive seeds. Initial (3,1) leaves 14582, continuing gap-one tests leave four, (3,2) excludes all four.  
+- 192 **Artifacts:** REPORT.md T105-AA3, bound.cpp, bound, bound.log, bound.txt, bound2.cpp, bound2, bound2.log, bound2.txt, bound3.py, bound3.log, bound3.err, exactreset.py, exactreset.log, exactreset.err, optimize.py, reset.py.  
+- 193 **Priority:** highest
+- 195 **T105-C | Matched escape times**  
+- 196 **Status:** Unconditional  
+- 197 **Summary & key equation(s):** Outside SAM, probability. Uniform labelled T105-A process with h>0 from zero has mean md/h steps. For h=1,3,9 and d=3 floor(hm/(3G))+1, fixed G,t>0 and growing ternary powers m, mean/m²→1/G and V(floor(tm²))/m→0,2t,3t respectively.  
+- 198 **Artifacts:** REPORT.md T105-C, outbox.jsonl lines 2.  
+- 199 **Priority:** high
+- 201 **T105-D | Integer and characteristic checks**  
+- 202 **Status:** Unconditional  
+- 203 **Summary & key equation(s):** Outside SAM, combinatorics. T105-A all h at d=10,28, all starting distances, 1≤n≤4m for m=9,27,81 matched 599040 times. TWO_RING9B corrected T105-R, giving x⁹+g(x⁸+x⁶+x⁵) mod 3 for nine-site single escape fraction g. No control_outcome returned, local free walk_scale check agreed.  
+- 204 **Artifacts:** REPORT.md T105-D, retry.py, ringB.json, ringB.submitted.json, ringB.return key TWO_RING9B characteristic_coefficients, verify.py, verify.log, probe.py, probe.log, samcalc_v3_0.py.  
+- 205 **Priority:** high
+- 207 **T105-G | Start dependence at resonance**  
+- 208 **Status:** Control / Failed-as-declared  
+- 209 **Summary & key equation(s):** Outside SAM, combinatorics. No control_outcome returned. Local integer sweep of monomials on 9,27,81 sites through 6m from zero found departures only at resonance. A constant correction fails on nine sites with d=10 and losses 3 on 0,1,2 only, k=2 offsets 1 and 4 from starts 0 and 1.  
+- 210 **Artifacts:** REPORT.md T105-G, moment.py, moment.log, reson.py, reson.log, probe.py, samcalc_v3_0.py.  
+- 211 **Priority:** high
+- 213 **T105-K | Finite recurrence certificate**  
+- 214 **Status:** Unconditional  
+- 215 **Summary & key equation(s):** Outside SAM, linear recurrences. For integral vector orbits with monic annihilator and finite minimum α=min v₃(c_j)/j, a repeated normalized residue window and phase with every vector nonzero modulo 3^R certifies V(n+T)=V(n)+Tα after cycle entry.  
+- 216 **Artifacts:** REPORT.md T105-K, certify.py, certify.log, certify.err, certificates.jsonl, census.py, probe.py, samcalc_v3_0.py.  
+- 217 **Priority:** high
+- 219 **T105-M | Symmetric census at 27 sites**  
+- 220 **Status:** Unconditional  
+- 221 **Summary & key equation(s):** Outside SAM, T105-L alphabet and start, m=27 centered symmetric resonant. Slope min v₃(c_j)/j by cyclicity. Four of 19683 maximize at 2/9.  
+- 222 **Artifacts:** REPORT.md T105-M table, larger.py, larger.log, even27.jsonl, probe.py, samcalc_v3_0.py.  
+- 223 **Priority:** high
+- 225 **T105-Q | Six exact designs**  
+- 226 **Status:** Unconditional  
+- 227 **Summary & key equation(s):** Outside SAM, combinatorics. T105-O for (m,J,B)=(9,1,4),(9,4,3),(27,7,5),(27,1,3),(81,17,4),(81,40,10), direct through 3m, samcalc step checks through ten.  
+- 228 **Artifacts:** REPORT.md T105-Q, design.py, design.log, design.err, larger.py, probe.py, samcalc_v3_0.py.  
+- 229 **Priority:** high
+- 231 **T105-R4 | Complete finite bijection checks**  
+- 232 **Status:** Unconditional  
+- 233 **Summary & key equation(s):** Outside SAM, nine sites, normalized K=3,4 all 6561 and 531441 inputs distinct in coefficients. Direct histories through 45 with early exit matched all R3 counts with K*≤K.  
+- 234 **Artifacts:** REPORT.md T105-R4, density.py, density.log, density.err, reciprocal.py, larger.py, probe.py, samcalc_v3_0.py.  
+- 235 **Priority:** high
+- 237 **T105-R5 | Misleading prefix**  
+- 238 **Status:** Control / Failed-as-declared  
+- 239 **Summary & key equation(s):** Outside SAM. No control_outcome returned. Local nine-site K=4,J=2,B=1 had 21870 profiles matching through step seven then failing, including w=(1,79,79,76,67) at step ten.  
+- 240 **Artifacts:** REPORT.md T105-R5, density.py, density.log, density.err, reciprocal.py, larger.py, probe.py, samcalc_v3_0.py.  
+- 241 **Priority:** high
+- 243 **T105-W | Six ceiling designs**  
+- 244 **Status:** Unconditional  
+- 245 **Summary & key equation(s):** Outside SAM, T105-U. At m=5,25,49,121,125,343 exact propagation through 4N matched all predictions.  
+- 246 **Artifacts:** REPORT.md T105-W, ceiling.py, ceiling.log, ceiling.err, probe.py, samcalc_v3_0.py.  
+- 247 **Priority:** high
+- 249 **T105-S | One free scale**  
+- 250 **Status:** Unconditional  
+- 251 **Summary & key equation(s):** Outside SAM. T105-O m=9,J=1. Modulo M=3^(2B+1), normalize last weight to one. Only 2·3^B coefficient rows remain and one common scale. Corrected Python minima B=1…4 are 22,160,1951,17107.  
+- 252 **Artifacts:** REPORT.md T105-S, compact.py, compact.log, compact.err, compactB.py, compactB.log, compactB.err, design.py, larger.py, probe.py, samcalc_v3_0.py, rows.py, rows89.py, rows.log, rows89.log, rows1.txt, rows2.txt, rows3.txt, rows4.txt, rows5.txt, rows6.txt, rows7.txt, rows8.txt, rows9.txt, design.py, larger.py, probe.py, samcalc_v3_0.py.  
+- 253 **Priority:** high
+- 255 **T105-T | Quartic carry split**  
+- 256 **Status:** Unconditional  
+- 257 **Summary & key equation(s):** Outside SAM. T105-S. Linearize c₄ modulo M·3^(2B) and split scale into two parts with four binary carries. At B=7 direct first box 20920706406 combinations, split 70121 quartic checks. No solution there for B=7,9. No control_outcome returned.  
+- 258 **Artifacts:** REPORT.md T105-T, rows.py, rows89.py, rows.log, rows89.log, rows1.txt, rows2.txt, rows3.txt, rows4.txt, rows5.txt, rows6.txt, rows7.txt, rows8.txt, rows9.txt, design.py, larger.py, probe.py, samcalc_v3_0.py, sweep.cpp, sweep, sweep1.log, sweep2.log, sweep3.log, sweep4.log, sweep5.log, sweep6.log, sweep7.log, split.cpp, split, split1.log, split
+- 259 **Priority:** high
+- 261 **T105-T1 | Second box**  
+- 262 **Status:** Unconditional  
+- 263 **Summary & key equation(s):** Outside SAM. T105-S, B=7,9. Allow 32 lifts of the five weights or merge lift and carry into signed digits. Both versions recover d=17234665 at B=7. Signed version gives 1240138651 at B=9.  
+- 264 **Artifacts:** REPORT.md T105-T1, rows.py, rows89.py, rows.log, rows89.log, rows1.txt, rows2.txt, rows3.txt, rows4.txt, rows5.txt, rows6.txt, rows7.txt, rows8.txt, rows9.txt, design.py, larger.py, probe.py, samcalc_v3_0.py, extend.cpp, extend, extend7.log, extend9.cpp, extend9, extend9test.log, extend9.log.  
+- 265 **Priority:** high
+- 267 **T105-T2 | Minimum design replay**  
+- 268 **Status:** Unconditional  
+- 269 **Summary & key equation(s):** Outside SAM. T105-S1. All nine minima followed V(n)=B max(n−4,0) through n=100 by exact circulant products.  
+- 270 **Artifacts:** REPORT.md T105-T2, rows.py, rows89.py, rows.log, rows89.log, rows1.txt, rows2.txt, rows3.txt, rows4.txt, rows5.txt, rows6.txt, rows7.txt, rows8.txt, rows9.txt, design.py, larger.py, probe.py, samcalc_v3_0.py, winners.py, winners.log, split.cpp, split, split1.log, split2.log, split3.log, split4.log, split5.log, split6.log, split7.log, split8.lo
+- 271 **Priority:** high
+- 273 **T105-X1 | Pairwise difference clock**  
+- 274 **Status:** Unconditional  
+- 275 **Summary & key equation(s):** Outside SAM, T105-X. Two distinct starts y,z have difference column last time r+kq−(gcd(y−z,m)+1)/2.  
+- 276 **Artifacts:** REPORT.md T105-X1, outbox.jsonl lines 12.  
+- 277 **Priority:** high
+- 279 **T105-X4 | Center census and nonmonotonicity**  
+- 280 **Status:** Unconditional  
+- 281 **Summary & key equation(s):** Outside SAM. For 729 resonant T105-L profiles and 200 seeded m=27 profiles with same alphabet, common center through k=15. Nine-site maximum decreased in 207 cases. No control_outcome returned for local monotonicity check.  
+- 282 **Artifacts:** REPORT.md T105-X4, treeB.py, treeB.log, treeB.err, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl lines 13.  
+- 283 **Priority:** high
+- 285 **T105-X5 | Coefficient sweep**  
+- 286 **Status:** Unconditional  
+- 287 **Summary & key equation(s):** Outside SAM, T105-X2 at widest d₀, k=1 through q+3, every start. Direct agreement on 128466 pairs across all 729 T105-L profiles and 200,10 seed-105 samples at m=27,81.  
+- 288 **Artifacts:** REPORT.md T105-X5, transfer.py, transfer.log, transfer.err, sample.py, census.py, probe.py, samcalc_v3_0.py.  
+- 289 **Priority:** high
+- 291 **T105-Y2 | Independent even trace**  
+- 292 **Status:** Unconditional  
+- 293 **Summary & key equation(s):** Outside SAM, T105-Y1 least maximizing representative, β independent of E with Pr(β>j)=3^(−j) for integer 0≤j≤(q−1)/2.  
+- 294 **Artifacts:** REPORT.md T105-Y2.  
+- 295 **Priority:** high
+- 297 **T105-Y3 | Direct moment checks**  
+- 298 **Status:** Unconditional  
+- 299 **Summary & key equation(s):** Outside SAM, T105-Y, all starts through k=15 on all 729 nine-site profiles, k=12 on 500 and 50 seed-105 arrays at m=27,81. All matched. Counts at m=27 for E=5,7,infinity were 337,107,56.  
+- 300 **Artifacts:** REPORT.md T105-Y3, moments2.py, moments2.log, moments2.err, sample.py, census.py, probe.py, samcalc_v3_0.py.  
+- 301 **Priority:** high
+- 303 **T105-Z4 | Compiled schedules**  
+- 304 **Status:** Unconditional  
+- 305 **Summary & key equation(s):** Outside SAM, T105-Z. All allowed pairs on m=9,5,7,25,27,49 with ternary gain≤5, error below 1/1000 to stated targets. Six seed-105 plans of 25 commands replayed exactly.  
+- 306 **Artifacts:** REPORT.md T105-Z4, dynamic.py, dynamic.log, dynamic.err, dynamic9.json, dynamic5.json, dynamic7.json, dynamic25.json, dynamic27.json, dynamic49.json, probe.py, samcalc_v3_0.py.  
+- 307 **Priority:** high
+- 309 **T105-Z5 | Finite table witnesses**  
+- 310 **Status:** Unconditional  
+- 311 **Summary & key equation(s):** Outside SAM, T105-Z without prescribed target. Every reset and gap checked for controllers on 9,5,25 sites, respectively 156,12,650 transitions, ternary gain≤3.  
+- 312 **Artifacts:** REPORT.md T105-Z5, controller.py, controller.log, controller.err, controller9.json, controller5.json, controller25.json, dynamic.py, probe.py, samcalc_v3_0.py.  
+- 313 **Priority:** high
+- 315 **T105-AA1 | Universal ray**  
+- 316 **Status:** Unconditional  
+- 317 **Summary & key equation(s):** Outside SAM, ternary T105-Z bounded commands. For symmetric positive f of total prime to three, X=A^r f is a common reset ray using templates 3^B A^(r−g)f+u with Au=0 and u≡1.  
+- 318 **Artifacts:** REPORT.md T105-AA1 and T105-Z2, outbox.jsonl lines 20.  
+- 319 **Priority:** high
+- 321 **T105-AB1b | Small gains**  
+- 322 **Status:** Unconditional  
+- 323 **Summary & key equation(s):** Outside SAM, T105-AB caps 1 and 2. Initial filters reduce 474516733 and 50656956 seeds to 594606 and 265995. Continuing filter leaves 31 and 27, no improvement over 1120 and 1927.  
+- 324 **Artifacts:** REPORT.md T105-AB1 and AB4, init.cpp, init, init1.txt, init1.log, init2.txt, init2.log, first.cpp, first, first1.txt, first2.txt, tiny.py, tiny.log, tiny.err, tinyfinal.py, tinyfinal.log, tinyfinal.err, tinyfast.py, tinyfast.log, tinyfast.err, allgains.py, asym.py, reset.py, optimize.py.  
+- 325 **Priority:** high
+- 327 **T105-AB3 | Initialization obstruction**  
+- 328 **Status:** Unconditional  
+- 329 **Summary & key equation(s):** Outside SAM, ternary T105-AA architecture for m≥9 ternary powers with gap r required. Sharing a single same-command initial and continuing mask forces X parallel to A^r e₀ by injectivity on im A, incompatible with a positive gap-r template.  
+- 330 **Artifacts:** REPORT.md T105-AB3, outbox.jsonl lines 23.  
+- 331 **Priority:** high
+- 333 **T105-AB4 | 840 optimal transitions**  
+- 334 **Status:** Unconditional  
+- 335 **Summary & key equation(s):** Outside SAM, T105-AB caps 1…14. All 840 initial and continuing masks checked on exact samcalc propagation, including each intermediate valuation and final reset.  
+- 336 **Artifacts:** REPORT.md T105-AB4, masksB.py, masksB.log, masksB.err, allgains.py, asym.py, optimize.py, reset.py, probe.py, samcalc_v3_0.py.  
+- 337 **Priority:** high
+- 339 **T105-T3 | Independent native gain-four certificate**  
+- 340 **Status:** Unconditional  
+- 341 **Summary & key equation(s):** Outside SAM, T105-S1 nine-site B=4 fixed optimum. TWO_PRICE4 returned COMPLETED, even drop valuations 4,10,14,19, zero determinant.  
+- 342 **Artifacts:** REPORT.md T105-T3, native_price.py, price.json, price.submitted.json, price.return key TWO_PRICE4 characteristic_coefficients, compactB.log, winners.log.  
+- 343 **Priority:** high
+- 345 **T105-AC1 | Single-bit seed screens**  
+- 346 **Status:** Unconditional  
+- 347 **Summary & key equation(s):** Outside SAM, T105-AC canonical seeds from adding a bit per coordinate to the multiples-of-three indicator. Minima over 20 and 10900 seeds at m=9,27 are 28/3 and 166072478/15. At 81 one trial gives 63876565753625832754618015864330449448800. Initial coordinates 1…12 at 27 share 13.  
+- 348 **Artifacts:** REPORT.md T105-AC1, general.py, general.log, general.err, gtools.py, shared.py (reproduction of coordinate inspection), probe.py, samcalc_v3_0.py.  
+- 349 **Priority:** high
+- 351 **T105-AC2 | Wider 27-site upper bound**  
+- 352 **Status:** Unconditional  
+- 353 **Summary & key equation(s):** Outside SAM, T105-AC m=27. Canonical seeds adding 0,1,2 per radial coordinate, 3105360 tested, minimum over that set 23685662/3.  
+- 354 **Artifacts:** REPORT.md T105-AC2, general3.py, general3.log, general3.err, probe.py, samcalc_v3_0.py.  
+- 355 **Priority:** high
+- 357 **T105-AD1 | Projective plane test**  
+- 358 **Status:** Unconditional  
+- 359 **Summary & key equation(s):** Outside SAM, T105-AD at r=13. Fourteen directions tested across twelve separations. only (1,12) survives at separation 12.  
+- 360 **Artifacts:** REPORT.md T105-AD1, exclusion.py, exclusion.log, gtools.py, probe.py, samcalc_v3_0.py.  
+- 361 **Priority:** high
+- 363 **T105-AD2 | Global minimum beyond nine**  
+- 364 **Status:** Open / Diagnostic  
+- 365 **Summary & key equation(s):** Outside SAM, T105-AC for m≥27. Exact C_m and simultaneous pair exemption at a minimizing prime-radius seed remain unresolved.  
+- 366 **Artifacts:** REPORT.md T105-AC1, AC2, AD1, general.py, general.log, general.err, general3.py, general3.log, general3.err, exclusion.py, exclusion.log, gtools.py, probe.py, samcalc_v3_0.py.  
+- 367 **Priority:** high
+- 369 **T105-R6 | Distribution of static rates**  
+- 370 **Status:** Unconditional  
+- 371 **Summary & key equation(s):** Outside SAM, T105-O with w₀ normalized to one and remaining radial weights independently uniform in 1+3Z modulo 3^K. For 0<s≤K/r, Pr(asymptotic common valuation rate ≥s)=3^(−Σ_{j=1}^r(ceil(js)−1)).  
+- 372 **Artifacts:** REPORT.md T105-R6, T105-R1 and T105-M, outbox.jsonl line 9.  
+- 373 **Priority:** high
+- 375 **T105-AA5 | Two allowed reset states**  
+- 376 **Status:** Open / Diagnostic  
+- 377 **Summary & key equation(s):** Outside SAM. At nine sites with the command alphabet of T105-AA, the least d when the controller may choose between two common reset rays remains open.  
+- 378 **Artifacts:** REPORT.md T105-AA5, witness.log and masksB.log as starting examples.  
+- 379 **Priority:** high
+- 381 **T105-J | Missing resonance branch in first check**  
+- 382 **Status:** Control / Failed-as-declared  
+- 383 **Summary & key equation(s):** Outside SAM, test harness. No control_outcome returned. Local assertion for p=3,m=243,l=80,y=121,k=1 saw 201 versus generic 202, corrected under T105-I by translating the block.  
+- 384 **Artifacts:** REPORT.md T105-J, primes.py, primes.log, primes.err (error excerpt), primes2.py, primes2.log, primes2.err, probe.py, samcalc_v3_0.py.  
+- 385 **Priority:** medium
+- 387 **T105-N | Basis sign**  
+- 388 **Status:** Control / Failed-as-declared  
+- 389 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local first nine-site basis fixed c=−1 instead of 1, all 27 slopes 1/3. Corrected census agrees with T105-L. At m=27 fixed sign already positive.  
+- 390 **Artifacts:** REPORT.md T105-N, larger.py, larger.log, even9.jsonl, largerB.py, largerB.log, evenB9.jsonl, probe.py, samcalc_v3_0.py.  
+- 391 **Priority:** medium
+- 393 **T105-S0 | Free-coordinate error**  
+- 394 **Status:** Control / Failed-as-declared  
+- 395 **Summary & key equation(s):** Outside SAM. No control_outcome returned. First search used coordinate zero for scaling when coordinate four was fixed. Local first 28 and three empty searches superseded by T105-S.  
+- 396 **Artifacts:** REPORT.md T105-S0, compact.py, compact.log, compact.err, compactB.py, compactB.log, compactB.err, design.py, larger.py, probe.py, samcalc_v3_0.py.  
+- 397 **Priority:** medium
+- 399 **T105-AA4 | Controller search**  
+- 400 **Status:** Unconditional  
+- 401 **Summary & key equation(s):** Outside SAM, T105-AA. Preliminary least-common-multiple screen through mass 60, direct optimization on 391736 seeds through 80 improved first 8578 to 1927.  
+- 402 **Artifacts:** REPORT.md T105-AA4, reset.py, reset.log, optimize.py, optimize.log, optimize.err.  
+- 403 **Priority:** medium
+- 405 **T105-R | Native input refusal**  
+- 406 **Status:** Open / Diagnostic  
+- 407 **Summary & key equation(s):** Outside SAM, engine interface. TWO_RING9 returned REFUSED for undeclared fields, precision_bits in place of name. No control_outcome returned.  
+- 408 **Artifacts:** submit.py, ring.json, ring.submitted.json, ring.return key TWO_RING9.  
+- 409 **Priority:** low
+- 411 **T105-X0 | Missing import**  
+- 412 **Status:** Control / Failed-as-declared  
+- 413 **Summary & key equation(s):** Outside SAM, no control_outcome returned. Local NameError for gcd in first tree census corrected in T105-X4.  
+- 414 **Artifacts:** REPORT.md T105-X4, tree.py, tree.log, tree.err, treeB.py, treeB.log, treeB.err, census.py, probe.py, samcalc_v3_0.py.  
+- 415 **Priority:** low
+- 417 **T105-AB0 | Missing arithmetic import**  
+- 418 **Status:** Control / Failed-as-declared  
+- 419 **Summary & key equation(s):** Outside SAM. No control_outcome returned. Local masks.py missing B import stopped the first run, corrected in masksB.py for AB4.  
+- 420 **Artifacts:** REPORT.md T105-AB4, masks.py, masks.log, masks.err, masksB.py, masksB.log, masksB.err, allgains.py, asym.py, optimize.py, reset.py, probe.py, samcalc_v3_0.py.  
+- 421 **Priority:** low
+
+## 12_RESULTS_INDEX.md
+
+- L3 Outside SAM. Each five-line record has a stable report ID. The classifications below describe the mathematical and diagnostic status requested in method.md. No native controls were declared. Local checks had no control_outcome. The two full native returns are log.full.json (THREE_RING_LOG5, T3-4) and folded.return.json (THREE_FOLD6, T3-31). No other task keys belong to THREE.
+- 1 # THREE | Run 105 results by significance
+- 9 **T3-63 | Quantified adaptive gain**  
+- 10 **Status:** Unconditional  
+- 11 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=log 2, nd/M²→B>0 finite · T3-51 particle model k∈[K,2K], M→∞, d=KM→0, nd/M²→B∈(0,∞). Limiting minimax error 2Φ(−√(BC)/2), C=F(x⋆) adaptiv
+- 12 **Artifacts:** REPORT.md T3-63–69, particles.md, chord.md, risk.md, adaptive.md, envelope.md, snapshot.json, snapshot.log, envelope.py, fast.py, fast.log, snapshot.py, calibrate.py, calibrate.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 33–35  
+- 13 **Priority:** highest
+- 15 **T3-66 | Passive particle cost**  
+- 16 **Status:** Unconditional  
+- 17 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=log 2, nd/M²→B>0 finite · T3-63 at fixed target error in (0,1). 0.178339116045≤C_pass≤0.178542619229. Preselection requires 6.17–6.30% mo
+- 18 **Artifacts:** REPORT.md T3-66–69, envelope.md, adaptive.md, snapshot.json, snapshot.log, envelope.py, fast.py, fast.log, snapshot.py, calibrate.py, calibrate.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 34–35  
+- 19 **Priority:** highest
+- 21 **T3-65 | Schedules attaining both error laws**  
+- 22 **Status:** Unconditional  
+- 23 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=log 2, nd/M²→B>0 finite · T3-63. Dyadic small-size screen, two pilot rates and projected log-odds decoder attain the limiting errors. Ada
+- 24 **Artifacts:** REPORT.md T3-65, adaptive.md, particles.md, chord.md, ../FOUR/outbox.jsonl line 39, outbox.jsonl lines 33–35,39  
+- 25 **Priority:** highest
+- 27 **T3-64 | Multiway lower bound**  
+- 28 **Status:** Unconditional  
+- 29 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=log 2, nd/M²→B>0 finite · T3-63 fixed θ∈(0,1], fixed r consecutive sizes starting at j~θM and k_i=K(j+i)/j. Joint log likelihood ratios c
+- 30 **Artifacts:** REPORT.md T3-64, adaptive.md, envelope.md, risk.md, particles.md, outbox.jsonl lines 30–35  
+- 31 **Priority:** highest
+- 33 **T3-74 | Atomic optimal designs**  
+- 34 **Status:** Unconditional  
+- 35 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · continuous limiting game K(θ,x)=F(θx)/θ, x>0, 0<θ≤1 in T3-63. Both optima attained. Every optimal design is countably infinite atomic with only possible accumulation at ∞, every optimal adverse 
+- 36 **Artifacts:** REPORT.md T3-74, atoms.md, adaptive.md, envelope.md, chord.md, outbox.jsonl lines 37  
+- 37 **Priority:** highest
+- 39 **T3-75 | Exact tail order**  
+- 40 **Status:** Unconditional  
+- 41 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · every optimal limiting T3-74 design has μ([X,∞))=Θ(1/X). Every band [Y/10000,10000Y], Y≥1, carries mass at least 0.15/Y.  
+- 42 **Artifacts:** REPORT.md T3-75, atoms.md, adaptive.md, envelope.md, snapshot.json, snapshot.log, envelope.py, fast.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 37  
+- 43 **Priority:** highest
+- 45 **T3-67 | Finite witnesses for continuous design space**  
+- 46 **Status:** Unconditional  
+- 47 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-63 kernel over x>0,0<θ≤1. 22 design weights with dyadic tail and 22 adverse size fractions bound every passive schedule by direct averaging.  
+- 48 **Artifacts:** REPORT.md T3-67, envelope.md, envelope.py, snapshot.json, snapshot.log, snapshot.py, fast.py, fast.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 34–35  
+- 49 **Priority:** highest
+- 51 **T3-59 | Sharp adaptive minimax error**  
+- 52 **Status:** Unconditional  
+- 53 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0, nd/M²→B>0 finite · T3-51 binary model as M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0, nd/M²→B∈(0,∞). Minima
+- 54 **Artifacts:** REPORT.md T3-51,T3-55–62, particles.md, chord.md, risk.md, calibrate.py, calibrate.log, risks.py, risks.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 30–31  
+- 55 **Priority:** highest
+- 57 **T3-60 | Gaussian information bound**  
+- 58 **Status:** Unconditional  
+- 59 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0, nd/M²→B>0 finite · T3-59 assumptions. Supplement each adaptive observation by a conditional Gaussian shift 
+- 60 **Artifacts:** REPORT.md T3-60, risk.md, particles.md, chord.md, outbox.jsonl lines 30–31  
+- 61 **Priority:** highest
+- 63 **T3-61 | Attaining decoder**  
+- 64 **Status:** Unconditional  
+- 65 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0, nd/M²→B>0 finite · T3-59 assumptions. A preliminary ceil(n√d) slow sample localizes to at most two adjacent
+- 66 **Artifacts:** REPORT.md T3-61, risk.md, chord.md, particles.md, outbox.jsonl lines 30–31  
+- 67 **Priority:** highest
+- 69 **T3-55 | Sharp jump in optimal readout scale**  
+- 70 **Status:** Unconditional  
+- 71 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0 · T3-51, M→∞,d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0. Optimal nonadaptive minimum mean squared chord times 4M
+- 72 **Artifacts:** REPORT.md T3-55–58, particles.md, chord.md, calibrate.py, calibrate.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 28–29  
+- 73 **Priority:** highest
+- 75 **T3-51 | Particle budget and calibration**  
+- 76 **Status:** Unconditional  
+- 77 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, d=KM, 0≤η≤log 2, target error 0<α≤1/4 · Symmetric unit total jump rate, N=3,…,M+1, M≥6, starting trap k∈[K,K exp η], K>0, 0≤η≤log 2. Independent exponen
+- 78 **Artifacts:** REPORT.md T3-51–53, particles.md, design.md, outbox.jsonl lines 25–26  
+- 79 **Priority:** highest
+- 81 **T3-54 | Sharp menu size**  
+- 82 **Status:** Unconditional  
+- 83 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, d=KM, 0≤η≤log 2, target error 0<α≤1/4 · T3-51 with d≤1 and η=log 2, fixed confidence as M→∞. Θ(log log M) distinct permitted rates necessary and suffici
+- 84 **Artifacts:** REPORT.md T3-54, particles.md, outbox.jsonl lines 27  
+- 85 **Priority:** highest
+- 87 **T3-73 | Finite intermediate calibration**  
+- 88 **Status:** Unconditional  
+- 89 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=A log(1+1/M) for fixed noninteger A>1, nd/M²→B>0 finite · T3-63 scaling except η=A log(1+1/M), fixed noninteger A>1. Adaptive limit equal
+- 90 **Artifacts:** REPORT.md T3-73, finite.md, adaptive.md, risk.md, chord.md, particles.md, outbox.jsonl lines 32  
+- 91 **Priority:** highest
+- 93 **T3-78 | Finite integer plateau**  
+- 94 **Status:** Unconditional  
+- 95 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=r log(1+1/M) for fixed integer r≥2, nd/M²→B>0 finite · T3-76 with M√d→τ>0 finite. For τ≥(r−1)/(2c⋆) the adaptive limiting error is the r+
+- 96 **Artifacts:** REPORT.md T3-78, transition.md, atoms.md, adaptive.md, risk.md, chord.md, finite.md, outbox.jsonl lines 38  
+- 97 **Priority:** highest
+- 99 **T3-40 | Sharp adaptive log-odds tolerance**  
+- 100 **Status:** Unconditional  
+- 101 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, sizes n,…,M+1 with n≥3, known b≥0, b<l≤q≤h for l<h · T3-39 protocol, unknown size n,…,M+1, n≥3, unknown k>0, known b≥0. In band b<l<h any adaptive scheme can identify size unifor
+- 102 **Artifacts:** REPORT.md T3-39/40, design.md, design.py, design.log, stable.py, stable.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 20  
+- 103 **Priority:** highest
+- 105 **T3-46 | Exact two-pair reduction**  
+- 106 **Status:** Unconditional  
+- 107 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, sizes n,…,M+1 with n≥3, known b≥0, b<l≤q≤h for l<h · T3-40 for every known drift b≥0 and every b<l<h. Gap sequence unimodal, hence exact sharp log-odds tolerance radius min(G_n,G
+- 108 **Artifacts:** REPORT.md T3-46, endpoints.md, design.md, stable.py, stable.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 22–23  
+- 109 **Priority:** highest
+- 111 **T3-43 | Size and drift scaling law**  
+- 112 **Status:** Unconditional  
+- 113 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, sizes n,…,M+1 with n≥3, known b≥0, b<l≤q≤h for l<h · T3-40, fixed n,a,c>0, l=b+a/M,h²=l²+c/M, M→∞. For b→0,Mb→B∈[0,∞], 4M times radius tends to min((2n+1)c/12,φ(a)+φ(a+2B)−φ(2a+2
+- 114 **Artifacts:** REPORT.md T3-43, design.md, stable.py, stable.log, band.py, band.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 21  
+- 115 **Priority:** highest
+- 117 **T3-35 | Global unique observation peak**  
+- 118 **Status:** Unconditional  
+- 119 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1 · continuous jumps exp(±r)/2 with unit killing at zero, started at zero, line minus six-site ring survival. Exactly one maximum at positive time if 1≤cosh(6r)<7. Peak time strictly increases with 
+- 120 **Artifacts:** REPORT.md T3-35–38, global.md, separate.py, separators.log, separators.err, certify.py, certified.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 17–18  
+- 121 **Priority:** highest
+- 123 **T3-36 | Rational comparisons over a continuum**  
+- 124 **Status:** Unconditional  
+- 125 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1 · T3-35 uniformization rate two. Origin differences positive at C=1 for indices 6–78. For each m=79,…,4096 one j_m/3^20 separates consecutive signs, so nonpositive forces negative across the entir
+- 126 **Artifacts:** REPORT.md T3-36, global.md, separate.py, separators.log, separators.err, certify.py, certified.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 17–18  
+- 127 **Priority:** highest
+- 129 **T3-32 | Second timing transition**  
+- 130 **Status:** Unconditional  
+- 131 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), fixed N≥6, k↓0, 1≤C<1+Nk, δ near zero defined by C=(T_N+kU_{N−1})(1−δ) · T3-23 with fixed N≥6, k↓0 and arbitrary 1≤C<1+Nk. With L=log(A√(2π/δ)),ρ=k²/δ, the unique late solution y=L+log(y)/2−log P(ρy) predi
+- 132 **Artifacts:** REPORT.md T3-32/33, weak.md, late.md, weak.py, weak.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 16  
+- 133 **Priority:** highest
+- 135 **T3-33 | Uniform line density**  
+- 136 **Status:** Unconditional  
+- 137 **Summary & key equation(s):** Outside SAM · continuous line walk from zero, jumps exp(±r)/2 and killing k at zero, time in units of reciprocal twice the geometric mean rate · T3-24 line with 0<k≤1,t≥10^5. Origin mass after drift removal within relative 2/t of P(k²t)/√(2πt), P(v)=E[2u/(2u+v)] for unit-rate gamma shape 1/2. Hazard between 0.4/t and 1.6/t.  
+- 138 **Artifacts:** REPORT.md T3-33, weak.md, late.md, weak.py, weak.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 16  
+- 139 **Priority:** highest
+- 141 **T3-23 | Nearly invisible optimum**  
+- 142 **Status:** Unconditional  
+- 143 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), fixed N≥6 and k>0, C=(T_N+kU_{N−1})(1−δ), δ↓0 · T3-19 with fixed N≥6, κ=k>0, rates exp(±r)/2, cosh(Nr)=(T_N+kU_{N−1})(1−δ), δ↓0. Unique peak t⋆ satisfies δt⋆=(3/2)(log(1/δ)+log log(1/δ))+O(1), gain ~k c ex
+- 144 **Artifacts:** REPORT.md T3-23–25, late.md, cert.md, late.py, late.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 14–15  
+- 145 **Priority:** highest
+- 147 **T3-26 | Gain at extreme exponents**  
+- 148 **Status:** Unconditional  
+- 149 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1, C=(T₆+U₅)(1−δ) · T3-23 at N=6,k=1,δ=10^(−m), m=9,18,45,90. At m=9 the gain lies in [1.7502278323218,1.7502278326755]×10^(−1464518700).  
+- 150 **Artifacts:** REPORT.md T3-26/27, cert.md, late.md, late.py, late.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 15  
+- 151 **Priority:** highest
+- 153 **T3-14 | Finite optimal time or indefinite wait**  
+- 154 **Status:** Unconditional  
+- 155 **Summary & key equation(s):** Outside SAM · survival from zero on line versus N≥6 ring, positive probabilities U,V,W summing to one for +1,−1,0 and loss p∈(0,1) upon arrival at zero, independent geometric readout (1−z)z^j, β=N|log(U/V)|/2, H=Np/[(1−W)(1−p)] · experimental design. T3-13 geometric survival protocol, u=β/N>0. Infinite mean endpoint is best iff
+- 156 **Artifacts:** REPORT.md T3-14, timing.md, timing.py, timing.log, bias.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 11  
+- 157 **Priority:** highest
+- 159 **T3-13 | Winding contrast by geometric readout**  
+- 160 **Status:** Unconditional  
+- 161 **Summary & key equation(s):** Outside SAM · survival from zero on line versus N≥6 ring, positive probabilities U,V,W summing to one for +1,−1,0 and loss p∈(0,1) upon arrival at zero, independent geometric readout (1−z)z^j, β=N|log(U/V)|/2, H=Np/[(1−W)(1−p)] · diffusion. From zero with positive probabilities U,V,W summing to one for ±1,0 and arrival loss p∈(
+- 162 **Artifacts:** REPORT.md T3-13, timing.md, timing.py, timing.log, bias.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 10–11  
+- 163 **Priority:** highest
+- 165 **T3-15 | Weak trap timing exponent**  
+- 166 **Status:** Unconditional  
+- 167 **Summary & key equation(s):** Outside SAM · survival from zero on line versus N≥6 ring, positive probabilities U,V,W summing to one for +1,−1,0 and loss p∈(0,1) upon arrival at zero, independent geometric readout (1−z)z^j, β=N|log(U/V)|/2, H=Np/[(1−W)(1−p)] · T3-13 as N→∞ at fixed β,H,W. Endpoint best iff β(1+β/H)²≥1. Then varying H at β=0, x_opt~H^(2/3) fo
+- 168 **Artifacts:** REPORT.md T3-15, timing.md, timing.py, timing.log, bias.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 10–11  
+- 169 **Priority:** highest
+- 171 **T3-18 | Fixed-tick switch**  
+- 172 **Status:** Unconditional  
+- 173 **Summary & key equation(s):** Outside SAM · line versus ring at fixed ticks from zero with jump probabilities U,V>0 and W=1−U−V≥0 for +1,−1,0 and loss p∈(0,1) on arrival at zero · T3-13 at deterministic ticks, a=√(UV), k=(W+2a)p/[2a(1−p)]. If W≥a and C≥1+Nk contrast never decreases. For all W>0 with C<1+Nk it eventually strictly decreases.  
+- 174 **Artifacts:** REPORT.md T3-18, fixed.md, final_fixed.py, final_fixed.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 12–13  
+- 175 **Priority:** highest
+- 177 **T3-19 | Fixed-time switch without holding condition**  
+- 178 **Status:** Unconditional  
+- 179 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, N≥6, continuous rates U,V>0 and killing κ>0 at zero · Independent continuous-time jumps at positive rates U,V and killing κ>0 at zero, start zero, line vs N≥6 ring. Nondecreasing survival difference iff cosh((N/2)log(U/V))≥1+Nκ/(2√(UV)).  
+- 180 **Artifacts:** REPORT.md T3-19, fixed.md, outbox.jsonl lines 12–13  
+- 181 **Priority:** highest
+- 183 **T3-49 | Ordered crossings for every triple**  
+- 184 **Status:** Unconditional  
+- 185 **Summary & key equation(s):** Outside SAM · diffusion on N≥3 sites with jump rate r>0 to each neighbor and killing rg/N at zero, g>0, principal rate scaled by N²/r and continuum as N→∞ · T3-3 single trap at zero and equal jump rates, scaled clock, 3≤N<M<P≤∞. Exact crossing strengths obey 4<g_NM<g_NP<g_MP<g⋆. Every finite size wins a nonempty interval before
+- 186 **Artifacts:** REPORT.md T3-3,T3-48/49, tune.md, ring.py, sweep.log, tuned.py, tuned.log, samcalc_v3_0.py, outbox.jsonl lines 24  
+- 187 **Priority:** highest
+- 189 **T3-48 | Fourth-order tuning**  
+- 190 **Status:** Unconditional  
+- 191 **Summary & key equation(s):** Outside SAM · diffusion on N≥3 sites with jump rate r>0 to each neighbor and killing rg/N at zero, g>0, principal rate scaled by N²/r and continuum as N→∞ · T3-3 with fixed g>0. Unique fourth-order point g⋆=2y tan(y/2), y=3sin y in (0,π), N⁴(L_N−L_∞)→y^6(1+5cos y)/1280. Uniform pair-crossing expansion also given.  
+- 192 **Artifacts:** REPORT.md T3-48, tune.md, ring.py, tuned.py, tuned.log, samcalc_v3_0.py, outbox.jsonl lines 24  
+- 193 **Priority:** highest
+- 195 **T3-3 | Unique reversal**  
+- 196 **Status:** Unconditional  
+- 197 **Summary & key equation(s):** Outside SAM · diffusion on N≥3 sites with jump rate r>0 to each neighbor and killing rg/N at zero, g>0, principal rate scaled by N²/r and continuum as N→∞ · diffusion. For 3≤N<M≤∞ on cycles with neighbor rate r>0 and killing rg/N at zero, g>0, N²-scaled principal rates in units of r cross exactly once above g=4. The smaller rin
+- 198 **Artifacts:** REPORT.md T3-3, ring.py, sweep.log, samcalc_v3_0.py, first.md, outbox.jsonl lines 1–2  
+- 199 **Priority:** highest
+- 201 **T3-10 | Sharp five-tick recovery**  
+- 202 **Status:** Unconditional  
+- 203 **Summary & key equation(s):** Outside SAM · inverse walks on N≥6 sites, start zero, positive probabilities U,V,W summing to one for +1,−1,0 and loss 0<p<1 on each arrival at zero · inverse walks. Start zero, N≥6, positive unknown jump probabilities U,V,W for +1,−1,0, unknown arrival loss 0<p<1 at zero. Five exact consecutive unmodulated survival ticks deter
+- 204 **Artifacts:** REPORT.md T3-10, inverse.md, alias.py, alias.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 8–9  
+- 205 **Priority:** highest
+- 207 **T3-11 | Four-tick alias realized**  
+- 208 **Status:** Unconditional  
+- 209 **Summary & key equation(s):** Outside SAM · inverse walks on N≥6 sites, start zero, positive probabilities U,V,W summing to one for +1,−1,0 and loss 0<p<1 on each arrival at zero · inverse walks under T3-10. pW=1/8, W+2UV/W=1/2, W=(3±√(3/7))/8 give identical first four survival fractions. Fifth gap starts 0.0000684975241393670281. Local direct check, no con
+- 210 **Artifacts:** REPORT.md T3-11, inverse.md, alias.py, alias.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 8–9  
+- 211 **Priority:** highest
+- 213 **T3-8 | All positive valuation levels**  
+- 214 **Status:** Unconditional  
+- 215 **Summary & key equation(s):** Outside SAM · spectral arithmetic for N=3^a≥9, start zero, uniform −1,0,1 jumps and arrival loss p=h/d at zero, integers 0<h<d and 3∤d · spectral arithmetic. T3-5 equiprobable lazy cycle N=3^a≥9, p=h/d in (0,1), 3∤d, b=v₃(h)≥1. Deflated even polygon starts at height v₃(N(d−h)+2h) then vertices ((3^k−1)/2,a−k) for max(1,a−b+1)≤k
+- 216 **Artifacts:** REPORT.md T3-6,T3-8, polygon.py, polygon.log, even.py, ring.py, samcalc_v3_0.py, count.md, outbox.jsonl lines 6–7  
+- 217 **Priority:** highest
+- 219 **T3-6 | Exact algebraic degree of survival**  
+- 220 **Status:** Unconditional  
+- 221 **Summary & key equation(s):** Outside SAM · spectral arithmetic for N=3^a≥9, start zero, uniform −1,0,1 jumps and arrival loss p=h/d at zero, integers 0<h<d and 3∤d · probability. Equiprobable −1,0,1 jumps from zero on N=3^a≥9 sites, arrival loss p=h/d at zero, 0<h<d, 3∤d, 3∥h. Perron ratio and minimal eventual rational survival recurrence have degree/order
+- 222 **Artifacts:** REPORT.md T3-6, even.py, even.log, ring.py, samcalc_v3_0.py, count.md, outbox.jsonl lines 4–5  
+- 223 **Priority:** highest
+- 225 **T3-5 | Three arithmetic clocks at one physical scale**  
+- 226 **Status:** Unconditional  
+- 227 **Summary & key equation(s):** Outside SAM · spectral arithmetic for N=3^a≥9, start zero, uniform −1,0,1 jumps and arrival loss p=h/d at zero, integers 0<h<d and 3∤d · diffusion. In TWO T105-A with 0<p=h/d<1, 3N²(1−λ)=L_N(3Nλp/(1−p)). For p~G/N, G>0, e-folding steps ~3N²/L_∞(3G). Taking h=1,3,9 and d=Nh+1 realizes the three clocks. Coupled survival discrepan
+- 228 **Artifacts:** REPORT.md T3-5, ../TWO/REPORT.md T105-A, count.md, outbox.jsonl lines 3  
+- 229 **Priority:** highest
+- 231 **T3-82 | Worked adaptive versus passive choice**  
+- 232 **Status:** Unconditional  
+- 233 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=log 2, nd/M²→B>0 finite · T3-63. At B=64 the limiting adaptive risk is about 0.08158819, passive between 0.09099502 and 0.09117946. T3-66
+- 234 **Artifacts:** REPORT.md T3-82, lead.md, example.py, example.log, ring.py, samcalc_v3_0.py, snapshot.log, calibrate.log, outbox.jsonl lines 35  
+- 235 **Priority:** highest
+- 237 **T3-1 | Sign reversal in sweep**  
+- 238 **Status:** Unconditional  
+- 239 **Summary & key equation(s):** Outside SAM · diffusion on N≥3 sites with jump rate r>0 to each neighbor and killing rg/N at zero, g>0, principal rate scaled by N²/r and continuum as N→∞ · numerical analysis. For the unit jump cycle with single g/N trap, N=4,8,16,32, scaled rate exceeds continuum at g=1,5 and falls below at 10,15,20,50.  
+- 240 **Artifacts:** REPORT.md T3-1, ring.py, sweep.log, samcalc_v3_0.py, first.md, outbox.jsonl lines 1  
+- 241 **Priority:** high
+- 243 **T3-2 | Trap dispersion**  
+- 244 **Status:** Unconditional  
+- 245 **Summary & key equation(s):** Outside SAM · diffusion on N≥3 sites with jump rate r>0 to each neighbor and killing rg/N at zero, g>0, principal rate scaled by N²/r and continuum as N→∞ · spectral theory. N≥3 cycle with unit neighbor rates and g/N killing at zero, g>0. Positive ground state has g=2N sin(x/N) tan(x/2), 0<x<π, scaled rate 2N²(1−cos(x/N)). Unit
+- 246 **Artifacts:** REPORT.md T3-2, ring.py, sweep.log, samcalc_v3_0.py, first.md, outbox.jsonl lines 1–2  
+- 247 **Priority:** high
+- 249 **T3-7 | Independent continuants**  
+- 250 **Status:** Unconditional  
+- 251 **Summary & key equation(s):** Outside SAM · spectral arithmetic for N=3^a≥9, start zero, uniform −1,0,1 jumps and arrival loss p=h/d at zero, integers 0<h<d and 3∤d · exact computation. T3-5 with N=9,27,81,243, h=1,3,9,27 and d=Nh+1. At N=9, h=3 gives constant −231, h=9 gives −675.  
+- 252 **Artifacts:** REPORT.md T3-7, even.py, even.log, ring.py, samcalc_v3_0.py, count.md, outbox.jsonl lines 5  
+- 253 **Priority:** high
+- 255 **T3-9 | Predicted polygon recovered**  
+- 256 **Status:** Unconditional  
+- 257 **Summary & key equation(s):** Outside SAM · spectral arithmetic for N=3^a≥9, start zero, uniform −1,0,1 jumps and arrival loss p=h/d at zero, integers 0<h<d and 3∤d · exact arithmetic. T3-8 with h=3^b,d=Nh+1, a=2,…,6, b=1,…,a+1. N=243,h=27 lengths 13,27,81 and all 25 hulls match.  
+- 258 **Artifacts:** REPORT.md T3-9, polygon.py, polygon.log, even.py, ring.py, samcalc_v3_0.py, count.md, outbox.jsonl lines 6–7  
+- 259 **Priority:** high
+- 261 **T3-12 | Circumference and first winding**  
+- 262 **Status:** Unconditional  
+- 263 **Summary & key equation(s):** Outside SAM · inverse walks on N≥6 sites, start zero, positive probabilities U,V,W summing to one for +1,−1,0 and loss 0<p<1 on each arrival at zero · inverse walks under T3-10, unmodulated. First discrepancy from line survival at tick N equals −p(U^N+V^N). Direct N=9,27 comparison for T3-11, no control_outcome returned.  
+- 264 **Artifacts:** REPORT.md T3-12, inverse.md, alias.py, alias.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 9–10  
+- 265 **Priority:** high
+- 267 **T3-16 | Measurement and independent solve**  
+- 268 **Status:** Unconditional  
+- 269 **Summary & key equation(s):** Outside SAM · survival from zero on line versus N≥6 ring, positive probabilities U,V,W summing to one for +1,−1,0 and loss p∈(0,1) upon arrival at zero, independent geometric readout (1−z)z^j, β=N|log(U/V)|/2, H=Np/[(1−W)(1−p)] · T3-13 W=1/3,H=1, β=0,1/4,1/2,1. At N=243 and β=0 optimal Δ∈[0.22709947665366,0.22709947665367]. N=9
+- 270 **Artifacts:** REPORT.md T3-16, timing.md, timing.py, timing.log, bias.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 10–11  
+- 271 **Priority:** high
+- 273 **T3-22 | Correct line limit and finite observations**  
+- 274 **Status:** Unconditional  
+- 275 **Summary & key equation(s):** Outside SAM · line versus ring at fixed ticks from zero with jump probabilities U,V>0 and W=1−U−V≥0 for +1,−1,0 and loss p∈(0,1) on arrival at zero · T3-18 with N=9,U=V=W=1/3,p=2/29. Best through 700 at tick 425. For U>V line limit 1/[1+p(1/(U−V)−1)]. Includes seven W=0 finite probes with no drops observed, supersedes T3-20/21.
+- 276 **Artifacts:** REPORT.md T3-20 to T3-22, fixed.md, final_fixed.py, final_fixed.log, ring.py, samcalc_v3_0.py  
+- 277 **Priority:** high
+- 279 **T3-24 | Competing spectral tails**  
+- 280 **Status:** Unconditional  
+- 281 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), fixed N≥6 and k>0, C=(T_N+kU_{N−1})(1−δ), δ↓0 · T3-23 assumptions. Drift-removed line mass ~t^(−3/2)/(√(2π) k²), ring mass ~A exp(−δt) with exponentially small relative remainder uniform near δ=0.  
+- 282 **Artifacts:** REPORT.md T3-24, late.md, late.py, late.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 12,14  
+- 283 **Priority:** high
+- 285 **T3-25 | Absolute timing and relative gain**  
+- 286 **Status:** Unconditional  
+- 287 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), fixed N≥6 and k>0, C=(T_N+kU_{N−1})(1−δ), δ↓0 · T3-23 assumptions. The larger root of δt=(3/2)log t+log(A/c) locates the optimum with absolute error O(1/log(1/δ)). Integrating matched tails gives the gain 
+- 288 **Artifacts:** REPORT.md T3-25, late.md, late.py, late.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 14  
+- 289 **Priority:** high
+- 291 **T3-27 | Explicit certificate**  
+- 292 **Status:** Unconditional  
+- 293 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1, C=(T₆+U₅)(1−δ) · T3-23 at N=6,k=1,0<δ≤10^−9. For δt≥3 log ratio error ≤80/t². At the peak normalized gain error ≤10000/t².  
+- 294 **Artifacts:** REPORT.md T3-27, cert.md, late.py, late.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 15  
+- 295 **Priority:** high
+- 297 **T3-28 | Independent time propagation**  
+- 298 **Status:** Unconditional  
+- 299 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1, C=(T₆+U₅)(1−δ) · T3-23 with N=6,k=1, δ=0.01,0.001. Direct Poisson series bracket local maxima near 805.12 and 12151.90. No control_outcome returned.  
+- 300 **Artifacts:** REPORT.md T3-28, direct.md, uniform.py, uniform.log, ring.py, samcalc_v3_0.py  
+- 301 **Priority:** high
+- 303 **T3-30 | Refined sign change**  
+- 304 **Status:** Unconditional  
+- 305 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1, C=(T₆+U₅)(1−δ) · T3-23 with N=6,k=1, δ=0.0001. At 72 trits positive then negative signs at 160235.2994 and 160235.2995 resolve T3-29. No control_outcome returned.  
+- 306 **Artifacts:** REPORT.md T3-30, direct.md, refined.py, refined.log, ring.py, samcalc_v3_0.py  
+- 307 **Priority:** high
+- 309 **T3-31 | Native folded determinant**  
+- 310 **Status:** Unconditional  
+- 311 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1 · N=6,k=1 folded drift-removed generator G with boundary C=g. Characteristic polynomial of 2G+2I equals 2[D(x/2)−g]. Native discriminant in report. No control_outcome returned.  
+- 312 **Artifacts:** REPORT.md T3-31, direct.md, folded.json, folded.submitted.json, folded.return.json THREE_FOLD6  
+- 313 **Priority:** high
+- 315 **T3-34 | Four paths**  
+- 316 **Status:** Unconditional  
+- 317 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), fixed N≥6, k↓0, 1≤C<1+Nk, δ near zero defined by C=(T_N+kU_{N−1})(1−δ) · T3-32 with N=6,k=10^−m,m=9,18,36 and δ=k/12,m²k²,mk²,k³. At m=36 corresponding scaled peak times near 43.705,80.934,83.951,214.412. 
+- 318 **Artifacts:** REPORT.md T3-34, weak.md, cert.md, weak.py, weak.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 16  
+- 319 **Priority:** high
+- 321 **T3-38 | Tail contraction**  
+- 322 **Status:** Unconditional  
+- 323 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1 · T3-35, 1≤C≤7. Six steps contract transformed ranges by factor ≤241/256. For m≥4096 a nonpositive difference forces ring power ratio below 1−4/m and line ratio above 1−3.1/m.  
+- 324 **Artifacts:** REPORT.md T3-38, global.md, late.md, direct.md, folded.json, folded.submitted.json, folded.return.json THREE_FOLD6, outbox.jsonl lines 18  
+- 325 **Priority:** high
+- 327 **T3-39 | Two exponential readings**  
+- 328 **Status:** Unconditional  
+- 329 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, sizes n,…,M+1 with n≥3, known b≥0, b<l≤q≤h for l<h · rates exp(±b)/2 known b≥0, trap k>0 at zero, start zero, N≥3 ring. At exponential readout rate cosh q−cosh b, q>b, adjusted o
+- 330 **Artifacts:** REPORT.md T3-39, design.md, late.md, outbox.jsonl lines 19–20  
+- 331 **Priority:** high
+- 333 **T3-41 | Locked pair penalty**  
+- 334 **Status:** Unconditional  
+- 335 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, b=0, n≥3 fixed minimum, maximum M+1, settings q,2q with q>0 · T3-40 with b=0 and settings q,2q. Worst gap at one end of size range. For fixed n and M→∞, Mq_opt~W₀(8M/(2n+1)), ε_o
+- 336 **Artifacts:** REPORT.md T3-41, design.md, design.py, design.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 19  
+- 337 **Priority:** high
+- 339 **T3-42 | Optimal settings**  
+- 340 **Status:** Unconditional  
+- 341 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, b=0, n≥3 fixed minimum, maximum M+1, settings q,2q with q>0 · T3-41 n=6, five size caps 27 to 10^10+1. For cap 243 unique q_opt starts 0.01509799809270827974, tolerance radius st
+- 342 **Artifacts:** REPORT.md T3-42, design.md, design.py, design.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 19  
+- 343 **Priority:** high
+- 345 **T3-45 | Stable gap measurements**  
+- 346 **Status:** Unconditional  
+- 347 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, sizes n,…,M+1 with n≥3, known b≥0, b<l≤q≤h for l<h · T3-43 n=6,a=1,c=1/2 or 1, b=0,1/M,1/10. Full M=100,1000 surveys and endpoints through 10^10 agree with end-switch predictions
+- 348 **Artifacts:** REPORT.md T3-45, design.md, stable.py, stable.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 21  
+- 349 **Priority:** high
+- 351 **T3-47 | Hyperbolic kernel monotonicity**  
+- 352 **Status:** Unconditional  
+- 353 **Summary & key equation(s):** Outside SAM · real analysis of positive hyperbolic kernels · real analysis. On u>0, g=u coth u−1 and −K' for K=(u/(2 sinh(u/2)))² have strictly decreasing logarithmic elasticity. Follows by first-zero argument with g''=2g/sinh²u.  
+- 354 **Artifacts:** REPORT.md T3-47, endpoints.md, outbox.jsonl lines 22–23  
+- 355 **Priority:** high
+- 357 **T3-50 | Tuning enclosures**  
+- 358 **Status:** Unconditional  
+- 359 **Summary & key equation(s):** Outside SAM · diffusion on N≥3 sites with jump rate r>0 to each neighbor and killing rg/N at zero, g>0, principal rate scaled by N²/r and continuum as N→∞ · T3-48. g⋆ starts 9.902196805140468452. N=1000 scaled residual in [−0.2463968599,−0.2463968598].  
+- 360 **Artifacts:** REPORT.md T3-50, tune.md, ring.py, tuned.py, tuned.log, samcalc_v3_0.py, outbox.jsonl lines 24  
+- 361 **Priority:** high
+- 363 **T3-52 | Adaptive information obstruction**  
+- 364 **Status:** Unconditional  
+- 365 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, d=KM, 0≤η≤log 2, target error 0<α≤1/4 · T3-51 observation model. One query has divergence O((λ²+d)/M²) on compensated neighboring sources for d≤1 and O(
+- 366 **Artifacts:** REPORT.md T3-52, particles.md, outbox.jsonl lines 25–26  
+- 367 **Priority:** high
+- 369 **T3-53 | Achieving the budget**  
+- 370 **Status:** Unconditional  
+- 371 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, d=KM, 0≤η≤log 2, target error 0<α≤1/4 · T3-51 model. Dyadic pairs q=1/s,2/s with angle confidence tests suffice unless d<1 and λ²>d, where one setting √
+- 372 **Artifacts:** REPORT.md T3-53, particles.md, design.md, outbox.jsonl lines 25–26  
+- 373 **Priority:** high
+- 375 **T3-56 | Limiting optimum of the neighboring pair**  
+- 376 **Status:** Unconditional  
+- 377 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0 · T3-55 assumptions, pair (M,K),(M+1,K exp η). Fast-regime F(x)=coth(x/2)(1−x/sinh x)²/x has a unique maximu
+- 378 **Artifacts:** REPORT.md T3-56, chord.md, particles.md, calibrate.py, calibrate.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 28–29  
+- 379 **Priority:** high
+- 381 **T3-57 | Vanishing slow anchor**  
+- 382 **Status:** Unconditional  
+- 383 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=(1−c√d)log(1+1/M), fixed c≥0 · T3-55 assumptions. Bounded scaled score with ≥√d slow allocation forces adjacent sizes i,j with i/M→1 and 
+- 384 **Artifacts:** REPORT.md T3-57, chord.md, particles.md, outbox.jsonl lines 29  
+- 385 **Priority:** high
+- 387 **T3-58 | Calibrated chord checks**  
+- 388 **Status:** Unconditional  
+- 389 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, d=1/M, η=(1−c√d)log(1+1/M), two endpoint sources (M,K) and (M+1,K exp η) · T3-56, d=1/M, M=10^m, m=3,6,12,18. x⋆ starts 3.757951866703446136, c⋆ starts 
+- 390 **Artifacts:** REPORT.md T3-58, chord.md, calibrate.py, calibrate.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 28–29  
+- 391 **Priority:** high
+- 393 **T3-62 | Direct binomial validation of endpoint predictions**  
+- 394 **Status:** Unconditional  
+- 395 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, d=1/M, η=(1−c√d)log(1+1/M), two endpoint sources (M,K) and (M+1,K exp η) · T3-56 endpoint pair at d=1/M, M=10,30,100,300, n=9M³, all observations at mai
+- 396 **Artifacts:** REPORT.md T3-62, risk.md, chord.md, risks.py, risks.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 31  
+- 397 **Priority:** high
+- 399 **T3-68 | Grid kernel certificates**  
+- 400 **Status:** Unconditional  
+- 401 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-67 grids q=129/128, indices through 1536 and 3584. Weighted minimum exceeds 0.178434663580, maximum below 0.178451562493 for the respective lists.  
+- 402 **Artifacts:** REPORT.md T3-68, envelope.md, envelope.py, snapshot.json, snapshot.log, snapshot.py, fast.py, fast.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 35  
+- 403 **Priority:** high
+- 405 **T3-69 | Interpolation allowance**  
+- 406 **Status:** Unconditional  
+- 407 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-68 grid. Positive sums of scaled F in either logarithmic variable have |Y'|≤4Y, |Y''|≤48Y, giving relative linear interpolation error below 0.00051.  
+- 408 **Artifacts:** REPORT.md T3-69, envelope.md, envelope.py, snapshot.json, snapshot.log, fast.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 35  
+- 409 **Priority:** high
+- 411 **T3-76 | Integer calibration boundary**  
+- 412 **Status:** Unconditional  
+- 413 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=r log(1+1/M) for fixed integer r≥2, nd/M²→B>0 finite · T3-73 except A=r integer ≥2. For M√d→0 adaptive limiting decision has r normal mea
+- 414 **Artifacts:** REPORT.md T3-76, atoms.md, finite.md, adaptive.md, risk.md, particles.md, outbox.jsonl lines 36  
+- 415 **Priority:** high
+- 417 **T3-77 | Integer transition interior**  
+- 418 **Status:** Open / Diagnostic  
+- 419 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=r log(1+1/M) for fixed integer r≥2, nd/M²→B>0 finite · T3-76 when M√d tends to a fixed strictly positive finite value. T3-78 closes τ≥(r−
+- 420 **Artifacts:** REPORT.md T3-77, atoms.md, finite.md, risk.md, outbox.jsonl lines 36,38  
+- 421 **Priority:** high
+- 423 **T3-79 | Discard one endpoint**  
+- 424 **Status:** Unconditional  
+- 425 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=r log(1+1/M) for fixed integer r≥2, nd/M²→B>0 finite · T3-78. For 0<a<1 an independent slow test discards one extreme with worst addition
+- 426 **Artifacts:** REPORT.md T3-79, transition.md, finite.md, atoms.md, risk.md, outbox.jsonl lines 38  
+- 427 **Priority:** high
+- 429 **T3-80 | Strict finite-τ separation**  
+- 430 **Status:** Unconditional  
+- 431 **Summary & key equation(s):** Outside SAM · statistical design for ring N=3,…,M+1, M≥6, jumps 1/2 each way, killing k∈[K,K exp η] at start zero, K>0, independent survival bits with chosen exponential rates, M→∞, d=KM→0, η=r log(1+1/M) for fixed integer r≥2, nd/M²→B>0 finite · T3-78 r=2,B=9,τ=1/20. Risk limsup below 0.2626094535492, strictly below three-mean
+- 432 **Artifacts:** REPORT.md T3-80, transition.md, edge.py, edge.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 38  
+- 433 **Priority:** high
+- 435 **T3-81 | Rationality obstruction**  
+- 436 **Status:** Unconditional  
+- 437 **Summary & key equation(s):** Outside SAM · spectral arithmetic for N=3^a≥9, start zero, uniform −1,0,1 jumps and arrival loss p=h/d at zero, integers 0<h<d and 3∤d · T3-5 with 1≤b=v₃(h)<a. The full determinant identity p=N/(N−zF'/F) rules out rational z=3λ. Strengthened by T3-8.  
+- 438 **Artifacts:** REPORT.md T3-81, count.md, outbox.jsonl lines 4  
+- 439 **Priority:** high
+- 441 **T3-83 | Exact passive design**  
+- 442 **Status:** Open / Diagnostic  
+- 443 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-63 limiting scale game. Exact C_pass inside T3-66 interval and optimal atom locations and weights remain open.  
+- 444 **Artifacts:** REPORT.md T3-83, finish.md, adaptive.md, atoms.md, envelope.md, envelope.py, fast.py, snapshot.json, snapshot.log, ring.py, samcalc_v3_0.py  
+- 445 **Priority:** high
+- 447 **T3-17 | Switch scan**  
+- 448 **Status:** Unconditional  
+- 449 **Summary & key equation(s):** Outside SAM · survival from zero on line versus N≥6 ring, positive probabilities U,V,W summing to one for +1,−1,0 and loss p∈(0,1) upon arrival at zero, independent geometric readout (1−z)z^j, β=N|log(U/V)|/2, H=Np/[(1−W)(1−p)] · limiting T3-15 at β=(j/10)²,j=1,…,9 and H=β^(3/2)/(1−√β). All six sampled x/β>1 gave larger recipro
+- 450 **Artifacts:** REPORT.md T3-17, timing.md, bias.py, bias.log, ring.py, samcalc_v3_0.py, outbox.jsonl lines 11  
+- 451 **Priority:** medium
+- 453 **T3-72 | Integer search and witness extraction**  
+- 454 **Status:** Unconditional  
+- 455 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-67 game, scaled integer pivots supplied workable witnesses at round 57. Stopped after 58, no convergence assertion. No control_outcome returned.  
+- 456 **Artifacts:** REPORT.md T3-72, envelope.md, fast.py, fast.log, snapshot.py, snapshot.json, snapshot.log, envelope.py, ring.py, samcalc_v3_0.py, outbox.jsonl lines 35  
+- 457 **Priority:** medium
+- 459 **T3-84 | Uniqueness beyond covered regimes**  
+- 460 **Status:** Open / Diagnostic  
+- 461 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, N≥6, continuous rates U,V>0 and killing κ>0 at zero · T3-19 continuous fixed-time contrast below switch. Uniqueness for general N,k outside T3-23/32 and T3-35 remains open.  
+- 462 **Artifacts:** REPORT.md T3-84, finish.md, fixed.md, late.md, weak.md, global.md  
+- 463 **Priority:** medium
+- 465 **T3-4 | Logarithmic sweep spacing**  
+- 466 **Status:** Unconditional  
+- 467 **Summary & key equation(s):** Outside SAM · exact logarithmic arithmetic for the two positive sweep strengths · arithmetic. log 10−log 5 reduced to log 2, EXACT_LOG_EXPRESSION. No control_outcome returned.  
+- 468 **Artifacts:** REPORT.md T3-4, log.json, log.submitted.json, log.return, log.full.json THREE_RING_LOG5, first.md  
+- 469 **Priority:** low
+- 471 **T3-20 | Wrong free return normalization**  
+- 472 **Status:** Open / Diagnostic  
+- 473 **Summary & key equation(s):** Outside SAM · line versus ring at fixed ticks from zero with jump probabilities U,V>0 and W=1−U−V≥0 for +1,−1,0 and loss p∈(0,1) on arrival at zero · local diagnostic, no control_outcome returned. N=9 biased line limit comparator incorrectly used (u+v)h/((u−v)(d−h)). T3-21 partially corrected, T3-22 replaced.  
+- 474 **Artifacts:** REPORT.md T3-20, fixed.md, fixed.py, fixed.log, ring.py, samcalc_v3_0.py  
+- 475 **Priority:** low
+- 477 **T3-21 | Odds substituted for probability**  
+- 478 **Status:** Open / Diagnostic  
+- 479 **Summary & key equation(s):** Outside SAM · line versus ring at fixed ticks from zero with jump probabilities U,V>0 and W=1−U−V≥0 for +1,−1,0 and loss p∈(0,1) on arrival at zero · local diagnostic, no control_outcome returned. N=9 biased limit still used odds after first correction to T3-20. Replaced by T3-22.  
+- 480 **Artifacts:** REPORT.md T3-21, fixed.md, corrected.py, corrected.log, final_fixed.py, final_fixed.log, ring.py, samcalc_v3_0.py  
+- 481 **Priority:** low
+- 483 **T3-29 | Width at 54 trits**  
+- 484 **Status:** Open / Diagnostic  
+- 485 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1, C=(T₆+U₅)(1−δ) · T3-28 setup δ=0.0001. Enclosures straddled zero for offsets 0,±0.01 from 160235.2994. Resolved by T3-30. No control_outcome returned.  
+- 486 **Artifacts:** REPORT.md T3-29, direct.md, uniform.py, uniform.log, refined.py, refined.log, ring.py, samcalc_v3_0.py  
+- 487 **Priority:** low
+- 489 **T3-37 | Early separators unnecessary**  
+- 490 **Status:** Open / Diagnostic  
+- 491 **Summary & key equation(s):** Outside SAM · fixed-time line versus ring survival from zero, continuous rates exp(±r)/2 and killing k at zero, C=cosh(Nr), N=6, k=1 · T3-36 pilot starting at 6 could not separate two positive signs at C≥1. First negative at C=1 was m=79, resolving the start index. No control_outcome returned.  
+- 492 **Artifacts:** REPORT.md T3-37, global.md, separate.py, early.log, sign.log, certify.py, certified.log, ring.py, samcalc_v3_0.py  
+- 493 **Priority:** low
+- 495 **T3-44 | Large positive exponential stalled**  
+- 496 **Status:** Open / Diagnostic  
+- 497 **Summary & key equation(s):** Outside SAM · inverse survival on a ring from zero with jumps exp(±b)/2 and killing k>0 at zero, log-odds readings at exponential rates cosh q−cosh b, sizes n,…,M+1 with n≥3, known b≥0, b<l≤q≤h for l<h · T3-43 n=6,a=1 fixed b=1/10 at M=10^10. Direct run interrupted during large-exponent case. Replaced by T3-45. No control_outco
+- 498 **Artifacts:** REPORT.md T3-44, design.md, band.py, band.log, stable.py, stable.log, ring.py, samcalc_v3_0.py  
+- 499 **Priority:** low
+- 501 **T3-70 | Dropping supports cycles**  
+- 502 **Status:** Open / Diagnostic  
+- 503 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-67 matrix game. Immediate support deletion led to cycling through cap of 300 iterations. No control_outcome returned.  
+- 504 **Artifacts:** REPORT.md T3-70, envelope.md, game.py, game.log, design.json, ring.py, samcalc_v3_0.py  
+- 505 **Priority:** low
+- 507 **T3-71 | Retained support costs**  
+- 508 **Status:** Open / Diagnostic  
+- 509 **Summary & key equation(s):** Outside SAM · passive design game with positive scaled rate x, size fraction 0<θ≤1 and payoff F(θx)/θ, F(u)=coth(u/2)(1−u/sinh u)²/u · T3-67 retained actions. Rational tableau run stopped after round 37 for common-denominator replacement. No control_outcome returned.  
+- 510 **Artifacts:** REPORT.md T3-71, envelope.md, retain.py, retain.log, fast.py, fast.log, ring.py, samcalc_v3_0.py  
+- 511 **Priority:** low
+- 513 **T3-85 | Evidence parser corrections**  
+- 514 **Status:** Open / Diagnostic  
+- 515 **Summary & key equation(s):** Outside SAM, evidence bookkeeping. Paired locators and the cursor infrastructure caused initial parser assertions. Both resolved, along with locator and header formatting. No control_outcome returned.  
+- 516 **Artifacts:** REPORT.md T3-85, finish.md, organize.py, reconcile.py, reconciliation.log  
+- 517 **Priority:** low
+
+## 13_RESULTS_INDEX.md
+
+
+- 1 # FOUR | Run 105 findings by significance
+- 5 **F105-76 | Globally separating k-rate schedule**
+- 6 **Status:** Unconditional
+- 7 **Summary & key equation(s):** Outside SAM. Known positive masses ≥m₀ and wall links, final internal compliances ≥r₀>0. Full exact endpoint Laplace matrices at s_l²=2·6^(l−1)/(m₀r₀), l=1…k, separate any two chains differing at ≤2k links by diagonally scaling force-product rows. No length or upper compliance bound.
+- 8 **Artifacts:** REPORT.md F105-76, positive.py, high.py, high.log, high.err, probe.py, samcalc_v3_0.py, outbox.jsonl notes 33–35, 38, positive.log, probe.log.
+- 9 **Priority:** highest
+- 11 **F105-77 | Fixed-rate lower bound**
+- 12 **Status:** Unconditional
+- 13 **Summary & key equation(s):** Outside SAM. Unit chain n≥2k+1, known baseline, k≥1, any k−1 fixed positive rates. Arbitrarily small ≤k-link changes and their reflections can have equal full matrices. Hyperbolic sine minor gives local solutions. Thus F105-76 is sharp for nonadaptive lists.
+- 14 **Artifacts:** REPORT.md F105-77, outbox.jsonl note 35.
+- 15 **Priority:** highest
+- 17 **F105-83 | Adaptive advantage**
+- 18 **Status:** Unconditional
+- 19 **Summary & key equation(s):** Outside SAM. Finite known positive chain with ≤k positive-final internal changes, k≥3, exact data. One full endpoint Laplace matrix then ≤k−2 adaptive left scalars suffice by dimension reduction. Strict improvement on fixed schedule count when n≥2k+1.
+- 20 **Artifacts:** REPORT.md F105-83 and F105-81, outbox.jsonl notes 37–38.
+- 21 **Priority:** highest
+- 23 **F105-81 | Adaptive triple decoder**
+- 24 **Status:** Unconditional
+- 25 **Summary & key equation(s):** Outside SAM. Known positive masses, baseline, walls, ≤3 positive-final internal changes. Any full first Laplace rate gives at most one candidate per trial triple by upper-right transfer linearity in the middle compliance. One adaptive left scalar separates by rational layer stripping.
+- 26 **Artifacts:** REPORT.md F105-81, triples.py, triples.log, triples.err, laplace2.py, probe.py, samcalc_v3_0.py, outbox.jsonl notes 37–38, laplace2.err, laplace2.log, probe.log.
+- 27 **Priority:** highest
+- 29 **F105-62 | Global two-rate uniqueness**
+- 30 **Status:** Unconditional
+- 31 **Summary & key equation(s):** Outside SAM. Positive known masses and wall links, arbitrary positive internal compliances. Any two different positive Laplace rates applied to exact full endpoint impulse responses distinguish chains differing on ≤4 internal links. Middle elimination gives δr₁=c₁²δr₃/D with strictly decreasing factor.
+- 32 **Artifacts:** REPORT.md F105-62, laplace2.py, laplace2.log, laplace2.err, probe.py, samcalc_v3_0.py, outbox.jsonl notes 26–27 (sign corrected), probe.log.
+- 33 **Priority:** highest
+- 35 **F105-63 | Finite decoder with scalar second probe**
+- 36 **Status:** Unconditional
+- 37 **Summary & key equation(s):** Outside SAM. F105-62 with ≤2 altered internal links relative to known baseline. First transfer fixes changes on each trial pair via its diagonal entries. A single adaptive quadratic form at the second rate separates finite candidates by avoiding at most two roots per pair.
+- 38 **Artifacts:** REPORT.md F105-63, laplace2.py candidates, laplace2.log, laplace2.err, probe.py, samcalc_v3_0.py, probe.log.
+- 39 **Priority:** highest
+- 41 **F105-65 | Sharpness and corrected checks**
+- 42 **Status:** Unconditional
+- 43 **Summary & key equation(s):** Outside SAM. F105-62, five unit masses and baseline. For t=s²>0 sufficiently small u>0 gives mirror aliases by increments (−u/[(2+t(1+u))(2+t)−1],u) on links 1,2. At t=u=1 two candidates reduce to one at t=4. Unequal seven-mass test recovered signed changes −5/7,23/4.
+- 44 **Artifacts:** REPORT.md F105-65, laplace2.py, laplace2.log, laplace2.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 27, probe.log.
+- 45 **Priority:** highest
+- 47 **F105-69 | Four-rate global obstruction**
+- 48 **Status:** Unconditional
+- 49 **Summary & key equation(s):** Outside SAM. For any four prescribed distinct positive Laplace rates, some positive symmetric 11-mass baseline admits distinct reflected four-link changes with identical full endpoint matrices at every prescribed rate. Fractional changes may be arbitrarily small with baseline chosen accordingly.
+- 50 **Artifacts:** REPORT.md F105-69 and F105-68, jac.py, jac.log, small.py, sym.py, positive.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 29, positive.log, probe.log, small.log, sym.log.
+- 51 **Priority:** highest
+- 53 **F105-70 | Certified four-rate example**
+- 54 **Status:** Unconditional
+- 55 **Summary & key equation(s):** Outside SAM. F105-68 baseline with unit walls and outer masses, squared rates (1,2,3,4)×10^−6, changes 10^−3(z₁,z₂,z₃,1). 360-trit solve_system returns local unique=True with X beginning 14.0295546470163754819 and all residuals enclosing zero.
+- 56 **Artifacts:** REPORT.md F105-70, bridge.py, bridge.log return and solution, bridge.err, jac.py, small.py, sym.py, positive.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 30, jac.log, positive.log, probe.log, small.log, sym.log.
+- 57 **Priority:** highest
+- 59 **F105-71 | Obstruction at every k≥4**
+- 60 **Status:** Unconditional
+- 61 **Summary & key equation(s):** Outside SAM. For each k≥4 and any k prescribed different positive rates, a sufficiently long chosen positive symmetric baseline admits indistinguishable reflected changes of ≤k links. Appending k large shunts with unit gaps preserves the simple crossing in the k to k+1 step.
+- 62 **Artifacts:** REPORT.md F105-71, F105-68 determinant in jac.py, jac.log, small.py, sym.py, positive.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 30, positive.log, probe.log, small.log, sym.log.
+- 63 **Priority:** highest
+- 65 **F105-72 | Local three-pair rigidity**
+- 66 **Status:** Unconditional
+- 67 **Summary & key equation(s):** Outside SAM. Fixed positive symmetric odd chain, three distinct positive Laplace rates. Sufficiently small changes on ≤3 reflected position pairs are distinguishable from their reflection unless symmetric. Spatial Wronskian and strict convexity of ab versus a+b force positive ordered minors.
+- 68 **Artifacts:** REPORT.md F105-72, sym.py, sym.log, sub.py, sub.log, positive.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 31, positive.log, probe.log.
+- 69 **Priority:** highest
+- 71 **F105-75 | Global mirror exclusion at center**
+- 72 **Status:** Unconditional
+- 73 **Summary & key equation(s):** Outside SAM. Positive odd path with symmetric masses and walls and three unequal reflected compliance pairs, innermost touching center. Any three distinct positive rates exclude equality with its reflection. Two pairs anywhere require only two. Nested determinants yield strict convexity.
+- 74 **Artifacts:** REPORT.md F105-75, outbox.jsonl note 32.
+- 75 **Priority:** highest
+- 77 **F105-73 | General three-rate question**
+- 78 **Status:** Open / Diagnostic
+- 79 **Summary & key equation(s):** Outside SAM. Is global identification possible on any known positive baseline with ≤3 internal compliance changes from the exact full two-port at any three distinct positive Laplace rates? Local and special reflection results in F105-72 and F105-75.
+- 80 **Artifacts:** REPORT.md F105-72 final paragraph and F105-75, mix.py, mix.log, sym.py, positive.py, probe.py, samcalc_v3_0.py, positive.log, probe.log, sym.log.
+- 81 **Priority:** highest
+- 83 **F105-78 | Narrow relative bands**
+- 84 **Status:** Unconditional
+- 85 **Summary & key equation(s):** Outside SAM. Under F105-76, t_l=T c^(l−1) for any c>1 and sufficiently large T depending only on k,c,m₀,r₀. Uniform normalized determinant limit is a product of two generalized Vandermonde ratios.
+- 86 **Artifacts:** REPORT.md F105-78, outbox.jsonl notes 33–35.
+- 87 **Priority:** highest
+- 89 **F105-79 | Repair of four-rate ambiguity**
+- 90 **Status:** Unconditional
+- 91 **Summary & key equation(s):** Outside SAM. F105-70 parameter enclosure, squared rates 3,18,108,648. Every endpoint diagonal difference interval excludes zero at 160 trits. Also 200 seed-105 positive integer tests of F105-76 across k=1…8 satisfy all adjacent bounds and determinant positivity.
+- 92 **Artifacts:** REPORT.md F105-79, high.py, high.log, high.err, positive.py, probe.py, samcalc_v3_0.py, bridge.py, bridge.log solution, bridge.err, jac.py, small.py, sym.py, outbox.jsonl note 35, jac.log, positive.log, probe.log, small.log, sym.log.
+- 93 **Priority:** highest
+- 95 **F105-35 | Any two defects on a known chain**
+- 96 **Status:** Unconditional
+- 97 **Summary & key equation(s):** Outside SAM. F105-34 data distinguish any positive chains on a common known mass grid differing on ≤4 links. Thus any ≤2 changed interior springs of either sign relative to a known baseline are recovered by support enumeration. Strict sign of H−2zK rules out four-point collisions.
+- 98 **Artifacts:** REPORT.md F105-35, outbox.jsonl note 19.
+- 99 **Priority:** highest
+- 101 **F105-34 | Low-frequency data as moments**
+- 102 **Status:** Unconditional
+- 103 **Summary & key equation(s):** Outside SAM. Arbitrary positive internal links and masses, unit wall compliances. Exact coefficients A₀,B₁,C₂,A₁,B₂ yield R,P₁,P₂,D,J, the first three compliance moments and two ordered pair sums on the cumulative mass grid.
+- 104 **Artifacts:** REPORT.md F105-34, inverse2.py, inverse2.log, probe.py, samcalc_v3_0.py, outbox.jsonl note 17, inverse2.err, probe.log.
+- 105 **Priority:** highest
+- 107 **F105-36 | Uniform direct inverse**
+- 108 **Status:** Unconditional
+- 109 **Summary & key equation(s):** Outside SAM. F105-35 with unit baseline and unit masses. With changes a,b,c to R,P₁,P₂, corrected pair sum d gives spacing (ac−b²)/d for two nonzero changes. Corrected J gives site sum, with adjacent-site fallback when the coefficient vanishes.
+- 110 **Artifacts:** REPORT.md F105-36, inverse2.py decode, inverse2.log, probe.py, samcalc_v3_0.py, outbox.jsonl note 17, inverse2.err, probe.log.
+- 111 **Priority:** highest
+- 113 **F105-37 | First-order ambiguity**
+- 114 **Status:** Unconditional
+- 115 **Summary & key equation(s):** Outside SAM. Six unit masses on unit baseline. Compliance increments (1,2) at (1,4) vs (2,1) at (2,5). Complete two-port series agree through x=ω², and A₂,C₂ agree, yet B₂=±7/5. No control_outcome returned, local exact comparison.
+- 116 **Artifacts:** REPORT.md F105-37, inverse2.py, inverse2.log examples, probe.py, samcalc_v3_0.py, outbox.jsonl note 18, inverse2.err, probe.log.
+- 117 **Priority:** highest
+- 119 **F105-45 | Quadrature drive**
+- 120 **Status:** Unconditional
+- 121 **Summary & key equation(s):** Outside SAM. Lossless unit chain n≥2k+1, N=n+1. Endpoint drives q+iσp at θ_l=(2l−1)π/(2N), x=2−2cos θ_l, yield normalized complex response derivative exp(i(2j−n)θ_l) for interior compliance j, equal magnitude at every site.
+- 122 **Artifacts:** REPORT.md F105-45, tones.py, tones.log, tones.err, probe.py, samcalc_v3_0.py, outbox.jsonl notes 21–22, probe.log.
+- 123 **Priority:** highest
+- 125 **F105-46 | Nonlinear k-tone stability**
+- 126 **Status:** Unconditional
+- 127 **Summary & key equation(s):** Outside SAM. F105-45, ≤k changes with ℓ¹ norm ≤ρ, positive links, τ=2tan(θ_k/2)ρ≤1/4, H=2k/sin(π/N)^(2k−1), 4τH<1. Normalized maximum-modulus error to ℓ¹ inverse constant H/(1−4τH).
+- 128 **Artifacts:** REPORT.md F105-46, tones.py, tones.log, tones.err, probe.py, samcalc_v3_0.py, outbox.jsonl notes 21–22, probe.log.
+- 129 **Priority:** highest
+- 131 **F105-47 | Sharp number of tones**
+- 132 **Status:** Unconditional
+- 133 **Summary & key equation(s):** Outside SAM. For F105-45 any k−1 distinct fixed angles in (0,π/2) avoiding baseline poles admit arbitrarily small nonzero mirrored changes on ≤k links with equal full endpoint matrices. The k-tone schedule is locally sufficient.
+- 134 **Artifacts:** REPORT.md F105-47 and F105-46.
+- 135 **Priority:** highest
+- 137 **F105-48 | Three-tone noise certificate**
+- 138 **Status:** Unconditional
+- 139 **Summary & key equation(s):** Outside SAM. F105-45 at n=8,k=3 with changes (1,−2,3)×10^−5 on (1,4,6), radius 6×10^−5. All 34 wrong triples excluded under maximum complex error ≤10^−8 after normalization. Minimum wrong residual ≥23335570×10^−12 vs doubled-noise threshold ≤188802×10^−12.
+- 140 **Artifacts:** REPORT.md F105-48, tones.py, tones.log, tones.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 22, probe.log.
+- 141 **Priority:** highest
+- 143 **F105-60 | Two tones lose global uniqueness**
+- 144 **Status:** Unconditional
+- 145 **Summary & key equation(s):** Outside SAM. F105-45, k=2, N=12, equal positive changes cot(π/24)/tan(π/48) on links 1,2 and their reflection give identical full endpoint matrices at both design tones. Nonpole verified by determinant.
+- 146 **Artifacts:** REPORT.md F105-60, mirror.py, mirror.log, mirror.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 25, probe.log.
+- 147 **Priority:** highest
+- 149 **F105-56 | One tone globally**
+- 150 **Status:** Unconditional
+- 151 **Summary & key equation(s):** Outside SAM, unit lossless chain n=N−1, one internal compliance change d>−1 nonzero. Travelling drive (1,exp(iNθ)) at θ=π/(2N) gives Z=e^(2ijθ)d/(1+P_jj d). All sites and strengths identifiable with no pole.
+- 152 **Artifacts:** REPORT.md F105-56, traveling.py, traveling.log, traveling.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 24, probe.log.
+- 153 **Priority:** highest
+- 155 **F105-49 | Exact clustered inverse norm**
+- 156 **Status:** Unconditional
+- 157 **Summary & key equation(s):** Outside SAM. F105-45 linearization over differences of real k-sparse signals, d=2k and N≥4d². Exact maximum-modulus to ℓ¹ inverse norm L of F105-49 attained on consecutive links with alternating signs, asymptotic (2N/π)^(d−1)/(d−1)! for fixed d.
+- 158 **Artifacts:** REPORT.md F105-49, sharp2.py, sharp2.log, sharp2.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 23, probe.log.
+- 159 **Priority:** highest
+- 161 **F105-42 | Stable k-defect Taylor inverse**
+- 162 **Status:** Unconditional
+- 163 **Summary & key equation(s):** Outside SAM. Under F105-41, ≤k changes each, H=(2N)^(2k−1), 64ηH<1. Inverse Lipschitz constant H/(1−64ηH) on transformed coefficients. Radius ρ<1 and 128η(2N)^(k−1)<1 suffice for clipped fixed-support iteration.
+- 164 **Artifacts:** REPORT.md F105-42, jets.py, jets.log, jets.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 20, probe.log.
+- 165 **Priority:** highest
+- 167 **F105-43 | Optimal Taylor order**
+- 168 **Status:** Unconditional
+- 169 **Summary & key equation(s):** Outside SAM. F105-40 model with n≥2k+1, k≥1. Arbitrarily small mirrored k-link changes have equal full two-port data through order k−1 in squared frequency. Order k suffices locally by F105-42.
+- 170 **Artifacts:** REPORT.md F105-43, outbox.jsonl note 20.
+- 171 **Priority:** highest
+- 173 **F105-40 | Transform to position moments**
+- 174 **Status:** Unconditional
+- 175 **Summary & key equation(s):** Outside SAM. Unit chain with n masses and N=n+1 links, only internal compliances change. F105-40 analytic transformation of endpoint A,B at x=2−2cosh(z/N) gives derivative exp((2j−n)z/N) at the baseline for each site j.
+- 176 **Artifacts:** REPORT.md F105-40, jets.py, jets.log, jets.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 20, probe.log.
+- 177 **Priority:** highest
+- 179 **F105-8 | Sharp single-drive decoding**
+- 180 **Status:** Unconditional
+- 181 **Summary & key equation(s):** Outside SAM. F105-3 strings k≥2, known labelled ends and model, signed normalized lossless right-end forced compliance, free motion removed. For 0<x≤9^−k minimum spacing Δ=x(1/p₂−1/p₁)~16x²/3, p_j=P_j/P_{j−1}. Worst absolute error strictly below Δ/2 allows unique decoding and equality allows ambiguity.
+- 182 **Artifacts:** REPORT.md F105-8, lead.md, fixed.py, fixed.log rows 3–7, outbox.jsonl note 6, stable.py, modes_lib.py, probe.py, samcalc_v3_0.py, probe.log.
+- 183 **Priority:** highest
+- 185 **F105-7 | End compliance digits**
+- 186 **Status:** Unconditional
+- 187 **Summary & key equation(s):** Outside SAM. F105-3 labelled oriented strings and lossless normalized right-end response away from poles. Relative to all 21, G−G₀=xΣ b_j/p_j for b_j=1 on 12. Linear coefficient counts ones divided by 3, quadratic coefficient (2/3)Σ b_j 9^(j−1) identifies orientation.
+- 188 **Artifacts:** REPORT.md F105-7, outbox.jsonl fifth note, fixed.py, fixed.log rows 2–7, stable.py, modes_lib.py, probe.py, samcalc_v3_0.py, probe.log.
+- 189 **Priority:** highest
+- 191 **F105-3 | One bit per mode**
+- 192 **Status:** Unconditional
+- 193 **Summary & key equation(s):** Outside SAM, fixed-end uniform string of k interleaved 12/21 factors under F105-1. Every mode first present at level j has end magnitude ratio |r|^(3^(k−j)), r one of two reciprocal transformed labels. Exactly k single-mode ratios with calibrated labelled ends recover all orientations, one per level.
+- 194 **Artifacts:** REPORT.md F105-3, outbox.jsonl second note, modes.py, modes.log rows 2–65, probe.py, samcalc_v3_0.py, probe.log.
+- 195 **Priority:** highest
+- 197 **F105-2 | Interleaving substitution**
+- 198 **Status:** Unconditional
+- 199 **Summary & key equation(s):** Outside SAM, path determinants with scalar labels and adjacent entries −1. D(W▷V)=P D(Pz−L−R) for nonempty W,V and endpoint minors L,R of W with determinant P. Independent reversal of k known nonpalindromic factors yields 2^(k−1) reflection classes, including length 3^k−1 for repeated 12.
+- 200 **Artifacts:** REPORT.md F105-2, outbox.jsonl first note, probe.log row 8, probe.py, samcalc_v3_0.py.
+- 201 **Priority:** highest
+- 203 **F105-26 | Exact blind spring criterion**
+- 204 **Status:** Unconditional
+- 205 **Summary & key equation(s):** Outside SAM. Positive point masses, fixed ends, unit links except one variable positive spring. Equal in-phase endpoint driving gives stiffness-independent full response iff disconnected free-tip determinants agree. The sum at two distinct settings suffices as rational functions. Equal corrections preserve h in the rigid fusion
+- 206 **Artifacts:** REPORT.md F105-26, outbox.jsonl notes 12–13.
+- 207 **Priority:** highest
+- 209 **F105-27 | Opposite cycle cuts**
+- 210 **Status:** Unconditional
+- 211 **Summary & key equation(s):** Outside SAM under F105-26. For any positive mass list U and m>0 the arms U (2m) reverse(U) m and reverse(U) (2m) U m have identical free-tip determinants by cyclic trace. U=12,m=1 produces F105-22.
+- 212 **Artifacts:** REPORT.md F105-27, outbox.jsonl note 13, ansatz2.py, ansatz2.log, family.py, slope.py, swap.py, probe.py, samcalc_v3_0.py, family.log, probe.log, slope.log, swap.log.
+- 213 **Priority:** highest
+- 215 **F105-28 | Alternating stationary modes**
+- 216 **Status:** Unconditional
+- 217 **Summary & key equation(s):** Outside SAM. Equal disconnected free-tip polynomials, two positive-mass arms of n sites in F105-26. For κ>0 the n odd modes in ascending order stay fixed and n even modes strictly increase in squared frequency. Equal-end drive excites only stationary modes.
+- 218 **Artifacts:** REPORT.md F105-28.
+- 219 **Priority:** highest
+- 221 **F105-22 | First contrast-specific twins**
+- 222 **Status:** Unconditional
+- 223 **Summary & key equation(s):** Outside SAM. Fixed ends and uniform tension as F105-1, X=122211121212, Y=12221221212. X c Y and Y c X coincide at mass ratio 2 for arbitrary single c by equal endpoint compliance differences. Binary c gives both exceptional pairs at 24, first nonuniversal length. Corrects preliminary 26 claim.
+- 224 **Artifacts:** REPORT.md F105-22, swap.py, swap.log, extend.py, extend.log row 24, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl notes 10–11, census.log, extend.err, probe.log.
+- 225 **Priority:** highest
+- 227 **F105-23 | Contrast locus and factorization**
+- 228 **Status:** Unconditional
+- 229 **Summary & key equation(s):** Outside SAM. F105-22 family with diagonal labels 2−x and 2−tx. Difference has x² coefficient −72(t−1)(t−2) with monic coefficient gcd (t−1)(t−2). In independent labels a,b the factor (b−a)((b−2a)²−4) divides the difference.
+- 230 **Artifacts:** REPORT.md F105-23, slope.py, slope.log, split.py, split.log, swap.py, probe.py, samcalc_v3_0.py, outbox.jsonl eleventh note, probe.log, swap.log.
+- 231 **Priority:** highest
+- 233 **F105-24 | Unequal-module reversal criterion**
+- 234 **Status:** Unconditional
+- 235 **Summary & key equation(s):** Outside SAM. Path modules with adjacent entries −1 and arbitrary single separators. Equality of rational h=(L−R)/D across modules is necessary and sufficient for all lists to preserve determinant under external reversal with unchanged internal orientations. Separator response reflects.
+- 236 **Artifacts:** REPORT.md F105-24 and F105-22, swap.py, swap.log, probe.py, samcalc_v3_0.py, probe.log.
+- 237 **Priority:** highest
+- 239 **F105-32 | Reproducing arm twins**
+- 240 **Status:** Unconditional
+- 241 **Summary & key equation(s):** Outside SAM. Equal-E positive arms A,B of n beads. X=A reverse(B), with unit join or rigid tip fusion. Then X c A and reverse(X) c B have equal E at length 3n+1 or 3n respectively for any positive c. Produces the missed pair at 18 and both pairs at 19.
+- 242 **Artifacts:** REPORT.md F105-32, arm_ext.py, arm_ext.log rows 18–19, arm_moves.py, arms.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 15, arm_ext.err, arm_moves.log, arms.log, probe.log.
+- 243 **Priority:** highest
+- 245 **F105-52 | Fixed-end census through 32**
+- 246 **Status:** Unconditional
+- 247 **Summary & key equation(s):** Outside SAM. Binary F105-1 fixed ends modulo reflection. Lengths 23–32 have 152,38,0,250,112,0,600,0,216,996 pairs, one additional quadruple at 26. Four disconnected pairs at 32 from F105-27. Local filter had 243 surplus buckets at 32, no control_outcome returned.
+- 248 **Artifacts:** REPORT.md F105-52, extend.py, extend.log, extend.err, census.py, probe.py, samcalc_v3_0.py, F105-54 coverage2.py and coverage2.log, arm_ext.py, arm_moves.py, arms.py, census.log, coverage2.err, probe.log, arm_ext.err, arm_ext.log, arm_moves.log, arms.log.
+- 249 **Priority:** highest
+- 251 **F105-19 | Constant translation of module bits**
+- 252 **Status:** Unconditional
+- 253 **Summary & key equation(s):** Outside SAM. Arbitrary same-depth F105-3 modules joined by single separator labels. Common addition preserving binary bit vectors leaves determinant and separator inverse unchanged wherever defined. Explains 12 of 16 disconnected classes at 26.
+- 254 **Artifacts:** REPORT.md F105-19, classify.py, classify.log IDs 3–14, modes_lib.py, exceptions.py, exceptions.log, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl ninth note, census.log, probe.log.
+- 255 **Priority:** highest
+- 257 **F105-20 | Three-list exchange**
+- 258 **Status:** Unconditional
+- 259 **Summary & key equation(s):** Outside SAM. Lists X and Z of identical path modules in arbitrary orientations with common single separator c, Z reversing list order only. Interchange X,Z around reverse(X) or reverse(Z), joining by c. Equal determinant by 2g(de−ah)=0. Explains four disconnected 26-site classes. Extends Run 104 FOUR F1.
+- 260 **Artifacts:** REPORT.md F105-20, classify.py, classify.log IDs 1,2,15,16, modes_lib.py, exceptions.py, exceptions.log, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl ninth note, census.log, probe.log.
+- 261 **Priority:** highest
+- 263 **F105-14 | Prime-length criterion**
+- 264 **Status:** Unconditional
+- 265 **Summary & key equation(s):** Outside SAM, F105-1 with mass contrast variable in an open interval. For N=beads+1 an odd prime with every unit ±2^j, universal spectra determine binary order up to reflection. F105-13 implies f g=0 modulo (2,Z^N−1).
+- 266 **Artifacts:** REPORT.md F105-14, outbox.jsonl seventh note.
+- 267 **Priority:** highest
+- 269 **F105-13 | Contrast derivatives**
+- 270 **Status:** Unconditional
+- 271 **Summary & key equation(s):** Outside SAM. Binary path diagonals z+t w_i, equal polynomial first derivatives at t=0 iff mirror sums match. Given these, quadratic equality iff signed cyclic difference C_d−C_{N−d}=2Δ(F_d G_d) for common/flipped mismatch indicators defined in report.
+- 272 **Artifacts:** REPORT.md F105-13, perturb.py, perturb.log, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl seventh note, census.log, probe.log.
+- 273 **Priority:** highest
+- 275 **F105-1 | Minimal binary spectral twins**
+- 276 **Status:** Unconditional
+- 277 **Summary & key equation(s):** Outside SAM, linear vibrations. Fixed ends, equal spacing, uniform tension and masses in {1,2}. First repeat beyond reflection at eight, 12112212 vs 12212112. Repeat counts 1 and 4 at 8 and 11, zero elsewhere in 2–13. Uniform tension scales ω² proportionally.
+- 278 **Artifacts:** REPORT.md F105-1, probe.py, probe.log rows 2–13 and header, samcalc_v3_0.py, outbox.jsonl first note.
+- 279 **Priority:** highest
+- 281 **F105-5 | Top contrast and spectral crowding**
+- 282 **Status:** Unconditional
+- 283 **Summary & key equation(s):** Outside SAM, F105-3 chain, j≥2. At largest level-j root x_j larger end ratio on U_j exceeds 3(4/3)^(2^(j−1)). Next largest-level root satisfies 0<x_{j+1}−x_j<3/[3^(j−1)(4/3)^(2^(j−1)−1)].
+- 284 **Artifacts:** REPORT.md F105-5, contrast_fixed.py, contrast_fixed.log rows 2–8, contrast_fixed.err, probe.py, samcalc_v3_0.py, outbox.jsonl fourth note, probe.log.
+- 285 **Priority:** highest
+- 287 **F105-29 | Nine-site exception**
+- 288 **Status:** Unconditional
+- 289 **Summary & key equation(s):** Outside SAM. Unit springs, binary masses in {1,2}, fixed-free arms through 17. First distinct pair at six, first pair outside F105-27 at nine. Pair counts at 6,8,9,10,12,14,15,16 are 1,2,2,6,21,28,24,66. No control_outcome returned. Local two-point filter had no false matches.
+- 290 **Artifacts:** REPORT.md F105-29, arms.py, arms.log rows 2–18, probe.py, samcalc_v3_0.py, probe.log.
+- 291 **Priority:** highest
+- 293 **F105-68 | Simple positive root certificate**
+- 294 **Status:** Unconditional
+- 295 **Summary & key equation(s):** Outside SAM. Half gaps (1,X,1,1,1), shunts (X,X,1,X,1), X>0, positions 2–5. Coefficient determinant has one simple positive root between 1 and 15, endpoint values 93093 and −79028898428025. Leading three-column minors positive. Seed 119 and finite binary-gap sweep located the family.
+- 296 **Artifacts:** REPORT.md F105-68, small.py, small.log, reduce.py, reduce.log, jac.py, jac.log, sym.py, positive.py, probe.py, samcalc_v3_0.py, outbox.jsonl notes 28–29, positive.log, probe.log, sym.log.
+- 297 **Priority:** highest
+- 299 **F105-18 | Split census and escape from interleaving**
+- 300 **Status:** Unconditional
+- 301 **Summary & key equation(s):** Outside SAM, F105-1 binary model. Half-word grouping by count and weighted index sum with exact coefficient comparisons. Earliest disconnected length 24 (F105-22 corrects preliminary 26 focus), 16 disconnected pairs at 26 among 250 pairs and one quadruple. Resolves F105-12.
+- 302 **Artifacts:** REPORT.md F105-18, extend.py, extend.log rows by length, extend.err, exceptions.py, exceptions.log row 26, census.py, probe.py, samcalc_v3_0.py, outbox.jsonl notes 8–10, census.log, probe.log.
+- 303 **Priority:** highest
+- 305 **F105-82 | Twenty survivors**
+- 306 **Status:** Unconditional
+- 307 **Summary & key equation(s):** Outside SAM. Seven unit masses and unit baseline, compliance increments (1,−1,2)×10^−5 on links (1,3,6). All 20 triples feasible at t=s²=1. At t=2 minimum left scalar separation >8×10^−10.
+- 308 **Artifacts:** REPORT.md F105-82, triples.py, triples.log, triples.err, laplace2.py, probe.py, samcalc_v3_0.py, laplace2.err, laplace2.log, probe.log.
+- 309 **Priority:** high
+- 311 **F105-80 | Transfer tolerance to link error**
+- 312 **Status:** Unconditional
+- 313 **Summary & key equation(s):** Outside SAM. F105-76 with d≤2k nonzero differences, transfer entries bounded by H≥1, maximum discrepancy E. Maximum link error ≤2·3^(d−1) H^(2d−1) E/t_min. Sum of internal compliances ≤T₂₁/t permits compact trial search.
+- 314 **Artifacts:** REPORT.md F105-80, outbox.jsonl note 36.
+- 315 **Priority:** high
+- 317 **F105-57 | Projective spacing**
+- 318 **Status:** Unconditional
+- 319 **Summary & key equation(s):** Outside SAM. F105-56 model with L=N−2≥3 and θ=π/(2L), off resonance. Angular gap π/L maximizes minimum spacing of L lines. Relative complex errors below sin(π/(2L)) guarantee location, sharp for small signed changes.
+- 320 **Artifacts:** REPORT.md F105-57, traveling.py, traveling.log, traveling.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 24, probe.log.
+- 321 **Priority:** high
+- 323 **F105-30 | Free-tip block reversals**
+- 324 **Status:** Unconditional
+- 325 **Summary & key equation(s):** Outside SAM. Join arbitrary orientations of the same positive mass word U by masses 2m, m>0, append m. Reversing copy order preserves E by H₂₂ in F105-20. Includes both nine-site exceptions.
+- 326 **Artifacts:** REPORT.md F105-30, arm_moves.py, arm_moves.log, arms.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 14, arms.log, probe.log.
+- 327 **Priority:** high
+- 329 **F105-53 | Fixed-free census through 25**
+- 330 **Status:** Unconditional
+- 331 **Summary & key equation(s):** Outside SAM. Binary F105-29 arms lengths 18–25 have 165,2,294,112,496,0,1311,76 pairs and 1,0,0,0,0,0,4,0 quadruples. Local filter had 101147 surplus buckets at 25, no control_outcome returned.
+- 332 **Artifacts:** REPORT.md F105-53, arm_ext.py, arm_ext.log, arm_ext.err, arm_moves.py, arms.py, probe.py, samcalc_v3_0.py, arm_moves.log, arms.log, probe.log.
+- 333 **Priority:** high
+- 335 **F105-31 | First disconnected arm class**
+- 336 **Status:** Unconditional
+- 337 **Summary & key equation(s):** Outside SAM. Binary fixed-free arms with unit links. F105-30 connects all pairs through 17. At 18 one of 165 pairs is disconnected. One quadruple is connected. First duplicate move at 12.
+- 338 **Artifacts:** REPORT.md F105-31, arm_moves.py, arm_moves.log, arm_ext.py, arm_ext.log row 18, arms.py, probe.py, samcalc_v3_0.py, arm_ext.err, arms.log, probe.log.
+- 339 **Priority:** high
+- 341 **F105-67 | Symmetric sensitivity sign change**
+- 342 **Status:** Unconditional
+- 343 **Summary & key equation(s):** Outside SAM. Positive symmetric half-path construction in F105-67. Diagonal difference derivative 2t u_i v_i. Seed 91 found negative consecutive minors for k=5,6,7, none for k=2…4 in 4000 trials each. Seed 107 found negative selected minors at 4,5 and none at 3 in 10000 trials.
+- 344 **Artifacts:** REPORT.md F105-67, sym.py, sym.log, sub.py, sub.log, positive.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 28, positive.log, probe.log.
+- 345 **Priority:** high
+- 347 **F105-41 | Certified nonlinear remainder**
+- 348 **Status:** Unconditional
+- 349 **Summary & key equation(s):** Outside SAM, F105-40 model, positive links and ℓ¹ change ≤ρ, η=3ρ/N≤1/4. Nonlinear remainder on first 2k transformed coefficients is ℓ¹ to ℓ∞ Lipschitz with constant 64η by edge current and Cauchy estimates.
+- 350 **Artifacts:** REPORT.md F105-41, jets.py, jets.log, jets.err, probe.py, samcalc_v3_0.py, probe.log.
+- 351 **Priority:** high
+- 353 **F105-33 | Single defect inversion**
+- 354 **Status:** Unconditional
+- 355 **Summary & key equation(s):** Outside SAM. Positive known masses, unit wall compliances, known positive baseline with ≤1 altered positive internal compliance. Static anti response A₀=2−4/R gives change and mixed slope B₁=2P₁/R−M locates it. Static alone depends only on R.
+- 356 **Artifacts:** REPORT.md F105-33, outbox.jsonl note 16, inverse2.py, inverse2.log, probe.py, samcalc_v3_0.py, inverse2.err, probe.log.
+- 357 **Priority:** high
+- 359 **F105-4 | Direct 80-site readout**
+- 360 **Status:** Unconditional
+- 361 **Summary & key equation(s):** Outside SAM, F105-3 at k=4. All 64 ground-frequency level/orientation combinations give correct inequality and terminal zero containment. Last-level ratios bracketed near 1.01125846 and 0.98886688.
+- 362 **Artifacts:** REPORT.md F105-4, modes.py, modes.log rows 2–65, probe.py, samcalc_v3_0.py, probe.log.
+- 363 **Priority:** high
+- 365 **F105-6 | Initial high-mode bracket superseded**
+- 366 **Status:** Open / Diagnostic
+- 367 **Summary & key equation(s):** Outside SAM. No control_outcome returned. Local observation for F105-5 after 90 bisections at 180 trits. Radius 2^−89 around the last trial can miss part of the 2^−88 bracket. F105-85 corrects the endpoint construction.
+- 368 **Artifacts:** REPORT.md F105-6, contrast.py, contrast.log rows 7–8, probe.py, samcalc_v3_0.py, outbox.jsonl fourth note, probe.log.
+- 369 **Priority:** high
+- 371 **F105-10 | Difference propagation**
+- 372 **Status:** Unconditional
+- 373 **Summary & key equation(s):** Outside SAM. For F105-7 at x=9^−k, k=1…6, d←d−vxb then b←b+d resolved all 126 responses at 120 trits. At k=6 Δ in [1.88843066075,1.88843066076]×10^−11. Repairs F105-9.
+- 374 **Artifacts:** REPORT.md F105-9 and F105-10, fixed.py, fixed.log rows 2–7, stable.py, modes_lib.py, probe.py, samcalc_v3_0.py, lead.md, probe.log.
+- 375 **Priority:** high
+- 377 **F105-11 | Binary census through 22**
+- 378 **Status:** Unconditional
+- 379 **Summary & key equation(s):** Outside SAM. F105-1 model lengths 8–22, modulo reflection. Counts of two-member spectral classes 1,0,0,4,0,0,12,4,0,22,0,24,56,0,0. No larger class. Every pair connected by interleaving reversals. No control_outcome returned, local two-point filter had zero false positives.
+- 380 **Artifacts:** REPORT.md F105-11, census.py, census.log rows 2–16, extend.py, extend.log rows 23–26, extend.err, probe.py, samcalc_v3_0.py, probe.log.
+- 381 **Priority:** high
+- 383 **F105-12 | Completeness**
+- 384 **Status:** Open / Diagnostic
+- 385 **Summary & key equation(s):** Outside SAM. For arbitrary lengths under F105-1, the initial question of connectivity under interleaving reversals was resolved negatively by F105-18.
+- 386 **Artifacts:** REPORT.md F105-11 final paragraph, census.py, census.log rows 2–16, extend.py, extend.log rows 23–26, extend.err, probe.py, samcalc_v3_0.py, probe.log.
+- 387 **Priority:** high
+- 389 **F105-17 | Spectral equality without constant intertwiner**
+- 390 **Status:** Unconditional
+- 391 **Summary & key equation(s):** Outside SAM. Path adjacency plus g times digit diagonal for 12112212 vs 12212112. FOUR_BEADS_8B COMPLETED with spectral_equality_locus ALL_PARAMETERS and constant_intertwiner_space.dimension 0, invertible_exists false. Ordinary task, no control_outcome returned.
+- 392 **Artifacts:** REPORT.md F105-17, native_fixed.py, beadsB.json, beadsB.submitted.json, FOUR_BEADS_8B.json, native8B.txt FOUR_BEADS_8B result, outbox.jsonl ninth note.
+- 393 **Priority:** high
+- 395 **F105-21 | Orientation derivative census**
+- 396 **Status:** Unconditional
+- 397 **Summary & key equation(s):** Outside SAM. Lists of m=2…15 signs modulo reversed negation. Reduced path labels z+t(s_i−s_{i+1})/2, independent z,t. Coincidence classes only at 9,12,15 with 2,4,24 respectively by interpolation.
+- 398 **Artifacts:** REPORT.md F105-21, lifted.py, lifted.log rows 2–31, probe.py, samcalc_v3_0.py, outbox.jsonl eighth note, probe.log.
+- 399 **Priority:** high
+- 401 **F105-25 | From repeated ratios to a joint**
+- 402 **Status:** Open / Diagnostic
+- 403 **Summary & key equation(s):** Outside SAM. Positive h(−1) filter through binary length 16 found three exact reduced h matches after excluding palindromic separator extensions. No control_outcome returned. Local trial A=1 reverse(s)222 s, B=(s12)² matched A1112B vs A122B for 14/63 binary s of length ≤5. B=s121 reverse(s)2 recovered 63/63, generalized in F105
+- 404 **Artifacts:** REPORT.md F105-25, family.py, family.log, ansatz.py, ansatz.log, ansatz2.py, ansatz2.log, slope.py, swap.py, probe.py, samcalc_v3_0.py, outbox.jsonl note 12, probe.log, slope.log, swap.log.
+- 405 **Priority:** high
+- 407 **F105-39 | Corrected inversion checks**
+- 408 **Status:** Unconditional
+- 409 **Summary & key equation(s):** Outside SAM. Unit masses n=3…10 and unit baseline, all ≤2 internal changes from {−3/4,−2/3,−7/12,−1/2,1/2,1,2}. Corrected e coefficient n. Exact inverse matches all inputs, four six-site examples checked by 120-trit repeated certified solves.
+- 410 **Artifacts:** REPORT.md F105-39, inverse2.py, inverse2.log, inverse2.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 18, probe.log.
+- 411 **Priority:** high
+- 413 **F105-44 | Three changes from exact series**
+- 414 **Status:** Unconditional
+- 415 **Summary & key equation(s):** Outside SAM. Eight unit masses, changes (1,−2,3)×10^−10 on (1,4,6) with radius 6×10^−10. One support among 35 survived. One nonlinear correction reduced ℓ¹ error from <4.877×10^−20 to <6.577×10^−30.
+- 416 **Artifacts:** REPORT.md F105-44, jets.py, jets.log, jets.err, probe.py, samcalc_v3_0.py, probe.log.
+- 417 **Priority:** high
+- 419 **F105-51 | Small grids and asymptotic check**
+- 420 **Status:** Unconditional
+- 421 **Summary & key equation(s):** Outside SAM. F105-45 linearization, d=2,4,6. Exhaustive N=d+2,d+3,d+4 norm/L within 10^−12 of one. Additional N=4d²,40d²,400d² use F105-49. Norm at d=6,N=9 in [30.4688447668,30.4688447669].
+- 422 **Artifacts:** REPORT.md F105-51, sharp2.py, sharp2.log, sharp2.err, probe.py, samcalc_v3_0.py, probe.log.
+- 423 **Priority:** high
+- 425 **F105-54 | Construction overlap**
+- 426 **Status:** Unconditional
+- 427 **Summary & key equation(s):** Outside SAM. F105-32 with F105-27 arms and m=1, rigid join and c=2 is always a list reversal. No control_outcome returned. Local assertion of universal disconnection failed at n=18, c=2. Corrected connectivity check for U=12,112,122 accounts for remaining fixed and free exceptions.
+- 428 **Artifacts:** REPORT.md F105-54, coverage.py, coverage.log, coverage.err, coverage2.py, coverage2.log, coverage2.err, arm_ext.py, arm_moves.py, arms.py, census.py, probe.py, samcalc_v3_0.py, arm_ext.err, arm_ext.log, arm_moves.log, arms.log, census.log, probe.log.
+- 429 **Priority:** high
+- 431 **F105-55 | Columnwise extremum test**
+- 432 **Status:** Unconditional
+- 433 **Summary & key equation(s):** Outside SAM. F105-49 linear inverse on full cyclic grid N=4…17, even d=2…N−2. 4649 support representatives in 56 size pairs. Nonconsecutive column-sum upper norm ≤0.667675 L. Consecutive upper within 10^−6 relative to L.
+- 434 **Artifacts:** REPORT.md F105-55, column.py, column.log, columnB.log, columnB.err, sharp_lib.py, probe.py, samcalc_v3_0.py, probe.log.
+- 435 **Priority:** high
+- 437 **F105-58 | One-tone finite check**
+- 438 **Status:** Unconditional
+- 439 **Summary & key equation(s):** Outside SAM. F105-56 and F105-57 at N=5,7,9,12 with d=−7/8,1/5,1,100 at every internal site. All 200 demodulations isolated the true line and enclosed d at 100 trits.
+- 440 **Artifacts:** REPORT.md F105-58, traveling.py, traveling.log, traveling.err, probe.py, samcalc_v3_0.py, probe.log.
+- 441 **Priority:** high
+- 443 **F105-59 | Small-grid conjecture**
+- 444 **Status:** Open / Diagnostic
+- 445 **Summary & key equation(s):** Outside SAM. For even d≥2 and d+2≤N<4d² question whether the F105-49 inverse norm always equals L, and whether consecutive supports maximize each column separately.
+- 446 **Artifacts:** REPORT.md F105-51 and F105-55, sharp2.py, sharp2.log, sharp2.err, column.py, column.log, columnB.log, columnB.err, sharp_lib.py, probe.py, samcalc_v3_0.py, probe.log.
+- 447 **Priority:** high
+- 449 **F105-61 | Two-tone candidate filter**
+- 450 **Status:** Open / Diagnostic
+- 451 **Summary & key equation(s):** Outside SAM, F105-60 reciprocal-change search for 6≤N≤35 with j<l, j+l<N−1, 2l≠N−1. First retained pair at N=12, both changes in [115.88881310,115.88881311]. No control_outcome returned, local checks skip unresolved divisions.
+- 452 **Artifacts:** REPORT.md F105-61, mirror.py, mirror.log, mirror.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 25, probe.log.
+- 453 **Priority:** high
+- 455 **F105-74 | Mixed product probe**
+- 456 **Status:** Open / Diagnostic
+- 457 **Summary & key equation(s):** Outside SAM. Positive half arrays, common gaps and three selected radial pairs. Mirror diagonal difference equals tΣδ_i p_i by flanking transfer factors. No control_outcome returned. No nonpositive selected determinant for the retained opposite-sign cases in seed 505 trials at half-lengths 3,4,6,10.
+- 458 **Artifacts:** REPORT.md F105-74, mix.py, mix.log, sym.py, positive.py, probe.py, samcalc_v3_0.py, positive.log, probe.log, sym.log.
+- 459 **Priority:** high
+- 461 **F105-85 | Full bracket and reciprocal repair**
+- 462 **Status:** Unconditional
+- 463 **Summary & key equation(s):** Outside SAM. F105-5 roots at levels 1…7, 90 bisections and 180 trits. Replacing F105-6 by outward rounding of both exact bracket endpoints leaves A crossing zero at levels 6,7. At 7 B<−3×10^40 gives −1/(3×10^40)<A<0 at the root by AB=1.
+- 464 **Artifacts:** REPORT.md F105-6 and F105-85, contrast.py, contrast.log, contrast_fixed.py, contrast_fixed.log rows 2–8, contrast_fixed.err, probe.py, samcalc_v3_0.py, outbox.jsonl note 4, probe.log.
+- 465 **Priority:** high
+- 467 **F105-9 | Interval dependency failure**
+- 468 **Status:** Open / Diagnostic
+- 469 **Summary & key equation(s):** Outside SAM. No control_outcome returned. Local direct displacement propagation at 120 trits, x=9^−k, k=5 all 21, crossed zero in the denominator despite positive determinant. Repaired by F105-10.
+- 470 **Artifacts:** REPORT.md F105-9 and F105-10 (console exception), readout.py line 8, readout.log rows 2–5, modes_lib.py, probe.py, samcalc_v3_0.py, probe.log.
+- 471 **Priority:** medium
+- 473 **F105-15 | Direct prefix checks**
+- 474 **Status:** Unconditional
+- 475 **Summary & key equation(s):** Outside SAM, binary interleaving reversals with two nonpalindromic factors taken up to reflection separately, lengths 8–20 and 26. Signed equation holds for all generated splits, maximum left absolute sum 64 at 26.
+- 476 **Artifacts:** REPORT.md F105-15, perturb.py, perturb.log rows 2–9, census.py, probe.py, samcalc_v3_0.py, census.log, probe.log.
+- 477 **Priority:** medium
+- 479 **F105-38 | Incorrect cross-term coefficient**
+- 480 **Status:** Open / Diagnostic
+- 481 **Summary & key equation(s):** Outside SAM. No control_outcome returned. Local first decoder used n+1 instead of n in e and failed site assertion. F105-39 restores the missing square term.
+- 482 **Artifacts:** REPORT.md F105-38, inverse.py, inverse.log, inverse.err, probe.py, samcalc_v3_0.py, probe.log.
+- 483 **Priority:** medium
+- 485 **F105-64 | Schur sign error**
+- 486 **Status:** Open / Diagnostic
+- 487 **Summary & key equation(s):** Outside SAM, five unit masses with unit links except increments (+1/11,1) at links (1,2). No control_outcome returned. Local one-rate candidate count 1 failed expected 2 due to wrong sign in preliminary relation, corrected in F105-62 and F105-65.
+- 488 **Artifacts:** REPORT.md F105-64, laplace.py, laplace.log, laplace.err, probe.py, samcalc_v3_0.py, outbox.jsonl notes 26–27, probe.log.
+- 489 **Priority:** medium
+- 491 **F105-66 | Selected positive determinants fail**
+- 492 **Status:** Open / Diagnostic
+- 493 **Summary & key equation(s):** Outside SAM. Products of two unit-value zero-slope starts in each direction at 2k sites, k=2…6. Seed 105, 1000 positive determinants per profile type and k at t=1…k, but negative witnesses throughout after rate-square scaling by 10^−10. No control_outcome returned. Failure of this matrix test leaves full data available.
+- 494 **Artifacts:** REPORT.md F105-66, positive.py, positive.log, slow.py, slow.log, probe.py, samcalc_v3_0.py, probe.log.
+- 495 **Priority:** medium
+- 497 **F105-84 | THREE pilot inversion check**
+- 498 **Status:** Unconditional
+- 499 **Summary & key equation(s):** Outside SAM, unbiased ring under THREE T3-65 with θ=N/M bounded away from zero and above by 1+1/M, d=KM→0, k/K in [1,2], nd/M²→B>0. Fast-to-slow odds ratio divided by d tends to θ coth(θ/2), strictly increasing. Slow logit error O_P(d^(1/4)/M).
+- 500 **Artifacts:** REPORT.md F105-84, ../THREE/REPORT.md T3-65, outbox.jsonl note 39.
+- 501 **Priority:** medium
+- 503 **F105-16 | Native payload refusal**
+- 504 **Status:** Open / Diagnostic
+- 505 **Summary & key equation(s):** Outside SAM, ordinary native task FOUR_BEADS_8 REFUSED, CONTRACT_REFUSAL, "Supply exactly the declared mathematical fields". No control_outcome returned. Replaced precision_bits with name in F105-17.
+- 506 **Artifacts:** REPORT.md F105-16, native_input.py, beads.json, beads.submitted.json, FOUR_BEADS_8.json, native8.json (FOUR_BEADS_8 status, refusal, wrapper footer).
+- 507 **Priority:** low
+- 509 **F105-50 | Negative lower bound on a squared norm**
+- 510 **Status:** Open / Diagnostic
+- 511 **Summary & key equation(s):** Outside SAM. No control_outcome returned. At d=4,N=6 the local interval square-root check failed after a dependent product crossed zero. F105-51 intersects with nonnegative reals before rooting.
+- 512 **Artifacts:** REPORT.md F105-50, sharp.py, sharp.log, sharp.err, probe.py, samcalc_v3_0.py, probe.log.
+- 513 **Priority:** low
+
+## 14_3-P1.md
+
+A rotor with two barriers leads to a phase diagram for beta densities smoothed by inverse powers of quadratic kernels. For ordered shapes p≥q>0 and exponent ν>0, two peaks occur at some width precisely when p<min(1,ν+½). Symmetric peaks meet at a quartic maximum. With unequal shapes the weaker peak ends at a unique fold. We locate the critical crossover, derive a convergent endpoint expansion with running powers and enclose 277 folds by transporting three moments in the squared width.
+- 1 # When two peaks become one in a smoothed beta density
+- 6 ## Abstract
+- 10 ## From transit time to resolution
+- 16 ## Starting point. A rotor at fixed minimum speed
+- 20 ## Model and result
+- 32 ## Reduction and uniqueness
+- 45 ### A cancellation in the normalized period
+- 49 ### Enclosing the optimizer
+- 55 ## Independent angular integration
+- 61 ## Beyond the rotor. A monotone phase diagram for smoothed beta laws
+- 69 **Phase diagram.** For α≥1 the only mode is the center for every d>0. For 0<α<1 the rotor formulas apply unchanged with U replaced by Uα. This number increases strictly from zero to infinity as α goes from 0 to 1. Hence the critical d decreases strictly from 1/4 to zero. For any fixed d between these limits there is exactly one shape where the modes merge.
+- 71 **Proof.** Substitute t=x/(1−x) into the beta integral. The factors of 1+t cancel, leaving t^(α−1)dt/(e+2ht+ft²)^α divided by B(α,α). Put t=√(e/f) exp(v). Then
+- 83 **Why the switch moves in one direction.** Let S=z A'/(α A). Then
+- 89 **Numerical recipe.** Substitute y=tanh(v/2) in A, then integrate even powers, or use H=2√z cosh²(v/2)(1−m sech²(v/2)). Up to a positive α-dependent constant A=z^(−α/2)Σ c_j m^j where c₀=1 and c_{j+1}/c_j=(j+α)²/[(j+1)(j+α+1/2)] by beta integration. For 0<α<1 coefficients decrease, so both value and derivative tails through degree N are bounded by m^N[(N+1)/
+- 97 ## Unequal beta shapes. Exact disappearance of a weaker peak
+- 120 It remains to analyze p<1. Write r=−w on the left and Q=P+δ(c+u)/r, so L=rQ. At zeros
+- 136 **Worked threshold.** For p=3/8, q=1/8 solve D=0 by c²=2λr³/δ−1−r²+2δr, then bracket Q=0. In the earlier series the numerator (j+α)² becomes (j+α)²−δ² by integrating exp(δv) sech^(2j+2α)(v/2) using the beta integral. For sum F, P=−αu+F'/(2√z F). The previous tail majorant applies. The calculation uses 220 trits, initial scan N=400, N=900 for 50 bisections an
+- 142 ## Independent kernel exponent. Full symmetric phase diagram
+- 156 ### Proof by tracking critical points
+- 186 * For ν≥1/2 the paired density difference near zero is asymptotic to 2s f'(w)>0 for s>0 small. The positive contribution diverges at least logarithmically, while the negative one remains bounded.
+- 195 ## General result. Unequal shapes and independent exponent
+- 204 ### Critical curves
+- 235 **The two-change region.** On the reflected left let w₀=δ/(1−a), so l=(1−a)(w−w₀). Assume p<min(1,ν+1/2), hence β>0. We prove every zero with 0<w<w₀ has K>0. Suppose first K<0 at a zero. Then C<0 by (2), hence X_D>0. Following the implicit graph through this point in the region K<0 gives D'=−K/X_D>0. The maximal such segment has two finite ends, each with K=
+- 256 **Joining the regions.** On w>w₀ there are no gaps in the positions admitting a scale root. For ν≥1/2 all these positions admit one by the positive local derivative at small D. For ν<1/2 the preceding endpoint limit guarantees existence near 1. On each compact [w₀,w₁] with w₁<1, equation (2) gives K>0 at every zero for sufficiently small D by uniform diverge
+- 260 ### Remaining density shapes
+- 268 ## Which changes preserve two peaks?
+- 284 ## Application. Resolving a weak spectral peak under Lorentzian broadening
+- 292 ### First calculation
+- 305 ### Second calculation, directly from the beta moments
+- 324 ## Going below the arithmetic grid. A three-moment evolution
+- 341 **Reproducible step rule.** For 0<ν≤1 start at D=16 with common factor 16^(ν+1) and normalized density. Expand (1+s²/16)^(−ν−1) in raw moments of s=t−w. The beta derivative identity gives
+- 352 **Center optimization.** At w=η=0, J=U=0. Carry Z=DN in place of N, so P=(βT−Z)/(1+D). During a Taylor step use dN_j, recovering Z at its end by multiplying by 1−x. Both dN and T have nonnegative coefficients, so their respective one-sided tail budgets are 2(n+2)2^(−n) times their own initial value. The starting expansion uses |s|≤1, hence a symmetric 2(n+2)
+- 354 ## A certified fold finder and 271-point test
+- 358 **Certificate.** At a candidate center evaluate (X,M) by the three-moment evolution. For every point in the square of radius r in both w and D, B=D+(t−w)² changes by relative amount at most e=6r/D_center provided r<1 and positions stay in [0,1]. Require e<1/4. Since the power is at most two, the normalized density ratio differs from one by at most [(1+e)/(1−
+- 376 This resolves all three stalled positions. The first refined point for shapes 1/2,1/4 overlaps the coarse grid. Across 105, 90 and 76 distinct points, D_f and D_f/(ν+1) increased strictly with ν as predicted. In all three grids w_f decreased strictly with ν. The general monotonicity of this position is an open question. At ν=0.5 the three squared critical sc
+- 378 ## Locating the critical floor. Exact polynomial thresholds and an exponentially small splitting
+- 390 ### Back to rotation, near the uniform density limit
+- 402 **Derivation.** Set x=1−z=D/(1+D)=E exp(−y). The first F above has parameters 3/2,−ε and their sum. The zero-balanced continuation ([DLMF 15.8.10](https://dlmf.nist.gov/15.8.E10), m=0) after division by its nonzero constant gives the root equation
+- 415 ### A cancellation spanning over 1,300 decimal places
+- 423 ## A universal crossover law
+- 431 **Proof and finite error bound.** Let Y=T/Z, τ=−log D and β=2(δ+ε). The center equations give
+- 446 **Finite tests.** The calculation uses 320 trits, 182 coefficients, d=2^−120. At ε=10^−50 and δ/ε=−1/2,0,1,9 the common offset log D₀+Φ(1/β) lies in [−0.6137056388801093811655357570837,−0.6137056388801093811655357570836] in all four tests. The log records separate 24-place mantissa enclosures and exact integer decimal exponents. For example the first two exp
+- 448 ### Independent logarithmic calculation
+- 452 ## How a tiny imbalance moves the merger
+- 471 **A second coefficient for every matched shape.** For ν=a the matched identity for X yields H=2d/[a(1+d)], so τ³=(1+d)δ/[2a(1−a)]. More precisely
+- 481 **Finite test.** The calculation uses 680 trits, 3700 series terms. The test first certifies symmetric U_a by strict signs around a numerical candidate. For a=1/2, δ=10^−120 the observed scaled fourth term lies in [2.017309878482224744,2.017309878482224745] to the printed resolution of the two bracketing evaluations. For a=1/4, δ=10^−60 it lies in [3.2537904
+- 483 ## The weak peak escapes to an endpoint
+- 500 ### Endpoint derivation
+- 530 **An elliptic return.** At p=1/2, q=1/4 one has I=π²/2 by expanding 1/(1−y) after reflection in the integral and summing inverse odd squares. Also C=π and B=K(1/2) by the beta integral for the lemniscatic period (equivalently substitute x⁴ into ∫₀¹ dx/√(1−x⁴), then x=sin θ and reflect θ). Therefore
+- 537 ### Why the endpoint estimates converge slowly
+- 567 ### Fresh endpoint predictions
+- 571 ## All orders near the escaping peak
+- 577 **Convergent form.** There are real analytic functions K,T of three independent arguments at (0,0,0) such that for all sufficiently small positive σ
+- 583 ### Splitting the derivative into three analytic pieces
+- 605 ### Recovering the merger
+- 617 ### Second correction predicted and checked
+- 639 ## A fractional-power prediction away from p=1/2
+- 657 ## Scope, context and the next question
+- 663 **Open question.** Does the weaker peak always disappear closer to the center when ν increases at fixed unequal shapes? The 271-point sweep gives strict ordering within each of three families. The proof that D_f/(1+ν) increases compares first derivatives at a fixed position. Ordering the merger positions also needs control of the change of curvature there. T
+
+## 15_3-P2.md
+
+A threshold for the merger of two peaks defines a discrete law with infinite mean. Its inverse series gives a precise test for representation as the total progeny of a Galton–Watson process. At kernel exponent one half, the boundary is a zero of the fifth offspring coefficient. In the two-parameter family exactly two laws omit offspring counts four and five together. We determine local tail constants for total size and offspring and evaluate rare coefficients by integer polynomial products.
+- 1 # Which critical-width distributions are family-tree sizes?
+- 6 ## Abstract
+- 10 ## Two probability questions
+- 16 ## The width equation
+- 22 ## The correction coefficients form a probability law
+- 50 ### Proof of the probability law and identity
+- 70 **The rotor is exactly on this boundary.** At ε=1/2, δ=0, R=16 exp(−4) by Gauss summation and the log derivative. Since D₀=4d⋆,
+- 76 ### The limiting law and its coefficients
+- 90 ## Can the integer law be the size of a family tree?
+- 94 **The law of L above is such a total size exactly for 0≤ε≤ε_b**, where
+- 98 At equality an individual can have every nonnegative number of children except five. The original arcsine example ε=1/2 lies beyond this threshold. This is an exact obstruction to this particular tree representation. The probability law for L itself remains valid.
+- 100 ### Why five matters
+- 119 ### Why no later coefficient intervenes
+- 149 ## Exactly two laws exclude both four and five children
+- 160 ### Finding both pairs and excluding all others
+- 172 ### Positive probability for all remaining counts
+- 188 ## Local tail constants and computing rare sizes
+- 200 **Proof.** In a complex sector about s=1 avoiding the cut [1,∞), Gauss continuation gives U(s)=U(1)+O(1−s) and likewise V (the excess is a>1, with a possible logarithm at integer excess only in higher order). Integrating Y'/Y yields
+- 206 **Computing rare coefficients.** For ε=0 and ε=½ at δ=0 use the coefficient identity Pr(L=n)=[s^(n−1)](Rφ(s))^n/n. At the corner, exponentiation by the logarithmic coefficient recurrence works. At ε=1/2 direct logarithmic recursion lost strict positivity at n=2048. The signed recurrence pays for cancellations repeatedly. Forming Rφ first and squaring truncat
+- 212 ## Context
+
+## 16_3-P3.md
+
+A single imperfect trap gives three distinct scales of observation. The rescaled decay rates of different rings reverse order at a sequence of strictly ordered strengths. In a lazy discrete walk, integer path counts distinguish three divisibility schedules at a common leading decay scale. For these schedules we reduce full path observation to a geometric visit count and locate the discrimination scale at order N² independent paths. Random censoring changes the path count while preserving the order of total observed visits.
+- 1 # What can a stopped path reveal about a trapping clock?
+- 6 ## Abstract
+- 10 ## Three observations of the same trap
+- 16 ## §1. A change of order
+- 20 ## §2. Exact dispersion
+- 28 ## §3. Single crossing theorem
+- 45 ### Enclosures
+- 49 ## §4. A fourth-order trap setting
+- 67 ## §5. Every intermediate size has its own winning interval
+- 89 ## Three clocks for one arrival filter
+- 99 ### The unrestricted clock
+- 105 ### Derivation
+- 111 ## §7. From a continuous clock to an arrival trap
+- 119 ## §8. The intermediate counting clock is an algebraic degree
+- 137 ## §9. Worked example and independent determinant check
+- 145 ## §10. Hidden hierarchy inside one count schedule
+- 159 ### §12. Independent rationality check from the full determinant
+- 163 ## Three clocks observed through their stopped paths
+- 169 ## Spatially varying survival and the information in a terminal site
+- 175 Condition on the first jump. The fatal branch contributes the geometric mean of the two death probabilities to affinity, while the survivor contributes z_i(1−D_i). This gives D=P b+P diag(z)D. Irreducibility and some killing give a positive uniform chance of absorption in a bounded number of steps for z, so the geometric matrix series converges. If the desti
+- 177 ## Companion note on heavy-tailed censoring
+- 179 This application uses the law in *Which critical-width distributions are family-tree sizes?* For clarity we give its definition and the endpoint estimate here. The symbols U,V in this note denote hypergeometric functions, F denotes the Gauss function, and ε,δ index the censoring distribution.
+
+## 17_3-P4.md
+
+We optimize survival contrast between a ring and a line with one partially absorbing site. A geometric observation clock has an exact switch between a finite optimum and indefinite waiting. A different inequality controls deterministic observation. On six sites with unit killing and rates exp(±r)/2 the finite peak is unique for cosh(6r)<7. Near the switch its time diverges and its advantage over waiting can be smaller than ten to the power −1,464,518,699. We derive the peak location, certify the gain in logarithmic coordinates and resolve the weak-killing transition.
+- 1 # When should survival be measured to detect a ring?
+- 6 ## Abstract
+- 8 We optimize survival contrast between a ring and a line with one partially absorbing site. A geometric observation clock has an exact switch between a finite optimum and indefinite waiting. A different inequality controls deterministic observation. On six sites with unit killing and rates exp(±r)/2 the finite peak is unique for cosh(6r)<7. Near the switch it
+- 10 ## Why the observation clock matters
+- 16 ## Detecting a ring against a line
+- 20 ## §1. Turning first winding into a measurable contrast
+- 34 ## §2. Exact finite-size switch
+- 48 ## §3. Diffusion limit and weak-trap exponent
+- 58 ## §4. Worked measurement and checks
+- 66 ## §6. Fixed observation times have a different switch
+- 80 ## §7. Continuous time counterpart
+- 84 ## Exact tick experiment and diagnostic corrections
+- 90 ## §8. The late optimum becomes almost invisible
+- 109 ### §9. Competing spectral tails
+- 128 ### §10. Location, uniqueness and gain
+- 136 ## §11. Finite enclosures far below the grid
+- 149 ### §12. Explicit error accounting for the table
+- 182 ## §13 to §14. Independent checks away from the asymptotic limit
+- 204 ## §17. Two limits that do not commute
+- 221 ### §18. Uniform line estimate and peak comparison
+- 233 ### §19. Four independent paths to the corner
+- 251 ## §20. Exactly one peak across the entire six-site transition
+- 255 ### §21. A continuum of drifts from rational comparisons
+- 271 ### §23. Infinite tail, including parameters arbitrarily close to 7
+- 295 ## Range of the uniqueness theorem
+- 297 §24. For general N,k below the deterministic timing switch, §7 gives existence of a finite optimum. Uniqueness throughout that range remains open outside the regimes covered by §8, §17 and §20. The geometric protocol has a separate uniqueness argument in §2.
+
+## 18_3-P5.md
+
+On a cycle of unknown size a particle jumps at rates exp(±b)/2 and dies at rate k while at its initial site. The probability that it survives to an independent exponential time is measured exactly. For any finite size cap H≥4 we identify size, absolute drift and killing from three fixed rates. Two readings can fail even with feedback. We give an explicit rational triple and a four-rate construction within any open positive band. Without a cap, three adaptive readings suffice, with just two possible choices for the last rate. We also determine the tolerance to log-odds error at calibrated drift and the number of samples needed to exclude every positive spectral response at weak drift.
+- 1 # Three survival readings identify a ring with unknown drift
+- 6 ## Abstract
+- 8 On a cycle of unknown size a particle jumps at rates exp(±b)/2 and dies at rate k while at its initial site. The probability that it survives to an independent exponential time is measured exactly. For any finite size cap H≥4 we identify size, absolute drift and killing from three fixed rates. Two readings can fail even with feedback. We give an explicit rat
+- 10 ## Which parameters are observable?
+- 16 ## The exponential observation experiment
+- 20 **Derivation and scope.** Write c=cosh b, T_N(cosh t)=cosh(Nt). The free generator Q is circulant with eigenvalues −c+cosh(b+2πij/N), j=0,…,N−1. Hence det(sI−Q)=2^(1−N)[T_N(s+c)−T_N(c)] by roots and leading term, extending to c=1 by continuity. Translation symmetry gives diagonal resolvent R_N=∂_s log det(sI−Q)/N. Adding killing changes this diagonal to R_N/
+- 28 ## Three preset rates suffice for bounded size
+- 32 **Normalized shape.** Suppress c in notation and put Y_N(s)=N sR_N(s), Y_N(0)=1. For n=N−1, r_j=cos(πj/N), 1≤j≤n, set x_j=s/(s+c−r_j), z=∑x_j. Factoring T_N′ by its n distinct cosine roots and integrating from c to c+s gives
+- 39 **Comparison at fixed z.** For s≥10 write a=s+c≥11. Increase N to N+1 and provisionally increase c by h=π/(N+1). For j<N the corresponding cosine increases by less than h by the mean value theorem. Each old reciprocal 1/(a−r_j) therefore loses at most h/(a−1)². The extra term contributes at least 1/(a+h+1), exceeding the total possible loss since π(a+2)<(a−1
+- 41 **Two positive probes with the limiting normalization.** If two different sizes have equal Y at s≥10, the larger size must have strictly greater z, since Y increases with z within each size. Thus at every equality its derivative in s is strictly greater. A differentiable difference with positive derivative at every zero cannot return to zero after an upward 
+- 43 **Removing the limiting normalization.** For S=10, u=1/c∈[0,1], use the actual observable pair X=Y(S)/Y(ε), Z=Y(2S)/Y(ε), obtained by ratios of sO(s). These are smooth jointly in u,ε near the compact rectangle at ε=0 by the product integral. At ε=0 the derivative X_u is strictly positive everywhere including u=0, hence remains so for sufficiently small ε for
+- 53 ## An explicit sufficient rate
+- 57 **Quantifying separation at zero.** Put L=log Y, so 0≤L≤log(1+z)≤z by 1−t x≥(1−t)^x, and Y≤H. At the fixed-z step from N to N+1 above, let b be the new smallest coordinate and d_j the decreases of the old coordinates. Then b≥z/(2H) since all new denominators have ratio less than two. The drop in sum of squares is at least b²/n≥z²/(4H³), by expanding ∑(2x_new
+- 65 **Quantifying perturbation.** Write L(s,u) with u=1/c as in the preceding comparison. On 0≤s≤20, 0≤u≤1 every partial derivative through total order three is bounded in magnitude by K. For details, 1+(s−r_j)u≥1−cos(π/H)≥2/H². Derivatives of x_j=su/[1+(s−r_j)u] through order three are bounded by 10^9 H^8 by the quotient rule (denominator derivatives ≤21, power
+- 77 ## Two choices for the final setting
+- 81 ## Four fixed rates without a size ceiling
+- 85 ## Four rational rates in an arbitrary band
+- 91 ## The open three-rate question
+- 93 An attempted collision argument matched the first two rates and compared a third as c varied. Its continuity step fails. For s₂>s₁, x=log[s₂R_N(s₂)/(s₁R_N(s₁))] tends to zero as c→∞ for fixed N. At fixed c and N→∞ the resolvent tends to 1/√((s+c)²−1) by the Chebyshev expression, so the limiting x increases strictly in c, since y/(y²−1) decreases for y>1. The
+- 95 ## Worked example
+- 99 ## Calibrated drift and bounded errors
+- 103 ## §1. Two readings recover circumference with an uncalibrated trap
+- 114 ## §2. Sharp adaptive impossibility boundary
+- 128 ## §3. A pair constrained to q and 2q
+- 140 ## §5. Which end of the size range limits precision?
+- 152 **Derivation.** For fixed j and vanishing drift expand log(sinh x/x)=x²/6+O(x⁴) in the factorization of §2. After removing terms independent of j and q-only differences, the first mixed term is j²(q²−b²)/12. The derivative of the remainder is O_j(q³) uniformly for b≤q, so M G_j→(2j+1)c/12. At fixed positive drift the continuous limit H(0)=0 in §2 gives the f
+- 162 ## §6 and §7. Stable finite checks
+- 172 ## §8. Two settings and two pairs suffice at every size
+- 186 ### §9. A self-contained kernel argument
+- 192 ## A broader alternative class
+- 200 ### Drift as the negative index of a measured Hankel matrix
+- 210 ### Five odds readings expose a three-site drift
+- 214 ### The weak-drift noise scale
+- 224 ### Sharp sample count and leading constant for small drift
+- 234 ### Exact distance from a shifted pencil
+- 242 ## A discrete-time companion
+- 244 ## §10. Five ticks identify a hidden biased walk, four can fail
+- 246 Now allow unknown positive jump probabilities U,V,W summing to one for +1,−1,0. Start at zero on an unknown ring N≥6. On each arrival at zero, including a hold, kill with unknown probability p in (0,1). Observe exact survival fractions S_n beginning with S_0=1. **Five ticks suffice to recover p,W and the unordered pair {U,V}.** This is sharp even with a know
+- 262 ## §11. A realizable ambiguity
+- 270 ## §12. When the circumference becomes visible
+
+## 19_3-P6.md
+
+Each particle gives one survival bit. We establish the minimax particle cost for an uncertain trap, a sharp jump in observation scale as calibration improves and the limiting risk for adaptive and preselected observation times. With a factor-two uncertainty and weak trapping, preselection costs 6.17–6.30 percent more particles. The optimal limiting preselected distribution has infinitely many isolated rates and a tail of order 1/X. Explicit finite weights give both sides of the numerical bound.
+- 1 # The particle cost of learning ring size
+- 6 ## Abstract
+- 8 Each particle gives one survival bit. We establish the minimax particle cost for an uncertain trap, a sharp jump in observation scale as calibration improves and the limiting risk for adaptive and preselected observation times. With a factor-two uncertainty and weak trapping, preselection costs 6.17–6.30 percent more particles. The optimal limiting preselect
+- 10 ## Size and killing in one binary experiment
+- 12 **Choosing the observation time after a pilot measurement saves particles.** In the weak-trap regime below, even the best schedule fixed in advance requires **6.17% to 6.30% more particles** for the same limiting chance of identifying the circumference. The calculation also gives a practical rule for the main observation time and a way to tell when feedback 
+- 18 ### Worked decision
+- 33 ## Observation law
+- 37 ## §1. Counting individual particles changes the optimal trap
+- 43 Each fresh particle yields just one bit, alive at an independent exponential readout of chosen rate cosh q−1 or dead by then. The observer records only the rate and the binary outcome. The budget counts independent particles, with no charge for elapsed time. Even adaptive rate selection cannot improve the order. In particular a trap calibrated to within a fa
+- 56 ### §2. Adaptive lower bounds
+- 74 ### §3. Achievable sampling schedules
+- 90 ### §4. How many distinct rates are necessary?
+- 112 ## §5. A jump between two optimal observation scales
+- 124 ### §6. Why no observation rate can beat the limit
+- 138 ### §7. Why a vanishing allocation protects the full size range
+- 150 ## §9. Exact limiting error, even with adaptive rates
+- 158 ### §10. Adaptive lower bound by matching information
+- 172 ### §11. A decoder attaining the bound
+- 184 ### §12. Direct binomial check
+- 202 ## §13. With a factor-two trap uncertainty, feedback has a sharp advantage
+- 215 ### §14. Lower bounds for multiple competing sizes
+- 236 ### The pilot separates the nuisance parameter
+- 240 ### §15. Attaining schedules
+- 261 ## §16. The particle price of preselecting the rates
+- 269 ### §17. Two finite certificates and the tails
+- 279 ### §18. Numerical evaluation
+- 287 ### §19. Between grid points
+- 298 ### §20 through §21. How the lists were found
+- 306 ## §23. Intermediate calibration gives a finite normal decision problem
+- 320 ## §24. Every optimal passive distribution has infinitely many isolated settings
+- 332 ## §25. The necessary high-rate allocation is of order 1/X
+- 338 ## §26. Integer calibration endpoints split again
+- 348 ## §27. Part of the integer transition closes
+- 362 ## §28. Endpoint test in the remaining interval
+- 370 §29. At r=2, B=9 and τ=1/20 the lower bound from the two means is at least 0.2568526235031. Taking a=1/20 gives an upper bound below 0.2626094535492. The three-mean value prevailing for τ≥1/(2c⋆) instead is at least 0.3424701646708 by the equal-prior normal error. Thus the change already occurs at finite τ. It uses the §12 integrated series at 120 trits, wit
+- 372 ## What remains open
+- 378 ## Integer witness table
+
+## 20_F-P1.md
+
+Transmission through a one-dimensional lossless stack can agree at every frequency for exponentially many distinct sign arrangements. We identify the path invariant responsible for a family of these coincidences and give a second observable whose equality is exactly a signed tridiagonal spectral identity. At a quarter turn and sheet magnitude 1/2, one complex coherent boundary value determines the full sign word, including its length. In a separate strong-reflector regime we derive the exact noise threshold for known and unknown lengths. Designing weak graded reflectors instead yields a precision law of N/(2K)+O(1) fractional bits per real component for N signs and K effective tones. The design corrects missing and corrupted readings. A 32-tone implementation recovers 496 signs after any one erasure with 20 fractional bits per component.
+- 1 # Reading a Binary Optical Stack from Transmission, Reflection and Coherent Fields
+- 6 ## Abstract
+- 8 Transmission through a one-dimensional lossless stack can agree at every frequency for exponentially many distinct sign arrangements. We identify the path invariant responsible for a family of these coincidences and give a second observable whose equality is exactly a signed tridiagonal spectral identity. At a quarter turn and sheet magnitude 1/2, one comple
+- 10 ## Three experiments
+- 14 **Reference planes.** In one-sided scattering the right incident amplitude is zero. In a coherent boundary experiment both components on the right are prescribed. A half-gap phase on each outer side leaves the power unchanged and rotates the measured complex amplitudes by known phases. We explicitly use the symmetric half gaps in the signed-path calculation.
+- 16 **Reading the bounds.** The calibration h=1/2 gives exact arithmetic recovery, with sufficient finite-precision bounds. The sharp geometric spacing formula uses h≥1/√2. In the coding sections the magnitudes vary with the intended symbol positions, so the bit rate includes a design assumption as well as a noise assumption.
+- 18 ## Two indistinguishable nine-sheet stacks
+- 22 **Two stacks at equal spacing.** Columns give successive sheets from the input plane. A global sign change and a full reversal have already been factored out.
+- 30 ## Model and first calculation
+- 38 ## Mechanism
+- 42 ### Unbounded ambiguity
+- 46 ## One rounded complex reflection decodes an arbitrary binary stack
+- 54 ### Finite accuracy and efficient recovery
+- 60 ### Arithmetic checks
+- 68 ## Better phase and sharp denominator bound
+- 70 **Quarter-turn calibration.** It reduces the sufficient D from 402 digits to 200 at N=243. With the same lattice reduction, the new phase decoded all 8,190 nonempty binary stacks through length 12 and two length-1,000 cases (period four and bit-count parity) from rounded complex data. Here θ=π/4, i.e. a one-way gap of one eighth wavelength. The phase, sheet 
+- 72 Use integers p,q for M21,M11 before sheet normalization. Start at (0,1). Prepending x sends them to (xq+2ip,2q+ixp). Reduce modulo 3 in the Gaussian integers. In this field of nine elements i is nonreal. If p/q reduces to 0 or ±1, the new denominator remains a unit modulo 3 and twice the new ratio equals x modulo 3, since 4−1=3. This inductively reads every 
+- 78 ### Where the maximum comes from
+- 92 ### Prior method
+- 96 ## Coherent transfer and a signed path spectrum
+- 98 ### Interleaving in the bonds of an optical stack
+- 106 ### An exact optical transfer entry for a path with signed diagonal
+- 112 ### Nine sheets with equal transformed entry but unequal transmission
+- 118 ### Flipping the last sheet
+- 122 ### One phase suffices with the two complementary readouts
+- 128 ### Exact finite census of complementary optical data
+- 132 ### One coherent complex datum recovers every orientation
+- 138 ## A sharp threshold for reading the first sheet, and the resolution cost of reading them all
+- 147 ### Sign threshold
+- 157 ### Full-stack separation
+- 165 ## Exact minimum spacing for every length and every h≥1/√2
+- 173 **Last-sheet pairs.** Reverse the whole transfer product by transposition to evaluate its top left entry. Now the two choices for the original last sheet act on the same reversed prefix Stokes vector T,X,Y. Their normalized squared denominators are (CT±SX+1)/2. The product is
+- 179 **Earlier disagreement cannot win.** Write m≤n−2 for the shared prefix length and u,v for the suffix reflections. Set U=2(Re u,Im u)/(1+|u|²), and likewise V. Both vectors have length at most one, and their first coordinates differ by at least √2. Hence |U+V|≤√2 by the parallelogram identity. Also
+- 192 ### Attaining the optimal noise radius in linear many steps
+- 208 ## Unknown length changes the closest pair
+- 226 ## Graded mirrors and optimal design
+- 235 ### Why the extremizers persist
+- 243 Meanwhile E_N²≤2/[(t+1)t], with t≥3 t_m, so E_N H_m≤1/√6<√2−1. The bound follows from (t_m+1)²≤t_m(3t_m+1) for t_m≥1. At m=N−1 only one extra sheet is possible, and maximizing the denominator product still gives E_N. Thus the stopping rule also remains optimal.
+- 247 ## Arbitrary phases and irregular gaps
+- 255 ### Closest-pair reduction without periodicity
+- 259 For any prefix in physical order compute the reversed stack by successive prepending, with the appropriate gap rotation before each appended sheet in physical order. Its T equals that of the original by transposition. Before the final sheet denote its rotated coordinates by T,X,Y where X is the real component in unnormalized Stokes units. The last-pair dista
+- 269 ### Phase scan
+- 273 ## Continuous phase design solved for ten mirrors
+- 281 ### Global certificate
+- 289 ## Packing-rate recovery with a rational taper
+- 291 **A single complex reading at m+4 fractional bits per component recovers every sign word of every length from zero through N, where m=ceil(N/2).** One fixed sequence of sheet magnitudes works for every N. This design attains the disk-packing exponent for the full nonlinear transfer law. It changes the earlier design constraints by allowing the mirrors to bec
+- 297 Thus the first two pairs have strengths 5/42 and 5/96. In the single-scattering approximation the two signs of each pair encode binary digits on orthogonal axes. The cubic excess h_k−t_k reserves space for internal reflections. The encoder remains the actual lossless sheet model, with suffixes related by
+- 301 **Uniform margin lemma.** Every nonempty suffix satisfies x_j Re r_j ≥ g=2^(−m)/5. To see this let h=h_k at its first sheet. Each later pair's strength is at most half that of the previous pair. For any suffix, |r| is at most the sum of its strengths by disk addition (the maximum for a fixed next modulus s is (h+s)/(1+hs)). Hence every |r|≤4h_0=10/21.
+- 303 Compare r_{j+1} to the sum of its single reflections with successive powers of i. At a sheet of strength f the exact defect from the linear recurrence is −i x f r_next r_current. In a complete pair the two defects are bounded respectively by 12f³ and 6f³ using tail sums 4f,3f,2f. For the suffix starting just after j, even if a second sheet at strength h rema
+- 313 **Separation and decoding.** A shared prefix is a disk automorphism F. For any u,v in the disk,
+- 321 **Optimal exponent.** Any 2^N complex readings in the unit disk with minimum separation d admit disjoint open radius d/2 disks inside radius 1+d/2, forcing d≤2/(2^(N/2)−1). Also a grid with b fractional bits in the containing square has at most (2^(b+1)+1)² points, so exact discrimination takes b≥log₂(2^(N/2)−1)−1. The construction attains the optimum scalin
+- 325 ## Two binary terms suffice per strength
+- 333 ### Guard and rounding proof
+- 345 ### Why a correction matters
+- 349 ## Trading precision for frequencies
+- 351 **512 signs from 32 complex readings at 18 fractional bits per component.** Assume a nondispersive model with equal gaps and calibrated frequency-independent sheet magnitudes. Use all M round-trip phases z satisfying z^M=i. Let m=ceil(N/(2M)). For block k of 2M consecutive sheets, starting at zero, use
+- 357 ### Why the echoes do not spoil the frequency average
+- 371 ### Explicit example and arithmetic
+- 377 ## More than two states, including transparent sites
+- 395 ## Joint fabrication and measurement tolerance
+- 409 ## Recovering the stack with power detectors
+- 419 ### Exact branch limit
+- 423 ### Three extra fractional bits suffice
+- 429 ## Missing and corrupted frequencies
+- 431 **Any 31 of 32 frequencies can recover 496 signs at 20 fractional bits per component.** The construction reserves transparent sites or equivalently increases selected gap lengths. More generally choose 1≤K≤M. Place symbol j (zero-based) at physical position
+- 449 ### One missing tone has a simple decoder
+- 455 ### The precision price of a fixed number of lost or corrupted optical readings
+- 461 Put B=ceil(B⋆) and L=ceil(√B). The decoder above uses D=32MLB·2^ceil(N/(2K)). As M grows, B⋆−1∼(2M/π)^(r−1)/(r−1)! by replacing each denominator sine with its argument and summing the reciprocal factorials. Thus ceil(log₂ D)=ceil(N/(2K))+(3r−1)log₂(M)/2+O_r(1), with B⋆=2 at r=1. This is the explicit overhead of the construction. The counting argument fixes t
+- 463 ## Choosing a readout
+
+## 21_F-P2.md
+
+For K consecutive modes on an M-point grid, a cyclic interval of K samples maximizes every leading singular-value product of the inverse. We derive the smallest singular values through the first relative correction, separate fixed excess samples from proportional rectangular oversampling, and compute the exponential rate for the worst arbitrary rectangular selection. An explicit half-size kernel gives a certified enclosure of a singular value of order 10^−506487. A fixed number p of additional grid samples gains a factor asymptotic to (4M/π)^p/p! when placed at scaled Hermite roots. We quantify the loss from rounding these locations. A separate conditional calculation identifies the monic normalization needed for a finer rectangular prefactor.
+- 1 # Extremal Fourier Sampling and the Placement of Additional Measurements
+- 6 ## Abstract
+- 8 For K consecutive modes on an M-point grid, a cyclic interval of K samples maximizes every leading singular-value product of the inverse. We derive the smallest singular values through the first relative correction, separate fixed excess samples from proportional rectangular oversampling, and compute the exponential rate for the worst arbitrary rectangular s
+- 10 ## Sampling convention and main questions
+- 14 **Three size limits.** Write K for the number of modes, L for the number of observed rows, and σ_d for the dth smallest singular value. For L=K the ratio σ_(d+1)/σ_d grows as M. At fixed excess L−K=p, the smallest value gains a factor of order M^(p/2) if the new rows extend the original interval. The optimal placement theorem increases that gain to order M^p
+- 16 ## A Fourier extremum from quantum cohomology
+- 24 ### Minor dominance including its signs
+- 36 ### Sharp row-sum constant for missing tones
+- 54 ## The small singular values of a contiguous Fourier block
+- 67 ### Derivation by exact compound matrices
+- 101 ### Normalization and first correction
+- 116 ### Independent finite spectral enclosures
+- 124 ## Rectangular blocks with fixed excess
+- 134 ### Reduction to anchored minors
+- 148 ### Correction for the rectangular case
+- 166 ### Finite checks
+- 170 ## Unequal aspect fractions and arbitrary sampling sets
+- 180 ### Continuous model for the interpolation nodes
+- 194 ### Rounding with controlled products
+- 198 ### Arbitrary-row lower bound
+- 206 ### Consecutive-row upper bound
+- 210 ### Numerical stability and residual certification
+- 216 ## Conditional refinement for unequal rectangles
+- 229 ### Inputs and normalization
+- 231 Use [Geronimo and Liechty, Section 2, formulas (2.26), (2.32), (2.34)](https://arxiv.org/pdf/1901.03453#page=14) for monic polynomials on the centered arc. Translate their m,N,M to our M,L,K, respectively, and their band endpoint to b=2 arcsin s. The needed statements are the uniform monic interior-band formula on compact subintervals and the uniform off-arc
+- 239 ### Local kernel and all fixed d
+- 268 ### Checks against the original Gram matrix
+- 270 The higher-index computation extends the residual certificate using exact integer Gram contractions through the sixth trace power. For M=240,K=60,L=121 the ratios to the prediction lie in [0.99276524,0.99333239], [0.97247589,0.97419065], [0.93358168,0.93643637] for d=1,2,3. The two comparisons use nine and twelve rectangles respectively, all with odd L. The 
+- 272 ## Unequal rectangles with even row count under the same monic inputs
+- 276 **Continuing to the next node.** The exterior monic approximation is needed right up to that moving point. A compact-subset estimate alone would not justify this. In a fixed small disk about the limiting positive endpoint, replace the saturated outer part of exp(Mg) by the exact product of z−z_j over its grid cells. Here g denotes the complex logarithmic pot
+- 280 On all but an arbitrarily short arc of that circle around its crossing of the saturated segment, the difference from the analytic exterior factor F of the monic formula is O(1/M), with exponentially small subtractions. On the remaining part it is at most a fixed power of M. Apply the Poisson upper bound for log modulus to the difference on a smaller concentr
+- 282 **Kernel update.** With y equal to the added point the new kernel is C(z,w)−C(z,y)C(y,w)/(M+C(y,y)). Its diagonal at y before the update is exponentially larger than M by the same saturation gap and the positive limiting local kernel. In the previous Cauchy representation write u=τ(x), v=τ(x'), a=τ(πβ−π). Subtracting the normalized column at a from 1/(1−uv) 
+- 292 ### Diagnostic on the unequal-rectangle normalization
+- 298 At M=480, K=120, L=241 the ratio h_K/[s exp(2MU₀)] lies in [0.9977220558,0.9977220559]. For K=160,L=321 it lies in [0.9984347016,0.9984347017]. The possible extra exp(ℓ) factor with ℓ=2MU₀/K would be [0.4753832851,0.4753832852] and [0.7270562316,0.7270562317], respectively. These measurements distinguish the normalizations numerically. The convention in (2.3
+- 300 ## A million-by-million Fourier certificate
+- 309 ### Positive kernel
+- 327 ### Scalar normalization with explicit remainder
+- 340 ## All orders for the smallest singular value at half size
+- 348 ### Recursion
+- 368 ### A factorial bound
+- 372 ### Exact calculations and open large-order behavior
+- 374 The direct bivariate recurrence gave 28 terms. An independent arrangement for 144 terms divides the eigenfunction by W, placing W² into the integration measure. It sets the value of the new eigenfunction at zero to one, uses only even powers, and stores coefficients at order j as integers after multiplying by 8^j(4j)!. Exact divisibility is checked in the we
+- 378 For even M=12,…,120, consider truncation near the smallest term. The calculation chooses n minimizing the magnitude of term n among available orders ≥2 with the lower π endpoint for ranking, then compares the sum through n−1 to an independent direct Perron enclosure. At M=120,n=139 the residual (R−partial) exp(2ME)/M lies in [−4.2964320048,−4.2964320047], wi
+- 380 ## Optimal placement of a fixed number of additional samples
+- 384 **Placement rule.** Center the new rows opposite the middle of the observed band, at grid offsets √M times the p roots of the monic Hermite polynomial for Gaussian variance c/(4π), c=cot(πα/2). Round each to a nearest grid index. This gives
+- 390 **Continuous placements.** For all sufficiently large blocks in the indicated regime, placing the p samples at suitable true zeros of the (p+1)st smallest Fourier singular mode attains the **exact** interlacing ceiling. The zeros have the same limiting scaled offsets. This assertion is asymptotic in its existence threshold. It does not specify a minimum fini
+- 392 ### Inverse trace and the design polynomial
+- 420 ### Why true zeros attain equality
+- 432 ### Finite design comparison
+- 438 **Finite placement comparison.** For p=3 and K=M/2, each bracket encloses the minimum singular value divided by the leading prediction for the fourth singular value of the original square. Indices count from zero within the missing band.
+- 446 ### Exact finite placement check
+- 456 ## How accurately must the extra samples be placed?
+- 483 ### First displacement of the optimal continuous samples
+- 500 ## Scope of the sampling laws
+
+## 22_F-P3.md
+
+Two distinct strings of eight binary masses have the same entire fixed-end spectrum. We use continuant elimination to construct families with independent orientation choices and recover those choices from calibrated end amplitudes. A single subresonant measurement gives a sharp separation threshold for a nested family. We then characterize springs that are invisible to common endpoint forcing and exhibit equal spectra restricted to a specific mass contrast. The first such binary examples have length 24. Exact censuses through 32 fixed-end sites and 25 free-tip sites connect the observed exceptions to reversal, translation and joint constructions.
+- 1 # Spectral Twins, Invisible Springs and the Information at a String’s Ends
+- 6 ## Abstract
+- 10 ## Experimental distinction
+- 14 **Two notions of equality.** A fixed physical mass ratio specifies one line of diagonal labels a=2−x and b=2−t x. Equality along that line gives coincident natural frequencies at that ratio. Equality as a polynomial in independent a and b persists across contrasts. The eight-mass example has the stronger property. The twenty-four-mass construction singles ou
+- 16 ## Strings with identical spectra
+- 22 ### 1. First collision
+- 26 **The two arrangements.** Vertical dividers isolate the two separators from the repeated 12 blocks. Each digit is a mass in units of m.
+- 34 ### 2. Exact elimination and independent check
+- 44 ### 3. Every mode reads exactly one bit
+- 56 ### 4. Worked check
+- 60 ### 5. Highest mode and frequency crowding
+- 78 ### 6. Cancellation and its repair
+- 82 ### 7. Corrected bracket for §6
+- 86 ### 8. A single end carries an additive binary code
+- 96 ### 9. One drive, sharp tolerance
+- 110 ### 10. Reproducing the spacing
+- 116 ## A census and the first new mechanisms
+- 118 ### 11. Exhaustive spectral census
+- 127 ### 12. Mirror sums and a second-order obstruction
+- 143 ### 13. Uniqueness by doubling residues
+- 151 ### 14. Independent perturbation check
+- 155 ### 15. Spectral equality and a fixed change of basis
+- 159 ### 16. The first escape from interleaving
+- 165 ### 17. Translation invisible between blocks
+- 167 Place any number of §3 blocks of the same depth side by side with arbitrary single separator labels. The blocks can carry different bit vectors. Change each bit vector by the same vector, keeping every new entry binary. The determinant remains unchanged. Indeed all blocks have the same determinant and end-to-end inverse entry. Each separator loses the right 
+- 169 ### 18. Three modules in reverse order
+- 181 ### 19. Orientation differences
+- 185 ## A mass ratio that hides a joint
+- 187 ### 20. A twin at a specific nontrivial mass ratio
+- 201 ### 21. Exact contrast locus
+- 209 ### 22. Reversing a line of unequal modules
+- 213 ### 23. Finding the hidden joint
+- 219 ### 24. A spring invisible under common forcing
+- 230 ### 25. Arbitrary asymmetric strings with a blind central spring
+- 238 ### 26. Exactly half the modes stay fixed
+- 242 ### 27. Other blind springs
+- 246 ### 28. Reversed module order for free tips
+- 250 ### 29. Where a single reversal stops
+- 254 ### 30. A recursion that produces prime arm lengths
+- 262 ## Fixed-end and free-tip census totals
+- 264 ### 31. Completion of both censuses
+- 268 ### 32. Extended arm census
+- 272 ### 33. Which families overlap?
+- 276 ## What endpoint information adds
+
+## 23_F-P4.md
+
+The endpoint response of a positive elastic chain yields compliance moments and ordered pair sums. Five low-frequency coefficients locate two changed links on an arbitrary known mass grid. On a unit chain, k suitable quadrature drives recover k sufficiently small changes, while k−1 fixed tones can miss arbitrarily small reflected changes. The real derivative is a half-integer Fourier map. We show that its sparse inverse solutions at any fixed data have the same convex hull as those on cyclic intervals. A sine interpolation identity then gives the exact worst ℓ¹ error for every admissible grid size and every choice of per-tone error radii. We derive the corresponding Euclidean law, optimal precision allocations and an explicit nonlinear guarantee. An eight-mass experiment excludes all 34 alternative triples at a normalized noise level of 10^−8.
+- 1 # Locating Sparse Spring Changes with a Sharp Fourier Error Law
+- 6 ## Abstract
+- 8 The endpoint response of a positive elastic chain yields compliance moments and ordered pair sums. Five low-frequency coefficients locate two changed links on an arbitrary known mass grid. On a unit chain, k suitable quadrature drives recover k sufficiently small changes, while k−1 fixed tones can miss arbitrarily small reflected changes. The real derivative
+- 10 ## What must be measured
+- 14 **Choice of norm.** In §§16–18 the input is a separate modulus tolerance at each tone and the output is the total absolute compliance error. Sections 19–21 use a Euclidean data budget and Euclidean reconstruction error. Section 22 returns to separate modulus tolerances while retaining Euclidean reconstruction error. Different noise budgets therefore lead to 
+- 16 **Choice of support.** Each unknown change vector has at most k nonzero coordinates. Its difference from a second admissible vector has at most d=2k. Conversely any such real direction splits into a difference of two k-sparse vectors by partitioning its support. Sufficiently small common scaling preserves positive final compliances. This is why the local inv
+- 18 ## Inverting the low-frequency response
+- 20 ### 1. From a blind spring to its location
+- 26 ### 2. Five measurements for two defects
+- 40 ### 3. Arbitrary known masses and baseline, either sign of change
+- 52 ### 4. Direct decoder on a uniform chain
+- 65 ### 5. Why the second-order cross term matters
+- 69 ### 6. Error and correction
+- 73 ### 7. A position transform for any number of weak defects
+- 86 ### 8. Uniform nonlinear bound
+- 100 ### 9. Recovery and stability for k changes
+- 114 ### 10. Why k cannot be reduced
+- 118 ### 11. A worked three-defect inversion
+- 122 ## Direct sinusoidal measurements
+- 124 ### 12. Direct measurement at k tones
+- 140 ### 13. Nonlinear guarantee at finite frequencies
+- 154 ### 14. Fewer tones can miss reflected defects
+- 158 ### 15. Eight masses, three tones, explicit noise
+- 162 For each trial support S of size k, form the polynomial ∏_{j∈S}(z−z_j). Its ascending coefficients annihilate every length k+1 consecutive window of linearized rows on that support. Their absolute sum is at most 2^k. For data with per-tone normalized complex error ≤ε, accept a candidate only if every such sum applied to observed rows is ≤2^k(ρτ/(1−τ)+ε). The
+- 164 ## A support reduction for real Fourier inverse problems
+- 168 ### 16. Convex hull of sparse Fourier reconstructions
+- 171 **conv{x(J) : |J|=d} = conv{x(J) : J is a cyclic interval of d indices}.**
+- 174 **Proof.** First choose y generic so all d-subset solutions have no zero on their chosen indices, excluding finitely many proper hyperplanes. Maximize any strictly convex function on the finite set of solutions. For each missing index h, the unique dependence v up to scale on J∪{h} has alternating, nonzero coefficients by signed maximal minors. The vectors x
+- 176 ### 17. Sharp weighted ℓ¹ resolution at every grid size
+- 182 **Proof.** Enlarge to the full N-grid for an upper bound. For generic data maximize ‖x‖₁. On the exchange line of §16, the previously missing coordinate contributes |λ v_h| at x+λv, so opposite exchange directions cannot both be maximizing or lower by convexity and the strict slope jump at zero. The signed-minor argument of §16 therefore puts the maximizing 
+- 184 **Product formula.** Put α_j=(2j−d−1)π/N, d=2k. For all t_l=1 the constant is also
+- 190 ### 18. Nonlinear stability and sharp detector allocation
+- 198 ### 19. The hardest sparse changes in a vibrating chain
+- 204 ### 20. Dense defect resolution and a nonlinear noise radius
+- 212 ### 21. Extra tones and worst-case recovery
+- 218 ### 22. Exact error law for unequal detector tolerances
+- 228 ### 23. Optimal division of fractional bits between chain tones
+- 234 ### 24. Independent interval check of both sharp error laws
+- 238 **Three changes at six possible difference sites.** With k=3 and a common unit modulus bound on every tone, the table encloses L(N,6), the exact worst ℓ¹ amplification. N counts all links including the two walls. Each interval comes from the sine product with outward rounding.
+- 248 ### 25. Column bounds below the asymptotic regime
+- 252 ### 26. A single arbitrarily large defect
+- 263 ### 27. A sharp angular design
+- 267 ### 28. Finite amplitude checks
+- 271 ### 29. Context in prior work
+- 275 ## A global ambiguity for two tones
+- 277 ### 30. A strong-defect alias at both tones
+- 293 ### 31. Finding the alias
+- 297 ## Interpreting the reconstruction threshold
+
+## 24_F-P5.md
+
+We recover unknown internal compliances by integrating two endpoint impulse responses against positive exponential weights. A single geometric schedule of q rates distinguishes chains differing on at most 2q+1 links when a positive compliance floor is known. This support count is sharp. For k≥2 changes from a known baseline, a finite-list step and one adaptive scalar reduce the total to at most floor(k/2)+1 rates. Isolated changes permit the same count without a floor on their final values. We also distinguish the behavior of arbitrary prescribed rates from that of designed schedules. Any two distinct rates suffice for two changes. For every k≥4 a suitable symmetric baseline defeats any prescribed k rates. For three rates we derive short-span uniqueness theorems and isolate the remaining case.
+- 1 # Fixed and Adaptive Laplace Measurements for Sparse Elastic Chains
+- 6 ## Abstract
+- 8 We recover unknown internal compliances by integrating two endpoint impulse responses against positive exponential weights. A single geometric schedule of q rates distinguishes chains differing on at most 2q+1 links when a positive compliance floor is known. This support count is sharp. For k≥2 changes from a known baseline, a finite-list step and one adapti
+- 10 ## Measurements and unknowns
+- 14 ## Rate selection by available information
+- 16 **A fixed baseline and a bound on stiffness.** If every final compliance is at least r₀, use the geometric schedule in §16. For k changes, k fixed settings suffice. Section 24 adds one identifiable site to the comparison of two candidate chains. Section 25 then cuts the number of measured rates by using a final setting chosen from a finite list of predicted 
+- 18 **A fixed baseline without a stiffness bound.** For unrestricted changes, §23 gives k−1 adaptive rates for k≥3. For isolated changes, §26 needs only the minimum baseline compliance and gives the shorter adaptive count. Isolation means no two altered links are adjacent within any candidate.
+- 20 **Rates prescribed independently of the baseline.** Section 1 settles two changes globally. Sections 5–9 construct collisions for every prescribed list of k≥4 rates on a suitable chain. The short spans in §§13–15 concern the remaining three-rate problem. In this discussion the support of one candidate is measured from the baseline. The span used in the coinc
+- 22 ## Endpoint reduction
+- 24 ### 1. Two arbitrary Laplace rates work globally
+- 28 **Theorem.** If two chains differ on at most four internal links, identical two-port matrices at any two distinct positive rates imply equal compliances. Hence a known baseline with at most two altered internal springs admits global recovery, with no restriction on defect strength beyond positivity.
+- 30 **Transfer formulation.** Write t=s² in the algebra below. Let F_j=(u_{j+1}−u_j)/r_j be the oriented force. Start at the left endpoint with (F₁,t u₁)=((tm₁+1/r₀)u₁−f₁,t u₁). Across link j, t u increases by t r_j F_j; across an unloaded interior mass i, F increases by m_i(t u_i). The right terminal state is (f_n−(tm_n+1/r_n)u_n,t u_n). Thus a compliance contr
+- 36 **Four positions.** Pad the difference set to four in order. Regard the force as the new potential. The upper shear is a series resistance m_i and the lower shear is a shunt t r_j to ground. This follows directly from the two increments above. Between successive retained positions eliminate all common interior sites by Schur complement. Each gap is a two-ter
+- 44 ### 2. Finite inversion and an adaptive scalar
+- 48 ### 3. One measurement can leave two positive answers
+- 54 ## Constructing exact failures at four or more rates
+- 56 ### 4. A failed extension by positive determinants
+- 62 ### 5. A change of sign with physical meaning
+- 72 ### 6. Reducing the sign change
+- 85 ### 7. Four arbitrary rates can fail
+- 93 ### 8. A verified 11-mass example
+- 104 ### 9. Extending the obstruction
+- 108 ## What three rates determine
+- 110 ### 10. Why the mirror construction changes at four
+- 132 In a fixed set of up to three reflected position pairs, absorb the symmetric part of any changes into the baseline. The diagonal-difference map vanishes identically at zero antisymmetric part. Its derivative in antisymmetric coordinates has full column rank by the preceding result and §5. Local uniqueness with the symmetric coordinates as parameters follows 
+- 134 ### 11. Finite asymmetry probe
+- 138 ### 12. Three unequal pairs reaching the center
+- 153 ### 13. Three arbitrary positive rates suffice on five consecutive possible links
+- 165 ### 14. A general bound on the number of common rates
+- 171 ### 15. Six consecutive positions with an equal interior product
+- 183 ## Choosing rates that distinguish all candidates
+- 185 ### 16. A universally separating schedule from a stiffness ceiling
+- 187 **The main design result.** An upper bound on link stiffness changes the rate-selection problem. Suppose the positive masses and the two wall links are known. Let m₀>0 be a lower bound on bead masses and r₀>0 a lower bound on final internal compliance (in this section the subscript 0 denotes a bound). A defect may stiffen or soften a link. Choose k positive 
+- 193 **Proof by force products.** Use the dual transfer of §1. For a fixed t=s² propagate (F,b) with b=t u from (1,0) on the left. In a second candidate propagate with the same starting state. At a shunt the oriented area of the two column states increases by t times the compliance difference times the force product. A common mass preserves area by determinant on
+- 209 ### 17. The number of rate samples is sharp
+- 213 ### 18. Arbitrarily narrow relative rate bands
+- 223 ### 19. A direct test on the previously hidden pair
+- 227 ### 20. A finite stopping bound for the high-rate inverse
+- 237 ### 21. Three changes from two adaptively chosen rates
+- 249 ### 22. Twenty exact survivors
+- 253 **Decision sequence for the example.** Write G(t) for the measured two-port matrix and g(t) for its left diagonal entry. All seven masses are one, the wall and baseline compliances are one, and the altered links are indexed from the left.
+- 263 ### 23. Strict advantage of adaptive rate choice
+- 271 ## A mixed force product and shorter schedules
+- 273 ### 24. One more identifiable link at the same probe budget
+- 275 Retain the known mass floor m₀, known positive walls and compliance floor r₀. Full endpoint matrices at q≥1 positive Laplace rates with s_l²=2·6^(l−1)/(m₀r₀) distinguish every pair of chains differing at most at **2q+1** internal links. This is sharp for predetermined rates over sufficiently long chains. In §17 take k=q+1 and n≥2k+1. Arbitrarily small reflec
+- 277 **Derivation.** At any measured t=s² propagate two force and slope solutions in the two candidate chains. The determinant of these columns increases at site j by t times the compliance difference times the product of the two forces. Common gaps preserve determinant. Equal complete transfers imply equal initial and final determinants for **any** pair of start
+- 281 ### 25. A shorter adaptive schedule and a list-size bound
+- 285 More generally if q<k and k≤2q+1, any two distinct survivors with change sets S,T must satisfy |S∪T|≥2q+2. If n−1≥k, pad each support to size k. Then any subset of size j=2k−2q−1 occurs in at most one padded support. Thus L≤binom(n−1,j)/binom(k,j). For q=k−1 distinct survivors must have full disjoint k-supports and L≤floor((n−1)/k). This connects fixed sched
+- 287 ### 26. Isolated defects with no final stiffness ceiling
+- 293 ## A finite menu for the last scalar
+- 299 ## Distinguishing prescribed rates from designed rates
+
+## 25_ONE-P1.md
+
+A detector sees the sum of four fading signals. How much measurement error would let three signals explain the same data? In a synthetic experiment with missing times and unequal, asymmetric error bars, the readings at **0, 1, 3, 10, 18, 45 and 120** preserve the entire 108-reading threshold to within 10⁻⁷⁹. The smallest error multiplier that allows three signals is between 0.01217720180604463437193062678797 and 0.01217720180604463437193062678798 in intensity units. No grid of possible decay rates was supplied.
+
+The general finding is a sharp **2k+1 reading rule**. On a compact positive factor interval with arbitrary distinct sample times, if no positive mixture of at most k decays can fit, some 2k+1 or fewer readings already exclude every such mixture. This even handles mutually inconsistent readings. For a physically consistent central trace, an improving exchange finds the most informative readings. The first clue came from consecutive readings. The nearest fit missed them alternately above and below, a pattern that can certify a result independently of how the fit was found.
+- 1 # Small certificates for positive decay measurements
+- 6 ## Abstract
+- 12 ## Model
+- 16 ## Worked measurement and independently checkable certificate
+- 24 ### Reproducing the seven-point certificate
+- 52 ## The opening calculation — exactly when a source disappears into measurement error
+- 58 ### Measurement law
+- 70 ## Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- 72 **For arbitrary closed bounded measurement intervals, a single positive mixture of at most k decays fits all the readings iff each group of 2k+1 readings admits such a fit.** Here positive mixtures include zero, factors lie in a common compact interval [a,b], 0<a<b≤1, and times are arbitrary distinct real numbers. Assume N≥2k+1. No physical consistency assum
+- 76 ### Removing consistency
+- 84 ### Sharpness
+- 88 ## Discovery beyond consecutive readings — a local test for a global fit
+- 92 **The distance to k positive decays is exactly the largest distance on any 2k+1 readings.** The global best trace is unique. A finite exchange procedure finds a witnessing subset by successively replacing readings.
+- 96 ### Derivation
+- 110 ## Transfer to imaging and finite detector windows
+- 120 ## Two uses of the short certificates
+- 126 ## Missing data — a sharp worst-erasure theorem
+- 130 ### The experiment with unequal budgets
+- 138 ### General law for regular or increasingly frequent sampling
+
+## 26_ONE-P2.md
+
+For consecutive moments, a positive matrix gives the first error level at which a source disappears. With log-concave widths an optimal precision schedule occupies a single block. Relative widths can instead favor alternate samples. A discrete Gaussian family identifies exactly four densities at which whole-reading allocation matches the limiting divisible optimum.
+- 1 # Buying precision in positive moment experiments
+- 6 ## Abstract
+- 10 ## Model
+- 16 ## Instrument design — which readings deserve precision?
+- 20 ## Discovery beyond consecutive readings — a local test for a global fit
+- 24 **The distance to k positive decays is exactly the largest distance on any 2k+1 readings.** The global best trace is unique. A finite exchange procedure finds a witnessing subset by successively replacing readings.
+- 36 ### Weighted law, including exact readings
+- 54 ### Continuous precision allocation
+- 64 ### Numerical enclosures and a polynomial check
+- 70 ### An allocation schedule independent of amplitudes
+- 80 ## Indivisible precision — no gaps, and a binary search
+- 104 ### Log-concave budgets, exhaustive checks and a golden-ratio exception
+- 112 ### Exploring successive budgets
+- 114 In all 24 binary enumerations the winning blocks also grew by adding one neighbor at each step. The numerical check screened 14,000 further deterministic cases (seed 13843, 2,000 for each k=2…8) using only the comparisons needed by unimodality. At budget one scan to the peak of R. Given the previous start j, exclude starts beyond j−1,j by the neighboring com
+- 116 ## From split schedules to a discrete Gaussian spectrum
+- 131 ### Small s, fixed N
+- 139 ### Many sources at fixed s — a theta law with an edge correction
+- 163 ## How much can a whole-reading design match divisible precision?
+- 171 **Only p=0, 1/2, 3/4, 1 can be attained by whole-reading schedules** in the sense of a sequence of binary designs approaching both the fraction and the divisible optimum. At 1/2 protect all even readings. At 3/4 leave just the readings 1 mod 4 (or 3 mod 4) unprotected. The four-step rule comes from a zero of a discrete Gaussian sampled halfway between sites.
+- 173 ### Finite bounds and proof
+- 188 ### Why the other densities cannot tie
+- 198 ### Finite instrument check
+- 202 **Interval tests.** A failed shifted LDL attempt with a pivot straddling zero cannot certify the upper endpoint. We use a successful factorization or a strictly negative pivot upper endpoint for sign decisions, and explicit ratios for the positive matrix tests.
+
+## 27_ONE-P3.md
+
+Discretizing the possible factors changes how many measurements can be necessary to exclude a sparse fit. We give sharp growth orders through four sources. For pairs of sparse spectra we derive the worst amplitude ambiguity via alternating extremizers. Under separation, unequal error allowances can make three sites harder to distinguish than four, and the construction persists at every sparsity of at least two.
+- 1 # Sparse positive spectra on finite and separated grids
+- 6 ## Abstract
+- 8 Discretizing the possible factors changes how many measurements can be necessary to exclude a sparse fit. We give sharp growth orders through four sources. For pairs of sparse spectra we derive the worst amplitude ambiguity via alternating extremizers. Under separation, unequal error allowances can make three sites harder to distinguish than four, and the co
+- 10 ## Model
+- 14 ## The continuous benchmark
+- 18 ## Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- 20 **For arbitrary closed bounded measurement intervals, a single positive mixture of at most k decays fits all the readings iff each group of 2k+1 readings admits such a fit.** Here positive mixtures include zero, factors lie in a common compact interval [a,b], 0<a<b≤1, and times are arbitrary distinct real numbers. Assume N≥2k+1. No physical consistency assum
+- 24 ### Removing consistency
+- 32 ## Discovery beyond consecutive readings — a local test for a global fit
+- 36 **The distance to k positive decays is exactly the largest distance on any 2k+1 readings.** The global best trace is unique. A finite exchange procedure finds a witnessing subset by successively replacing readings.
+- 40 ### Derivation
+- 54 ## A grid can destroy the short-certificate theorem
+- 63 ### Upper bound by slicing
+- 69 ### Lower bound by constructing many individually necessary readings
+- 83 ### Reproducible grid data
+- 87 ## When the candidate list needs more readings than it has entries
+- 97 ### Three sources — encoding two digits
+- 113 ### A cubic converts interacting shifts to one square
+- 143 ### Uniform rational certificate
+- 153 ## From feasibility to amplitude resolution
+- 157 ## R. Only sliding windows are needed for positive spectral dictionaries
+- 167 ## S. The worst separated continuum grid
+- 175 ## T. Removing the padding assumption by optimal row selection
+- 181 ## U. Moment grids with uniform tolerances
+- 185 ## V. Limits of the row comparison
+- 189 ## Three separated sites beat the upper packed four
+- 199 ## Y. The missing moment and its sharp offset threshold
+- 209 ## Z. Exact finite comparison across moment sign regions
+
+## 28_ONE-P4.md
+
+A delay sequence of optimal fitting errors identifies a positive exponential mixture under rational affine independence of its log factors. Complementary interpolation weights reveal individual losses of sensitivity. In a sliding-window format we characterize exact recovery from retained raw samples and exhibit exponentially many positive completions when information is lost.
+- 1 # Spectroscopy and coding from delayed error thresholds
+- 6 ## Abstract
+- 8 A delay sequence of optimal fitting errors identifies a positive exponential mixture under rational affine independence of its log factors. Complementary interpolation weights reveal individual losses of sensitivity. In a sliding-window format we characterize exact recovery from retained raw samples and exhibit exponentially many positive completions when in
+- 10 ## Model
+- 14 ### Measurement law
+- 26 ## Spectroscopy from the error thresholds alone
+- 40 ### Subset formula
+- 48 ### A uniqueness test that also sees hidden factors
+- 56 ### Constructing the inverse by subtracting resolved modes
+- 80 ## Complementary instruments — a moving pattern of invisible amplitudes
+- 92 ### Every pair crosses once, at a prescribed original factor
+- 104 ### Numerical trace
+- 108 ### A detector gain that hides all factor spacings
+- 118 ## Error thresholds as a data format — invertible or exponentially ambiguous
+- 126 ### Two missing samples can behave very differently
+- 138 ### B independent folds
+- 146 ### Direct checks
+- 150 ### If every sliding triple contributes a threshold, exactly which raw samples suffice?
+
+## 29_ONE-P5.md
+
+A common sequence of scalar biases and one terminal observation recover a rooted ball in a finite tree. The depth bound is sharp. We give deterministic schedules, a histogram decoder with an explicit error margin, and collisions at biases larger than every polynomial in tree size.
+- 1 # Reading a rooted neighborhood through reciprocal feedback
+- 6 ## Abstract
+- 8 A common sequence of scalar biases and one terminal observation recover a rooted ball in a finite tree. The depth bound is sharp. We give deterministic schedules, a histogram decoder with an explicit error margin, and collisions at biases larger than every polynomial in tree size.
+- 10 ## §1 | First collision
+- 18 ## §2 | Two ticks separate the twins
+- 22 ## §3 | Universal one-port tree identification
+- 28 ## §4 | Constructing a bias schedule
+- 34 ## §5 | A dangerous bias can be very large
+- 40 ## §6 | No polynomial safety threshold for a two-tick sensor
+- 56 ## §7 | Read all neighbor degrees directly
+- 66 ## §8 | Constant bias census
+- 68 A fixed bias 17+1/30030 at all fifteen ticks distinguishes every rooted unweighted tree through sixteen vertices by the final reading alone. Enumerate trees as in §1. Moving the root to a child replaces its parent by the remaining tree as a branch, sorted in the same size/index order. At each tick group by sorted neighbor colors, use one interval evaluation 
+
+## 30_ONE-P6.md
+
+We classify equal rooted responses on starlike trees, including pairs of different sizes. A calibrated loss at the unique junction turns one complex measurement into a full decoder. The drive boundary is sharp and the spacing of rooted types has a precise exponential dependence on the observation radius.
+- 1 # Starlike networks with identical echoes
+- 6 ## Abstract
+- 10 ## I. What the unloaded network hides
+- 12 ### §1 | First collision
+- 20 ### §2 | A nonlinear comparison
+- 24 ### §3 | One tree, two indistinguishable sensor locations
+- 32 ### §4 | Complete sensor ambiguity law for a starlike tree
+- 36 Let h be center degree. The center is identified by its two-step count. For other ports let distances to center be p≤q and distances to their own outer leaves A,B. Compare the two rays seen from each port to straight paths. The first degree discrepancy at distance d changes the count at time 2d+2 by the degree difference. Indeed the only affected walks then 
+- 55 ### §5 | A hidden larger network can imitate a smaller one forever
+- 65 **Existence.** The sum of incident branch responses at the root is x−1/R_v. Set u=r_k using §8 notation. For the large tree r_{k−1}=x−1/u, r_{k+1}=1/(x−u) and r_{2k+1}=(1−u²)/(x−2u) by the path recurrence. Its incident sum is (1−u²)/(x−2u)+u(x−u)/(x−2u)=u+1/(x−2u), the small tree's sum. The two sporadic identities are checked by exact walks through the large
+- 67 **§6 | How the families appeared.** The numerical check enumerated noncentral ports via exact path messages. At x=3 through size 40 for h=3 there were 48060 different readings and ten repeated entries. The other sweeps (h,size bound,x)=(4,30,3),(5,30,4),(6,26,4) gave 30526,44541,19520 distinct readings and zero repeats. An independent check repeated the h=3 
+- 69 ### §7 | Exhaustion of all rooted starlike aliases
+- 81 **First visible term.** If A<p the leading term is −z^A. If A>p it is g z^p. If A=p it is (g−1)z^p unless g=1. The two positive possibilities at the same leading order with different g cannot coincide. For A=p and g≥2 the next coefficient is g²+1−n₁≥g²−g, where n_j counts other arms of length j. With A>p and leading coefficient g−1 it is at most (g−1)². When
+- 83 **Common p and g, unequal tails.** Take A<A′, both larger than p. Let primes mark the second tree. Write r=A−p≥1. Subtraction gives
+- 93 **Exceptional root p=A, g=1.** The remaining possible partner has visible order q=p+1. Write its tail as A′. An ordinary root with A′=q and g′≥2 is impossible because the exceptional next coefficient is at most 2 for n₁=0 and at most 1 for n₁=1, below g′²−g′ at the corresponding leading coefficient 2 or 1. These bounds follow by expanding W through z^{p+2}. 
+- 108 For p≥2 and c=2 the partner has at most one unit arm among B′, and its long arm is strictly longer than 2p. Its arm lengths sorted increasingly dominate (1,2,2p), contradicting equal top eigenvalues. For c=3 both other arms are at least two. The transfer from lengths (1,3) to (2,2) strictly increases the response sum by decreasing increments r_{j+1}−r_j=1/(P
+- 112 ### §8 | One linear drive suffices above a sharp threshold
+- 120 **Proof and readout algorithm.** Write x=t+1/t with 0<t<1 and z=t²≤z₀<3/10. The branch response of a path of length j is
+- 150 * It remains to take p=A and h=3 with third arm length c. Here T strictly increases in q and decreases in B. This follows from the factors (1−z^{q−p})/(1−z^{p+q}), (1−z^q)/(1−z^{p+q}) and (1−z^{B+1})/(1−z^{B−p}). Also H=r_c increases with c. At q=p+1 and B→∞ the limiting T is (1−z^{p+1})²/[(1−z)(1−z^{2p+1})]. For p≥2 this exceeds 1+z because z²>2z^{p+1}. For
+- 154 ### §9 | Sharpness and the scale of the last collision
+- 167 **Prediction check.** Independent elimination checks the prediction by recursively eliminating the two sides of each port with the normalized update r/t↦1/(1+z−z r/t). For each h=3,4,8,32 and p=16,32,64,128 it encloses both predicted points z₀+(K±10^−6)z₀^p. At every lower point the first minus second normalized response is strictly negative and at every upp
+- 169 ### §10 | A smaller tree predicts when two sensors agree
+- 185 **Derivation.** Use the path polynomials and deleted difference uP_c−vP_{c−1} of §4. In its (p,q,B,c) notation the rows are (1,2,m,2), (1,3,m,1), (2,3,m+2,1). Every term depends on m through just one path factor and hence satisfies H_{m+1}=xH_m−H_{m−1}. At m=3 and 4 direct substitution in all three gives x−x³ and −1+3x²−x⁴. These are −F₃ and −F₄ on extending
+- 187 ### §11 | Why the exceptions are periodic
+- 197 It remains to check P₂,P₆,P₄ respectively. At x=2cos(kπ/(s+1)), a zero of P_s, advancing the recurrence s+1 places multiplies any solution by (−1)^k. A single period suffices. For reproducibility, the monic gcd of F_m with each path polynomial, computed from F₃=x³−x,F₄=P₄ by ordinary division, is
+- 205 ## II. Practical single-reading decoders for one junction
+- 207 ### §12 | One complex datum, arbitrary arm lengths
+- 211 **Model.** A finite simple unweighted tree has exactly one vertex c of degree h≥3. Only an upper bound D≥h is required. Let A be its adjacency matrix. Drive an unknown vertex v and measure the complex response at v. The junction alone carries unit loss in the normalized equation
+- 217 **Result.** At every x≥(D+1)/√D the one complex number R identifies the entire rooted tree up to isomorphism. The sharpness statement concerns a uniform half-line of drives (§13). The following decoder uses no list of candidate trees.
+- 234 **Worked example.** At t=1/2, x=5/2 and D=4, the nine-vertex tree with arms 1,2,5 has two ports giving identical undamped readings at every regular drive. At distance one on arm two the loaded R is 7726430/13122403 + i·1690000/16871661. At distance two on arm five it is 25727290/39367209 + i·462400/16871661. The decoder returns (p,a,other lengths)=(1,1,(1,5)
+- 236 **Independent construction check.** The forward calculation explicitly builds each graph and recursively eliminates all vertices toward the driven port using exact Gaussian rationals. The decoder receives only t and R and uses exact rational recurrences with checked integer square roots. The calculation includes six worked cases and three exhaustive sweeps o
+- 238 ### §13 | Sharp drive boundary
+- 250 **Finite check.** The numerical check evaluates the path recurrences directly at normalized shifts 1−z₀²±10^−6. The calculation columns are D,j,trits k,sign and lower/upper integers for D r_{j+1}−r_j−(D−1)r_{2j+1} in units 3^−k. For D=3,4,9,16 both j=16 and j=64 had signs +,−. **§18.** All four j=4 cases gave +,+. The fixed narrow asymptotic bracket misses t
+- 252 ### §14 | The finite correction to §18
+- 256 ### §15 | How much precision does the measurement need?
+- 270 ### §16 | One real reading with junction stiffening
+- 279 **Separation equations.** Use a for the tail length, p for junction distance, m for the number of other arms and h′=H/t=Σ(1−e_b), summing over their lengths. Define E=2−(x−1/R)/t. At the center E=2+K/z−h′>2 and §12 applies directly to h′. Otherwise
+- 296 ### §17 | Certified real-data tolerance
+- 304 **Reproduction.** The numerical check uses outward trit arithmetic on the forward response. Exact rational interval decisions act on the box enlarged by ε on each side. Each decision accepts the unique branch whose interval intersects the uncertainty box. The gap bound ensures no second branch can intersect. The catalog runs recovered 1863 cases for D=3,t=1/
+- 306 **Prior work and scope.** [Inverse Problems for Trees](https://link.springer.com/chapter/10.1007/978-3-662-67872-5_20) describes boundary reconstruction on metric trees. The present derivations concern a finite adjacency model with a specified local junction change.
+
+## 31_ONE-P7.md
+
+One sensor can recover every junction, connecting length and ordinary arm of a finite unweighted tree, including the position of the sensor itself. The experiment needs a common stiffness control at junctions. For arbitrary branching it also uses a separate adjustment at every terminal junction except one. **Omitting two can hide an entire branch**, even if the experimenter sweeps every frequency and exterior control.
+
+The smallest example found here that defeats all common junction stiffness sweeps has just **three junctions and 14 vertices**. On this tree the two sensor positions below give identical readings at every regular drive. Each dash is an edge. Each junction has two additional leaves and R has a third leaf.
+
+    L — o — v — C — o — w — R
+            ↑           ↑
+         port v      port w
+
+At normalized detuning 5/2 and common stiffness one, both readings equal 84410/133089. Replacing that common stiffness by degree minus two separates them. More generally one individually controlled end suffices for a junction chain of any length. The obstruction is sharp in the number of junctions. With at most two junctions common loading alone suffices.
+
+**What is measured.** A dr
+- 1 # Mapping a branching network through one sensor
+- 6 ## Abstract
+- 18 **What is measured.** A driver acts at the same vertex where the displacement is read. Each experiment returns one diagonal entry of an inverse matrix. Its response to a local stiffness increment reveals how strongly the sensor couples to that location. Paired increments give the transfers between locations with no sensor there. This turns one observation po
+- 20 **What was tested.** A seven-junction example recovered a missing path from 150 readings per port. A second placement forced the decoder to delay a removal when an unseen connection was present. On a 39-vertex example 945 settings sufficed to fill a table of 1395. All 435 withheld predictions agreed. The first operating point on this larger graph exposed a n
+- 24 ### §1 | Recovering ordinary arm lengths
+- 43 **Worked example.** At t=1/2, x=5/2 and D=4, the nine-vertex tree with arms 1,2,5 has two ports giving identical undamped readings at every regular drive. At distance one on arm two the loaded R is 7726430/13122403 + i·1690000/16871661. At distance two on arm five it is 25727290/39367209 + i·462400/16871661. The decoder returns (p,a,other lengths)=(1,1,(1,5)
+- 45 ### §2 | Separation of arm sums
+- 49 ## I. One-port reconstruction and its boundary
+- 51 ### §3 | One-port reconstruction theorem
+- 61 #### Recover the response between the unobserved terminals
+- 69 #### Recover the junction tree
+- 84 #### Detect the missing path while removing leaves
+- 100 ### §4 | Locating the observing vertex
+- 108 ### §5 | Worked hidden-branch reconstruction
+- 116 ### §6 | Why leaving two arbitrary terminals unmarked can fail
+- 120 ### §7 | Moving the actuator exposes the hidden branch
+- 124 ### §8 | Corrected load range for multiple junctions
+- 134 ### §9 | Failure that exposed the missing condition
+- 138 ### §10 | The smaller pilots meet the local positivity requirement
+- 142 ### §11 | Reducing the number of paired settings
+- 154 ### §12 | Corrected sweep and withheld readings
+- 158 **§13.** For the larger case the calculation records 39 vertices, 15 junctions, eight tags 0…7 and an unmarked terminal at index 14 which serves as the port. The tags sit two at a time on junctions 8 through 11, connected through junctions 12 and 13. At u=0 the full pair list yields six distinct branching ancestor classes. All 28 pairs at this first load are
+- 162 ### §14 | Reuse the pilot even when the positive branch fails
+- 168 ### §15 | Stop without knowing the number of junctions
+- 182 **§16.** It takes the positive-range pilot samples u=1…30 and adds direct values at 31,32. Exact elimination on the nested 16-by-16 table gives leading rank drops matching all 45 reduced degrees above. The resulting per-pattern stopping rule would use 5·20+24·26+16·32=1236 measurements instead of 1440 when assigning 32 to every pattern. This is a different d
+- 184 ## II. How much individual control is necessary?
+- 186 ### §17 | Two junctions with identical tunable loads
+- 192 **Geometry of the readout.** Define w_j=1/P_{j−1}² for positive j using §1. An unloaded path of d edges between retained vertices contributes r_{d−1} to each diagonal subtraction and coupling magnitude 1/P_{d−1} by elimination. Ordinary arms contribute their r_b. A junction's reduced diagonal is u+λ where λ=x minus all its incident subtractions. Every unknow
+- 207 **Worked merger (local positivity in §10).** At x=5/2 with p=1,q=2, three unit arms on the first side and two on the second, λ₁=λ₂=13/10. Then S=2/5+(29/25)/(u+13/10). The five values R(0…4) are 130/157,230/367,330/577,430/787,530/997. The mass 29/25 recovers 1 and 2 directly. A pole count alone would undercount the junctions.
+- 211 ### §18 | A chain of junctions from an end
+- 219 ### §19 | The sharp obstruction at three junctions
+- 223 **Mechanism.** Let a=r_k, b=r_k−r_{k−1} and U=x+u−2r₁−2r_k. The edge coupling after elimination has square w_{k+1}=ab and w_k=b/a by the path determinant identity. On deleting either sensor the isolated junction has pivot U+a+b. The remaining pair has diagonals U+a,U+b with the first nearest the sensor for the left experiment and the second nearest for the r
+- 229 **Independent evidence.** At k=2, x=5/2,u=1, both diagonal readings are 84410/133089. **§30.** Replacing unit load at junctions by degree minus two gives 4379430/7528247 and 4326630/7528247. This separates this example. We verified k=2,3,5,10 by 128-trit verified matrix solves. Rows give k, load mode, port, midpoint-system candidate and integer interval endp
+- 237 ### §20 | Repair with one marked terminal junction
+- 249 ### §21 | Replace a whole load sweep by one fixed rational reading
+- 257 ### §22 | The entire tagged experiment in one rational reading
+- 261 **Why terms through degree two suffice.** As functions of the extra tags s at zero, the value and derivatives of the port inverse obey
+- 267 **Encoding.** Use the normalization of §21, with a formal variable τ in x=τ+1/τ. Each unpaired junction factor now has at most four terms. Put
+- 278 ### §23 | Precision cost in the 14-site example
+- 286 ### §24 | The precision price of driving two junctions together
+- 290 **Where the loss happens.** Put the sensor midway between two junctions two edges apart. Put ordinary arm lengths n=L−2,n+1 at each junction. Compare with two short arms at one and two long at the other. With δ=r_{n+1}−r_n and a=x−r_n−r_{n+1}, the mixed incident sum S=x−1/R at equal load u is 2/(a+u), whereas the other is 1/(a+u+δ)+1/(a+u−δ). The difference 
+- 292 **Uniform extraction of low moments.** All comparisons below are up to positive constants independent of L. S and R differences are comparable for fixed bounded controls: pivots are bounded above by x plus the largest load and below by the positive root bounds of §8. In the formulas of §17, S has reduced-matrix denominators (before pole cancellation) monic i
+- 294 **Reduction to one geometry.** A linear term detects a junction port. At a nonjunction the total mass is w_p or w_p+w_q as in §17. Since successive weights decrease by a factor <z, unequal one- or two-term masses have gap at least a constant times z^L by canceling common terms first. A missing zero-distance case is distinguished by the linear term. For a tai
+- 302 ### §25 | Why unequal distances cannot produce a worse exponent
+- 316 **Cubic moment range.** Put c=w_p/(w_p+w_q). Normalize by the total mass. The mean μ and third central moment c(1−c)(1−2c)(λ₁−λ₂)³ are bounded polynomial combinations of normalized raw moments. If the mean difference is at least half the second-side change, the first moment suffices. Otherwise the difference of the two signed spreads λ₁−λ₂ is at least half t
+- 318 **Remaining range.** Now β>q+2r. Strip off z^α from E. Through degree β its coefficients are those of
+- 326 **§26 | Exploratory route.** Before the parity argument, we tested truncated coefficient-column independence by elimination modulo 1009 over 1≤r≤50, r<q≤floor(3r/2), q−floor(r/2)≤p≤r. It printed no rank failures. The parity argument covers the entire required range.
+- 328 ### §27 | Direct measurement and the recovered tiny gap
+- 338 ## Additional exact constructions
+- 345 ### §28 | A complementary chain design using repeated control classes
+- 347 **§29.** A periodic three-class assignment was considered initially. Its direct prefix test fails: looking out from a central junction in the repeating word 012, the two length-three outward prefixes have identical letter counts. This obstructs that coefficient test. Identifiability for that periodic rule is left open.
+- 355 **Most useful next question.** What is the sharp worst-case spacing of the many-junction tagged experiment at bounded drive and stiffness? §24 settles the two-junction scaling. §23 gives an exact one-reading construction for larger graphs with a very high precision cost. The paired terminal experiment provides a direct route to studying finite-resolution rec
+
+## 32_ONE-P8.md
+
+For scalar positive rational responses we identify the exact number of evaluations needed to certify a pole count without an order ceiling. An alternating perturbation of a Hankel pencil gives the distance to fewer visible poles. Finite exchange and a compactness argument give short optimality certificates even for continuous load sweeps.
+- 1 # Positive resolvents from irregular loads
+- 6 ## Abstract
+- 10 ## A measurement model
+- 14 ## 1. A sharp stopping rule for positive rational responses
+- 28 ## 2. Measuring unresolved spectral weight from noisy loads
+- 34 ## 3. Exact minimax distance to fewer visible poles
+- 42 **Derivation.** Both quadratic forms are positive definite by node counts. The square test gives necessity by applying the competitor's annihilator. Write L for the moment functional of the indicated corner, subtracting the known background beforehand when applicable. The unshifted Hankel form through degree q is positive semidefinite singular. Its shifted f
+- 46 ## 4. Four loads and an exact distance certificate
+- 50 ## 5. Exchange on arbitrary finite load sets
+- 56 ### A certificate a second observer can verify
+- 60 ## 6. A finite certificate for a continuous instrument sweep
+
+## 33_TWO-P1.md
+
+A random walk can be close to uniform long before it becomes exactly uniform. At the step that makes the probabilities equal, the fractional digits needed to store them can drop by nearly the whole length of the walk. On a ring of m=3^a sites, draw a fresh list of three independent uniform jumps at each time. Freeze the lists and start the walker at zero and let it choose independently and uniformly among each list’s entries. The distribution passes through total variation distance 1/e near step `a` as `a` grows, but reaches exact equality only on the scale m². Just before equality, almost one ternary fractional digit per step is still needed. The next step reduces that to exactly `a` digits.
+
+Throughout, p denotes a prime and logs are natural. Total variation distance is half the sum of absolute differences between corresponding site probabilities. The cumulative distribution function (CDF) of the exact mixing time gives the probability, over schedules, that the walk has become exactly uniform by a given step.
+
+A menu is the list of permitted translations at one time. Entries may repeat. A Fourier direction survives when its Fourier coefficient remains nonzero after the indicated 
+- 1 # Approximate uniformity, exact mixing and the last digit
+- 6 ## Abstract
+- 12 A menu is the list of permitted translations at one time. Entries may repeat. A Fourier direction survives when its Fourier coefficient remains nonzero after the indicated steps. Grouping directions that reduce to the same one modulo p gives a chart. All menus are sampled with replacement. Uniformity refers to the distribution conditional on the menus. Stora
+- 14 ## How the pattern appeared
+- 18 ## Discovery
+- 22 ## Exact rule
+- 30 ### Derivation
+- 38 For the original unit walk and m with a nontrivial prime-to-three part, y^(2n) times a monomial is nonzero modulo (3,x^m−1), since x^m−1 has a factor coprime to y of positive degree. Thus the least scale remains n. For m=3 uniformity holds after one step and the scale stays one.
+- 40 ## General solution for arbitrary menus, including repeated destinations
+- 52 ### Finite verification
+- 56 ## Two clocks for random mixing
+- 60 ### The first clock works on every finite Abelian group
+- 68 **Counting argument.** Take one or two independently uniform test sites, independent of all menus. Calculate a fixed joint factorial moment of their word counts, of total order k. Its tuples are ordered words distinct within each site. A word imposes a row equation on independent uniform group elements, one coefficient 1 per time block at the chosen letter a
+- 74 ### Exact equality clock and digit cost
+- 88 ### Data
+- 101 ### Sharp binary boundary
+- 107 ### A second resolution of the digit law
+- 111 ### Fluctuations around a savings level
+- 119 ### Testing the savings predictions
+- 134 ## A single step erases nearly the entire denominator
+- 142 **Beyond cyclic groups.** For groups with several cyclic factors, how can the remaining cost of perfect randomization be read from the menus without listing all points? The Poisson calculation still applies, while the single cyclic chain of digit levels used by the exact algorithm has changed.
+
+## 34_TWO-P2.md
+
+Exact mixing of random translation menus is an extinction event for Fourier characters. We derive a hierarchy of finite bounds, an entropy criterion for the leading time and a two-block transition with a periodic lattice correction. A dimension average extracts its harmonics from the actual mixing probability.
+
+For an independent three-entry menu drawn afresh at each step, the approximate mixing profile depends on the number of sites. The time to exact equality also depends on their group structure. The table compares three groups with m=3^a sites.
+
+| Geometry of the m sites | Typical time to exact uniformity | Transition |
+|---|---|---|
+| One ring, m=3^a | order m² | unequal coupons |
+| a ternary coordinates | a log(3)/log(9/7) to leading order | bounded step width |
+| One 9-cycle and a−2 ternary coordinates | 9(a−2) log(3)/log(9/7) | Gaussian width of order sqrt(a) |
+
+Throughout, p denotes a prime and logs are natural. Total variation distance is half the sum of absolute differences between corresponding site probabilities. The cumulative distribution function (CDF) of the exact mixing time gives the probability, over schedules, that the walk has become exactly uniform by a given
+- 1 # Extinction of Fourier directions in finite Abelian groups
+- 6 ## Abstract
+- 8 Exact mixing of random translation menus is an extinction event for Fourier characters. We derive a hierarchy of finite bounds, an entropy criterion for the leading time and a two-block transition with a periodic lattice correction. A dimension average extracts its harmonics from the actual mixing probability.
+- 20 A menu is the list of permitted translations at one time. Entries may repeat. A Fourier direction survives when its Fourier coefficient remains nonzero after the indicated steps. Grouping directions that reduce to the same one modulo p gives a chart. All menus are sampled with replacement. Uniformity refers to the distribution conditional on the menus. Stora
+- 24 ## Changing the group changes the exact clock
+- 32 **Criterion and calculation.** Uniformity is equivalent to vanishing of every nontrivial Fourier coefficient by finite Fourier inversion. For a character of order P=p^i, evaluate its underlying surjective form modulo P. The cyclotomic argument above says a menu kills this coefficient exactly when its projected entries form a full order-p coset. This happens 
+- 34 **Counting surviving directions without overcounting lifts.** Write w=1−u. Let I_k count ordered surviving k-tuples independent modulo p. Their expected number tends to s^k since independent tuples are asymptotically L^k (avoid bounded spans in F_p^d) and their projections are independent by a unit minor. It suffices to bound extensions by a distinct directi
+- 50 ### Exact finite census
+- 63 ## The full rank–exponent transition for equal cyclic factors
+- 69 ### At most b² coordinates
+- 77 ### More than b² coordinates
+- 85 ## One longer factor produces a Gaussian transition
+- 99 ### Why random thinning is exact
+- 109 ## Exact finite algorithm for the Gaussian regime
+- 126 ### Relation to subset sums and next direction
+- 130 ## Several long factors give a maximum of correlated normal variables
+- 144 ## Two growing blocks and a change of mixing mechanism
+- 158 **Chart structure.** There are C projective directions modulo p on the long factors. For each fix a unit pivot and change long coordinates so that direction becomes the first coordinate. Its normalized lifts are exactly the forms x₁+pβ·y with β in (Z/P)^D and y consisting of the other long coordinates reduced modulo P and all short ones. Thus every chart has
+- 160 **Second moment.** Conditional on A, the ordered pairs with β differences having image size R=p^l have at most L R^D choices, 1≤l≤b. For R=P the projections are independent. Otherwise given that a first list is killed, the second is killed with probability at most v_R=(p−1)!/R^(p−1) by the shifted subgroup calculation. Hence given first survival the second s
+- 166 ### Two regimes in the leading time
+- 178 ### Exact finite thresholds and a large discrepancy
+- 206 ## Resolving the critical window for ternary blocks
+- 216 **Localization.** Write f(a)=min(1,Lw^a), g(a)=1−exp(−Lw^a). They satisfy (1−1/e)f≤g≤f. Cases M_n→0 or infinity follow from the finite bounds. Pass to a subsequence with M_n tending to a finite positive limit m₀. Then B_n is bounded above and away from zero. Monotonicity and the rate function give n/log L→t with J(t)=c>0. Under the probability measure on act
+- 222 **Exposing an independent tuple.** Fix k distinct charts independent over F₃ in the long coordinates. Transform the long coordinates by an invertible matrix modulo nine so that the first k low directions are coordinate projections. Subtract the first menu entry everywhere. At each time the two remaining translations give for each of the k coordinates a low p
+- 228 **One chart given the other low sequences.** Fix any such good U. With probability taken over V, its conditional success probability differs from g(A_i) in mean absolute value by o(f(A_i)), uniformly as n grows. To see this, take either one or two independent replicas of the chart’s high sequence sharing V. Count surviving lifts in each replica. A lift carri
+- 236 **Dependent extensions.** A distinct chart in the span has a low pair that is a linear combination of j≥2 of these k pairs. Under the product pattern law at x* its active fraction is
+- 250 **Calibration.** To use the formula numerically the first Poisson argument is a conditional approximation in the limit. For finite guaranteed bounds use B_n or the exact mask enumeration instead. The result concerns independent uniform menus and fixed p=P=3, with log C/log L tending to a positive constant.
+- 252 ### Reading the critical law as a time correction
+- 277 ## A periodic effect hidden eighteen decimal places down
+- 293 ### Deriving the coefficient
+- 301 ### Why the expansion transfers from M_n to perfect mixing
+- 315 ### A stronger transfer estimate at the crossover
+- 329 ### Reproducible arithmetic for the crossover
+- 346 ### The next term and the missing even powers
+- 359 **Derivation.** In the local binomial expansion in standardized coordinate z, write H_j φ=(−1)^j φ^(j) for the probabilists’ Hermite polynomials. The mass divided by grid spacing 1/s is φ times
+- 367 **Check.** For |Δ|≤1 the two omitted tails |j|>240 have individual masses at most (7/9)^(|j|−1) and |P(m)|≤10(|j|+3)^3 there. The majorant ratio is below 4/5, so the combined bound 100·244³·(7/9)^240 is below 10^(−12), included before division by √(2π). At D=100000, the cubic coefficient lies in [−9.2308330905,−9.2308323415] and the remaining discrepancy lie
+- 369 ### Independent Fourier check and the size of the full oscillation
+- 387 ## Binary blocks need a different inner probability
+- 395 ### Private rows give independence in the limit
+- 401 When a_i≤D+o(n), after this exposure the unexposed rows are independent across charts and remain uniform even after the pivot subtractions. By invariance under column changes the final rank law depends on the exposed rows only through their rank. Given all exposed blocks of full row rank, the law for each is therefore the same up to exponentially small error
+- 405 ### Why the distinction persists
+- 415 ### A partial theta series and an exact product
+- 445 ### Finite checks and a faster way to calculate the binary mark
+- 456 ## Arbitrary finite Abelian p-groups via successive conditioning
+- 458 The multi-block question has a general solution for finite probability bounds and the leading time at fixed exponent. The fine critical profile beyond two growing blocks remains open.
+- 468 **Pair property.** For any two leaves branching into distinct children of a node at depth i−1, restrict both forms to the parent kernel and divide by p^(i−1). These map onto Z/p^(j−i+1) and have distinct kernels modulo p. The pair is surjective modulo p and hence onto the full pair, since two image vectors with unit determinant generate it. Conditional on th
+- 470 ### Two scalar recursions
+- 483 ### Leading time at any fixed exponent
+- 496 ### Certificates at several depths
+- 510 ### When does the ordinary mean give the right leading time?
+- 524 **Each intermediate depth can be decisive.** Put f₀=0 and f_b=1. The increments of f are strictly positive and strictly increasing. For l<b write x=α^l. The numerator is
+- 533 ## What remains open
+- 537 ## P. Harmonics of the exact integer-time mixing probability
+- 551 ## Q. The rounding artifact starts at frequency 79
+
+## 35_TWO-P3.md
+
+A single local loss can eliminate all common factors of three, slow their arrival or leave the entire sequence unchanged. We identify the governing moment, locate a simultaneous optimal starting site in the resonant case and invert the symmetric coefficient map to prescribe a staircase of common divisors.
+- 1 # Inverse design of divisibility in killed walks
+- 6 ## Abstract
+- 10 ## The forward problem
+- 14 ### **A.** Three clocks
+- 24 #### Free walk
+- 32 #### Weight reduction
+- 40 ### Derivation
+- 46 ### **B.** Movement and multiplicity
+- 52 ### **C.** A physical clock independent of the arithmetic classes
+- 56 ### **D.** Exact checks
+- 62 ### **E.** Two traps measure the ternary part of their separation
+- 70 #### Weighted reduction
+- 74 #### Reflection channels
+- 86 ### **F.** A moment law for every fixed array of weak arithmetic defects
+- 95 #### Why only one moment survives
+- 107 ### **G.** The exceptional class remembers where the walk began
+- 111 ### **H.** A resonant block and a delayed switch between two exact clocks
+- 120 #### Odd mode
+- 124 #### Even mode
+- 126 Write N=r+1 and P(t) for the monic characteristic polynomial on the even space. Modulo three the orbit of the even initial vector through step r is a basis. Successive lowest degrees are 0,2,…,2r. Consequently the orbit is an integral basis over rationals with denominators prime to three. Time evolution can be computed by reducing t^n modulo P. We show that 
+- 138 #### Context
+- 144 ### **I.** Odd prime family
+- 154 **J.** Correction at resonance. The initial monomial sweep applied the generic prediction to p=3,l=q−1,c=1 and stopped at m=243,y=121,k=1 with 201 versus 202. This is the translated resonant block, since Y^(q−1)=1+x+…+x^(q−1) modulo three. Its displacement is q. The corrected prediction subtracts min(k,(q+1)/2) there. The independent recurrence retains resid
+- 158 ### **K.** Infinite schedules by finite arithmetic
+- 162 **L.** Nine sites, complete resonant census. Set d=10, h_i in {0,3,6}, y=0. Of 729 resonant profiles (three independent binomial constraints on nine trits), all 702 lacking reflection about zero have eventual increment 1 every 3 steps. Of 27 symmetric ones, 25 have slope 1/2, one has 2/3 and one has 3/4. The last is h/3=001200210 in cyclic order. It has V(n+
+- 166 ### **M.** Larger symmetric census
+- 178 ## The inverse problem
+- 180 ### **O.** Prescribing a clock
+- 190 #### Coefficient control
+- 202 **P.** Coupling gives an observation limit. For a target profile with some killing, its mean lifetime Eτ is finite since every site can reach positive killing in a bounded number of steps with uniformly positive chance. Use identical jumps and a shared independent uniform survival draw each step for the target and designed walk. The probability of any differ
+- 206 ## Exact inverse and frequency of designed clocks
+- 208 ### **R1.** A bijection at every precision
+- 212 **R6.** Consequently uniform independent normalized weights in 1+3Z modulo 3^K give independent uniform coefficients in 3Z modulo 3^K. For 0<s≤K/r the probability of asymptotic slope ≥s is
+- 218 ### **R2.** Necessary and sufficient staircase test
+- 234 ### **R3.** Optimal precision and exact probability
+- 246 **R4.** The enumeration covered all 6561 and 531441 normalized nine-site inputs at K=3 and 4 and found that many distinct coefficient tuples. For all (J,B) with K*≤K, independent direct trajectories through step 45, stopping on mismatch, selected exactly the predicted counts. **R5.** At four trits J=2,B=1 there were 13122 exact matches and 21870 other profil
+- 248 ### **S.** Shrinking a design to its least number of labels
+- 254 #### Reduction to one scale and one coefficient
+- 256 §R2 requires v(c₁)=B, v(c_j)≥jB+1 for j=2,3,4. Let M=3^(2B+1). Normalize the last coordinate to one modulo M (any one coordinate can fix the constant derivative kernel). Only c₁ remains to choose modulo M. Lifting produces exactly 2·3^B normalized rows R by lifting c₁, with other coefficients set to zero modulo M. Each positive vector with entries below M is
+- 262 #### **T.** Carry splitting
+- 270 #### Minimum label counts
+- 272 **S1.** Minima for B=1,…,9 respectively are 22, 160, 1951, 17107, 145180, 1013812, 17234665, 110811652, 1240138651. All lie below M except B=7,9 which lie between M and 2M. At B=7 the full first box checked 20,920,706,406 scale and row combinations. The split search in the same box had 70,121 quartic checks including repeated carry matches. Both found 4,375 
+- 274 ### **T3.** Determinant certificate of the fixed B=4 example
+- 278 ### **U.** Why three is special among odd primes
+- 284 **V.** More generally, for positive integers B,J a staircase B max(0,ceil((n−r)/J)) is realizable precisely for J=N,B=a+1, or 1≤J<N with B ceil(N/J)+1_{J divides N}≤a+1. Indeed R2 applies over any prime with the last coefficient included at N. A degree-one compressed denominator requires an available drop J and enforces the indicated bound on the fixed deter
+- 286 **W.** Exact construction and direct checks through 4N for m=5,25,49,121,125,343 matched the ceiling schedule. Each case uses exact circulant products through N+1, followed by direct integer propagation. At five sites choose weights (1,21,21) and d=21. The common exponent of five rises by two every three steps.
+- 288 ## **X.** One best starting site at every threshold
+- 297 ### **X1.** Contrasts
+- 299 For two distinct starts y,z put s=gcd(y−z,m). The difference of the two count columns has initial weight s and odd leading degree s≤q. In the proof of §F every odd extraction choice is available and each combined factor is one modulo three. Thus its last time is exactly r+kq−(s+1)/2. If two columns have unequal last times the difference has the later one. If
+- 301 ### **X2.** Truncated transfer
+- 315 ### **X3.** Synchronization and finite selection
+- 321 ### **X4.** Observations and transfer checks
+- 325 **X5.** At the widest offset d₀=(q+1)/2 every retained coefficient matched direct counts across 39366,64800,24300 site and threshold pairs for m=9,27,81 respectively (all 729, then 200 and 10 profiles with a continuing seed-105 generator). At k=q+3 the maximum order, encoding infinity as q+2, was 5 for all nine-site cases. At m=27 the counts at 5,7,infinity 
+- 327 ## **Y.** Locating the center without evolving the walk
+- 343 ### Proof via the transfer
+- 353 ### **Y1.** Distribution for uniform resonant profiles
+- 363 **Y2.** For the least nonnegative maximizing y, β_y is independent of E, with Pr(β_y>j)=3^(−j) for 0≤j≤(q−1)/2. Indeed finite maximal E cannot be a power of three by the tail formula. When e_y is such a nonpower, the identity ensures no site can exceed it, and the maximizing sites are exactly its class modulo the first power above e_y. When e_y is infinite i
+- 365 **Y3.** All sites and k from zero through 15 at m=9 (all 729 profiles), and through 12 for 500 and 50 seed-105 profiles at m=27,81 matched the clipped law and the full law where finite. Every maximizing e gave a simultaneous center. At 27 sites E=5,7,infinity had counts 337,107,56. At 81 sites E=5,7,11,13 had counts 32,12,5,1. The calculation encodes absent 
+
+## 36_TWO-P4.md
+
+For a lazy walk on an odd prime-power ring we characterize every bounded schedule of increases in the common valuation. A finite controller realizes every admissible schedule. On nine sites a single reset ray for twelve commands costs exactly 1927 labels per direction. The general cost has an exponential main term and an eventually periodic correction.
+- 1 # Timed divisibility commands and the cost of a common reset
+- 6 ## Abstract
+- 8 For a lazy walk on an odd prime-power ring we characterize every bounded schedule of increases in the common valuation. A finite controller realizes every admissible schedule. On nine sites a single reset ray for twelve commands costs exactly 1927 labels per direction. The general cost has an exponential main term and an eventually periodic correction.
+- 10 ## **Z.** Programming every jump, with a finite controller
+- 26 ### Algebra of the free step
+- 32 ### **Z1.** Necessity and rate
+- 38 ### **Z2.** Construction and tracking
+- 48 ### **Z3.** Finite-memory version
+- 56 ### **Z4.** Executed schedules and finite controllers
+- 60 **Z5.** This implements the finite reset without a prescribed target. A positive constant multiple of p^(B+1) shifts each template. At steering, row zero is the initial state after r free advances, later rows are indexed by the preceding command in symbol order plus one. Select the column of the next command. At other times retain all d. Every table entry wa
+- 62 ## **AA.** A single reset state and a sharp 1927-label controller
+- 66 ### **AA1.** One-ray construction in general
+- 74 ### **AA2.** Winning table
+- 93 ### **AA3.** Exhaustive lower bound
+- 115 ### **AA4.** Search and verification
+- 119 ## **AB.** Exact controller cost for every gain limit
+- 135 ### **AB1.** Finite reduction
+- 147 **AB1b.** For B=1,2 the wider searches use the trial prices 1120 and 1927. In addition to s≤(cap−1)/3^(B−1), the outer coordinate of the initial gap-one equation gives X₄≤2(cap−1)/3^(B−1) because (AS₀)₄=6 and X₄=f₀+5f₁+14f₂+26f₃+35f₄. The canonical seed counts are 474516733 and 50656956. Requiring all four initial commands at the highest gain leaves 594606 a
+- 149 ### **AB2.** Periodic correction
+- 155 ### **AB3.** Initialization cannot be omitted
+- 159 ### **AB4.** Transition verification
+- 163 ## **AC.** Every ternary ring has an eventual price cycle
+- 173 ### Reduction and proof
+- 183 ### **AC1.** Larger examples
+- 187 **AC2.** Allowing increments 0,1,2 instead of a single bit gave 3105360 canonical seeds at m=27. The smallest C(f) in this box is 23685662/3 at (3,2,2,1,2,2,2,1,1,2,0,0,1,0). This is an upper bound for C₂₇.
+- 189 ## **AD.** A prime radius forces extra factors in the initial masks
+- 197 ### Modulo the radius
+- 207 ### The middle exponents
+- 223 **AD1.** At r=13 the two-dimensional projected plane has 14 projective directions. A representative supported at the center and outer sites with coefficients a,b is made orthogonal to u by adding (a−b)u. Direct propagation through every separation k=1,…,12 returned no possibilities until k=12 and then only (a,b)=(1,12). This is a necessary plane condition.
+- 225 **AD2.** Simultaneous realizability of both exceptions by a cost-minimizing seed is open.
+- 227 ## More than one reset state
+- 229 **AA5.** The most useful remaining design question is whether the 1927-label requirement falls if two distinct reset rays are allowed. The exact price argument identifies where the single-ray restriction enters. The initial and continuing masks must reach the same X for every command. With two rays, that equality becomes a finite set of allowed transitions. 
+
+## 37_TWO-P5.md
+
+A change of three labels at the two farthest sites of a ring changes the entire divisibility schedule. The number of independent observations needed to detect it grows exponentially with radius. Recording only lifetime changes the exponential base. Quantizing each lifetime to about half the logarithm of the radius in bits preserves the full lifetime rate. We derive the exact limiting constants for a lifetime and for its best single threshold.
+- 1 # How much of a killed walk must be observed?
+- 6 ## Abstract
+- 8 A change of three labels at the two farthest sites of a ring changes the entire divisibility schedule. The number of independent observations needed to detect it grows exponentially with radius. Recording only lifetime changes the exponential base. Quantizing each lifetime to about half the logarithm of the radius in bits preserves the full lifetime rate. We
+- 10 ## A. Model and arithmetic background
+- 32 ### Sample cost comparison
+- 44 ## B. No finite path budget identifies an unrestricted clock
+- 50 ## C. A common label budget for physically close alternatives
+- 52 For any finite list of distinct (B,J) in section A let K be the largest B⌈r/J⌉+1_{J divides r} in the list and H=3^K. For every d≡1 mod 3 with d≥2H, each clock has symmetric integer weights with 1≤w_i≤d and |w_i/d−1/2|≤H/(2d). At precision K take c_J=3^B and all other c_j=0 modulo H. The coefficient bijection gives the normalized weights with w₀=1 modulo H. 
+- 54 ## D. Quadratic dependence on the label count at fixed ring size
+- 60 ## E. Sharp price of a distant arithmetic change
+- 68 #### Lower bound
+- 78 #### Upper bound
+- 84 ## F. Nine-site determinant of the distant pair
+- 92 ### G. Why the finite precision test works
+- 114 ## H. What is lost when only the lifetime is recorded?
+- 122 #### Discounted first-hit energy
+- 128 #### From energy to testing
+- 140 ## I. One survival bit at a chosen time
+- 152 ## J. A hidden geometric observation time
+- 162 ## K. Optimal compression to b bits per lifetime
+- 170 #### Arbitrary encoder bound
+- 178 #### Ordered thresholds attain the rate
+- 188 ## L. Finite lifetime and quantizer certificates
+- 203 ## M. A first-hit approximation misses later visits
+- 207 ## N. Exact constants and location of the best threshold
+- 220 #### Renewal calculation
+- 228 #### Local limit and passage to the two distances
+- 238 ## O. Pooling the unobserved fatal destination
+
+## 38_Desktop_Manuscripts.zip
+- pdf/3-P1.pdf 39_3-P1.pdf True
+- pdf/3-P2.pdf 40_3-P2.pdf True
+- pdf/3-P3.pdf 41_3-P3.pdf True
+- pdf/3-P4.pdf 42_3-P4.pdf True
+- pdf/3-P5.pdf 43_3-P5.pdf True
+- pdf/3-P6.pdf 44_3-P6.pdf True
+- pdf/F-P1.pdf 45_F-P1.pdf True
+- pdf/F-P2.pdf 46_F-P2.pdf True
+- pdf/F-P3.pdf 47_F-P3.pdf True
+- pdf/F-P4.pdf 48_F-P4.pdf True
+- pdf/F-P5.pdf 49_F-P5.pdf True
+- pdf/ONE-P1.pdf 50_ONE-P1.pdf True
+- pdf/ONE-P2.pdf 51_ONE-P2.pdf True
+- pdf/ONE-P3.pdf 52_ONE-P3.pdf True
+- pdf/ONE-P4.pdf 53_ONE-P4.pdf True
+- pdf/ONE-P5.pdf 54_ONE-P5.pdf True
+- pdf/ONE-P6.pdf 55_ONE-P6.pdf True
+- pdf/ONE-P7.pdf 56_ONE-P7.pdf True
+- pdf/ONE-P8.pdf 57_ONE-P8.pdf True
+- pdf/TWO-P1.pdf 58_TWO-P1.pdf True
+- pdf/TWO-P2.pdf 59_TWO-P2.pdf True
+- pdf/TWO-P3.pdf 60_TWO-P3.pdf True
+- pdf/TWO-P4.pdf 61_TWO-P4.pdf True
+- pdf/TWO-P5.pdf 62_TWO-P5.pdf True
+
+## 39_3-P1.pdf
+- p. 1  ·  When two peaks become one in a smoothed beta d  —  When two peaks become one in a smoothed beta density Sean Brady 26 December 2026 Abstract A rotor with two barriers leads to a phase diagram for beta densities smoothed by inverse powers of quadratic kernels.
+- p. 2  ·  • In all cases I ≤ G(U)d^(−1/4), G(U)=2.020808  —  For m<9/10 both omitted normalized sums are bounded by 10(N+10)m^N from the differentiated geometric tail since c_j≤1.
+- p. 3  ·  To bound discretization, write I as π/2 times   —  Their inverse square roots give an analytic branch bounded in product by 2/√d.
+- p. 4  ·  2αu√z times its value. The calculation uses 24  —  • If p<1 there is a unique threshold d_f.
+- p. 5  ·  D/r³ increases strictly since 3(1+c²)+r²−4δr>0  —  • In that range there is exactly one critical D₀.
+- p. 6  ·  Then R_w=2ν N X. Direct differentiation gives   —  The positive contribution diverges at least logarithmically, while the negative one remains bounded.
+- p. 7  ·  General result. Unequal shapes and independent  —  Thus when l≥0 the difference is positive on the paired part and negative on the remaining tail.
+- p. 8  ·  uniformly, and the last term of (2) is O(D). W  —  For passage to the limit the paired difference is uniformly O(y) near zero, the endpoint y=1 is integrable, and for 2<y<1/ε the tail is bounded by a constant times y^(p−2−2ν).
+- p. 9  ·  Finally an isolated K=0 with l<0 would have C<  —  Remaining density shapes If p≥1>q the source increases, excluding a left mode.
+- p. 10  ·  strictly decreases with s>0 by logarithmic dif  —  Solving this quadratic for D on the positive branch and then zeroing Im(−G') suffices by the unique-fold proof.
+- p. 11  ·  Second calculation, directly from the beta mom  —  The first exponent is exactly at the analytic exclusion boundary p=ν+1/2.
+- p. 12  ·  Thus at w=−η/a, X=−2wD/A is rational for ratio  —  The Lorentzian calculation at 240 trits gives a certificate of radius 10^−21 consistent with the fourth-root result.
+- p. 13  ·  5/8 1/2 2/5 1/8 13 3/4 1/4 73/100 11/1000 26 E  —  As ε decreases to zero the exact critical squared scale satisfies D₀/E = 1 − (1/2+2ε)E + (7+45ε+77ε²)E²/16 + O(E³).
+- p. 14  ·  Derivation. Set x=1−z=D/(1+D)=E exp(−y). The f  —  This separates arithmetic dependency from a missing analytic remainder bound.
+- p. 15  ·  Start at D=d with βY(d)<1 and follow to the un  —  The phase bound controls the finite parameter error.
+- p. 16  ·  A second coefficient for every matched shape.   —  Divide the derivative by positive constants to form the integral of (h−x)[(h−x)²+D]^(−ν−1) against this source.
+- p. 17  ·  1. Subtract the pure power x^(p−1) extended to  —  The unique-fold theorem identifies it as the global merger.
+- p. 18  ·  σ. Define L(σ)=2^(1/2−σ) Beta(1/2−σ,q), C(σ)=B  —  The unsmoothed shift costs O(σ h^(1/2−σ)) by rescaling x=hy below 2h (integrable logarithms at zero and one) and bounding the remaining difference by a constant times σh x^(−σ−1).
+- p. 19  ·  Fresh endpoint predictions Three additional ca  —  This is the finite part of the signed power integral at z=0.
+- p. 20  ·  (first by subtraction for Re ν>i+1/2, then con  —  Denominators j−α−i for v^i are uniformly separated from zero.
+- p. 21  ·  In coordinates log k,log t the leading F divid  —  For the near-uniform symmetric family, the explicit phase remainder replaces the long final sequence of steps.
+- p. 22  ·  The field context matters. The review of mean   —  Here the monotonicity for a broader class of kernels uses the beta source explicitly.
+
+## 40_3-P2.pdf
+- p. 1  ·  Which critical-width distributions are family-  —  At kernel exponent one half, the boundary is a zero of the fifth offspring coefficient.
+- p. 2  ·  W(s)=U(s)V(s)/(1−s)^κ. All three have nonnegat  —  At the boundary the inverse continues locally on the negative axis because W there is finite and nonzero.
+- p. 3  ·  The rotor is exactly on this boundary. At ε=1/  —  Conversely nonnegative t_n suffice since g(1)=1, and the unique formal solution with zero constant term counts finite trees and sums to one.
+- p. 4  ·  The first sparse probe suggested a failure aro  —  At zero the positive-index coefficients vanish.
+- p. 5  ·  n t_n ≥ d_n [1/8 − (1/2)·32·1.04/(n−4)] >0. Th  —  On larger squares of radius 10^−5 about those enclosures the Jacobian contraction bounds are below 0.096, so two zeros in any such square are impossible.
+- p. 6  ·  Positive probability for all remaining counts   —  For each small target therein a circle of radius a large constant times the squared distance from the origin around the linear inverse gives uniqueness by Rouché.
+- p. 7  ·  cases U,V have no zeros on the closed disk by   —  cases U,V have no zeros on the closed disk by the bounds on their positive-index sums.
+
+## 41_3-P3.pdf
+- p. 1  ·  What can a stopped path reveal about a trappin  —  Exact dispersion In units of r the positive loss operator is the cycle Laplacian plus (g/N)e₀e₀ᵀ.
+- p. 2  ·  §3. Single crossing theorem Invert the measure  —  The finite lattice is exact for this model.
+- p. 3  ·  §5. Every intermediate size has its own winnin  —  At y=y⋆ the difference begins at zero and is positive thereafter, so G_N(y⋆)>G_∞(y⋆) for every finite N.
+- p. 4  ·  weight 2qb+i. Since v₃(binom(m,j))=a−v₃(j) (th  —  For g=1 this simplifies to 1, so instead use the pre-filter series (F−1)/(1+g(F−1)) of positive returns before the last filter.
+- p. 5  ·  even the scalar survival sequence. This degree  —  Free eigenvalues are 1+2cos(2πj/N), j=0,…,r, exactly one zero.
+- p. 6  ·  degree at least (3^(a−b+1)−1)/2. This also exc  —  Returns occur almost surely because each block of N steps has a uniformly positive chance to visit zero.
+- p. 7  ·  For distinct fixed h,g in this triple, put u=1  —  Irreducibility and some killing give a positive uniform chance of absorption in a bounded number of steps for z, so the geometric matrix series converges.
+- p. 8  ·  Y(s)=s[U(s)/V(s)]^(1/δ), sY'/Y=1/W(s). Equival  —  Since W(s) diverges at 1, the derivative there is infinite, proving the exact radius and infinite mean.
+
+## 42_3-P4.pdf
+- p. 1  ·  When should survival be measured to detect a r  —  There is an exact boundary between experiments that benefit from waiting indefinitely and those where waiting too long erases information.
+- p. 2  ·  t=(H/N)[(1−W)cosh(x/N)+W cosh(β/N)]/sinh(x/N).  —  Exact finite-size switch For β>0 set u=β/N.
+- p. 3  ·  is about 538577.18 ticks, contrast in [0.22709  —  Input parameters are exact, and these arithmetic bounds concern expectations.
+- p. 4  ·  until they meet, then moving together. The rin  —  Its timing grows faster than inverse distance to the spectral threshold.
+- p. 5  ·  L(s)=1/(√(s(s+2))+k), B(s)=S(z)/(D(z)−C). Thes  —  Thus b=e^(−δt)(A+O(e^(−ηt))) uniformly near zero for some η>0, also upon differentiating the remainder.
+- p. 6  ·  m best time, approximately 9 34,441,030,564.22  —  The bounds describe expected values with exact model inputs, without measurement noise.
+- p. 7  ·  exp(−3) while l<10^−7. Later −l'/l≤1.6/t and t  —  δ 0.01 0.001 0.0001 t₀ corrected estimate 804.60988 12151.58515 160235.06707 805.12616 12151.90203 160235.29945 observed positive-to-negative derivative bracket (805.1161,805.1261) (12151.892,12151.902) (160235.2994,160235.2995) §13.
+- p. 8  ·  for the signed difference including state erro  —  Uniform line estimate and peak comparison The small-energy shape behind P is familiar from the Robin heat kernel (see The Dirichlet-to-Robin Transform).
+- p. 9  ·  Therefore the equation residual y−L−(log y)/2+  —  The negative next term bounds the signed remainder by the exact geometric remainder identity, irrespective of convergence.
+- p. 10  ·  Δ'(t)=exp(−(γ+2)t) Σ_{m≥0}(a_m(C)−d_m)(2t)^m/m  —  For 6≤m≤78 the differences are positive even at 1.
+- p. 11  ·  Finally divide the series by t raised to the f  —  Uniqueness throughout that range remains open outside the regimes covered by §8, §17 and §20.
+
+## 43_3-P5.pdf
+- p. 1  ·  Three survival readings identify a ring with u  —  The second has bounded log-odds errors and calibrated drift.
+- p. 2  ·  strictly. The ratio is thus smaller than s₂/s₁  —  Three preset rates suffice for bounded size For every finite H≥3, three fixed exponential rates ε,10,20 recover N∈{3,…,H}, b≥0 and k>0 exactly in the exponential experiment, for every sufficiently small positive ε depending only on H.
+- p. 3  ·  Z=Y(2S)/Y(ε), obtained by ratios of sO(s). The  —  The coefficient B/A²=(n−4)/(3n) strictly increases with size, and the remainder is uniform over bounded small ε and finitely many sizes.
+- p. 4  ·  Let p=L(10,u)−L(ε,u). Its derivative in u is ≥  —  This is an exact real identification theorem.
+- p. 5  ·  the fourth rate. Infinite rational choices rem  —  This yields an exact finite-cap design alongside the adaptive three-reading theorem.
+- p. 6  ·  For i<j the function log(R_i/R_j) decreases st  —  At fixed positive drift the continuous 6
+- p. 7  ·  limit H(0)=0 in §2 gives the first displayed f  —  Indeed discard half the positive difference involving (q+b)/2, and in the other half use F'(tx) increasing from zero to one with positive slope on bounded intervals, comparing arguments tq and t(q−b)/2≤min(tq/2,1).
+- p. 8  ·  (−K'(x₂s))/(−K'(x₁s)) strictly decreases in s.  —  Drift as the negative index of a measured Hankel matrix For the N-site ring, N≥3, jumps exp(±b)/2, b≥0, trap k>0 and start at zero, take ordinary death odds at 2H−1 distinct positive exponential rates y_i, H≥N.
+- p. 9  ·  W_(p²)(r)+E(p²)<0 excludes every positive resp  —  With ≤2r−1 fixed rates the weakly drifting odds themselves have a positive finite realization for sufficiently small b.
+- p. 10  ·  Exact distance from a shifted pencil The fixed  —  This also certifies exact optimality among all positive responses.
+- p. 11  ·  This number was predicted from coefficients be  —  It prints input and survival bounds and signed differences.
+
+## 44_3-P6.pdf
+- p. 1  ·  The particle cost of learning ring size Sean B  —  Explicit finite weights give both sides of the numerical bound.
+- p. 2  ·  zero or one cost particles. With a factor-two   —  Finite binomial checks on two specified sources appear in §12.
+- p. 3  ·  An independent Bernoulli readout with log odds  —  Specifically assign each setting a confidence radius in angle from the preceding bound with failure allocation proportional to αs/M.
+- p. 4  ·  since (M+1)²q²≤d/8 and d<λ². The possible inte  —  The angle bound gives the remaining upper estimate.
+- p. 5  ·  and all allowed k,k'. The supremum of this min  —  With i/M bounded away from zero the actual log-odds difference must be o(1/M), forcing j−i=1, i/M→1 and M log(k'/k)→1.
+- p. 6  ·  directly from square roots. At m=18 the slow a  —  The limiting tie does not impose an exact finite tie.
+- p. 7  ·  For any two retained parameter choices of diff  —  Use every particle at the branch's main setting and take the exact likelihood threshold.
+- p. 8  ·  §13. With a factor-two trap uncertainty, feedb  —  The relative estimate is uniform because the logarithmic derivative of 1−J lies between zero and two (see §19).
+- p. 9  ·  below by the expression at expected T. Pass to  —  Such finite mixtures follow by uniform continuity on this compact θ range and compactified x, approximating any nearly optimal distribution with finitely many positive representatives.
+- p. 10  ·  Project the observed vector onto the increasin  —  Equivalently test the two half-step thresholds, omitting a nonexistent neighbor at a boundary.
+- p. 11  ·  For z>150 the same formula gives |zF(z)−1|≤10   —  These bounds also justify the derivative estimate for 1−J in §14 because E log(1−J)=a.
+- p. 12  ·  For the converse use the slow preliminary conf  —  In each finite game the optimum is bounded uniformly once the first fixed θ is imposed.
+- p. 13  ·  holomorphically near zero with a double zero,   —  The initial comparison left the finite positive transition open.
+- p. 14  ·  are the bounds below. For the lower estimate u  —  Its exact value and the locations and weights of an optimal infinite distribution remain open.
+- p. 15  ·  Integer witness table The columns specify sepa  —  Integer witness table The columns specify separate distributions.
+
+## 45_F-P1.pdf
+- p. 1  ·  Reading a Binary Optical Stack from Transmissi  —  The calibration h=1/2 gives exact arithmetic recovery, with sufficient finite-precision bounds.
+- p. 2  ·  Stack A + + − + + − − − + Stack B + + − − − +   —  Initial signs are positive, and normalized full reversal flips every choice, leaving exactly 2^(k−1) inequivalent members of this family.
+- p. 3  ·  For example the one-sheet reflection 1/2 gives  —  Arithmetic checks Exact Gaussian integer reduction recovered all 30 factor words for k=1 through 4 with a common N=81, then a 243-sheet pattern given by + for odd bit count of the zero-based index and − otherwise.
+- p. 4  ·  Where the maximum comes from Before mixing at   —  The specific result here is a one-frequency arithmetic inverse for a known binary alphabet with explicit rounding tolerance.
+- p. 5  ·  An exact optical transfer entry for a path wit  —  This is a sufficient bound in transfer coordinates.
+- p. 6  ·  Exact finite census of complementary optical d  —  Half either separation gives a strict sufficient noise radius.
+- p. 7  ·  Here Y/T=2 Re(r)/(1+|r|²) after mixing and T²−  —  This rules out any uniform separation of first signs below the stated threshold, compatible with exact arithmetic decoding at h=1/2.
+- p. 8  ·  Earlier disagreement cannot win. Write m≤n−2 f  —  Attaining the optimal noise radius in linear many steps A decoder need only peel the first n−1 signs from the noisy reading by the exact sign rule above, then choose the nearer of the two remaining complete predictions in the original measurement plane.
+- p. 9  ·  Unknown length changes the closest pair For le  —  Hence if one suffix is empty, the determinant is at least √((C−1)/2), exactly so for one sheet against empty.
+- p. 10  ·  Why the extremizers persist All sign cone and   —  Optimal finite-length resolution is a different objective.
+- p. 11  ·  gap rotation before each appended sheet in phy  —  The sign decoder and stopping test remain optimal given the radius.
+- p. 12  ·  any phase the minimum over all pairs is bounde  —  any phase the minimum over all pairs is bounded above by this constant divided by max P_w.
+- p. 13  ·  since 96(1−16 t_k²)²≥60. Finally Re[(h+v)/(1+h  —  At a first disagreement compare opposite signed real parts or a nonempty suffix with zero.
+- p. 14  ·  bounded by ((1+R²)/(1−R²),2R/(1−R²),2R/(1−R²))  —  Evaluation at the M chosen phases identifies this ring with vectors of readings.
+- p. 15  ·  [5·(9/8)·25/(1−(9/8)·25/1024)] M² t³ < (6/7)·2  —  Explicit example and arithmetic For M=2, N=32 choose the phases exp(iπ/4) and exp(5iπ/4).
+- p. 16  ·  Joint fabrication and measurement tolerance Fo  —  At each frequency let ε_j bound the absolute error in the signed sheet amplitude at zero-based position j, and η_j the absolute accumulated round-trip phase error there in radians.
+- p. 17  ·  Three extra fractional bits suffice Use B=ceil  —  The multifrequency defect estimate carries over because rotations by powers of z are isometries of the coefficient norms, every block has at most two first-order contributions per residue, and 2K≤2M.
+- p. 18  ·  and hence coincide by the preceding decoder. C  —  The coherent setting uses the right-boundary amplitude pair (1,1) and recovers both transfer entries arithmetically.
+
+## 46_F-P2.pdf
+- p. 1  ·  Extremal Fourier Sampling and the Placement of  —  The first problem concerns the largest amplification of data errors under exact inversion.
+- p. 2  ·  Minor dominance including its signs Any order-  —  This last point allows passage from individual bounds to simultaneous operator norms.
+- p. 3  ·  B⋆−1 ~ (2M/π)^(r−1)/(r−1)!, by replacing denom  —  For r=1 the bound is 2.
+- p. 4  ·  Q = πd(c+1/c)/12 −(π³/6)[ c(1+c²) Σu⁴ + (1/c)(  —  On |u_i|,|v_i|≤M^(1/16) Taylor remainders after exponentiation are bounded by M^(−2) times a fixed polynomial in absolute coordinates times the leading Gaussian kernel (with its scalar factor).
+- p. 5  ·  Taking ratios of successive compound norms sub  —  Independent finite spectral enclosures The finite verification uses a scaled version of the exact positive matrix, bounding products without asymptotic input.
+- p. 6  ·  Vandermonde supplies (π/√M)^(pd) after divisio  —  Finite checks The calculation uses verified interval elimination on the small anchor Gram system via the identity (I+DD†)^(−1)=I−D(I+D†D)^(−1)D†.
+- p. 7  ·  = E((β+α)/2) − E((β−α)/2). E here is the prece  —  Continuous model for the interpolation nodes Use angles in [−π,π].
+- p. 8  ·  product of chords is a rotated copy of the sel  —  The earlier exponential rate and finite certificates are independent of this section.
+- p. 9  ·  statements are the uniform monic interior-band  —  This is the image of uniform phase under angle 2 arg(1+s z), namely λ_s (differentiating the two inverse branches gives its displayed density).
+- p. 10  ·  Cauchy's formula. Up to a separable phase and   —  A compact-subset estimate alone would not justify this.
+- p. 11  ·  The quotient p_K/D has simple poles at the sat  —  The tail bound persists because the update decreases the kernel in positive semidefinite order.
+- p. 12  ·  would be [0.4753832851,0.4753832852] and [0.72  —  For the smooth remainder g the Euler sine product gives |g^(10)|≤4·9!·(4/3)^10 on [0,1/4] by summing inverse tenth powers of distances to nonzero integers.
+- p. 13  ·  absolutely convergent Fourier series. Multiply  —  The Gaussian-weighted remainder is bounded by a fixed polynomial times the next power of t in norm.
+- p. 14  ·  Sampling the truncated eigenfunction times the  —  This establishes positive convergence radius after division by j!, without specifying its exact value.
+- p. 15  ·  No rank-p addition to the Gram matrix can exce  —  For all sufficiently large blocks in the indicated regime, placing the p samples at suitable true zeros of the (p+1)st smallest Fourier singular mode attains the exact interlacing ceiling.
+- p. 16  ·  tors because the derivative of their log vanis  —  For sufficiently large M none can be as large as the preserved inverse eigenvalue.
+- p. 17  ·  divided by the leading prediction for the four  —  If the even upper bound is smaller, the updated maximum is the original odd maximum.
+- p. 18  ·  · Z_{p+d}(c)/Z_p(c) · ∫_{ordered} Δ(y)² ∏_{i=1  —  The same Gaussian tail and summation estimates apply uniformly in bounded z, with anchor rows bounded away from collision here.
+- p. 19  ·  the Hessian of F at ξ is −I/v and the gradient  —  This yields the stated displacement without differentiating any remainder estimate.
+
+## 47_F-P3.pdf
+- p. 1  ·  Spectral Twins, Invisible Springs and the Info  —  At the specified drive the separation falls as the inverse fourth power of the length.
+- p. 2  ·  order are 9,−180,1026,−2562,3302,−2352,932,−19  —  Exactly k distinct modal ratios are necessary and sufficient for all k oriented bits with labelled ends and known family, one per level.
+- p. 3  ·  interlacing against the leading shorter chain   —  For x>x_j, negative definiteness is equivalent to u_i>0 and u_i v_i>1 at every i≤j by Schur complements (the scaling factor uv−1 is positive).
+- p. 4  ·  8. A single end carries an additive binary cod  —  The positive product bound excludes a true pole.
+- p. 5  ·  A census and the first new mechanisms 11. Exha  —  Uniqueness by doubling residues Over the two-element field the previous equation says cyclic cross-correlation vanishes at every shift (including zero by disjointness).
+- p. 6  ·  that same factor vanish at all nontrivial Nth   —  Test the exact signed correlation and prefix formula for the constructed reversal pair.
+- p. 7  ·  so H multiplies under joining. The lower-left   —  Exact contrast locus For labels a=2−x, b=2−t x the coefficient of x² in the determinant difference is −72(t−1)(t−2).
+- p. 8  ·  (b−a)((b−2a)²−4)(a³b⁴−a³b²−4a²b³+2a²b+5ab²−a−2  —  Replacing B by s 121 reverse(s) 2 recovered all 63 by exact fractions.
+- p. 9  ·  25. Arbitrary asymmetric strings with a blind   —  Taking m=1, U=12 recovers X at κ=1 and Y at infinite stiffness.
+- p. 10  ·  are equal-E arms of length 3n+1. Indeed the tw  —  Necessary conditions are the count of twos (leading coefficient) and Σ i w_i from the linear coefficient −Σ i w_i, since the static inverse has diagonal i counted from the wall.
+
+## 48_F-P4.pdf
+- p. 1  ·  Locating Sparse Spring Changes with a Sharp Fo  —  Both wall links have unit compliance and the n−1 internal links have positive compliances r_j (inverse stiffness).
+- p. 2  ·  A₀=2−4/R, B₁=Σm_i u_i=2μ−M. Given a known base  —  Arbitrary known masses and baseline, either sign of change The five coefficients identify up to two changed internal links, assuming exact observations and positive final compliances.
+- p. 3  ·  Indeed Σ|i−k|=i²−ni+S₁ and Σ|i²−k²|=(4/3)i³−ni  —  Indeed differentiation of the inverse with respect to compliance gives the product of the two induced signed edge currents (spring force in mechanical units).
+- p. 4  ·  ‖W(d)−W(e)‖∞ ≤ 64η ‖d−e‖₁. Here is a bound on   —  This follows from §8 at zero and the inverse bound.
+- p. 5  ·  with all coordinates nonzero. For k=1 take any  —  Arbitrarily small nonzero points have all k changes and positive links.
+- p. 6  ·  normalized current perturbation is bounded by   —  This result bounds the finite-strength inverse using the full response.
+- p. 7  ·  16. Convex hull of sparse Fourier reconstructi  —  For each missing index h, the unique dependence v up to scale on J∪{h} has alternating, nonzero coefficients by signed maximal minors.
+- p. 8  ·  Product formula. Put α_j=(2j−d−1)π/N, d=2k. Fo  —  This solves the integer problem exactly for the weighted ℓ¹ norm and the displayed sufficient bound.
+- p. 9  ·  tion estimate bounds the nonlinear remainder d  —  tion estimate bounds the nonlinear remainder difference in maximum modulus by 4τ‖u−v‖₁.
+- p. 10  ·  24. Independent interval check of both sharp e  —  For each positive-frequency inverse column independently maximize the modulus of its signed sum.
+- p. 11  ·  For θ=π/(2N) all internal lines are distinct a  —  Off poles and for nonzero changes the imaginary part vanishes exactly when cos(2a)/e+cos(2b)/d=T(sin(2b)−sin(2a)).
+- p. 12  ·  negative quadratic term exceeds 4(dT)²(1/2)(1/  —  Thus exact two-tone ambiguity occurs despite local identifiability.
+
+## 49_F-P5.pdf
+- p. 1  ·  Fixed and Adaptive Laplace Measurements for Sp  —  For three rates we derive short-span uniqueness theorems and isolate the remaining case.
+- p. 2  ·  1. Two arbitrary Laplace rates work globally A  —  In a finite lossless chain with positive masses, internal stiffnesses and wall links these integrals are exactly the two-port entries of (K+s²M)⁻¹ by the equations of motion.
+- p. 3  ·  and divide by t H₁₂ to get r_i,r_j. Check posi  —  All four rate/model matrices were obtained by exact rational continuants and checked against independent 128-trit verified linear solution columns.
+- p. 4  ·  the diagonal difference cancels P and P* becau  —  Dividing the bracket by X¹⁰ gives a strictly decreasing function on positive X with nonzero derivative, so the positive crossing is unique and simple.
+- p. 5  ·  this solution to all sufficiently small ε>0 an  —  Extending the obstruction The existence statement of §7 extends to every k≥4 with a sufficiently long positive symmetric chain.
+- p. 6  ·  r_i times the value at a shunt. The sampled pr  —  General global identification of three unknown changed links by three arbitrary rates remains open for general spans.
+- p. 7  ·  To see this, p_i is the product of the enclose  —  At each pole the residue differences of f and h satisfy Δf_res=λ Δh_res with the same nonzero λ.
+- p. 8  ·  Indeed for an end resolvent m(t), 1/m=t+a−b²m_  —  Longer spans remain open for arbitrary triples of rates.
+- p. 9  ·  Choosing rates that distinguish all candidates  —  The square matrix is invertible by strict diagonal dominance, so no nonzero difference vector can remain.
+- p. 10  ·  17. The number of rate samples is sharp For n≥  —  This converges uniformly in g to the model ratios c^(−2g) within each side and zero across sides.
+- p. 11  ·  20. A finite stopping bound for the high-rate   —  A finite stopping bound for the high-rate inverse Work with the transfer matrices for §16.
+- p. 12  ·  First measurement Support list G(1), full matr  —  Strict advantage of adaptive rate choice For k≥3, one exact full two-port measurement followed by at most k−2 adaptively selected left scalars identifies ≤k defects on any finite known positive chain.
+- p. 13  ·  a right-start force from the second. Starts ar  —  In particular testing 1+(2n−2) binom(L,2) distinct positive squared rates for L candidates suffices since each nonzero cross-multiplied scalar difference has degree at most 2n−1 and already vanishes at one initial rate.
+- p. 14  ·  sinh kernel is strictly totally positive by it  —  sinh kernel is strictly totally positive by its positive odd-power series and Cauchy–Binet.
+
+## 50_ONE-P1.pdf
+- p. 1  ·  Small certificates for positive decay measurem  —  A model with three positive amplitudes and three factors, recorded as integers divided by 3¹⁸⁰, gives an upper bound on all 108 readings.
+- p. 2  ·  3411439728227830579189564892305034508120700252  —  Exchange Active reading indices, starting at zero Approximate lower bound Approximate upper bound 0 1 2 3 4 5.8972127509e-03 7.0716306851e-03 1.0587980685e-02 1.1942452439e-02 1.2177201806e-02 2.6139381737e-02 2.5658605852e-02 2.0186709267e-02 1.3902882293e-02 1.2177201806e-02 0, 1, 3, 7, 18, 43, 107 0, 1, 2, 7, 18, 43, 107 0, 1, 2, 7, 13, 43, 107 0, 1, 2, 7, 13,
+- p. 3  ·  Normalize that minimizing polynomial q by q(−1  —  Sharp Helly theorem for irregular, noisy or inconsistent measurements For arbitrary closed bounded measurement intervals, a single positive mixture of at most k decays fits all the readings iff each group of 2k+1 readings admits such a fit.
+- p. 4  ·  Apply the positive-endpoint result and pass to  —  Apply the positive-endpoint result and pass to a convergent subsequence of global k-fits using the time-zero mass bound.
+- p. 5  ·  For any k-atom competitor on this subset, pad   —  The mass bound for the global fit uses the time-zero sample.
+- p. 6  ·  integrated intensities over disjoint ordered d  —  At positive radius, if the open optimal box meets the positive cone, center on that interior feasible trace and use the asymmetric exchange argument with directed widths to the box ends.
+- p. 7  ·  runs strictly beyond that upper bound or excee  —  Then deleting the first q samples uniquely minimizes the remaining k-source radius.
+- p. 8  ·  In the last N−q readings select an optimal alt  —  If no gap strictly increases there is a uniform shift.
+
+## 51_ONE-P2.pdf
+- p. 1  ·  Buying precision in positive moment experiment  —  Model A positive decay record has m(t)=Σ_i a_i x_i^t with a_i>0 and distinct retained intensity factors 0<x_i≤1.
+- p. 2  ·  is closed since a coordinate bounds total mass  —  Its signed Hankel form C−RW is positive semidefinite with rank k.
+- p. 3  ·  arbitrary zeros and a=0, approximate by positi  —  A k-fit exists iff that matrix fails to be positive definite.
+- p. 4  ·  Numerical enclosures and a polynomial check In  —  If exactly k+1 original factors include zero, each cardinal absolute coefficient vector is nonnegative with positive leading term.
+- p. 5  ·  (cross multiply if zero). Indeed interlacing b  —  Integer-scaled cardinal inverses and positive-vector Fraction bounds separate the competing values.
+- p. 6  ·  The generated integer cardinal inverse uses un  —  The following gives the exact threshold for this schedule and a range uniform in N.
+- p. 7  ·  R_even(N) = 2/(r−1) + C/(N+1)² + O_s(N⁻³), C =  —  Write λ for reciprocal collapse radius (zero if every sample is exact).
+- p. 8  ·  Λ(p) = [α max(1−2p,0) + β min(1,2−2p)] / L². T  —  Because λC−W is positive semidefinite with bounded operator norm (s fixed), the o(N) gap on the ones vector implies ||(λC−W)1||²=o(N) by diagonalization.
+- p. 9  ·  This follows by replacing z by z/s² in the ear  —  The infinite product is bounded away from zero on the unit circle.
+
+## 52_ONE-P3.pdf
+- p. 1  ·  Sparse positive spectra on finite and separate  —  Sharp Helly theorem for irregular, noisy or inconsistent measurements For arbitrary closed bounded measurement intervals, a single positive mixture of at most k decays fits all the readings iff each group of 2k+1 readings admits such a fit.
+- p. 2  ·  box equal to c·z=0. Thus every nonzero c_i sel  —  Apply the positive-endpoint result and pass to a convergent subsequence of global k-fits using the time-zero mass bound.
+- p. 3  ·  roots, padding with distinct extra interiors.   —  A grid can destroy the short-certificate theorem Restricting the possible factors to a finite list can increase the number of measurements required to diagnose infeasibility.
+- p. 4  ·  for two sources is linear. For k=1 take factor  —  Weights for each selection are then unique, continuous and positive near the anchors.
+- p. 5  ·  variations i+y_i lie in [0,1/4], whereas i+y_{  —  For k=24 a grid of 25,998 positive factors has a finite interval dataset requiring at least 10³⁹ readings to detect infeasibility.
+- p. 6  ·  troduce O_m(M⁻²) in this normalized formula. A  —  Index positions from zero.
+- p. 7  ·  Δ_t ≥ δ (−v²/2 + 1/4). At t=k also impose Δ_k≤  —  Uniform rational certificate The following bounds avoid enumerating n² comparisons.
+- p. 8  ·  at this fixed y with δ>0. If a node is missing  —  If F is convex and monotone but discontinuous at the boundary, the finite formula still follows directly for nonzero t since all solutions remain strictly alternating whenever any t_i>0.
+- p. 9  ·  nonzero. Hence complementary slackness gives A  —  The optimizing signed solution is feasible for two nonnegative sources of size ≤k.
+- p. 10  ·  ∏_{i≠j}(ε+i)/[j!(m−j)!] on indices 0 through m  —  Exact finite comparison across moment sign regions An independent integer enumeration for d=4,6,8,10 compared the d-node packed ℓ¹ bound against signed atomic data on integer sites at separation at least 2.
+
+## 53_ONE-P4.pdf
+- p. 1  ·  Spectroscopy and coding from delayed error thr  —  Model A positive decay record has m(t)=Σ_i a_i x_i^t with a_i>0 and distinct retained intensity factors 0<x_i≤1.
+- p. 2  ·  themselves recover the original spectrum. For   —  Together they determine the following unique spectrum among all positive mixtures of at most five distinct positive factors: factor amplitude 11/12 3/5 3/10 1/5 1/8 3 5 7 11 13 The inverse calculation uses only integer delays and exact rational thresholds.
+- p. 3  ·  a known positive factor, recovering each ampli  —  The 200 samples therefore certify uniqueness among up to five sources.
+- p. 4  ·  ≥1. For equality prescribe q(x_j) = a_j x_j^t   —  Thus the swaps identify every zero of amplitude sensitivity.
+- p. 5  ·  throughout. A detector gain that hides all fac  —  More generally, within the class of positive definite moment blocks, replacing any one sample of a 2k+1 block by its threshold is invertible with the other samples given.
+- p. 6  ·  Two missing samples can behave very differentl  —  There exist records with exactly 2^B different positive full-rank moment vectors.
+- p. 7  ·  If every sliding triple contributes a threshol  —  An arbitrary prescribed set of raw readings guarantees unique trace recovery for every positive full-rank input iff it contains an adjacent pair.
+- p. 8  ·  calculation verifies the exact recurrence, pos  —  calculation verifies the exact recurrence, positive radicals and four 240-trit interval LDL certificates for the two moment vectors, so each comes from seven positive atoms.
+
+## 54_ONE-P5.pdf
+- p. 1  ·  Reading a rooted neighborhood through reciproc  —  The rational state at tick t identifies C_t exactly.
+- p. 2  ·  as their reciprocal responses have numerator o  —  Indeed finitely many nonzero polynomial differences after clearing denominators cannot cover an open box by their zero sets.
+- p. 3  ·  §6 | No polynomial safety threshold for a two-  —  The signed endpoint sums were independently evaluated directly as exact fractions and interval arithmetic balls.
+- p. 4  ·  For D=3,5,10,20,40,80 and histograms all ones   —  Whether the §7 first bias repeated indefinitely is universally sufficient for fixed degree remains open.
+
+## 55_ONE-P6.pdf
+- p. 1  ·  Starlike networks with identical echoes Sean B  —  The drive boundary is sharp and the spacing of rooted types has a precise exponential dependence on the observation radius.
+- p. 2  ·  §4 | Complete sensor ambiguity law for a starl  —  If p<q, a tail shorter than p must therefore be matched identically, in which case the center discrepancy at p remains.
+- p. 3  ·  The first line has sizes 3k+2 and 4k+3. The se  —  If n₁=2 then W=−2z^{2p+1}(1−z)/[(1+z^{p+1})(1−z^{p+1})], uniquely recognizable.
+- p. 4  ·  Exceptional root p=A, g=1. The remaining possi  —  §8 | One linear drive suffices above a sharp threshold Take a finite simple unweighted tree with one junction of degree h≥3 and arms of arbitrary positive integer lengths.
+- p. 5  ·  For every x≥x₀, any two different ports have d  —  If A=B the criterion gives exactly p=q, which exchanges identical arms.
+- p. 6  ·  z^{B−p}). Also H=r_c increases with c. At q=p+  —  These ports are inequivalent and their readings differ at x₀.
+- p. 7  ·  family arms (p,q) excluded roots of F_m A B C   —  If the center value is nonzero then each arm is uniquely determined (a singular path block would contradict solvability since every eigenvector has nonzero endpoint).
+- p. 8  ·  This gives the table. No spectral interpolatio  —  The theorem concerns this discrete model.
+- p. 9  ·  Worked example. At t=1/2, x=5/2 and D=4, the n  —  The calculation includes six worked cases and three exhaustive sweeps over sorted positive arm lists and inequivalent ports.
+- p. 10  ·  To see the lower bound first compare S. A cent  —  At fixed p (including zero), different H values have gap at least C z^{L−p} for a positive constant depending only on D,x.
+- p. 11  ·  • At every stage j≥0 with a still unknown firs  —  The present derivations concern a finite adjacency model with a specified local junction change.
+
+## 56_ONE-P7.pdf
+- p. 1  ·  Mapping a branching network through one sensor  —  Mapping a branching network through one sensor Sean Brady 26 December 2026 Abstract One sensor can recover every junction, connecting length and ordinary arm of a finite unweighted tree, including the position of the sensor itself.
+- p. 2  ·  Elimination from a free endpoint gives r_j=t(1  —  One-port reconstruction and its boundary §3 | One-port reconstruction theorem Consider an unknown finite simple tree with unit edge weights, adjacency matrix A, maximum degree ≤D and between 2 and J vertices of degree at least three.
+- p. 3  ·  R_v = [(xI−A+uΠ+Σ_i s_i e_i e_iᵀ)⁻¹]_{vv}, whe  —  For terminals i,j at junction-tree distance l, the first nonzero term at infinity is u^(−l−1) times the product of positive edge couplings on the unique shortest path.
+- p. 4  ·  1/u − λ_i/u² + (λ_i² + Σ_j w_{d_ij})/u³ + … ,   —  A gap and an ordinary arm with identical leading multiplier have different finite responses because the other end of the gap contributes positively.
+- p. 5  ·  In the calculation the algorithm removes 0,1,2  —  For the entire class of finite degree-D trees without a fixed junction-count bound, this load envelope is sharp for uniform positive definiteness.
+- p. 6  ·  negative for sufficiently large N if the condi  —  Earlier finite cases that passed at x=5/2 remain recorded.
+- p. 7  ·  pairs at this first load are retained. For u=1  —  Assume D is bounded, m tags are supplied as specified and the data are exact.
+- p. 8  ·  Complete every pattern this way. The resulting  —  Positive definiteness follows from §8.
+- p. 9  ·  where λ_i=x minus the corresponding r_{distanc  —  The two path lengths on either side are recovered by §1 from its positive terms, with missing sides of length zero.
+- p. 10  ·  Their contributions to S, after subtracting th  —  If both an ordinary arm and the following gap have the same l, the gap receives an additional strictly positive contribution from the next junction at every finite u.
+- p. 11  ·  §21 | Replace a whole load sweep by one fixed   —  Consequently for any two inequivalent trees the cross-difference of the full and deleted determinants has a nonzero term of total tag degree at most two, as a polynomial in tags with coefficients depending on x,u.
+- p. 12  ·  x=D+2+U^{2J max(e_i)+1}. A tag monomial of deg  —  S and R differences are comparable for fixed bounded controls: pivots are bounded above by x plus the largest load and below by the positive root bounds of §8.
+- p. 13  ·  denominator constant is one. The sampled grid   —  A change in λ corresponds, up to the common factor t(1−z), to a series A(z)=Σ a_j z^j/(1−z^{j+1}), Σ |a_j|≤2D, with a_j signed multiplicity differences and first nonzero a_α.
+- p. 14  ·  the two signed spreads λ₁−λ₂ is at least half   —  A uniform bound excludes accidental rational roots.
+- p. 15  ·  determinant at zero load is even in τ. This pe  —  Identifiability for that periodic rule is left open.
+- p. 16  ·  j. These exponent vectors differ across the tw  —  The paired terminal experiment provides a direct route to studying finite-resolution recovery.
+
+## 57_ONE-P8.pdf
+- p. 1  ·  Positive resolvents from irregular loads Sean   —  A measurement model Let A be real symmetric positive definite and B positive semidefinite.
+- p. 2  ·  tivity. Repeated queries can be padded with di  —  The unshifted Hankel form through degree q is positive semidefinite singular.
+- p. 3  ·  matrices [[2,3],[3,5]] and [[4,−6],[−6,14]]. D  —  In particular, an implementation can use a numerical eigensolver for proposal and exact principal minors or interval positive-definiteness tests for verification at a lower trial radius.
+- p. 4  ·  strict positivity of the denominator. The limi  —  The limiting fit agrees there with the unique positive rational optimizer by the alternating corner formula.
+
+## 58_TWO-P1.pdf
+- p. 1  ·  Approximate uniformity, exact mixing and the l  —  A Fourier direction survives when its Fourier coefficient remains nonzero after the indicated steps.
+- p. 2  ·  Derivation Encode counts in Z[x]/(x^m−1), and   —  A consequence for randomization design is exact uniformity iff each level b=1,p,…,p^(a−1) occurs with uniform first split in some list.
+- p. 3  ·  Finite verification For p=3, r is the number o  —  This counting bound is uniform in the group.
+- p. 4  ·  Exact equality clock and digit cost For genera  —  The probability of missing any deeper digit is bounded by the sum of exp(−n u_j) there, uniformly tending to zero as the truncation grows.
+- p. 5  ·  a column of ones and all r unit columns on the  —  For any fixed large L, with probability bounded away from zero the first d−L differences are independent and the remaining n−d+L all fall in their span.
+- p. 6  ·  Larger samples are complete. Each entry is sam  —  In the random ternary model K_(T−1)/T tends to 1 in probability, yet K_T=a exactly.
+
+## 59_TWO-P2.pdf
+- p. 1  ·  Extinction of Fourier directions in finite Abe  —  Except for Q=2, along any sequence d→∞ with S→s finite and positive, the probability of exact uniformity after n steps tends to exp(−s).
+- p. 2  ·  within bounded fluctuations of log L / (−log(1  —  Uniformity is equivalent to vanishing of every nontrivial Fourier coefficient by finite Fourier inversion.
+- p. 3  ·  follow by monotonicity and bracketing with int  —  Exact finite census The census translates each menu so its first entry is zero, enumerates every remaining choice, and stores a bit mask for every character direction it kills, including lower orders.
+- p. 4  ·  zero. Their joint survival probability is (1+o  —  For R=1 the earlier positive probability needs a uniform bound.
+- p. 5  ·  activity, subtract their common low residue an  —  Normalize each menu by subtracting its first entry, leaving a uniform difference (x,y).
+- p. 6  ·  To see the factor 2^r, choose the k odd x rows  —  Joint activation requires the p−1 independent uniform differences in H to lie in the common kernel.
+- p. 7  ·  Two growing blocks and a change of mixing mech  —  The following finite bounds reduce an arbitrarily large walk to a scalar binomial tail.
+- p. 8  ·  leaving their common boundary when neither is   —  Exact finite thresholds and a large discrepancy For p=P=3 the crossover lies between 0.122727236120947 and 0.122727236120948 by interval logarithms at 128 trits.
+- p. 9  ·  Resolving the critical window for ternary bloc  —  Under the product of the tilted count laws above, each U_i sequence given A_i is uniform with exactly that many zeros and independent uniform nonzeros elsewhere.
+- p. 10  ·  outputs are independent uniform on the seven a  —  For normalized extra lifts with nonzero residual coefficient on V, the extra output is uniform at each active time after integrating V.
+- p. 11  ·  with I_k from the equal-factor case gives Pois  —  For finite guaranteed bounds use B_n or the exact mask enumeration instead.
+- p. 12  ·  The leading half and the discrete shift Δ are   —  Every nonzero combination has a uniformly positive probability of a nonzero shift, since a nontrivial convolution has maximal point mass no larger than the largest input mass.
+- p. 13  ·  success concentrates as before for μ_i in a co  —  Outside probability exp(−Ω(n)) every nonzero low shift combination differs from zero on a fixed positive fraction of active rows by the same union bound.
+- p. 14  ·  exp(−20K) for large n, using (2e/32)^(32K) for  —  At (scale,N)=(180,270) and (256,400), phase zero and one enclosures overlap and the zero-minushalf difference excludes zero.
+- p. 15  ·  M_n/R_n = 1/2 + E[−m−a]/(s√(2π)) + E[P(m)]/(s³  —  Indeed on |t|≤log s the logarithm is analytic near zero with Taylor remainder at the next order bounded by that inverse power of s times a fixed polynomial in |t|.
+- p. 16  ·  This uses the gamma modulus identity, DLMF 5.4  —  The full range lies within 2 A₂/(1−ρ) of 2 A₁ by evaluating at opposite first-harmonic extrema and bounding the uniform remainder.
+- p. 17  ·  than half the private fraction. In this case r  —  Lower orders disappear by the finite bounds.
+- p. 18  ·  product_{i<m}(2^a−2^i)/(2^m−2^i) from counting  —  Split H_bin at zero and reflect the positive j.
+- p. 19  ·  At D=640,r=64, n=1652 the nested rank expressi  —  The fine critical profile beyond two growing blocks remains open.
+- p. 20  ·  The cruder bound j/(j+V_j) for the probability  —  For c_i=0, t_i=t_(i+1)/α by the unique zero of I and the nonpositive clipping.
+- p. 21  ·  R, p=2 sites crude early improved early late 3  —  Perturb the b−1 interior f-values independently by sufficiently small signed amounts.
+- p. 22  ·  exactly levels 1, 2, 3, 4 respectively. The fo  —  Apply the absolutely convergent Fourier series of F derived above, passing from finite sums by a uniform tail bound.
+
+## 60_TWO-P3.pdf
+- p. 1  ·  Inverse design of divisibility in killed walks  —  Its unique lowest term is y².
+- p. 2  ·  stated special times higher weight forces divi  —  To see this, the mean first hit from y=1,…,m−1 is 3y(m−y)/2 by second differences with zero endpoints (finite by a uniform positive chance to hit in m steps).
+- p. 3  ·  D. Exact checks Direct integer recurrence chec  —  Start at zero.
+- p. 4  ·  k flips only the all-flip sequence starting pl  —  The internal maxima are positive, so this is a legal unique marking schedule.
+- p. 5  ·  0,1,2 of ten. From 0 the first four offsets ar  —  The finite switch records the divisibility of the starting displacement.
+- p. 6  ·  losses are spatial and destroy translation inv  —  Infinite schedules by finite arithmetic A general certificate applies to integer transitions.
+- p. 7  ·  ally. A repeated state certifies all future va  —  If all had strictly larger valuation, every elementary symmetric coefficient would exceed its defining lower bound at an attaining drop.
+- p. 8  ·  At the same time every w_i/d can approximate a  —  For a target profile with some killing, its mean lifetime Eτ is finite since every site can reach positive killing in a bounded number of steps with uniformly positive chance.
+- p. 9  ·  R1. A bijection at every precision Use §O thro  —  Necessary and sufficient staircase test Write b_j=v₃(c_j), infinite at zero.
+- p. 10  ·  2 · 3^(−floor(r/J) − Σ_{j=1}^r (B ceil(j/J)−1)  —  Lifting produces exactly 2·3^B normalized rows R by lifting c₁, with other coefficients set to zero modulo M.
+- p. 11  ·  the full first box checked 20,920,706,406 scal  —  The remaining drops are free by lifting.
+- p. 12  ·  Thus each threshold selects a congruence class  —  The remaining column is integral at three since n exceeds the free upper bound for k−1.
+- p. 13  ·  X3. Synchronization and finite selection For s  —  Call it e_y, infinite if none.
+- p. 14  ·  Proof via the transfer Rotate so that y=0. Ref  —  Indeed at one site the uniform higher coefficients of C_y in U are independent, since multiplication by a site shift and the change of basis are invertible triangular operations preserving the assigned leading term.
+- p. 15  ·  105 profiles at m=27,81 matched the clipped la  —  105 profiles at m=27,81 matched the clipped law and the full law where finite.
+
+## 61_TWO-P4.pdf
+- p. 1  ·  Timed divisibility commands and the cost of a   —  For an infinite schedule with bounded positive integer gains the necessary and sufficient rules are prime gain permitted next gap 3 p≥5 p≥5 any B≥1 1,…,a a+1 1,…,r 1,…,r N only No other gain is possible at larger primes.
+- p. 2  ·  Θ_m into Θ_p(x^(p^j)) for j=0,…,a−1. At Z=−p,   —  Nonzero total mod p is exactly l=0 and gives gap N, including the first wait.
+- p. 3  ·  H t_i a_i/A₀ in the preceding required congrue  —  A positive constant multiple of p^(B+1) shifts each template.
+- p. 4  ·  are positive for h=1. Their coordinates are al  —  That symmetric kernel consists of multiples of u by the three-term recurrence, incompatible with a primitive f having a zero positive-sign coordinate.
+- p. 5  ·  upper bound restrict h to an interval. On the   —  The integer weights are positive exactly on the open interval −μ min_{i∈I} P_i < h < μ min_{j∈J} P_j/2, I={1,2,4}, J={0,3}.
+- p. 6  ·  A finite interval search minimizing the maximu  —  Kernel vectors repeat a zero-sum triple, and all three residues occur away from zero.
+- p. 7  ·  AB4. Transition verification The trial prices   —  Its exact minimum d_B has the form d_B = C_m · 3^B + R_m(B) for all sufficiently large B, where C_m is a positive rational given by a finite minimization and R_m is bounded, nonnegative and periodic.
+- p. 8  ·  Positivity yields 3^B X_r≤d_B(r+2). AC1. Large  —  On nonzero even modes the eigenvalues t=1+x+x⁻¹, x^m=1, are distinct after identifying inverse pairs.
+- p. 9  ·  Θ_m. In characteristic r, 2Θ_m = z^r−1 + G(z),  —  For larger rings the global price within this architecture remains open.
+
+## 62_TWO-P5.pdf
+- p. 1  ·  How much of a killed walk must be observed? Se  —  We derive the exact limiting constants for a lifetime and for its best single threshold.
+- p. 2  ·  least one ternary factor. A term with j marks   —  For a known finite list of M clocks with unknown implementing weights it is 1−1/M by uniform guessing, even if the common d is disclosed, since C below allows the same d for every alternative.
+- p. 3  ·  [1/4,3/4]. For K at the boundary, a vanishing   —  The upper bound even recovers the entire integer profile.
+- p. 4  ·  profile as reference, after reaching them ther  —  Exact iteration of the recovered row gives the first and second positive jumps and hence the clock.
+- p. 5  ·  L_*(k)=r+max{i : v₃(f_i)≤k}. Indeed the matrix  —  What is lost when only the lifetime is recorded?
+- p. 6  ·  From energy to testing Let S_i(n)=Pr_i(L≥n), s  —  The finitely many smaller radii have bounded ratios by the same estimate.
+- p. 7  ·  J. A hidden geometric observation time Replace  —  Consequently ⌈(log₂ r)/2⌉ bits per lifetime suffice up to absolute factors, and saving an unbounded number of bits below that boundary loses a diverging factor.
+- p. 8  ·  the squared Hellinger distance of the bin dist  —  The finite-order estimates H–K used bounds on all visits and are unchanged.
+- p. 9  ·  Renewal calculation Let R_r(u)=Σ_{j≥1}u^j Pr(f  —  In each such central interval e_n tends uniformly to zero by I, and s^n tends to zero.
+
+## 63_RESULTS_INDEX.md
+
+- L3 SAM binary arithmetic. One coefficient at each arbitrary increasing order with dense tail frequencies of subexponential growth detects Θ>1/2 by limsup root 1.5/(2−Θ). The decoder error is ≤5√x.  
+- L9 SAM binary arithmetic. At any X_j→∞ a repeated rational frequency and width schedule gives limsup B(1−exp(−log⁺|W_j|/(B log X_j)))=Θ−1/2. Gamma tails are power small and off-line poles force large displacement on every fixed relative log shell.  
+- L15 SAM arithmetic. The finite gamma integral is a sum over jumps with a truncated exponential factor, including the last downward jump.  
+- L21 SAM arithmetic. Below 512² at orders 2,6,12 the real signs at frequencies 0 and 14 are +−− and −−+ respectively. Both component intervals retained in units 3^−96.  
+- L27 SAM arithmetic. Duck ONE_RADIUS returned COMPLETED with EXACT_LOG_EXPRESSION and two atoms for log(3/2).  
+- L39 SAM arithmetic. Obtain |W_j|≤X_j^o(1) on one O2 schedule, or establish the O30 or O33 bound for unbounded j independently.  
+- L45 SAM binary arithmetic. For |t|≤n the inverse Euler–Maclaurin jet at N=16n differs from the binary coefficient by ≤10/3+O((3/64)^n).  
+- L51 SAM binary arithmetic. Rounding at 5n bits adds O((3/32)^n) error. A triangular recurrence with O(n²)-bit integers gives the eventual norm test for every h equivalent to RH. Its upper estimate remains open.  
+- L57 SAM binary arithmetic. For Θ>1/2 each sign separately has gamma mass exponent B log(B/(A−Θ)) on every late O2 shell at fixed m. On RH each is subpower.  
+- L63 SAM arithmetic via O5–6. A fixed K×K reversed Hankel matrix has singular scales |z_p|^−n n^(h−1−2j) for 0≤j<h at each pole in the closed unit disk, remainder exponentially small. K is explicit by Jensen.  
+- L69 SAM arithmetic. RH iff liminf ||H_n||/n^(K−2) is finite at each rational frequency. Establishing the bound independently is open.  
+- L75 SAM marked history via −ζ'/ζ. With f=(s−1)ζ(s), the n-th coefficient of −(1−z)f'/f has modulus below 0.6 on RH at n≥2^20, |t|≤n. Eventual threshold 1 on a dense-tail schedule is equivalent to RH.  
+- L81 SAM arithmetic. The rounded logarithmic recurrence tests |D_{n+1}−aD_n|²≤|a|^(2n+2) with coefficient error <0.1 in the O10 range. Deriving eventual passage independently remains open.  
+- L87 SAM marked arithmetic. Before applying 1−z the logarithmic derivative coefficient has limsup modulus ≤K(t) on RH at fixed t by the single possible boundary pole. A nearest interior zero forces exponential divergence on some rational frequency.  
+- L93 SAM marked factorization. Order-m normalized differences at degree 2m have pole bases 2(1−p)/p² and remainder O_t((5/8)^m). Boundedness at each rational frequency is equivalent to RH.  
+- L99 SAM arithmetic. Eleven observations at orders 8 through 256. At 256 the squared ratios scaled by 2^40 floor to 0 and 492488982 for t=0 and 14, with numerator lengths 658591 and 659598 bits. All component enclosure checks passed.  
+- L105 SAM arithmetic. Fifteen frequency/order settings, three outputs each at 60 binary places for squared moduli. At 3127/200 the proportional square stays in (0.49,0.51), plain and adjacent fall below 2^−60 by order 64. All enclosure checks passed.  
+- L111 SAM marked history. On [T,2T] with T≥(9/4)^n n^5 the mean squared O10 coefficient is asymptotic to 4^−n binom(2n,n)/4. Prime-power tails and off-diagonal terms are controlled separately.  
+- L117 SAM marked arithmetic. The first note proposed 1/(2√(πn)). The three integrated terms give 1/(4√(πn)), as used throughout O14–20.  
+- L123 SAM marked history. For n=o(log T) the variance-normalized coefficient converges to a circular complex Gaussian with all fixed mixed moments. Failure probability is O_k(n^−k/2) for every fixed positive integer k.  
+- L129 SAM marked arithmetic. At frequency offsets h/√n the demodulated normalized row converges on compact intervals to a circular Gaussian process with covariance (1−2d²/9)exp(−d²/9), d the offset difference, n=o(log T).  
+- L135 SAM marked arithmetic. For T≥exp(12kn) failure somewhere within H≤T/2 of a random height costs O_k((1+H√n)n^−k/2). All N≤n≤log T/96 and H=n pass together outside fraction O(N^−3/2).  
+- L141 SAM marked arithmetic. For log T≫n^(3/2) with diverging ratio and fixed a>0, log Prob(|T_n|>a)∼−4√π a²√n via growing-order diagonal moments and tilting.  
+- L147 SAM marked arithmetic. Outside pair fraction poly(n)/H+exp(−Ω(n)) the joint 2k moment of two prime rows is ≤(1+o(1))(k!V^k)² for k=O(√n), log T/n^(3/2)→∞.  
+- L153 SAM marked arithmetic. In the O19a regime the maximum over H=exp(c√n) tends in probability to √(c/(4√π)). The log failure exponent at threshold a>0 divided by √n tends to min(0,c−4√πa²).  
+- L159 SAM marked arithmetic. The single-point failure exponent holds if liminf log T/n^(3/2)>(8√π/3)a², and twice that constant suffices for the interval exponent. A failure at threshold 1 occurs on each sufficiently late dyadic height interval in this range.  
+- L165 SAM numerical implementation. First attempt raised KeyError (24,8,1,0) assigning 2^22 to cutoff 24. No output row, local failure and no declared native control. Corrected to (k−1).bit_length().  
+- L171 SAM marked arithmetic. Five orders, two source classes and six inclusive cutoffs. Mass and two weighted moments retained for each. At 2^22 higher-power normalized mass declines from 0.024898098… at n=8 to 0.000263580… at n=24.  
+- L177 SAM marked arithmetic. The full and prime-only Dirichlet decompositions in (log ζ)''(ds) have coefficients ∏_{p|d}(1−p) and d μ(d) respectively. Radius 3.905 about 4 includes only poles 1/d for d≤10.  
+- L183 SAM marked arithmetic. The same coefficients multiply J_d through d=10 with error O((3/3.905)^(2n)). The full, prime-only deficits and higher-power mass divided by J_2 tend to 1,2,1 respectively.  
+- L189 SAM marked arithmetic. For each fixed a the p^a mass is asymptotic to J_a and weighted mean of (B log k−n)/n tends to 3/(4−1/a)−1.  
+- L195 SAM marked arithmetic. RH iff U_n(A)<V_n eventually at each integer A≥4, for either the full or prime row. Off-line zeros give both signs with bounded gaps for every sufficiently large fixed A.  
+- L201 SAM arithmetic. The implication RH ⇒ strict deficits uniformly for n≥A², A sufficiently large, holds for both adjacent and plain weights and full or prime sources. The ordinary zero contribution ratio is <0.02.  
+- L207 SAM arithmetic. Nonpositive H_{2n}(A) throughout |n−cA²|≤wA^(3/2) eventually for fixed c,w>0 implies RH. At c>1 this is equivalent. Even Taylor transfer supplies κ=w²/(512c²).  
+- L213 SAM arithmetic. Under the RH side of the equivalence the normalized band maximum tends to M(c)−1 or M(c)−2. Strict Gaussian smoothing gives unique transitions in (0,1). Sign at equality remains open.  
+- L219 Analytic arithmetic outside SAM. Two outward Euler–Maclaurin coefficient runs use (384,192,600) and (512,256,800) with coefficient error allowances 10^−200 and 10^−300 before formal operations. The positive power-sum interpretation is used only on RH.  
+- L225 Outside SAM. Local refinement at 600 places stopped on interval division straddling zero. No native declaration. Increased precision and positive-denominator screening replaced that attempt.  
+- L231 Analytic arithmetic. On RH the product brackets, nonnegative polynomial tests and rounded Gram proposals enclose the first five positive ordinates and bound the remaining 200/γ² by 0.1416008427031. All endpoint pairs are in the report and logs.  
+- L237 Outside SAM. Approximate squared phase-loss search through odd multipliers below 500000000 selected 273348529 for both targets. Only the subsequent interval calculation enters the bounds.  
+- L243 SAM marked arithmetic. On RH the full transition lies in (0.0108094413,0.0108094657) and the prime transition in (0.0078137158,0.0078143621). Hence c=0.011 gives an unconditional equivalence for either source.  
+- L249 SAM prime variance. At A=j², c=.011 and w=.02, arbitrary one-class samples mod j suffice on any unbounded subsequence. Failure of RH forces some Q>1+exp(−cA) in every class on each sufficiently late band.  
+- L255 SAM arithmetic. RH iff the maximum of O30’s integer sums is ≤2^ceil(A/20) in a chosen residue class for arbitrarily large j. Atanh truncation, floors and K=2^ceil(A/31) lose o(exp(−cA)) after normalization.  
+- L261 SAM arithmetic. All 48 finite rows passed across j=8,12,16,18,20. Maximum 985474 at j=20,n=1640 versus 1048576, with both totals zero at n=1920.  
+- L267 SAM arithmetic local control. All first three blocks passed. At j=18,20 the all-integer row exceeded D 12 times each, 24 of 48 in total. No native declaration.  
+- L273 SAM arithmetic. Separate exact floors at log D=dA+O(1) cost exponential rate −max(d−2c,0). At O30 precision this also gives total error rate. The margin requires d≥3c and d>3c suffices.  
+- L279 SAM arithmetic. Above log p=2cA+(b_A+s)√A, s>0, discarded mass rate is −s²/(4c). Hence log K=2cA+λ√A+O(1) suffices for λ>2w+2c; smaller λ fails the margin at the upper band edge.  
+- L285 SAM prime variance. Uniformly over individual residue classes, log Δ_j/A→−2c(1−Θ) and log(S_j/D²)/A→−4c(1−Θ), with all O30 finite floors retained.  
+- L291 SAM arithmetic. For h=max(0,floor(2cA²−A^(7/4))), (A+1)^h S_j≤A^hD² at arbitrarily large j iff RH. On RH every sufficiently late residue passes.  
+- L297 SAM local computation. Denominator endpoints shadowed the logarithm and helper in all three first invocations, TypeError with no block emitted. Corrected identifiers. No native declaration.  
+- L303 SAM arithmetic. Positive power intervals at 120 leading bits resolved all individual floors without fallback. Five further blocks add 105 prime passes and 99 all-integer exceedances.  
+- L309 SAM arithmetic. Ten blocks have h=0. Prime quadratic comparison passes only j=23, all-integer only j=12. Combined one-sided counts 153/153 and 30/153 passing respectively.  
+- L315 SAM arithmetic. Adding only K<p≤8K at j=21–25 changes quadratic passes from 1/5 to 5/5 and leaves the five maxima and arguments unchanged. All 105 extensions resolved without fallback.  
+- L321 SAM arithmetic. The 8K comparison inherits O30 and O33 since adding nonnegative rounded terms reduces downward error. Independent passage on one unbounded selection remains open.  
+- 1 **O1 | Sparse Taylor readout**  
+- 7 **O2 | Finite shell statistic**  
+- 13 **O3a | Jump transform**  
+- 19 **O3b | Six truncated readings**  
+- 25 **O3c | Critical normalization**  
+- 31 **O3d | Return display limit**  
+- 37 **O4 | Remaining estimate**  
+- 43 **O5 | Linear site compression**  
+- 49 **O6 | Gaussian integer cancellation**  
+- 51 SAM binary arithmetic. Rounding at 5n bits adds O((3/32)^n) error. A triangular recurrence with O(n²)-bit integers gives the eventual norm test for every h equivalent to RH. Its upper estimate remains open.  
+- 55 **O7 | One sign on sparse shells**  
+- 61 **O8 | Confluent spectral census**  
+- 67 **O9 | Fixed polynomial envelope**  
+- 73 **O10a | Uniform contact cancellation**  
+- 79 **O10b | Integer one-bit implementation**  
+- 81 SAM arithmetic. The rounded logarithmic recurrence tests |D_{n+1}−aD_n|²≤|a|^(2n+2) with coefficient error <0.1 in the O10 range. Deriving eventual passage independently remains open.  
+- 85 **O10p | Unfiltered fixed-frequency test**  
+- 91 **O11 | Proportional differences of marked rows**  
+- 97 **O12 | Executed inverse jets**  
+- 103 **O13 | Executed marked differences**  
+- 109 **O14 | Sharp average one-bit bound**  
+- 115 **O14p | Preliminary constant superseded**  
+- 121 **O15 | Typical frequency law**  
+- 127 **O16 | Local Gaussian process**  
+- 133 **O17 | Simultaneous interval test**  
+- 139 **O18 | Sharp one-bit failure law**  
+- 145 **O19a | Joint moment control**  
+- 151 **O19b | Continuum maximum law**  
+- 157 **O20 | Finite moving-height envelope**  
+- 163 **O21a | Power-of-two bin fault**  
+- 169 **O21b | Sixty diagonal rows**  
+- 175 **O22a | Square source expansions**  
+- 181 **O22b | Ten-term variance bias**  
+- 187 **O23 | Fixed prime-power layers**  
+- 193 **O24 | Positive variance criterion**  
+- 199 **O25 | Quadratic onset implication**  
+- 205 **O26 | Narrow band transfer**  
+- 211 **O27 | Sharp transition implication**  
+- 213 SAM arithmetic. Under the RH side of the equivalence the normalized band maximum tends to M(c)−1 or M(c)−2. Strict Gaussian smoothing gives unique transitions in (0,1). Sign at equality remains open.  
+- 217 **O28a | Forty-eight ξ coefficients**  
+- 223 **O28b | Initial interval precision fault**  
+- 229 **O28c | Positive node implication**  
+- 235 **O28d | Phase proposal**  
+- 241 **O28e | Transition enclosures**  
+- 247 **O29 | Every late band and residue**  
+- 253 **O30 | Finite prime-only integer criterion**  
+- 259 **O31a | Prime computations**  
+- 265 **O31b | All-integer control**  
+- 271 **O32a | Floor loss rate**  
+- 277 **O32b | Moving cutoff**  
+- 283 **O33a | Exact finite discrepancy exponent**  
+- 289 **O33b | Single quadratic comparison**  
+- 295 **O34a | Accelerated implementation fault**  
+- 301 **O34b | Exact acceleration and extended comparison**  
+- 307 **O34c | Quadratic finite controls**  
+- 313 **O35a | Cutoff extension**  
+- 319 **O35b | Extended threshold equivalence**  
+- 321 SAM arithmetic. The 8K comparison inherits O30 and O33 since adding nonnegative rounded terms reduces downward error. Independent passage on one unbounded selection remains open.  
+
+## 64_RESULTS_INDEX.md
+
+- L5 SAM arithmetic. Predictable bounded centered prime perturbations preserve log energy within S/(1−r)²+√(8Su) except with probability ≤2 exp(−u), simultaneously at each stage. Almost sure final limsup exponents agree for common signs.  
+- L11 SAM arithmetic. Independent fair deletion/doubling adds the squared norms of the nonempty divisibility components to ordinary energy, giving ratio in [1,exp(S)].  
+- L17 SAM arithmetic. X=32, all 512 histories match, energies range from 5/3 to 18239780829/4775249765. Walsh mean/base is 4185644417901/3591229288304.  
+- L23 SAM arithmetic. Subpower median energy on dyadic scales is equivalent to ordinary subpower energy by T1 and suffices for RH. The estimate remains open.  
+- L29 SAM arithmetic. Relative entropy H costs at most S/(1−r)²+√(8SH) in expected log energy. Low-energy events of probability exp(−o(log² X/log log X)) on dyadic scales suffice for RH.  
+- L35 SAM arithmetic. Any deterministic deletion/doubling through y costs O(√y/log y) in log energy, subpower in energy through y=o((log X log log X)²).  
+- L41 SAM arithmetic. At upper mass exp(−log^A X), A>0 fixed, limsup log energy divided by log X equals max(B,1−2/A), B the ordinary exponent. Shifted energy upper bound combined with T8–9.  
+- L53 SAM arithmetic. For every exterior sign assignment one real deletion/doubling mask in the band forces energy ≥X^(1−2/A−o(1)). Fourier extraction and Chebyshev extrapolation work on ordinary and fixed paired supports.  
+- L59 SAM arithmetic. For B>max(0,1−2/A), both quantiles converge to B along ordinary peak sequences. Subpower energy on events of probability ≥exp(−(log X)^(2+o(1))) at every large dyadic X is equivalent to B=0.  
+- L65 SAM arithmetic. On any unbounded sequence, energy ≤X^(d+o(1)) with mass ≥exp(−log^(A+o(1)) X) forces 2Θ−1≤max(d,1−2/A). Ordinary exponent converges to 2Θ−1. T7 limsup becomes a limit.  
+- L71 SAM arithmetic. For q=(log X)^(a+o(1)), a≥0, the q-norm of random energy has exponent max(2Θ−1,1−2/(1+a)). Superpolylogarithmic q gives exponent one.  
+- L77 SAM arithmetic. Outside mass exp(−2L^A), log Euler quotient is uniformly o(L) on fixed compacts right of λ=max(1/2,1−1/A), with relative derivatives o(L^j) for each fixed j≥1.  
+- L83 SAM arithmetic. For λ<α<Θ each sign has mass ≥X^α in dx/x on every fixed relative log shell ending at X except on mask probability ≤exp(−2L^A). Initial block prescriptions also work deterministically.  
+- L89 SAM arithmetic. On a fixed strip strictly right of σ₀>λ the log quotient is O(1+L^(A(1−σ₀))+√log(2+|t|)) with T13 exceptional mass, taking σ₀<1.  
+- L95 SAM arithmetic. Extends THREE’s summable zero filter using T15. T14 holds on a fixed log width h, arbitrary h>0 for unsigned mass or unattained Θ. Proof supplies the density, compressed signed filter and uniform contour estimates.  
+- L101 SAM arithmetic. Subpower shifted energy at σ≥1/2 on any unbounded sequence and subpower Euler logarithmic derivative on compacts right of σ exclude all zeros there. Propagation of the differential residual and a circle minimum bound give a winding contradiction.  
+- L107 SAM arithmetic. T17 tolerates arbitrary [0,2] weights on X^o(1) primes ≥5. Fair mask events as rare as exp(−X^o(1)) suffice. If RH fails, Pr(E≤X^δ)≤exp(−X^c) eventually for some c,δ>0.  
+- L113 SAM arithmetic. Under T17 with translated subpower hypothesis, H_X=o(log X) uniformly on compact sets translated by heights X^o(1). In particular this holds for arbitrary subpower prime supports under the energy bound.  
+- L119 SAM arithmetic. For each A>2 some cosine weights on primes near log^A X yield G_X→1 and H_X→0 on every fixed compact right of 1/2, yet energy ≥X^δ eventually for some δ>0.  
+- L125 Classical analytic number theory for FOUR’s derivative weighting. With U=log T, W=log U, repeated differences give log|ζ|≤O(W) on σ≥1−10W²/U at height T, yielding zero exclusion for σ≥1−cW/U.  
+- L131 Classical analytic number theory. For 1/log T≤h≤1/16 the zero count at heights T to 2T right of 1−h inclusive is O(T^(12h) log⁸ T) by a finite mollifier and disk averaging.  
+- L137 SAM arithmetic. Removing primes through (log X)^A gives log energy exponent max(2Θ−1,1−2/A), with 2,3 retained or removed. Gaussian contour localization at the real saddle kills finitely many crossed poles.  
+- L143 SAM arithmetic. For any [0,1] weights through Y=X^o(1), log E/log X=max(2Θ−1,2s_X−1)+o(1), with m(s_X)=log X as defined there. Averaging centers treats s_X→1. Deleting log^b X primes of size log^A X gives limiting saddle b/A, a full superpolylogarithmic subpower band gives 1.  
+- L155 SAM arithmetic. For subpower Euler logarithmic derivatives on compacts right of 1/2, log E/L→d implies 2Θ−1≤d and H_X=o(L) right of (1+d)/2. Includes arbitrary mixed changes on X^o(1) primes and a moving-height extension.  
+- L161 SAM arithmetic. Lower quantiles down to exp(−X^o(1)) converge to 2Θ−1. For changes through log^A X all exponents from 2Θ−1 to max(2Θ−1,1−2/A) and only these occur, even with binary masks.  
+- L167 SAM arithmetic. With simultaneous height choice in T20 the cosine band and full doubling on that band both give exponent max(2Θ−1,1−2/A).  
+- L173 Analytic number theory. At t_n=1/ceil(n^(1/3)) the h′/h coefficient in T29 is <1/2 in modulus for n≥28 on RH and diverges exponentially at every sufficiently large order off RH. Distinct interior ties split at order ≤2.  
+- L203 Outside ordinary arithmetic. On a positive fraction of high frequencies an off-line zero at β+it can be forced using order N^β left shifts of order N/t in [N,2N]. Both scales are necessary up to constants there.  
+- L209 Outside ordinary arithmetic. One sequence obeying arbitrarily small positive displacement allowances, integer count agreement and zero-density changes has an entire correction with zeros approaching Re s=1 from below. Its modified T33 test eventually fails.  
+- L215 Outside ordinary arithmetic. One late left shift moves a branch of a critical zero right. Finitely many positive shifts can force any sufficiently small simultaneous changes of finitely many distinct upper-half-plane zero locations.  
+- L239 SAM energy applied to modified arithmetic. For T38 histories the inverse power exponent is 2 max(Θ,β_f)−1 with β_f the local multiplier edge. In particular the T39 cutoff preserves ordinary energy power.  
+- L245 SAM inverse energy. Finite multiplicative counts of discrepancy ≤1 and initial agreement through 64 retain lower exponent 2Θ−1 by compactness. Without multiplicativity, agreement through a growing prefix suffices for the lower bound.  
+- L257 SAM inverse energy. Through X the inverse equals 2/G−F_X/G² using the multiplicative continuation through √X. Discrepancy gives uniform fractional Mellin smoothness κ<1/2 and upper exponent 2Θ−1 under the T39 cutoffs.  
+- L263 SAM inverse energy. Without protected prefix, the uniform exponent is 2 max(Θ,β_X)−1+o(1) for the finite local zero edge β_X. The attainable limits form a compact countable set. The minimum exponent is 2Θ−1.  
+- L281 SAM inverse energy. T42 extends to any fixed B for integer multiplicities at most three, with cutoff 64, or 32 for cap two. The no-early-enhancement arm follows by counting multiples of the first enhanced power.  
+- L311 SAM inverse energy. Along coefficientwise limits the lower exponent is ≥2b−1 and the upper ≤2 max(b,1−1/r)−1 for b=max(Θ,local edge). Through cap seven this gives exact power and the compact countable classification, for arbitrary fixed discrepancy.  
+- L317 SAM arithmetic. For integer m=L^(a+o(1)), 0<a<1, the local Rouché comparison gives lower exponent 2(Θ−max(a,1/2)) when positive. The earlier larger claimed range requires a stronger input for a>1/2.  
+- L323 SAM arithmetic. A decaying cosine bias introduces two reciprocal shifted zeta factors and a nonvanishing correction. It can remove one order at a selected conjugate pair but adds shifted poles.  
+- L329 SAM arithmetic. The mesh bounds log modulus of a finite fair Euler quotient by O(√(L log log X)) over polynomial heights with high probability. Truncation transfer through this route was superseded by T1.  
+- L335 Analytic number theory. At Θ=1 the minimum g(L) in T52 gives gap g/(2L) through exp(g/2) only. The desired larger cutoff was unresolved by this method. T21–22 replace it.  
+- 1 # TWO | Run 107
+- 3 **T1 | Maximal prime perturbation bound**  
+- 9 **T2 | Exact Walsh inflation**  
+- 15 **T3 | Exact enumeration and logarithm**  
+- 21 **T4 | Median criterion**  
+- 23 SAM arithmetic. Subpower median energy on dyadic scales is equivalent to ordinary subpower energy by T1 and suffices for RH. The estimate remains open.  
+- 27 **T5 | Entropy transfer and rare-event criterion**  
+- 33 **T6 | Arbitrary small-prime prescriptions**  
+- 39 **T7 | Upper quantile law**  
+- 45 **T8 | Product cluster**  
+- 51 **T9 | Uniform forcing by a prime band**  
+- 57 **T10 | Lower quantile rigidity**  
+- 63 **T11 | Sparse entropy criterion and quantile limits**  
+- 69 **T12 | Growing moment spectrum**  
+- 75 **T13 | Compact analytic stability**  
+- 81 **T14 | One-sided perturbed gamma moments**  
+- 87 **T15 | Full-strip stability**  
+- 93 **T16 | Fixed multiplicative intervals**  
+- 99 **T17 | Logarithmic derivative rigidity**  
+- 105 **T18 | Subpower support and exponential rarity**  
+- 111 **T19 | Moving-frequency rigidity**  
+- 117 **T20 | Invisible resonant weights**  
+- 123 **T21 | Logarithmically improved elementary zero-free strip**  
+- 129 **T22 | Uniform zero density**  
+- 135 **T23 | Small-prime deletion exponent**  
+- 141 **T24 | Arbitrary attenuation exponent**  
+- 147 **T25 | Local logarithmic propagation lemma**  
+- 153 **T26 | Mixed-weight rigidity at full power**  
+- 159 **T27 | Lower quantiles and attainable interval**  
+- 165 **T28 | Sharp resonance cost**  
+- 171 **T29 | One deterministic Cayley observation**  
+- 177 **T30 | Eta compression**  
+- 183 **T31 | Two finite Cayley readings**  
+- 185 Arithmetic computation. n=28,64 at t=1/4 give respectively about 0.005755−0.000538i and −0.002646+0.000518i. Both pass the finite bound, infinite success remains open.  
+- 189 **T32 | Rational floor renewal**  
+- 195 **T33 | Integer block comparison and exact rate**  
+- 201 **T34 | Sharp shifted-floor control**  
+- 207 **T35 | Infinite shifted-floor counterexample**  
+- 213 **T36 | Local control of zeros**  
+- 219 **T37 | Multiplicative integer counterexample and classification**  
+- 225 **T38 | Structural theorem for bounded discrepancy**  
+- 231 **T39 | Finite cutoff protecting right-hand zeros**  
+- 237 **T40 | Inverse energy exponent after bounded corrections**  
+- 243 **T41a | Finite adaptive lower bound**  
+- 249 **T41b | Weighted sparsity through √X**  
+- 255 **T41c–d | Exact continuation and upper bound**  
+- 261 **T42 | All adaptive exponents**  
+- 267 **T43 | Positive Mellin localization**  
+- 273 **T44 | Subpower omitted support**  
+- 279 **T45 | Arbitrary fixed discrepancy**  
+- 285 **T46 | Protected-prefix exponent interval**  
+- 291 **T47 | Tunable adjacent-pair construction**  
+- 297 **T48 | Fair pair probability law**  
+- 303 **T49a | Adaptive sparsity at cap C**  
+- 309 **T49b | Adaptive rigidity through cap seven**  
+- 315 **T50 | Moving-weight comparison, corrected scope**  
+- 321 **T51 | Shifted cosine Euler factors**  
+- 327 **T52a | Superseded critical mesh**  
+- 333 **T52b | Adaptive cutoff limitation**  
+
+## 65_RESULTS_INDEX.md
+
+- L9 SAM paired arithmetic. At y=(log X)^A, A>0 fixed, log E/log X → max(0,1−2/A) for any internal pairing through y with at most one omitted prime. The positive exponent persists on terminal log bands.  
+- L15 SAM paired arithmetic, A>2. At σ tilted to mean (1−δ)log X the frequency π/log y loses O_A(log X/log³ y) in log modulus against the absolute product, smaller than the exponential tail cost on the log scale.  
+- L21 SAM ascending consecutive pairs. Between powers 2<A<B the normalized overlap sum divided by log X tends to 1/B−1/A. Maximum stage energy has exponent 1.  
+- L27 SAM arithmetic. For one fixed A>2 need limsup R_A/log X ≥ 1/2−1/A after the ascending prefix. Equivalence uses Foundations (17).  
+- L33 SAM finite observation, X=1024. First maximum k=85, E≈12.698648005919454. THREE_PREFIX1 COMPLETED with exact zero log ratio.  
+- L39 SAM arithmetic, internally paired primes to y, log y=L^a, L=log X, fixed 0<a<1, u=L/log y. log E=L−2u(log u+loglog u−1+o(1)), also on terminal log band of length 3 ceil(u/(log u)^(3/2)).  
+- L45 SAM arithmetic under T5. With K(z)=log F(1−z/log y), K'(z*)=r/log y has solution z*=log u+loglog u−iπ+o(1) and K''(z*)~u for the shifted center r.  
+- L51 SAM arithmetic under T5. Exponential law of b(1−log p/log y) under tilted prime weights yields log modulus gap ≫u/b² away from ±π in scaled frequency up to fixed small unscaled frequency, b=Re z*.  
+- L57 SAM arithmetic under T5. Derivative of modulated uniform convolution kernel in the stated combination removes the conjugate saddle, yielding modulus asymptotic |F(s*)|/(|s*| log y √(2πu)).  
+- L63 SAM consecutive pairs, X/2≤y<X. Signed prefix minus completed sum equals (π(x)−π(y))₊ through X. Prefix energy equals X^o(1) times the sum of completed energy and squared step norm C, with explicit bounds.  
+- L69 SAM arithmetic, 0<a<1. At y=X−X^a, limsup log Q/log X=max(γ,3a−2), γ=2Θζ−1, also for even prefix counts. Elementary prime pigeonholing suffices.  
+- L75 SAM arithmetic. Final overlap limsup after division by log X is (3a−2−γ)₊/2. RH iff positive for a sequence approaching 2/3 from above, via Foundations (17).  
+- L81 SAM arithmetic. Establish a positive normalized limsup for the actual last pairs arbitrarily near a=2/3 from above.  
+- L87 SAM paired arithmetic. For Θζ>1/2 both signs of J=x/4 times deleted-minus-full energy on [x,2x] less 1/2 attain exponent Θζ in every X^(1±δ) shell, fixed 0<δ<1.  
+- L93 SAM arithmetic. Mellin transform of J equals H(s)(2^(s−1)−1)/(s(s−1)ζ(s)) minus entire correction. All reciprocal poles in Re s>1/2 survive.  
+- L99 Analytic method applied to SAM. For any β₀ between 1/2 and Θζ, large real A yields displaced unique nearest pole at R<D<A−β₀. Complex moment dominates real moment and both gamma tails.  
+- L105 Classical prime counting applied to SAM. Central binomial estimates give θ(2n)−θ(n)≫n, ensuring a whole consecutive pair in (x/2,x] for large x.  
+- L111 SAM arithmetic. Need J≤x^(1/2+o(1)) or its negative analogue throughout arbitrarily sparse fixed-width relative log shells.  
+- L117 SAM arithmetic. For Θζ>1/2 and 1/2<β₀<Θζ, both signs of J reach cX^β₀ on every sufficiently large [X,exp(W)X] for some fixed W. If attained take β₀=Θζ, if unattained take any W>0 at strict β₀.  
+- L123 Analytic number theory. For fixed b>1/2, zeros with β≥b in a dyadic height block number O_b(T^(1−κ)), κ>0. Consequently high cancellation shifts have total length O_b(T^(−κ)).  
+- L129 Analytic method. Selected lines avoid poles with reciprocal zeta cost exp(O(log² |t|)) at large height. Uniform convolutions of lengths h/n² allow exp(−c√(h|t|)) suppression with finite support.  
+- L135 SAM analytic arithmetic. Positive shifts of length π/γ with mass ratio exp(−βπ/γ) remove unwanted conjugate poles while preserving the lowest pair at a chosen real part.  
+- L141 SAM arithmetic. For β₀<Θζ above 1/2 and density saving κ below β₀, absolute J reaches X^β₀ in all log windows of width (log X)^(−α), α<κ/(1−κ), α>0.  
+- L147 Analytic number theory. Elementary mollification allows κ<(2b−1)² at b∈(1/2,1). Hence the absolute test permits α/(1+α)<(2Θζ−1)² for Θζ>1/2.  
+- L153 SAM arithmetic, Θζ>1/2. For 1/2<β₀<Θζ both signs of J_P and M_P reach x^β₀ on X^(1−o(1)) measure on suitable fixed multiplicative intervals, uniform in the pairing per interval. Includes integer counts for M_P.  
+- L159 SAM arithmetic. Removing one large choice shifts M_P by one across the measurement band. An eventual one-sided square-root bound except X^(1−ε) sites on sparse expanding log intervals implies RH.  
+- L165 SAM arithmetic. Holding paired products ≤X^δ fixed, 0<δ≤1, all larger pairings may vary by site. If Θζ>1/2 the deviation is ≤X^(Θζ−δ(Θζ−1/2)+o(1)), preserving both signs in T9.  
+- L171 SAM arithmetic. For any B(x)→∞ require pq>B(x). RH iff each sufficiently large integer x admits separate upper and lower square-root-plus-o(1) estimates by two pairings. Absolute σ-weight contracts for every σ>1/2.  
+- L177 SAM arithmetic. Construct the two bracketing choices in T10a or derive the corresponding one-sided sparse estimate in T10 directly.  
+- L183 SAM consecutive paired primes. Uniformly in y≤X, E_X(V_y) log² X/X=C(X/y)+o(1), C(T)=T^(−1)∫₁^T B², B(t)=∫₁^t M_P(v)dv/v². Peak occurs at y comparable to X.  
+- L189 Analytic arithmetic. Elementary Euler inequality gives a log^(−12) strip, yielding every fixed inverse-log saving in M_P and the prime counting error against the logarithmic integral.  
+- L195 SAM arithmetic. H=log y≥(log x)^(3/4), y≤x. The inverse-tail density satisfies u a(u)=1+∫_H^{u−H}a. Thus V_y(x)/x=B(x/y)/H+O(H^(−2)).  
+- L201 SAM arithmetic. V_y(x)=(x/log x)(B(x/y)+o(1)) uniformly, by a small-cutoff counting tilt, inverse cancellation for large cutoffs, and decay of B.  
+- L207 SAM consecutive arithmetic. X/y→14.38554419942280220706… at every maximum. Leading coefficient of X/log² X is 0.48699933082076661080….  
+- L213 SAM arithmetic. For t≥1024, |B(t)|<0.56 by coprimality, the 2,3-smooth count and nonconstant paired quotient mass ≤exp(3/32)−1.  
+- L219 SAM arithmetic. |B(n)|<0.69 for 15≤n≤1024, one downward endpoint sign transition at [14,15], 80 bisections at 100 trits.  
+- L225 SAM arithmetic. THREE_ROOT0 and THREE_ROOT1 returned exact nonzero expressions without signs. THREE_SIGN0 positive and THREE_SIGN1 negative, all COMPLETED, bracketing T* to width 10^(−20).  
+- L231 SAM arithmetic. The T12 peak and limiting ratio are uniform over all internal matching choices through y, even with singles. A straddling pair contributes total higher-order error O((1+log y)/y) summed over the straddlers.  
+- L237 SAM arithmetic. Across [15,128] the lower envelope is positive with minimum at 128 and the upper reaches 690/1001 at 15. For t≥128 the elementary smooth count gives |B|<0.69.  
+- L243 SAM arithmetic. Switch the first two pairs and adjoin an unused pair in (X/2,X]. For 2X/35<y<X/2, y≥13, the four band energies have mixed contrast exactly −4R(X)/X, independent of y. At y=X/T* the leading band terms coincide.  
+- L249 SAM arithmetic. Mixed dilation factors do not vanish on Re s>0. Raw contrast ≤X^(−1/2+o(1)) in magnitude is equivalent to RH, and a single sign bound on sparse expanding multiplicative intervals suffices.  
+- L255 SAM arithmetic. Derive the one-sided mixed energy bound from the four measurements without a completed M estimate.  
+- L261 SAM arithmetic. For y≥20 and T=T*, the translated overlap A/y has continuous prime model A₀/y=O(log^(−2)y), since its first coefficient D(T*)/2 vanishes.  
+- L267 SAM consecutive pairing. For Z=A−A₀, the transform equals W(s)P(s)/s + K(s)log((s−1)ζ(s)) plus holomorphic terms in Re s>1/2. K(1)=0 but K is nonzero as an entire function.  
+- L273 SAM arithmetic. Finite-order multiplier zeros cannot remove the logarithmic branch. For Θζ>1/2 each sign of Z has maximal exponent Θζ on every relative log shell, also at integer y. RH gives square-root plus ε.  
+- L279 SAM arithmetic. Bound one side of Z by y^(1/2+o(1)) on arbitrarily sparse relative log shells.  
+- L285 SAM arithmetic. At y=X/T* the absolute difference G of prefix energies of the first-pair switch has exact maximal exponent Θζ on every shell [X^λ,X], 0<λ<1. Includes the boundary and Θζ=1.  
+- L291 SAM arithmetic. For F'=D/x², dG=h dF−2∑δ_{Tp}∫_p^{Tp}m(v/p)dF. Quadratic terms cancel exactly, h∼2B(T)x/log x and has O(x) octave variation.  
+- L297 SAM arithmetic. Weighted interval increments with small endpoint allowance bound the delay by a factor q<1. The limiting integral quotient is below 0.6 even at α=1/2.  
+- L303 SAM arithmetic. The delay norm obeys a two-block contracting recursion, reducing a hypothetical exponent below Θζ to a smaller exponent for R even for Θζ=1.  
+- L309 SAM arithmetic. For consecutive tail the paired quotient near a nonreal critical zero equals ζ(2s)^(−1/2) times a nonvanishing holomorphic factor. This supplies the boundary lower bound when Θζ=1/2.  
+- L315 SAM arithmetic. O(1) oscillation over unit X intervals suffices for integer sampling. Fixed T=14 admits rational readouts and the same contraction.  
+- L321 SAM arithmetic. The difference of two independently maximized ascending energies retains the full Θζ shell exponent, including when only complete-pair stages are allowed.  
+- L327 SAM arithmetic. Maximizers lie within O_K(X/log^K X) of a common center X/S(1/log X) for every K, with S analytic near zero and S(0)=T*.  
+- L333 SAM arithmetic. With earlier norm N the common-center comparison error is O_K(NX^(1−α)/log^K X), absorbing variation losses in T16.  
+- L339 SAM arithmetic. The nonnegative range W of optimal energy across matchings has exact Θζ shell exponent. W and the two-history difference are 2-Lipschitz.  
+- L345 SAM arithmetic. Bound W or the T17 difference by n^(1/2+o(1)) along sparse relative log shells. Mesh spacing of local square-root order suffices.  
+- L351 SAM arithmetic. log W(X)/log X→Θζ on all real cutoffs. RH iff a square-root upper exponent holds on any unbounded subsequence. Inputs include same-run T21 and F22.  
+- L357 SAM arithmetic. Pairing primes from [0.8√X,0.9√X] deletes disjoint unit steps and forces W(X)≫√X/log² X.  
+- L363 SAM arithmetic. For Θζ>1/2 the movable 5,q change gives W(X)≫X^((1−δ)β₀)/log X for fixed 0<δ<1 and β₀ sufficiently close to Θζ from below. The normalized reference kernel tends to a nonvanishing Mellin multiplier.  
+- L369 Analytic number theory. Same-run zero strip and density yield primes in [R,R+R^(1−κ)] for some κ>0 with prime logarithmic mass asymptotic to interval length.  
+- L375 SAM arithmetic. For 0<d<e<1, largest positive optimized gain from pairing only 5 with X^d≤q≤X^e has exponent (1−d)Θζ at every X. Both unoptimized signs have that exponent.  
+- L381 SAM arithmetic. Z=X/(5q). Response bounded by O_ε(Z^(Θζ+ε)+Z^(2Θζ−1+2ε)/q), with main term −2 I_X(Z)/log X at reference or prescribed threshold.  
+- L387 SAM arithmetic. The entire family of reference kernels allows uniform real-versus-displaced moment comparison down to Θζ=1/2. Power prime sampling preserves the forced signs.  
+- L393 SAM arithmetic. Each raw sign reaches X^((1−d)Θζ−ε) at ≥X^(d−ε) partners. At y=n/14, d=1/2, e=3/4 a one-sided rational gain upper exponent 1/4 on arbitrary sparse n is equivalent to RH.  
+- L399 SAM arithmetic. Bound the chosen sign of the T20c bilinear term by n^(1/4+o(1)) on an unbounded sequence. Quadratic term O(1) unconditionally.  
+- L417 SAM arithmetic. For d_{k,n}=2·5005·(14n)²∫_{k/n}^{(k+1)/n}u B(14u)du the two weighted dyadic lcm products satisfy (★) at every n iff RH. Passing on arbitrarily sparse [N,N+N/log log N] suffices.  
+- L423 SAM arithmetic reduction. The peak multiplier satisfies 0<|K(s)|≤2B(14)/|s+2| for Re s≥1/2. The implication from RH yields |H(x)|≤0.35√x+1 for x≥56.  
+- L429 SAM arithmetic reduction. If Θζ>1/2 every sufficiently large [N,N+N/log log N] contains N^(1−ε) consecutive failures of (★) for each fixed ε>0.  
+- L435 SAM arithmetic. Establish both sides of (★) for unbounded test intervals of the stated lengths by direct arithmetic.  
+- L441 SAM finite arithmetic. All 56 positive integers through 56 satisfy (★) with unique largest normalized ratio at 8. THREE_LCMMARGIN COMPLETED, CERTIFIED_LOG_EVALUATION, negative upper bound.  
+- L447 SAM profile arithmetic. Products of P_n²+Q_n² over [N,2N] compared with products of H_n P_n Q_n pass on RH (N≥56), eventually reverse otherwise. Binary rounded C_n has squared sum exponent 5+2Θζ.  
+- L453 SAM arithmetic. Put b_k=digits₅₄(lcm(1..k))−1, b₀=0, S_n=∑_{k<n}(b_k−2b_{⌊k/2⌋}), A_N=∑_{n≤N}S_n². Exponent 3+2Θζ. RH iff A_N<(N(N+1)/2)² at arbitrarily large N.  
+- L459 SAM arithmetic. |S_n−J(n)/log 54|≤2n and the implication from RH gives |J(n)|≤0.25n^(3/2)+2n+12 at n≥2. With the finite cases this gives S_n²<n³ for all n under RH.  
+- L465 SAM arithmetic. For 1/2<β₀<Θζ and ε>0, ≥N^(1−ε) consecutive sites in [N/2,N] have |J(n)/n|≫N^β₀ for all large N. Thus A_N≫N^(3+2β₀−ε).  
+- L471 SAM arithmetic. Under RH uniform frequency averaging on fixed-width log intervals gives A_N≫N⁴ and the T24 bit lower exponent.  
+- L477 SAM arithmetic. Obtain A_N<(N(N+1)/2)² on an unbounded sequence arithmetically.  
+- L483 SAM arithmetic finite observation. S_n²<n³ and A_n<(n(n+1)/2)² at all 100000 tested positive sites. S_100000=228298, A_100000=550976641928320.  
+- L489 SAM arithmetic. e_j is parity of floor((j+1)/2+D_j/(64j)), D_j=b_{2j²}−2b_{j²}. RH iff the decoded integrated walk satisfies V_J≤∑j⁶ for all or arbitrarily large J.  
+- L495 SAM arithmetic. An elementary interval sieve gives |D_j−D_{j−1}|≤26j for j≥2. The encoded floors therefore advance by 0 or 1 at every step.  
+- L501 SAM arithmetic. |S_{2J(J+1)}−128 Z_J|≤16J³+128∑j². Above the critical edge V_J has exponent 5+4Θζ.  
+- L507 SAM arithmetic. Step up on bit change and down otherwise. Squared-height sum U_J has pointwise exponent 4Θζ−1. RH iff U_J≤2J at arbitrarily large cutoffs, equivalently at every cutoff.  
+- L513 SAM arithmetic. V_J≤J⁶U_J and ψ error controls |s_j|≤1+|D_j|/(32j), giving the off-line exponent. U_J≥ceil(J/2) by parity.  
+- L519 Analytic implication for SAM arithmetic. RH implies ∫₂^X (ψ(v)−v)² v^(−3/2)dv≤50√X via Poisson zero summation and weighted L² control.  
+- L525 SAM arithmetic. On RH the RMS of D_j/(32j) is <0.51 through every J. Parity then gives U_J≤2J.  
+- L537 SAM arithmetic. Eventually U_J≥(1/2+c)J for some c>0, with both signs of walk height unbounded.  
+- L543 Analytic implication for SAM. Under RH every fixed positive and negative walk threshold has positive lower natural exceedance density. The trivial-zero term near log x=0 forces both signs after smoothing and recurrence.  
+- L549 SAM arithmetic. If Θζ>1/2 both signed integrated heights exceed constant multiples of j^(2+2β₀) along sequences for 1/2<β₀<Θζ, forcing arbitrarily high walks.  
+- L555 External probability control. For independent fair input bits, probability of U_J≤2J is exp(−Θ(J)) by visit counts and a prescribed alternating path.  
+- L561 External probability control. For independent fair bits, probability of V_J≤∑j⁶ is exp(−Θ(J^(1/3))) by conditional block moments and a bounded integrated-walk construction.  
+- L567 SAM arithmetic. With Q_j=64∑ℓ(k)³ for binary length ℓ, parity of floor(j/2+1/4+D_j/Q_j) agrees eventually with 0110 iff RH. One signed threshold D_j≤Q_j also suffices.  
+- L573 SAM arithmetic. On RH, integrated explicit-formula differencing yields D_j=O(j log² j), hence D_j/Q_j→0.  
+- L579 SAM arithmetic. If Θζ>1/2 every [J^λ,J], 0<λ<1, has ≥J^(1−ε) departures of each directed threshold and ≥J^(2Θζ−1−ε) parity mismatches for all large J.  
+- L585 External synthetic counterexample. floor(k/log 54±c k^β), 1/2<β<1, 0<c<1/4, has monotone unit jumps and correct slope beyond inverse-log precision. Its walk energy exponent is 4β−1.  
+- L591 SAM arithmetic. If Θζ>1/2 each late [J,J+J/log log J] has ≥J^(2Θζ−1−ε) template disagreements and agreements, plus ≥J^(1−ε) absolute threshold violations.  
+- L597 SAM arithmetic. Equality of bits distance two defines a defect. The signed defect span L_J satisfies log(1+L_J)/log J→2Θζ−1. On RH eventually no defects occur.  
+- L603 SAM arithmetic. Derive subpower signed defect span on unbounded short windows or linear U_J on an unbounded sequence.  
+- L615 External synthetic control. floor(k/4)+floor(k^(7/8)/8) gives equal endpoint corrections −6 at J=2^40 and 17J/16, with large negative changes at powers 80,120,160 as listed in T36.  
+- 1 # THREE | Run 107 result register
+- 3 Scope is ordinary RH through paired arithmetic and base-54 digits. Independent closure remains open. T35a records the shortest missing estimate. Highest priority entries identify the main mathematical advances and the directly usable closure tests. High priority includes supporting implications and alternative criteria. Each entry refers to REPORT.md for det
+- 7 ### T1 | Ascending energy law
+- 13 ### T2 | Signed product localization
+- 19 ### T3 | Macroscopic negative overlap
+- 25 ### T3a | Late recovery
+- 31 ### T4 | Peak coincides with endpoint
+- 37 ### T5 | Moving prefix energy
+- 43 ### T5a | Stationary frequency
+- 49 ### T5b | Peak separation
+- 55 ### T5c | Compact complex filter
+- 61 ### T6 | Last-prime step decomposition
+- 67 ### T6a | Cubic endpoint envelope
+- 73 ### T6b | Overlap onset
+- 79 ### T6c | Positive final recovery
+- 85 ### T7 | One-sided single pair shell
+- 91 ### T7a | Pole preservation
+- 97 ### T7b | One-sided moment comparison
+- 103 ### T7c | Pair availability
+- 109 ### T7d | Missing one-sided estimate
+- 115 ### T8 | Fixed-width one-sided criterion
+- 121 ### T8a | Summable inverse ordinates
+- 127 ### T8b | Contour and smoothing
+- 133 ### T8c | Compact positive annihilator
+- 139 ### T8d | Shrinking-window absolute test
+- 145 ### T8e | Width versus edge
+- 151 ### T9 | Both signs on many sites
+- 157 ### T9a | One-prime deletion and exceptional sites
+- 163 ### T10 | Adaptive tail invariance
+- 169 ### T10a | Adaptive bracketing criterion
+- 175 ### T10b | Open partner selection
+- 181 ### T11 | Entire ascending profile
+- 187 ### T11a | Strip bounds for the renewal argument
+- 193 ### T11b | Boundary term in the positive inverse
+- 199 ### T11c | Uniform pointwise profile
+- 205 ### T12 | Unique peak constant
+- 211 ### T12a | Global floor estimate
+- 217 ### T12b | Finite profile scan
+- 223 ### T12c | Native symbolic and sign results
+- 229 ### T13 | Universal maximizing stage
+- 235 ### T13a | Matching envelopes
+- 241 ### T14 | Four energies at the peak
+- 247 ### T14a | Mixed contrast criterion
+- 253 ### T14b | Missing contrast estimate
+- 259 ### T15 | Centered response at the maximizing ratio
+- 265 ### T15a | Exact transform
+- 271 ### T15b | Every right-side zero detected
+- 277 ### T15c | Open one-sided response
+- 283 ### T16 | Two uncorrected energies
+- 289 ### T16a | Stieltjes delay
+- 295 ### T16b | Critical contraction
+- 301 ### T16c | Sparse-shell forgetting
+- 307 ### T16d | Critical-line pole survives
+- 313 ### T16e | Integer and rational sampling
+- 319 ### T17 | Independent optimizations
+- 325 ### T17a | All logarithmic orders of localization
+- 331 ### T17b | Absorbing optimizer motion
+- 337 ### T18 | Spread over all pairings
+- 343 ### T18a | Open peak stability estimate
+- 349 ### T19 | Pointwise spread exponent
+- 355 ### T19a | Universal floor
+- 361 ### T19b | Positive gain from a single pair
+- 367 ### T19c | Power mesh for prime sampling
+- 373 ### T20 | Partner response spectrum
+- 379 ### T20a | Cross and quadratic envelope
+- 385 ### T20b | Critical moment transfer
+- 391 ### T20c | Many partners and rational criterion
+- 397 ### T20d | Bilinear estimate
+- 403 ### T21 | Partner sweep including asymmetric extremes
+- 409 ### T21a | Direct endpoint checks
+- 415 ### T22 | Integer peak inequality
+- 421 ### T22a | Explicit critical margin
+- 427 ### T22b | Consecutive violations
+- 433 ### T22c | Open exact comparison
+- 439 ### T23 | Small integer coverage
+- 445 ### T24 | Aggregate lcm product and bit tests
+- 451 ### T25 | Base-54 triangular inequality
+- 457 ### T25a | Rounding and critical upper bound
+- 463 ### T25b | Off-line lower clusters
+- 469 ### T25c | Critical coefficient survival
+- 475 ### T25d | Open base-54 estimate
+- 481 ### T26 | Exact base-54 sweep
+- 487 ### T27 | One bit per square-indexed sample
+- 493 ### T27a | No decoding ambiguity
+- 499 ### T27b | Critical sampling precision
+- 505 ### T28 | Binary walk energy
+- 511 ### T28a | Two-sided exponent transfer
+- 517 ### T28b | Explicit weighted mean-square implication
+- 523 ### T28c | Disjoint square sampling
+- 529 ### T29 | First 1024 bits
+- 535 ### T30 | The observed minimum must end
+- 541 ### T30a | Recurrent excursions on the line
+- 547 ### T30b | Excursions beyond the line
+- 553 ### T31 | Fair-bit linear control
+- 559 ### T31a | Fair-bit integrated control
+- 565 ### T32 | Periodic binary condition
+- 571 ### T32a | Upper digit implication
+- 577 ### T32b | Many signed departures
+- 583 ### T33 | Slope control
+- 589 ### T34 | Short word windows
+- 595 ### T35 | Two-step signed span
+- 601 ### T35a | Missing arithmetic bound
+- 607 ### T36 | Phase readout at 1024 sites
+- 613 ### T36a | Integer phase sensitivity
+
+## 66_RESULTS_INDEX.md
+
+- L7 SAM arithmetic. Fixed 0<t<1 has limsup energy exponent 1 by nonanalyticity at s=1.  
+- L13 SAM arithmetic. Fixed interior weights and each positive fixed derivative at 1 have energy exponent 1 uniformly over pairings.  
+- L19 SAM arithmetic. Subtracting any fixed finite endpoint derivative jet with arbitrary fitted coefficients preserves exponent 2Θ−1.  
+- L25 SAM arithmetic. For 1/2≤t≤1 energy is X^o(1)[X^(2Θ−1)+X(1−t)^2] uniformly.  
+- L31 SAM arithmetic. Overlap integral on [1−X^−α,1] divided by log X tends to (1−Θ−α)_+ for α>0.  
+- L37 SAM arithmetic. For δ=X^−α the scaled overlap δJ(1−δ) tends to one below the positive-exponent transition 1−Θ and zero above it.  
+- L43 SAM arithmetic. Nearest root distance from 1 is X^(Θ−1+o(1)). For Θ<1 precisely one conjugate pair shrinks at power rate.  
+- L49 SAM arithmetic. Exact V,V′ and Gram data at t=1/2,1 and n=256,4096,65536,262144. All eight determinants positive. At 256 V′(1/2)=15/4 and det(1)=140407222. Native symbolic log COMPLETED.  
+- L55 SAM arithmetic. Missing the F6 positive limsup near exponent 1/2, equivalently the F41 or F48 arithmetic upper bound at unbounded parameters.  
+- L61 SAM arithmetic. Uniformly in a complex tube, V_t=x(log x)^(−1−t)[H_t(1)/Γ(−t)+O(1/log x)]. At 1 the bank integral vanishes.  
+- L67 SAM arithmetic. Precisely one simple conjugate pair approaches each endpoint, no others in the tube. Radii asymptotic to √2 L/√X and L²√E_X(1)/(H_1(1)√X), L=log X.  
+- L73 SAM arithmetic. Five X from 256 to 1048576. Each endpoint bracket width 10^−10, counts 0 and 2. Last terminal lower endpoint 0.1422330694.  
+- L79 SAM arithmetic. First paired X=256 terminal unit disk empty. Initial fixed upper bracket caused an assertion and was replaced by expanding search.  
+- L85 SAM arithmetic. Consecutive pairs, five cutoffs. Each bracket width 10^−10 and counts 0,2. Terminal lower endpoints 1.0356821934 to 0.0998475136. Unit counts and degrees in paired.log.  
+- L91 SAM arithmetic. Unique local minimum near 1 with displacement asymptotic to −F L⁴/(X H_1(1)²) in multiplicative form. Derivative weighting inverted at log⁵ cost.  
+- L97 SAM arithmetic. For 0<λ<1, max n|b_n−1| over X^λ≤n≤X equals X^(Θ+o(1)). Paired boundary case completed in F17–19.  
+- L103 SAM arithmetic. At any critical zero, arbitrary varying pairing ratios on the 1/log X scale admit subsequential log kernels |k|≤1/2.  
+- L109 SAM arithmetic. Inverse Laplace of z^−m K(z), m≥1, cannot vanish on an interval. Cutoff primitives satisfy |F|≥Q/√2 including tangency.  
+- L115 SAM arithmetic. In the Θ=1/2 case normalized Gaussian tests force paired G oscillation X^(1/2+o(1)) on every logarithmic shell, completing F16.  
+- L121 SAM arithmetic. In the Θ=1/2 branch, uniform paired M,G,F and n(b_n−1) attain both signs at shell exponent 1/2. Uses Gevrey tests and smooth slit weight.  
+- L127 SAM arithmetic. For 1/2<Θ<1 gamma detection through a smoothed slit incurs k^−2. Both stationary signs reach exponent Θ.  
+- L133 SAM arithmetic. Outside SAM, N(1−d,T)≪T^(6d)log^C T for 0≤d≤1/16 from a T² by T product.  
+- L139 SAM arithmetic. D increments for h≥Y^(1−δ) equal smooth slit increments to h/log^K Y, any fixed K. Uses ../TWO/REPORT.md T21.  
+- L145 SAM arithmetic. Both signs of n(b_n−1) have shell exponent Θ even in case Θ=1 via coarse interpolation and phased integration by parts. Uses ../TWO/REPORT.md T21.  
+- L151 SAM arithmetic. E(e^u)≪u^−K|f(u)|+∫v^−K|f(v)|dv+exp((1−c)u) for endpoint F in log variables. Uses ../TWO/REPORT.md T21.  
+- L157 SAM arithmetic. Both signs of n Re(z_n−1) have shell exponent Θ for terminal energy roots. Integrated F25 absorbs midpoint error at Θ=1. Uses ../TWO/REPORT.md T21.  
+- L163 SAM arithmetic. Fixed ordinary t≥0 integer attracts four roots at primes and two otherwise. Paired extras at reduced pq/(p+q) identify each pair.  
+- L169 SAM arithmetic. Extra pair has t=r+a/L+(b+a±i|a|+o(1))/L². At a prime r, a=−r(r+1)log r.  
+- L175 SAM arithmetic. At every fixed ordinary integer m≥1 two roots have radius X^(Θ−1+o(1)); a local zero can remove at most one pole order.  
+- L181 SAM arithmetic. For m=L^(a+o(1)), 1/2<a<1, scaled compensated log tends to −C_a exp((iπ−w)/a) locally in the specified strip.  
+- L187 SAM arithmetic. Gaussian inversion with sinc power gives shifted lower exponent 2(a−β) if β<a. Connects to ../TWO/REPORT.md T23.  
+- L193 SAM arithmetic. Shifted subpower energy forces β≥max(a,Θ) and mζ′/ζ=o(L) on moving compact translates. Local principal parts cancel by Cauchy averaging. See ../TWO/REPORT.md T17, T19.  
+- L199 SAM arithmetic. B(a) is exactly the shifted threshold and unshifted envelope exponent is 2B(a)−1. max(a,Θ)≤B(a)≤Θ+a(1−Θ).  
+- L205 SAM arithmetic. Every m=L^(a+o(1)), 0≤a<1 has liminf exponent ≥2max(a,Θ)−1. At a=0 the full limit is 2Θ−1.  
+- L211 SAM arithmetic. For m=L^(a+o(1)) chosen at all large X, limsup exponent equals 2B(a)−1. Two-bound prefix interpolation and L¹ propagation with local zeros adapt ../TWO/REPORT.md T25–26.  
+- L217 SAM arithmetic. Uniform ordinary count 4 at primes, 2 otherwise in |t−m|<1/4 for m≤L^(1/2−ε), satellite shift −m(m+1)log m/L, integer pair at most exp(−c√(L log L)). Uses ../TWO/REPORT.md T21.  
+- L223 SAM arithmetic. For m=L^(a+o(1)), 0≤a<1, exponential smoothing yields exact exponent 2max(Θ,a)−1. Raw vs smooth limsup difference 2(B(a)−max(Θ,a)) for a>0.  
+- L229 SAM arithmetic. Smoothed count in |t−m|<1/4 is 4 if m+d prime, 2 otherwise when m² log m/L→d positive integer. Uses ../TWO/REPORT.md T21.  
+- L235 SAM arithmetic. At a tuned bank zero with m+d prime, second pair m+(−d±id+o(1))/L and nearest pair X^(Θ−1+o(1)) with upper exp(−c L loglog L/log L). Uses ../TWO/REPORT.md T21.  
+- L241 SAM arithmetic. Dichotomy for m² log m/log X fixed in the limit: normalized smooth log energy diverges off line and otherwise has the F40 profile. F40a maximizer and plateau Ci(π/2), F40b phase estimate and F40c localization.  
+- L247 SAM arithmetic. N=Z+Σ A_j² against 2^(m²)Z, k=m³. Same fine profile as F40 by Riesz multiplier and integer grid. Any unbounded sequence with the inequality at a fixed positive limiting λ suffices.  
+- L253 SAM arithmetic. Seven signed ratios below threshold, three unsigned above. Unsigned ratio ≫X/k². Native m=2 X=65536 exact differences from 16 negative and positive respectively, both COMPLETED.  
+- L259 SAM arithmetic. Exact recurrence using poly(m,log X) X^(2/3) integer operations, no prime source past √X.  
+- L265 SAM arithmetic. Five direct overlaps match N,Z exactly. Five additional signed grids below threshold, largest X=1073741824 with 65535 quotients.  
+- L271 SAM arithmetic. In off-line branch both signs detected at any selected real part θ>1/2 via shifts of width O(m) and Gaussian tails. See ../THREE/REPORT.md T8a.  
+- L277 SAM arithmetic. O(m³ log² m) rational readings rounded from Legendre sites suffice for a one-sided fixed threshold 2^(m²)x on squared positive-direction values.  
+- L283 SAM arithmetic. Even l, X=2^l, any w→∞ with w≤log l. One sign on w³+1 rational grid points with exact integer R-th root rounding suffices, even on an unbounded subsequence.  
+- L289 SAM arithmetic. A²+B²<X D^(2l) for arbitrarily large w and arbitrarily large R at each such w iff RH. Floor √R resolves rate ties and the derivative separates conjugates. Iterated clipped exponent Θ.  
+- L295 SAM arithmetic. Sign-free F48 eventually passes for fixed w=2,…,9 and fails for fixed w≥10 by exact binomial comparison.  
+- L301 SAM arithmetic. Ten signed rows below threshold; four unsigned above including (8,2),(9,2) where eventual unsigned behavior reverses. Largest X=2097152.  
+- L307 Outside SAM. F23 applied to −ζ′/ζ gives prime gaps O(Y^(1−δ)) for some δ>0. Exploratory .99 exponent superseded by existential δ.  
+- L313 SAM arithmetic. Absolute signed-sum test via O(log³ X) original grid sites, Markov norm mesh and harmonic summation. F46 gives a one-sided alternative.  
+- L319 SAM arithmetic. Raw X^d energy at moving m does not give the required control at shorter prefixes by monotonicity alone. F30–31 replace the real-zero counting attempt. F35 corrects the left boundary in the high-frequency transfer.  
+- L325 SAM arithmetic. The exploratory R≈L/log²L and k≈L² design was superseded by F47 with k=l and R=ceil(l/w). No separate computation for the earlier scale.  
+- L331 SAM arithmetic. For u=4α the first v>0 with v+arg(u+iv)=π maximizes the compensated Euler profile. −D′ decreases from 4/π to zero.  
+- L337 SAM arithmetic. In the critical branch log|H_m|≤−m² Re E₁(4α+4it log m)/2+o(m²), |t|≤m⁴, with matching asymptotic near the first maximizing phase.  
+- L343 SAM arithmetic. The transform at the maximizing phase concentrates on log x near −D′(α)m² log m. Together with F40b this gives the sharp plateau Ci(π/2) for λ≥4/π in the critical branch.  
+- L351 SAM arithmetic. V=-161/16, derivative 15/4. Counting-measure Gram upper triangle (2938923/256, -36093/64, 4073/2), determinant 94459162383/4096.  
+- L357 SAM arithmetic. V=-1319/16, derivative 90. Counting-measure Gram upper triangle (81979609/8, -3099142379/256, 474684327/32), determinant 357412009313584967/65536.  
+- L363 SAM arithmetic. V=-46337/64, derivative 22559/16. Counting-measure Gram upper triangle (54225308148275/4096, -6190913696447/256, 11343799991373/256), determinant 1882451754919295438050631/1048576.  
+- L369 SAM arithmetic. V=-149505/64, derivative 4987. Counting-measure Gram upper triangle (1096101149223401/2048, -1128890225676533/1024, 145478814138019/64), determinant 1282821286707857691081760863/1048576.  
+- L375 SAM arithmetic. V=-1, derivative 27. Counting-measure Gram upper triangle (1958, -4148, 80497), determinant 140407222.  
+- L381 SAM arithmetic. V=-19, derivative 83. Counting-measure Gram upper triangle (316386, 95238, 32694177), determinant 10334909607678.  
+- L387 SAM arithmetic. V=14, derivative 861. Counting-measure Gram upper triangle (78774217, -81622234, 17964261636), determinant 1408458455275888256.  
+- L393 SAM arithmetic. V=24, derivative 2458. Counting-measure Gram upper triangle (696770451, -1549205548, 581754300777), determinant 402949168693625960123.  
+- L399 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (3301972583,6310907865), paired (3898502417,10356821934). Upper numerators one larger. Counts 0 then 2.  
+- L405 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (1324842658,3880052943), paired (1379170255,5312245679). Upper numerators one larger. Counts 0 then 2.  
+- L411 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (483572334,2459616655), paired (486889158,1974255518). Upper numerators one larger. Counts 0 then 2.  
+- L417 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (281088447,1900548914), paired (281791302,1376294037). Upper numerators one larger. Counts 0 then 2.  
+- L423 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (160178899,1422330694), paired (160316908,998475136). Upper numerators one larger. Counts 0 then 2.  
+- L429 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (1017895,1246910). Unscaled threshold 16. Direct and quotient integers agree.  
+- L435 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (1149905,17759010). Unscaled threshold 16. Direct and quotient integers agree.  
+- L441 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (1901602,14937146756). Unscaled threshold 16. Direct and quotient integers agree.  
+- L447 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (4579784,2315425439). Unscaled threshold 512. Direct and quotient integers agree.  
+- L453 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (12306044,8353723326). Unscaled threshold 65536. Direct and quotient integers agree.  
+- L459 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (168432556,94000723785). Unscaled threshold 33554432.  
+- L465 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (35321966,2205969269). Unscaled threshold 68719476736.  
+- L471 SAM arithmetic. B=65536, powerful sites 8523, distinct quotients 8191, floor(10⁶ N/Z)=2647359.  
+- L477 SAM arithmetic. B=28387, powerful sites 4502, distinct quotients 4373, floor(10⁶ N/Z)=53041748.  
+- L483 SAM arithmetic. B=1048576, powerful sites 69694, distinct quotients 65535, floor(10⁶ N/Z)=3309471.  
+- L489 SAM arithmetic. B=531441, powerful sites 41694, distinct quotients 39365, floor(10⁶ N/Z)=278718555.  
+- L495 SAM arithmetic. B=65536, powerful sites 8523, distinct quotients 8191, floor(10⁶ N/Z)=402001366.  
+- L501 SAM arithmetic. X=32. Floors of 10¹² times the signed and unsigned ratios to threshold are 5260726753 and 134970005456.  
+- L507 SAM arithmetic. X=1024. Floors of 10¹² times the signed and unsigned ratios to threshold are 30961956 and 3421149593.  
+- L513 SAM arithmetic. X=262144. Floors of 10¹² times the signed and unsigned ratios to threshold are 936 and 370107.  
+- L519 SAM arithmetic. X=1024. Floors of 10¹² times the signed and unsigned ratios to threshold are 152235374 and 17327574402.  
+- L525 SAM arithmetic. X=1048576. Floors of 10¹² times the signed and unsigned ratios to threshold are 23975 and 43734441.  
+- L531 SAM arithmetic. X=524288. Floors of 10¹² times the signed and unsigned ratios to threshold are 3436864 and 219776301701.  
+- L537 SAM arithmetic. X=131072. Floors of 10¹² times the signed and unsigned ratios to threshold are 24733615 and 4146187706921.  
+- L543 SAM arithmetic. X=524288. Floors of 10¹² times the signed and unsigned ratios to threshold are 6774970 and 10741048694569.  
+- L549 SAM arithmetic. X=131072. Floors of 10¹² times the signed and unsigned ratios to threshold are 30473616 and 335302895441992.  
+- L555 SAM arithmetic. X=2097152. Floors of 10¹² times the signed and unsigned ratios to threshold are 1785212 and 29054693444550.  
+- 1 # FOUR | Run 107
+- 5 **F1 | Interior branch obstruction**  
+- 11 **F2 | Full gamma moment law**  
+- 17 **F3 | Projection invariance**  
+- 23 **F4 | Moving weight**  
+- 29 **F5 | Terminal recovery**  
+- 35 **F6 | Pointwise recovery**  
+- 41 **F7 | Energy polynomial roots**  
+- 47 **F8 | Counting measure diagnostic**  
+- 53 **F9 | Independent closure**  
+- 59 **F10 | Slit expansion**  
+- 65 **F11 | Both root pairs**  
+- 71 **F12 | Ordinary root disks**  
+- 77 **F13 | Initial bracket failure**  
+- 83 **F14 | Paired root disks**  
+- 89 **F15 | Real selector**  
+- 95 **F16 | Shell displacement**  
+- 101 **F17 | Euler scaling**  
+- 107 **F18 | Convolution cone**  
+- 113 **F19 | Boundary transfer**  
+- 119 **F20 | Both signs at the critical boundary**  
+- 125 **F21 | Both signs in middle case**  
+- 131 **F22 | Density near 1**  
+- 137 **F23 | Coarse increment theorem**  
+- 143 **F24 | One-sided stationary law**  
+- 149 **F25 | Coarse absorption**  
+- 155 **F26 | Actual midpoint**  
+- 161 **F27 | Arithmetic counts**  
+- 167 **F28 | Satellite pair**  
+- 173 **F29 | Integer copies**  
+- 179 **F30 | Moving Euler saddle**  
+- 185 **F31 | Saddle measurement**  
+- 191 **F32 | Growing weight rigidity**  
+- 197 **F33 | Envelope characterization**  
+- 203 **F34 | Individual lower exponent**  
+- 209 **F35 | Every-sequence limsup**  
+- 215 **F36 | Growing prime distinction**  
+- 221 **F37 | Smooth moving exponent**  
+- 227 **F38 | Prime satellite transfer**  
+- 233 **F39 | Tuned double scale**  
+- 239 **F40 | Critical crossover**  
+- 245 **F41 | Exact integer threshold**  
+- 251 **F42 | Seven direct grids and sign control**  
+- 257 **F43 | Powerful support and quotient inversion**  
+- 263 **F44 | Larger quotient grids**  
+- 269 **F45 | Positive localization**  
+- 275 **F46 | Sparse integer nodes**  
+- 281 **F47 | Arbitrarily slow site growth**  
+- 287 **F48 | One cutoff, two integer sums**  
+- 293 **F49 | Sharp unsigned transition**  
+- 299 **F50 | Ten exact one-cutoff evaluations**  
+- 305 **F51 | Short prime mesh**  
+- 311 **F52 | Earlier two-sided compression**  
+- 317 **F52a | Discarded prefix shortcut**  
+- 323 **F52b | Alternate stretched powers**  
+- 329 **F40a | Maximizing phase**  
+- 335 **F40b | Vertical estimate**  
+- 341 **F40c | Tilt localization**  
+- 347 ## Retained individual measurements and local controls
+- 349 **F8.1 | Gram n=256, t=1/2**  
+- 355 **F8.2 | Gram n=4096, t=1/2**  
+- 361 **F8.3 | Gram n=65536, t=1/2**  
+- 367 **F8.4 | Gram n=262144, t=1/2**  
+- 373 **F8.5 | Gram n=256, t=1**  
+- 379 **F8.6 | Gram n=4096, t=1**  
+- 385 **F8.7 | Gram n=65536, t=1**  
+- 391 **F8.8 | Gram n=262144, t=1**  
+- 397 **F14.1 | Root brackets X=256**  
+- 403 **F14.2 | Root brackets X=4096**  
+- 409 **F14.3 | Root brackets X=65536**  
+- 415 **F14.4 | Root brackets X=262144**  
+- 421 **F14.5 | Root brackets X=1048576**  
+- 427 **F42.1 | Colored m=2, X=16**  
+- 433 **F42.2 | Colored m=2, X=256**  
+- 439 **F42.3 | Colored m=2, X=65536**  
+- 445 **F42.4 | Colored m=3, X=19683**  
+- 451 **F42.5 | Colored m=4, X=65536**  
+- 457 **F42.6 | Colored m=5, X=390625**  
+- 463 **F42.7 | Colored m=6, X=46656**  
+- 469 **F44.1 | Quotient m=2, X=16777216**  
+- 475 **F44.2 | Quotient m=3, X=4782969**  
+- 481 **F44.3 | Quotient m=2, X=1073741824**  
+- 487 **F44.4 | Quotient m=3, X=387420489**  
+- 493 **F44.5 | Quotient m=4, X=16777216**  
+- 499 **F50.1 | Twin w=2, R=2**  
+- 505 **F50.2 | Twin w=2, R=4**  
+- 511 **F50.3 | Twin w=2, R=8**  
+- 517 **F50.4 | Twin w=3, R=3**  
+- 523 **F50.5 | Twin w=3, R=6**  
+- 529 **F50.6 | Twin w=6, R=3**  
+- 535 **F50.7 | Twin w=8, R=2**  
+- 541 **F50.8 | Twin w=9, R=2**  
+- 547 **F50.9 | Twin w=16, R=1**  
+- 553 **F50.10 | Twin w=10, R=2**  
+
+## Return map for Run 107
+- 01 p.17 (25) actual source and unbounded one-sided estimate. 02 supplies physical vocabulary. 03 §§19–21 separates binary transfer, rounding and finite-height inputs. 04 supplies arithmetic and contact definitions. 05 p.7 Table 2 compares replenishment arms.
+- 06–13 prior inverse and measurement problems. 14–37 abstracts and section lines give their methods. For PDF page locators add 25 to the Markdown volume number. 38 True indicates byte equality. These are background for sampling and observability.
+- 63 O30/O35b finite prime comparison on an unbounded selection. 64 T21–22 strip and density used for moving weights. 65 T35a signed defect span or linear U_J. 
+- 66 F33–37 raw envelope versus smoothed exponent, F40–44 crossover and quotient computation, F45–47 one-sided sparse tests. F48 uses arbitrarily large w and, for each selected w, arbitrarily large R. F49 unsigned transition at 10. F50.10 is R=2 only. Reopen analytic_basis.md via the index source register for F47–48.

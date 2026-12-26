@@ -1,0 +1,14 @@
+# Run 105 | Search selectively. Start with a question.
+# 01–04 | Unchanged samcalc 3.0 engine, guide and worked applications
+volume ../../samcalc3/samcalc_v3_0.py
+volume ../../samcalc3/README.md
+volume ../../samcalc3/tests/science.py
+volume ../../samcalc3/tests/test_v3.py
+# 05–08 | Run 104 discovery leads in peer order
+volume ../Run_104/duck_run_20261226T015207Z/peers/ONE/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/TWO/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/THREE/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/FOUR/RESULTS_INDEX.md
+# 09–10 | Earlier numerical reach and representation experiments
+volume ../../output/SAMcalc_Random_20261225/REPORT.md
+volume ../../output/SAMcalc_Stress_II_20261225/REPORT.md

@@ -1,0 +1,18 @@
+## Sharp Helly theorem for irregular, noisy or inconsistent measurements
+
+**For arbitrary closed bounded measurement intervals, a single positive mixture of at most k decays fits all the readings iff each group of 2k+1 readings admits such a fit.** Here positive mixtures include zero, factors lie in a common compact interval [a,b], 0<a<b≤1, and times are arbitrary distinct real numbers. Assume N≥2k+1. No physical consistency assumption is needed. For [0,b] use nonnegative times including zero, with 0⁰=1. The number 2k+1 is sharp. The same equivalence gives the exact global minimax error as the maximum subset error, for arbitrary data and positive unequal two-sided budgets.
+
+The key distinction is between an impossible positive spectrum and an impossible *sparse* spectrum. Both have short certificates. The proof below first derives the consistent case, then removes that hypothesis.
+
+### Removing consistency
+
+Suppose every 2k+1 subset admits a k-fit. Inflate all intervals equally by δ≥0 on both sides to the first δ admitting any positive spectrum. This minimum exists by closedness of the full moment cone. The consistent case below supplies a global k-fit z in those enlarged boxes. Assume δ>0. Separate the open enlarged box from the cone, obtaining nonzero coefficients c with P(x)=Σ c_i x^s_i ≥0 on [a,b] and max c·y over the enlarged box equal to c·z=0. Thus every nonzero c_i selects the upper end for positive sign or the lower for negative sign.
+
+Choose an extreme ray of nonnegative polynomials with coefficients in this same closed orthant (original zeros fixed) and vanishing on the factors of z. Such a ray exists by slicing with coefficient ℓ¹ norm one. This new polynomial still has zero integral under z and selects the same ends wherever nonzero. If it has r terms it has exactly r−1 roots counting multiplicity on [a,b]. Otherwise one can perturb in both directions within its support by an independent polynomial vanishing to at least the same orders at all its roots. The perturbation divided by P is bounded on the compact interval, and small perturbations preserve every strict coefficient sign. This contradicts extremality. Hence coefficients strictly alternate on the support by the zero-count lemma below.
+
+If r≤2k+1, any original fit on those readings integrates the polynomial strictly negatively, impossible. Otherwise select 2k+1 consecutive nonzero terms. An original subset fit differs from z with strictly alternating signs there because the uninflated boxes lie strictly inside. A difference of two k-fits cannot have this many alternations, by the cofactor argument below. This contradiction gives δ=0. For a=0, first shift nodes below η to η in each of the finitely many subset fits, enlarging all boxes by the maximum change, which tends to zero. Apply the positive-endpoint result and pass to a convergent subsequence of global k-fits using the time-zero mass bound.
+
+### Sharpness
+
+Take k distinct interior factors with strictly positive amplitudes. Around their trace impose 2k+1 intervals asking for small strictly alternating changes. The full request is impossible by the same cofactor argument. On any 2k readings the Jacobian in amplitudes and factors is invertible. A left null vector would give a generalized polynomial with 2k terms and k double zeros. Thus sufficiently small changes are simultaneously achievable on each proper subset by local inversion. The construction may even use consistent data by taking any >k-atom trace sufficiently close to the original k-atom trace on 2k+1 readings. All proper subsets interpolate locally, while a double-root polynomial excludes the full fit.
+

@@ -1,0 +1,144 @@
+# ONE | Run 103 reading
+Paths relative to ../../reading. PDF page numbers follow text markers.
+
+- text/01_SAM_Beneath_the_Floor_Above_the_Ice_20261213_rev5.pdf.txt pp 3,5 equal contrasts and hidden histories, p9 parity restores lane acceptance, pp13–14 character readout and octahedral memory.
+- text/02_Space_Accumulation_Dark_Energy_PDU_20261215_rev5.pdf.txt pp 3–4 same mean work, pp10–12 occupation exchange and coherent polarization, p29 radial alias and transverse measurement.
+- text/03_Derivation.pdf.txt p1 joint four signs, pp5–7 reverse restoration, 192 launches and seven-arm ablation table for history-dependent closure.
+- 04_sam_native_arithmetic_v.tex L86 CRT tower, L124 period 162, L159 2D invariance, L195 phase threshold, L227 verification ledger.
+- 05_samcalc_v2_1.py L787 exact Gaussian arithmetic, L1235 tile, L1490–1514 signed register step, inverse and reduction, L1600–33 FULL4 trit routing and active-axis fallback, L2767 1D run, L2980 checks.
+- 06_sam_arith_v_2d_brickwall.py L70 torus, L165 run, L195–232 checkerboard mod 108, tile/H overrides, chirality and delayed input history.
+- `07_samcalc_v2.py` L41 def pow3, L52 def floor_div, L894 def native_simpson, L913 def native_simpson_zones, L2530 def run_repl, L2620 def main | SAM-Native Arithmetic Calculator v2.0 (samcalc.py)
+- `08_samcalc.py` L41 def pow3, L52 def floor_div, L751 class LinearRecurrence:, L786 class F3i:, L2093 def run_repl, L2183 def main | SAM-Native Arithmetic Calculator (samcalc.py)
+- `09_benchmark_general.py` L24 def bench_rump_cancellation, L71 def bench_hilbert_linear_algebra, L186 def bench_dft_parseval, L259 def bench_transcendental_roots, L259 def bench_transcendental_roots, L314 def main | General Non-SAM Numerical Benchmark Suite for samcalc.py
+- `10_benchmark_rev6_kernel.py` L29 def audit_zero_float, L50 def mp_fourier_ref, L97 def bench_appendix_h2, L156 def bench_higher_order_cancellation, L208 def bench_rev6_readings, L288 def main | Revision 6 Translated-Gaussian Kernel Benchmark & Verification
+- `11_sam_arithmetic_v_gears.py` L66 class GQ:, L102 def is_pure_3_5, L194 def recover_4trit_from_I81, L214 def step_crt, L424 def run_brickwall_gear, L621 def main | SAM-Native Arithmetic V Gear Tower Comparison:
+- `12_sam_cd_anatomy.py` L56 class FactoredGaussianKernel:, L120 def _format_sci_from_ball, L161 def analyze_order_d, L357 def run_cd_anatomy, L357 def run_cd_anatomy, L415 def main | SAM-Native High-Order C_d Cancellation Anatomy Microscope (Rev 6, Sec. 15-17)
+- `13_sam_coincidence_waveguide.py` L67 def run_directed_2d, L249 def fmt, L249 def fmt, L253 def main, L249 def fmt, L253 def main | SAM-Native Door #3: Coincidence Lithography, Bipartite Sub-Floor Theorem
+- `14_sam_eq22_microscope.py` L50 def make_weights, L62 def ip_int_fast, L146 def evaluate_pairing, L243 def eq22_global_swap_search, L492 def run_eq22_microscope, L572 def main | SAM-Native Eq. (22) Adaptive Pairing & Section 13 Overlap Microscope
+- `15_sam_four_rank_renewal.py` L111 def phase_weighted_reach_p3, L139 def _l_norm_sq, L240 def run_four_rank_launch, L630 def _worker_4rank, L727 def run_four_rank_suite, L817 def main | SAM-Native Active Four-Rank Interruption & Single-Renewal Loop
+- `16_sam_funded_closure.py` L62 def sin_bearing_pos_p3, L80 def _l_norm_sq, L153 def run_funded_launch, L527 def _worker_launch, L590 def run_ablation_experiment, L668 def main | SAM-Native Funded-Transfer Closure Prototype (sam_funded_closure.py)
+- `17_sam_funded_closure_v2.py` L85 def sin_bearing_pos_p3, L104 def _l_norm_sq, L730 def _worker_v2, L736 def _moments_and_tv16, L927 def run_v2_suite, L1039 def main | SAM-Native Funded-Transfer Closure Diagnostic Suite v2 (sam_funded_closure_v2.py)
+- `18_sam_funded_expansion.py` L31 def l_norm_sq, L42 def verify_octahedral_sign_law, L112 def eval_4group_reserve_model, L143 def verify_all_six_expansion_models, L183 def verify_desi_dr2_covariance_chi2, L258 def main | SAM-Native Funded Contacts & Cosmic Expansion Verifier (sam_funded_expansion.py)
+- `19_sam_gaussian_kernel.py` L28 class NativeGaussianKernel:, L180 def prime_power_reading_native, L180 def prime_power_reading_native, L207 def squarefree_cofactor_reading_native, L180 def prime_power_reading_native, L207 def squarefree_cofactor_reading_native | Revision 6 Translated-Gaussian Kernel K_{tau, d}(v) on samcalc (Zero-Float Core)
+- `20_sam_multicofactor_bd.py` L47 class FactoredGaussianKernel:, L109 def select_cofactors_mod54, L259 def _compute_T_for_order, L283 def run_multicofactor_phase_diagram, L283 def run_multicofactor_phase_diagram, L405 def main | SAM-Native Multi-Cofactor B_d & Coprime C_d Phase Diagram (Rev 6 Sec. 17.2 & 17.7)
+- `21_sam_port_native_gate_v3.py` L89 def _build_36_int_thresholds, L138 def _l_norm_sq, L228 def run_port_native_launch, L634 def _worker_port, L698 def run_port_native_suite, L777 def main | SAM-Native Port-Routing Four-Rank Gate v3 (Option A: Base-54 / Mod-36 Integer Gate)
+- `22_sam_port_native_gate_v8.py` L76 def _build_36_int_thresholds, L119 def _l_norm_sq, L212 def run_port_native_v8, L636 def _worker_v8, L700 def run_v8_suite, L781 def main | SAM-Native Port-Routing Four-Rank Gate v8 (Option A: Exact Decoupled Stage-2 Single-Renewal)
+- `23_sam_port_native_gate_v9.py` L88 def _build_54_int_thresholds, L137 def _l_norm_sq, L632 def _worker_v9, L638 def _cbrt_inv_ball, L772 def run_v9_suite, L860 def main | SAM-Native Synchronized 4-Slot Local Port Router v9 + Native D_C(z) Integrator
+- `24_sam_ring27_bond.py` L68 def _l_norm_sq, L91 def bal3, L127 def invert_ring27_mod108, L135 def verify_part1_arithmetic_iv_equivalence, L323 def verify_part2_beyond_arithmetic_iv, L523 def main | SAM-Native Ring-27 (27_L + 27_R = 54) Bidirectional Bond Engine
+- `25_sam_ring_sweep.py` L64 def is_prime_int, L79 def precompute_receiver_trajectory, L390 def exact_rotation_reference_dist, L412 def run_single_simulation, L665 def run_ring_sweep, L836 def main | SAM-Native 24-Receiver Ring Sweep (Foundations Rev 3, Sections 4F-4H)
+- `26_sam_sec13_pole_cancelled.py` L47 def make_weights, L58 def ip_int_fast, L79 def analyze_raw_and_pole_cancelled, L273 def analyze_dyadic_scale_path, L346 def run_pole_cancelled_suite, L396 def main | SAM-Native Section 13 Pole-Cancelled & Scale-Cutoff Path Microscope
+- `27_sam_sec13_trough.py` L51 def _icbrt_floor, L67 def make_weights, L92 def build_consecutive_pairs, L99 def dissect_system, L289 def run_sec13_trough, L333 def main | SAM-Native Section 13 Trough & Selberg-Delange Recovery Microscope
+- `28_sam_shared_growth_isw.py` L54 class CR036Inventory:, L87 def _softplus, L161 def integrate_growth_profile, L260 def compute_critical_smoothing, L309 def run_shared_growth_isw, L524 def main | SAM-Native Linear Structure Growth, RSD (f*sigma_8), Late-Time ISW & Finite-Pool
+- `29_sam_spectral_positivity.py` L53 def certified_ldlt, L89 def _sci_fraction, L239 def build_run100_legendre_operator, L304 def build_omega_gram_matrix, L362 def run_positivity_suite, L454 def main | SAM-Native Certified Spectral Positivity & LDL^T Proof Engine
+- `30_sam_two_wave_substrate.py` L77 def _l_norm_sq, L102 def bal3, L118 def step_ring27_mod108, L123 def build_ladder, L155 def run_substrate_waves, L402 def main | SAM-Native Two-Wave Brick-Wall Substrate Engine
+- `31_sam_unified_w9_square.py` L79 def _l_norm_sq, L111 def bal3, L132 def _build_36_thresholds, L166 def admit36_wheel, L494 def aggregate_pdu_ensemble, L544 def main | SAM-Native Unified Wave-to-Ring Bridge (`W8 -> W9 -> W8` Brick-Wall Engine)
+- `32_test_samcalc.py` L15 class TestZeroFloatPurity, L44 class TestLayer0BallsAndGaussian, L74 class TestLayer1ReceiverCensus, L111 class TestLayer2PrimesExtended, L111 class TestLayer2PrimesExtended, L142 class TestCLIAndREPL | Strict zero-float audit and extended verification tests for samcalc.py.
+- `33_README.md` L1–5 # SAM-Native Arithmetic Calculator Package (`samcalc`)  Zero-float, arbitrary-precision Python arithmetic engine and SAM verification / research suite.  Ev
+- `34_README_4rank.md` L1–5 # `sam_four_rank_renewal.py` — Active Four-Rank Interruption & Single-Renewal Loop  Zero-float, zero-external-RNG active closure engine built on `samcalc.p
+- `35_README_four_targets.md` L1–5 # SAM Four-Target Frontier Suite (`sam_four_targets_suite.zip`)  Drop-in, 100% pure-native zero-float Python suite built on `samcalc.py` covering all four 
+- `36_README_microscope.md` L1–5 # SAM Theorem-Finding Microscope (`sam_theorem_microscope.zip`)  Drop-in zero-float suite for `samcalc_package/` targeting Opportunity #3: 1. **`sam_eq22_m
+- `37_README_trough.md` L1–5 # `sam_sec13_trough.py` — Section 13 Trough & Selberg–Delange Recovery Microscope  Zero-float, `TernaryBall`-certified dissection of the $p > \sqrt{X}$ tro
+- `38_README_v2.md` L1–5 # `sam_funded_closure_v2.py` — 7-Arm Closure Diagnostic Upgrade  Drop-in zero-float upgrade for `samcalc_package/` built on `samcalc.py`.  ## What's New in
+- `39_README_v3.md` L1–5 # `sam_port_native_gate_v3.py` — Port-Native Four-Rank Gate v3 (Option A)  Zero-float, zero-external-RNG, strictly local port-routing implementation of the
+- `40_README_v8.md` L1–5 # `sam_port_native_gate_v8.py` — Port-Native Four-Rank Gate v8 (Option A: Closed)  Pure-native, 100% zero-float, zero-external-RNG, strictly LOCAL port-rou
+- `41_SHA256SUMS.txt` L1–5 0ea64f4653debae81affc2c8bc76cd03afe78ca3f7f4f639b7355aa803625947  README.md bc84b95ff105bbba2f589fc850cd07d377c1326b9aa6cabd4e6ce44b2b07ba1c  benchmark_gen
+- `42_SHA256SUMS_4rank.txt` L1–5 14be354d216ec2c7d1f592d7bde81e88c61f953de05b0c624ac814fbe046d006  README_4rank.md ce29a7dd7f3dc2b87a17cc8867763af1f5d3bce91a5f3be2a36377e012730d76  four_ra
+- `43_SHA256SUMS_four_targets.txt` L1–5 30f7401bfe7fe6bbafc3655e28f53ec9357f06b18febcbc06863e7d5b9823604  sam_port_native_gate_v9.py 8e961da9fb4b822fff2f166dcaffd5d3a45b6b79b148cbd7e8ce7ea8934a77
+- `44_SHA256SUMS_microscope.txt` L1–5 8dcd6b5225e97e516c7ef65ce4ddbb6939b55ce6e08078f0caacc656439e71e1  README_microscope.md 1d7914e3a178076c8d99a7ae8993305be8ad427b9b5fee5819d17e1e835453fd  cd
+- `45_SHA256SUMS_trough.txt` L1–5 66d6c4628c64ecf00e956ffa2c06845a0ca9c6263369b91bd3f6a96715d453aa  README_trough.md a6a74082e1aff0ac4318fb63dd835cd82cffcbcf05a802f9309867d5350799de  sam_se
+- `46_SHA256SUMS_v2.txt` L1–5 229de0fa7aa71d43087fccd2075774a433c55518c6074cb5930aac501259dadf  README_v2.md b26a9029f0ed9fa64bc483a092e8ff2b80cea056bbca61d9b6180351e71ae598  funded_clo
+- `47_SHA256SUMS_v3.txt` L1–5 690dc05dc129efa447b3c8fda60ed0def42fd15d93cf320d1e8e9d2191f19b97  README_v3.md 7bfea2c0fff71a03205446ac877b86c7369ddc16752197f413f44b1be962ffa3  port_nativ
+- `48_SHA256SUMS_v8.txt` L1–5 0275c1b87c9c4c29878ba1fce6f31abc307a668576492d596018cd99f647fef2  README_v8.md e190e02ee616200bcee5a0dc26d5862263ad2336a699fb3af606b9fa48b2a708  port_nativ
+- `49_arith_v_2d_brickwall_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 2.1 (SAM-Native Arithmetic Calculator), sha256=a7932b93ba90b48896658892930d57
+- `50_arithmetic_v_gears_full_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=bb0d61c2b843ecfb8a4f2bb498e248
+- `51_arithmetic_v_gears_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=c6bffd218aaa9a19b636fd461cac0f
+- `52_cd_anatomy_d28_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=0159e758cd45d0d969f64f13f7d12c
+- `53_cd_anatomy_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=4f0b8ec84f40c7c235101ef7f428e3
+- `54_coincidence_waveguide_20t_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=5, engine=samcalc 2.1 (SAM-Native Arithmetic Calculator), sha256=3332d2428fe2e7f5fe58e8c80fd872
+- `55_coincidence_waveguide_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=5, engine=samcalc 2.1 (SAM-Native Arithmetic Calculator), sha256=ccde839e04f4f20c317e86ae314cbb
+- `56_eq22_microscope_16384_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=59096c5042c5c968e3f1847cf06596
+- `57_eq22_microscope_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=a3141e395bccdffe0c268100b0f08a
+- `58_four_rank_renewal_12_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=cdd860ef9851a36cad0f93b7c1b0a0
+- `59_four_rank_renewal_192_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=cfab4984a1d649b900669e9baf166f
+- `60_funded_closure_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=3, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=0c1c515fc1693e0cf1654cbea3741b
+- `61_funded_closure_v2_192_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=8e63a704990d20f22eb6e4e6045e25
+- `62_funded_closure_v2_4launch_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=0e02ec0e6450eacb05ace4c6cd8f7c
+- `63_funded_closure_v2_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=b11f6422d73d7fbe0787fb08d8c199
+- `64_mesh8.json` Top-level fields id, adj | id=117
+- `65_multicofactor_bd_d28_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=2750987f0c5ccec8a63041c5aff8d0
+- `66_multicofactor_bd_smoke_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=9297b8234192691c84098dcc98120c
+- `67_port_native_gate_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=88ef2a4cee49b8d493bd70233e8409
+- `68_port_native_gate_v3_12_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=a80babdfccc94fc30851a734d98a0d
+- `69_port_native_gate_v8_12_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=235bc557c491921344e80b524dca89
+- `70_port_native_gate_v8_192_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=09c817a4bd65c12505df804e3136a6
+- `71_port_native_gate_v8_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=df1a1c971539e1ea6bc26d022c0255
+- `72_port_native_gate_v9_12_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=578cfcc2657c7be1ef6e16a11e314f
+- `73_port_native_gate_v9_192_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=c9de452397876e7062a43233fcc724
+- `74_benchmark_general_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=5, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=e2274cea4652a62b94db428bf931e1
+- `75_funded_expansion_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=3, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=8c6d40fb9588645fb5a995d4c6cac8
+- `76_rev6_kernel_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=738b841957f04156e7aceb59558fc0
+- `77_ring_sweep_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=1fc5d8f0d4d7b5ac8da6426dac5676
+- `78_samcalc_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=8, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=280f88bf6b4697ae0a5af1759d7aed
+- `79_ring27_bond_2000_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=f1bcf32f770d1f109d9264033f3cea
+- `80_ring27_bond_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=2, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=aaa9d4875cf0fdb9743b10cfd7599b
+- `81_samcalc_v2_1_verify_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=8, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=280f88bf6b4697ae0a5af1759d7aed
+- `82_sec13_pole_cancelled_65536_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=628b46af45ab42938ab32c4b6f3265
+- `83_sec13_pole_cancelled_smoke_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=972035e279dc1966510294e7506af6
+- `84_sec13_trough_16384_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=d9ff24effb92302eb440e11a0a060d
+- `85_sec13_trough_65536_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=1, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=44a9398e09b0b2c3c291620f1ae4e2
+- `86_shared_growth_isw_highres_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=5, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=a6f8b1c2fa798e2d13127a7b290c10
+- `87_spectral_positivity_full_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=ff3daaf0b06ff9b4783594c0cdbb79
+- `88_spectral_positivity_smoke_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=4, engine=samcalc 1.0 (SAM-Native Arithmetic Calculator), sha256=1dcfb167c607e8df2d5b3bee910c95
+- `89_starts_12.json` Array entry [0] ['dispersed', 0, 0, [{'v': 26, 'b': 67, 'k': 20, 'odd': 0, 'phase': '0.36968507431447506', 'speed': '0.9568782
+- `90_two_wave_substrate_full_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=3, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=764cc4fd1e3655936bc65e991aa824
+- `91_two_wave_substrate_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=3, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=2676936be9a2593a5d7488f347a2e1
+- `92_unified_w9_square_256_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=3, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=c79a17becbc9172046031e53b0190f
+- `93_unified_w9_square_receipt.json` Top-level fields all_passed, checks_total, engine, entries, sha256, title, zero_float_core | all_passed=True, checks_total=3, engine=samcalc 2.0 (SAM-Native Arithmetic Calculator), sha256=1b1fcaa67f2fd1a09a310b5f7d738d
+- `94_H002760_2026-10-21_SPIN_VERIFY_1_RUN.md` L1–5 --- entry_id: H002760 entry_date: 2026-10-21 entry_type: RUN_RECORD status: IMMUTABLE_HISTORY
+
+06 L65–67 import fallback, L243 conjugation, L279–285 steering, L422–548 PROJ3 examples. 94 Corrected paragraph gives (2,2,2,2) history gain and grid alignment reversal.
+
+## Receipt lookup by volume and entries[].check
+- 49 1_8x8_propagation_tower_invariance_anisotropy / 2_8x8_2d_matter_scar_lensing / 3_6x6_2d_orthogonal_90deg_crossing / 4_6x6_2d_head_on_collision
+- 50 1_tower_homomorphism_and_lossless_w8 / 2_two_tile_bond_census_and_p162 / 3_brickwall_2x6_and_torus_comparison / 4_head_on_collisions_2x8_gear3_vs_gear5
+- 51 1_tower_homomorphism_and_lossless_w8 / 2_two_tile_bond_census_and_p162 / 3_brickwall_2x6_and_torus_comparison / 4_head_on_collisions_2x8_gear3_vs_gear5
+- 52 cd_anatomy_orders
+- 53 cd_anatomy_orders
+- 54 1_bipartite_subfloor_transparency_theorem / 2_coincidence_lithography_and_gate / 3_coincidence_written_lens_focusing / 4_nondestructive_subfloor_tomography / 5_self_written_waveguide_channel
+- 55 1_bipartite_subfloor_transparency_theorem / 2_coincidence_lithography_and_gate / 3_coincidence_written_lens_focusing / 4_nondestructive_subfloor_tomography / 5_self_written_waveguide_channel
+- 56 eq22_and_section13_microscope
+- 57 eq22_and_section13_microscope
+- 58 1_targets / 2_three_arm_results
+- 59 1_targets / 2_three_arm_results
+- 60 1_baseline_exact_replay_check / 2_theoretical_targets / 3_four_arm_ablation_summary
+- 61 1_config_and_baseline_check / 2_seven_arm_diagnostics
+- 62 1_config_and_baseline_check / 2_seven_arm_diagnostics
+- 63 1_config_and_baseline_check / 2_seven_arm_diagnostics
+- 65 multicofactor_bd_phase_diagram
+- 66 multicofactor_bd_phase_diagram
+- 67 1_targets / 2_three_arm_port_native
+- 68 1_targets / 2_three_arm_port_native
+- 69 1_targets / 2_three_arm_v8
+- 70 1_targets / 2_three_arm_v8
+- 71 1_targets / 2_three_arm_v8
+- 72 1_targets / 2_three_arm_v9_and_DCz
+- 73 1_targets / 2_three_arm_v9_and_DCz
+- 74 1_rump_cancellation / 2_hilbert_linear_algebra / 3_kepler_two_body_orbit / 4_dft32_parseval / 5_transcendental_roots
+- 75 1_octahedral_four_sign_law / 2_six_reserve_transition_models / 3_desi_dr2_13x13_covariance_chi2
+- 76 1_zero_float_ast_audit / 2_appendix_h2_replication / 3_higher_order_cancellation / 4_sec15_and_sec17_readings
+- 77 1_ternary_ball_certification / 2_section_4f_persistence_vs_correction / 3_section_4g_matched_groups / 4_section_4h_gaussian_norms
+- 78 layer0_ternary_balls / sec2_3_displays_and_eq7_bijection / sec1_3_4_f3i_wheel_heisenberg / sec4a_4o_receiver_mechanics / sec4c_4e_four_bearing_and_case375 / sec4i_4q_accounts_and_delays / sec5_14_paired_primes_and_energy / layer3_general_native_models
+- 79 1_part_I_arithmetic_iv_compatibility / 2_part_II_beyond_arithmetic_iv
+- 80 1_part_I_arithmetic_iv_compatibility / 2_part_II_beyond_arithmetic_iv
+- 81 layer0_ternary_balls / sec2_3_displays_and_eq7_bijection / sec1_3_4_f3i_wheel_heisenberg / sec4a_4o_receiver_mechanics / sec4c_4e_four_bearing_and_case375 / sec4i_4q_accounts_and_delays / sec5_14_paired_primes_and_energy / layer3_general_native_models
+- 82 sec13_pole_cancelled
+- 83 sec13_pole_cancelled
+- 84 sec13_trough_anatomy
+- 85 sec13_trough_anatomy
+- 86 1_exact_kink_identities / 2_global_amplitudes / 3_redshift_profile / 4_tomographic_isw_bands / 5_rsd_kink_contrast_and_critical_pool
+- 87 1_hilbert_certificates / 2_run100_scattering_certificate / 3_sec13_omega_gram_certificate / 4_bochner_prime_log_certificate
+- 88 1_hilbert_certificates / 2_run100_scattering_certificate / 3_sec13_omega_gram_certificate / 4_bochner_prime_log_certificate
+- 90 1_single_wave_propagation_2x10 / 2_side_by_side_waves_2x4 / 3_head_on_collisions_2x10
+- 91 1_single_wave_propagation_2x10 / 2_side_by_side_waves_2x4 / 3_head_on_collisions_2x10
+- 92 1_local_vs_uniform_lift_controls / 2_w8_w9_w8_lifecycle_trace / 3_wave_lifted_brickwall_pdu_reserve
+- 93 1_local_vs_uniform_lift_controls / 2_w8_w9_w8_lifecycle_trace / 3_wave_lifted_brickwall_pdu_reserve

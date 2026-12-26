@@ -1,0 +1,3 @@
+# Repetition prediction before computing the sample
+
+The two 24-bit complementary-half patterns in tripleholo.txt have identical triple correlations and distinct quaternion scalar parts for the i,j embeddings of U345. Repeat either pattern k times and compare the two placements B (one hole) versus C (double between holes) at n=24k and v=1/2. Prediction: they choose oppositely at k=4. Across k=1,...,K each should favor C with limiting frequency 1/3 and the two should disagree with limiting frequency 4/9. Test at K=100,1000,10000,100000. The same letters on one common axis predict no disagreement.

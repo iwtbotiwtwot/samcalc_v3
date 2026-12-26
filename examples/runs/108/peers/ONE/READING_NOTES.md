@@ -1,0 +1,3133 @@
+# Run 108 | ONE
+Locations relative to ../../reading. PDF lines refer to text/<filename>.txt. Lines below each guide are source extracts. Volumes 06–62 supply external methods and examples. Direct continuation begins at 63.
+
+## 01_SAM_Unification_20261221.pdf
+Marked inverse energy and phase records set the arithmetic stability question. See p1 abstract and pp18–19 synthesis.
+- p1 L3 Boundary
+- p1 L18 theorem distinguishes unitary record representations from nonrepresentations by the growth
+- p2 L68 5.2 The strict transfer threshold . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- p2 L78 6.2 A time-independent wave-scattering threshold . . . . . . . . . . . . . . . . . . . . . .
+- p3 L141 The basic proposition of SAM is that a settled geometric state is a readout of an accumulated
+- p3 L144 different parts of the same process. This proposition becomes technical when the spaces of histories,
+- p4 L241 boundary is the prime-limit geometric construction. Section 5 independently obtains the fraction
+- p4 L265 (2)
+- p5 L323 (3)
+- p5 L326 There is no homomorphic right inverse of reduction Z/36Z → Z/18Z. Indeed an element reducing
+- p6 L402 Their product rule is immediate from log(ab) = log a + log b. The triangular convolution inverse
+- p6 L408 (4)
+- p7 L466 All coefficients on the right are positive. In particular exact prime-power recovery through a cutoff
+- p7 L471 Quantitatively, the right-hand side is bounded above by 2 d b|n ∥R(b)∥F . Weighted Cauchy–
+- p8 L579 of the companion theorem). The phase of the error can also change the directional overlap at the
+- p8 L620 The cancellation theorem supplies the unnormalized coefficients. The normalization expresses their
+- p9 L686 (6)
+- p9 L696 The strict transfer threshold
+- p10 L829 A time-independent wave-scattering threshold
+- p10 L863 translates the half-line boundary; dominated convergence gives the strong limits of X(t): zero in the
+- p11 L959 (9)
+- p11 L966 arithmetic involution, the matched comparator, the quantum threshold and a retained occupation
+- p12 L1021 (10)
+- p12 L1027 Theorem 8.1 (Accumulated work and granted receipts). For the immediate history class above,
+- p13 L1085 (15)
+- p13 L1113 Solving for S recovers (15) for every finite cap. The individual receipt populations and expiry
+- p14 L1180 (17)
+- p14 L1196 b = 1 − m, the dimensionless inverse squared radial kernel becomes
+- p15 L1269 Theorem 9.1 (Sharp receipt interval at fixed distances). The policies a±
+- p15 L1276 lower recurrences for the prefix rates. Monotonicity and induction give extremal bounds for both
+- p16 L1342 The arithmetic boundary and the Riemann hypothesis
+- p16 L1349 At the field boundary, for a real compact
+- p17 L1461 Short-window energy theorem
+- p17 L1463 Write s∗ = supρ Re ρ − 1/2. The Run 95 short-window theorem gives the following exact rate.
+- p18 L1532 Proposition 11.1 (Constructive history unification). Suppose a finite arithmetic input is carried by
+- p18 L1533 multiplicative phase records with paired history alternatives of equal timing and matching environment
+- p19 L1597 a threshold outcome into a paid transition. The common timed measure describes the resulting
+- p19 L1598 accumulation, with distance and receipt statistics recovered from its separate observables.
+- p20 L1668 [5] Recovery of Spectral Zeros by Integer Matching, first draft, 21 December 2026.
+
+## 02_SAM_Beneath_the_Floor_Above_the_Ice_20261213_rev6.pdf
+Clock and renewal assumptions behind the physical branch, p21 and pp26–27.
+- p1 L10 this idea at the reciprocal boundary A0 = 1/(12π), from discrete arithmetic to geometric exchange
+- p1 L11 and cosmological renewal. A coherent sum over all ordered integer factorizations generates the
+- p2 L102 Three Primitives and the Grammar of 3D Binary
+- p2 L104 Classical computation treats binary as a one-dimensional tape of switches with no native geometry;
+- p3 L242 phase-interrupted clear credit at most one renewal onto an eligible partner (conditional probability
+- p3 L243 β = α = 1/π) yields SAM’s zero-parameter single-renewal law (R1):
+- p4 L325 (5)
+- p4 L345 on D0 : in the forward direction, Alpöge’s line theorem implies that the normalized infimum of Qξ
+- p5 L377 • Physical delay readout, quarter-turn witness, and two-height criterion (Runs 79, 82):
+- p5 L386 supplied a compact two-height positive-clock criterion (FOUR_82_HIGH) whose ratio tends to 1
+- p6 L458 The inverse expands in powers of −(F − I). At a fixed shell n > 1 its contribution terminates after
+- p6 L475 Blank-record theorem. For Un = I the coefficient is Λ(n)I at every shell. Indeed F K = ∂F
+- p7 L512 Support theorem. For either choice of marked end, all coefficients at integers with two or more
+- p7 L545 Equality in the norm bound forces every product to equal Un . For two components this gives both
+- p8 L595 (6)
+- p8 L599 ceiling R = 12, an isolated unlocked tile remains bound to the floor and radiates nothing outward.
+- p9 L610 however, simultaneous overlap is not the sole route to emission: Runs 81–83 explicitly separate a firstflight field driven by active overlap during the stroke, a threshold gate that passes on stored/collected
+- p9 L638 all 256 binary W8 shells viable across three equivalent orthogonal pole axes. Signed departing
+- p10 L684 three open lanes (03, 13, 23) in finite windows while keeping the three closed lanes (01, 02, 12)
+- p10 L691 a literal mechanical guide back to z ∼ 108 carries an unavoidable U∗ /K0 floor (∼ 8 × 1013 paired,
+- p11 L745 and independent real trials give 2−n . In the quadratic binary example, the exact L-message pass
+- p11 L759 no bound on pointwise speed or acceleration. With smooth reversals the asymptotic minimum scaled
+- p12 L844 of |Rs |2 . A bound uniform on the interval 0 ≤ s ≤ 4 consequently holds even when the record
+- p12 L848 at most 0.002, the corresponding recorded bounds are 0.0243 and 0.2024. Decide for ρ = 1 at or
+- p13 L942 bandwidth bound, take four multiples on each of three grids with reciprocal steps proportional to
+- p14 L962 • Cosmological reset (Volume I §8): Every completed A = 1 boundary may re-index as the
+- p14 L968 radix share Ashare = 1/R = 1/12 by the binary primitive ĥ = 2 yields Aside = 1/(2R) = 1/24—the
+- p15 L990 translates directly into natively verified theorems across continuum strong-field optics (Volume I)
+- p15 L1065 one extra overflow bin recovers even a terminal infinite-age (T = ∞) horizon cohort.
+- p16 L1093 intake. SAM’s unified execution-rate balance and single-renewal
+- p16 L1174 exterior matter equilibrating across the boundary.
+- p17 L1193 while supplying a preferred axis and a handedness to the boundary. In the proposed picture, a gentle
+- p17 L1209 recent octahedral transport runs give sharp discrete, continuous, and energetic boundaries on
+- p18 L1248 measurement recovers along the custody ladder, on the declared 126 fixed positions of the
+- p18 L1250 stationary averages recover all pair totals, and adding an independent minimum binding-energy
+- p19 L1352 Applied to the parent–child boundary, the two duration statements count cycles in different
+- p19 L1354 far finer count in this picture as the boundary’s information updates. The Foot Race Thought
+- p21 L1489 Which microscopic clocks can give exact single renewal?
+- p21 L1490 In the single-renewal law R1 the rescaled work is P (u) = 1 + 4mu. Can a transfer that occupies a
+- p22 L1592 What an observer can recover. The exterior curves, stock and completed count agree. An ideal
+- p22 L1595 of which marks cross the boundary.
+- p23 L1648 boundary is formed. The exterior equality in Section 6.7 shows why a count of completed events
+- p24 L1654 7 Epistemic Ledger: Results and Open Programs
+- p24 L1671 reciprocal equivalence A ≥ A0 ⇐⇒ 1/(πA) ≤ R; Weil perturbation
+- p25 L1756 Distances and shape, Runs 87–89. The DESI-only rate-four zero-renewal test gives Gaussian
+- p25 L1765 are exact in the stated models. The finite-stock rebound requires the denial balance beyond
+- p26 L1783 history at that boundary. It supplies separate measurements of the arithmetic support, the order of
+- p26 L1793 renewal process would need to reproduce a flight. With two ordinary losses, [22, T09] gives a
+- p27 L1826 binary information below A0 , a compile-time stability wall at A0 = 1/(12π) ↔ R = 12, intersecting
+- p27 L1828 and a completed two-dimensional boundary at A = 1 that seals the written record and hands its
+
+## 03_SAM_Native_RH_Status_After_Run_102_rev8.pdf
+Binary reconstruction, spectral recovery §6 and positive-pair exponent §22. Check p82 refs 22–23 for scripts.
+- p1 L8 Binary Histories and Positive Octahedral Pairs
+- p2 L57 Main theorem. A single binary history . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- p2 L59 2. Arithmetic reconstruction of the original causal space . . . . . . . . . . . . . . . . . . . . . . . . .
+- p3 L145 The first 𝑅 signs recover every prefix through 𝑅 2 with error at most 5 𝑥 at argument 𝑥. If Θ is the supremum of
+- p3 L153 every scale. An independent derivation of 𝐻 (𝑅) = 𝑅 𝑜 (1) along even one unbounded sequence would establish
+- p4 L208 The binary criterion. Start with the main theorem on the next page. Its proof requires the Möbius inversion
+- p4 L213 two orders of a folded arithmetic history. Sections 15 and 16 use two disjoint ranges of prime powers to recover
+- p5 L261 The binary criterion
+- p5 L263 Main theorem. A single binary history
+- p6 L341 The binary criterion
+- p6 L359 For example, 𝑀 (1) = 1 produces 𝑆1 = 1. At 𝑟 = 2 the prefix 𝑀 (4) = −1 is below the threshold 6, so the second
+- p7 L441 The binary criterion
+- p7 L443 A finite bound for each zero
+- p8 L524 The binary criterion
+- p8 L531 the right of one. On 𝜎 ≥ 2 it is bounded by the Euler product and the elementary factor. For large real 𝑡,
+- p9 L586 𝑅SAM (𝑡) 𝑑𝑡. The retained exact growth theorem is
+- p9 L599 fixed SAM source and its causal reconstruction.
+- p10 L653 Reconstruction
+- p10 L664 The geometric report established the running energy criterion
+- p11 L737 Reconstruction
+- p11 L750 O23 recovers the projection onto the kernels with 𝛽 > 𝑎 for any fixed 𝑎 ≥ 1/2 by using 𝑟 𝑁 = 𝑁 2𝑎−1 exp( log 𝑁)
+- p12 L829 Reconstruction
+- p12 L831 2.3 Finite-delay annihilation and local reconstruction
+- p13 L932 The coefficient 𝑚 2𝜌 arises from the inverse Hilbert block, whose first diagonal entry is the sum of squared
+- p13 L969 Take 𝑁 = 2𝑢 , 𝑘 = ⌊𝑢/ 𝑗⌋ + ⌊ 𝑢⌋ at fixed sufficiently large integer 𝑗. The following theorem holds in ℓ 2 over the
+- p14 L1039 the right-zero spectrum. Extending bounded energy to arbitrarily large fixed 𝑟 via an independent arithmetic
+- p15 L1116 In the real ordinary Möbius version of the preceding carrier, THREE P27 makes the complete inverse-energy
+- p15 L1145 P29–P36 give uniform block-energy and signed correlation laws for the inverse. On RH the fixed-prime and
+- p16 L1206 where 𝜈 is a probability on nonnegative delays. For a bounded inverse at fixed 𝑟, THREE P41 requires exactly
+- p16 L1225 multiplicity constraints. For fixed bounded support the input distortion is 𝑂 ( 𝑄/𝑘).
+- p17 L1290 5.1 A finite tail certificate from exact causal reconstruction
+- p17 L1308 With 𝑚 ≥ 4 and 𝑣 = 𝑡 − log 𝑛, the inverse input is
+- p18 L1410 ℋ = 𝑃+ 𝑆0 | 𝑃− . On positive time the inverse Fourier kernel is
+- p18 L1459 Write 𝒦 = ker 𝑇 and let 𝐸 𝑚 be the F14 causal residual in boundary coordinates, with 𝑤(𝑠) = 𝑒𝑟 (𝑠−1/2) /(2𝑠).
+- p19 L1484 Spectral recovery
+- p19 L1486 6. Arithmetic spectral recovery
+- p20 L1578 O17 extracts all clusters above a fixed positive score threshold. A Hankel recurrence of rank equal to the
+- p20 L1579 included total multiplicity recovers their polynomial, and with fixed sufficient matrix size the singular-value
+- p21 L1663 protect against phase aliasing. This provides bounded-gap witnesses with one comparison per binary octave.
+- p21 L1689 absolutely convergent. Positive pairing against the causal record of Section 5.1 recovers either sign of each zero
+- p22 L1744 O35 and TWO T35 examine narrower support families and recover zero-edge information even when the full
+- p22 L1756 minimum gaps on any unbounded sequence of totals suffice. P53 quantifies the multiplicity of a failure. The
+- p23 L1799 be encoded in the doubled record with recovery radius 17/7 exactly under the RH comparison of Section 9.3.
+- p23 L1821 9. A prime-product criterion
+- p24 L1906 ratio 0.000796110929452315. FOUR F19 uses a finite certificate through 230 in its universal ratio theorem.
+- p24 L1918 A set injection of four such records into one record in R (2𝑛), with each input prime component 𝑝 recoverable
+- p25 L1967 Consequently a subpower accumulated repair budget on one unbounded sequence suffices for RH. The finite
+- p25 L1972 T40 obtains a simpler explicit bound from uninterrupted nonnegative dyadic signs through integer 𝑋 for either
+- p26 L2018 coefficients small in the horizontal displacement. T43 also bounds the fixed smooth one-sided interaction and
+- p26 L2035 reconstructed critical wave has squared error 𝑂 𝐴 (log 𝑈) after scaling, connecting the integer record directly to
+- p27 L2143 if 𝐴/log 𝐵 → 𝛼 ∈ (0, 1), with the support bound automatic for large 𝐵. For 𝛼 > 1 there are eventually no
+- p27 L2144 nonzero rows. Vanishing of the supremum along any unbounded integer sequence is equivalent to RH. The
+- p28 L2214 12. Binary-width arithmetic and coupled carries
+- p28 L2215 THREE P65–P69 develops a local comparison using one binary-selected width at each integer 𝑛. Write 𝑏(𝑛) for
+- p29 L2306 Its Dirichlet series is 𝐵(𝑠)/𝜁 (𝑠) on ℜ𝑠 > 1. In particular |𝑏(𝑛)| ≤ 12, and 𝐵 is nonzero in the open critical strip.
+- p29 L2314 Section 11.1 and the folded divisor-inversion vector of Section 3.1. The new dilation criterion uses a positive
+- p30 L2406 terms move left. This is the companion’s truncation lemma, with the sign fixed by even 𝑑.
+- p31 L2505 The summed tail has inverse size 𝑂 (𝑒 −𝑇 ) in the observation window after the finite frequency approximation.
+- p31 L2527 𝑂 (log 𝑋/log log 𝑋) output nodes. The count 𝑌 is the arithmetic input length. A subexponential bound
+- p32 L2578 multiplicities 𝑚 𝜌 . The gamma bound |𝑈 (𝜌)| ≤ 96(1 + |𝛾|)𝑒 −5 𝜋 | 𝛾 |/24 controls the entire high spectrum.
+- p32 L2608 The latter is a parameter bound under a cited finite-height result. Section 14.3 extends the internally counted
+- p33 L2652 An explicit signed filter makes the complementary inverse controlled and locates the
+- p33 L2654 reciprocal zeta factor, while the dominated weight recovers the individual zero contribution.
+- p34 L2716 records. This is the feature of the retained-history construction used here. A bound on the number of histories
+- p34 L2729 (2)
+- p35 L2801 668 disjoint intervals with opposite endpoint signs on the critical line. The gamma decay and a zero-free bound
+- p35 L2802 control the higher ordinates. The resulting ranges are bounds for the indicated finite readings throughout the
+- p36 L2911 positions, retaining the group comparison for intermediate primes. The extra logarithmic cost in the local bound
+- p36 L2946 most 𝑒 𝑜 (𝑇 ) . This suffices to transfer a subexponential criterion in either direction. Every diagonal product in
+- p37 L2999 𝑧 − 1/2, and multiplication by 𝑒 −ℎ𝑧 . Hence the inverse multiplier at integer order 𝑑 is the real kernel
+- p37 L3018 This follows directly from the integral, bounding (1 + |𝑦|) 𝑑 𝑒 −𝑑 𝜏 𝑦 on the vertical line.
+- p38 L3054 and the resulting integral bound is
+- p38 L3072 𝑂 (log(2 + |𝑦|)), and the Gaussian bound. Horizontal contour segments can be taken through ordinates avoiding
+- p39 L3138 To check this, subtract the lower bound for log 𝑅 𝑘 from the upper envelope log 𝐶 +log(1+ |𝛾|) +𝑎 𝑘 /2+𝜏𝑘 /4−𝜏𝑘 𝛾 2 .
+- p39 L3150 closed unit disk and at least one conjugate pair lies on its boundary. Let 𝑥 𝑚 = 𝑢 𝜌𝑚 . Then uniformly for the
+- p40 L3253 Let 𝑋 𝑦 denote the inverse reading defined as 𝑋 𝜏,𝑑 with 𝐽 𝑦 in place of 𝐽. The deleted prime powers cost
+- p40 L3256 1/4 − 1) bounds the deleted multiplier there. The Gaussian horizontal cost is 𝑜(𝑇) on the
+- p42 L3488 16.2 Two choices of the occurrence threshold
+- p42 L3527 (1)
+- p43 L3618 cancels it. Denote the inverse integral with multiplier 𝑈 𝜏𝑑 𝑒 (𝑠−1/2)𝑡 by I, starting on the line 2. Its value on 1 is
+- p43 L3621 16.4 Bounds on a moving left line
+- p44 L3720 (7)
+- p44 L3722 on infinitely many complete blocks has the same RH criterion as Section 15. Indeed the readings are at most
+- p45 L3763 (8)
+- p45 L3790 17.2 Choice of cofactors and the growth theorem
+- p46 L3846 Consequently B𝑑 ≤ 𝑒 𝑜 (𝑇 ) along an unbounded sequence is equivalent to ordinary RH. It is enough to control 𝑑
+- p46 L3850 large enough for interpolation, and the interval recovered by interpolation contains the support needed up to a
+- p47 L3956 (12)
+- p47 L3967 |𝑣| ≤ 𝑅 is bounded by
+- p48 L4023 Equal integers. On the critical line the entire multiplier has modulus below 1/5 and bounded absolute integral.
+- p48 L4024 Bounding 𝑑 − 1 copies by the supremum and integrating the remaining copy gives |𝐾1,𝑑 | ≤ 𝐶5−𝑑 . Since
+- p49 L4101 Conditional theorem. Fix 𝑄 = 𝑎 and use the actual kernel, squarefree factors, cofactors and ordered pairs of
+- p49 L4102 Section 17. If some unbounded sequence 𝑘 𝜈 satisfies
+- p50 L4153 along an unbounded sequence
+- p50 L4154 Vanishing rational dilation quotient or 𝑢𝑍 2 ≤ Δ2 at unbounded 𝑢
+- p51 L4209 Finite reconstruction
+- p51 L4211 19. Recovering the original readings from the signs
+- p52 L4281 Finite reconstruction
+- p52 L4305 (16)
+- p53 L4378 Finite reconstruction
+- p53 L4404 (19)
+- p54 L4459 The location of this band makes one boundary of the positive region fixed, so a single count gives the growth
+- p54 L4490 (21)
+- p55 L4578 Partial summation and (B3) bound the change from 𝜇 to 𝜇
+- p55 L4582 (1 + 𝑚)3−8𝑚 uniformly. For 𝑗 ≥ 1, the derivative of (𝑣/2) 𝑗 / 𝑗! for 0 ≤ 𝑣 ≤ 𝑇 is√bounded by 𝑒𝑇/2 /2. Since
+- p56 L4620 If the zero lies outside the disk, apply the three-circles theorem with the original center, the original radius,
+- p56 L4629 attains modulus 𝑒 𝑜 (𝑇 ) somewhere. Since |𝑠 − 1| and |(𝑠 − 1)𝜁 (𝑠)| are bounded, the definition of 𝐺 𝑋 forces
+- p57 L4665 (24)
+- p57 L4672 and evaluate at any integer 𝑗 of the window. The sum of the absolute cardinal weights is bounded by
+- p58 L4721 The binary history records a sign at each square. A different use of binary arithmetic in Run 102 bounds
+- p58 L4723 hypotheses remain visible. The main theorem and Sections 19 and 20 require none of the prime-product or
+- p59 L4788 change the weights and allow arbitrary unbounded sequences of successful blocks.
+- p59 L4793 hold together for unbounded 𝑘 to give the conclusion by this route. F14 supplies the shorter all-prime sign
+- p60 L4830 with norm squared 0 (| 𝑓 ′ | 2 + 9| 𝑓 | 2 /4). The functions have zero boundary values. The maximizing function at
+- p60 L4851 The main theorem gives a direct formulation with no spectral input in the definition of the test. Generate (B1)
+- p61 L4928 (26)
+- p61 L4933 Positive-pair theorem. With Θ as in (B5),
+- p62 L4967 Iterating 𝐴(𝑥) = 𝑀 (𝑥) + 𝐴(𝑥/2) and summing the geometric bounds gives 𝐴(𝑥) = 𝑂 𝑠 (𝑥 𝑠 ). Every half sum is a
+- p62 L4972 Following the larger positive child down to a leaf bounds the positive part of a height-ℎ sum by 1 + ℎ𝐵+ (𝑁).
+- p63 L5043 The count costs 𝑂 (1) per 𝑑 ≤ 𝑥, and extending the inverse-square sum costs 𝑂 ( 𝑥) after multiplication
+- p63 L5101 division on the odd labels recovered 239 and 233. The largest score allowing two negative halves by magnitude
+- p64 L5182 Because 𝐼6 ≤ 𝐻/4, the original inequality forces a one-sided lower bound on Δ2 R (𝑦) of order −𝑂 𝜖 (𝑦 −1/2+𝜖 ).
+- p64 L5184 The Landau one-sided argument excludes those poles if the lower bound holds. Reflection about the critical line
+- p65 L5217 This converts a running observation into a single-radius theorem at every late real radius. Mellin pole isolation
+- p65 L5223 resolution 𝑅 − 𝛿 in log 𝜆 preserves the normalized maximum exponent 𝑠∗ , even with bounded additive errors
+- p66 L5276 1+𝑜 (1) on an unbounded sequence of integers. It is sufficient because
+- p67 L5352 Thus | det 𝐶 𝑁 | ≥ exp(−𝑁 1+𝑜 (1) ) on an unbounded sequence is sufficient for RH. T20 transfers the determinant
+- p68 L5418 ℓ𝑖𝑝 = 𝑁 ( 𝑝+1)Θ+𝑜 (1)
+- p68 L5429 #{𝑖 : 𝜎𝑖 ≤ 2− ⌈ 𝑁 ⌉ } ≤ 𝑁 1/2+𝑜 (1)
+- p69 L5495 𝑉𝐻 (𝑋) = 𝑋 1+(1− 𝛿 ) (2Θ−1)+𝑜(1)
+- p69 L5496 for any fixed 0 < 𝛿 < 1. Equivalently, a relative share 𝑉𝐻 /𝑉𝑤 ≥ 𝑋 −𝑜 (1) along an unbounded sequence suffices
+- p70 L5562 2𝜁 (2)
+- p70 L5564 3𝜁 (3)
+- p71 L5648 (𝑎 − 𝑧)/(1 − 𝑎𝑧). Its boundary modulus is one on ℜ𝑠 = 1/2. The exact exponent thus measures the effective
+- p71 L5651 exponent 2Θ − 1 after adding one. A subpower upper estimate for the maximum on any unbounded sequence is
+- p72 L5777 At 𝑣 = 1 it therefore suffices to find an unbounded sequence with a chosen subpower phase |𝜔 𝑋 | ≤ 𝑋 𝑜 (1) for
+- p73 L5825 signed exterior comparison in F16d is another RH-equivalent criterion.
+- p73 L5826 F10 defines the bounded periodic rational-jump primitive
+- p74 L5938 critical bound.
+- p74 L5955 proportional to 𝑃/𝑝 𝑗 . A subpower bound on such a normalized maximum along an unbounded sequence suffices
+- p75 L5970 Geometric bounds
+- p75 L5974 O2 bounds high harmonics at the critical rate. O3–O4 derive their logarithmic main term above
+- p76 L6061 differences. Its bound remains the central geometric task.
+- p76 L6085 Independent rational enclosure bounds the logarithmic derivative above by
+- p77 L6112 of positive ordinate through height 1024. A mesh of spacing 1/8 supplies 668 disjoint open intervals with
+- p77 L6113 opposite endpoint signs of 𝜉 on the critical line. The count fixes the total multiplicity in the region. The bounds
+- p78 L6169 Binary checks
+- p78 L6171 Appendix I. Checking the binary reconstruction
+- p79 L6253 Binary checks
+- p79 L6307 I.4 Rounding with directed integer bounds
+- p80 L6372 growth law, limiting distance criterion and fixed source definitions. Reading 29 retains the PDF.
+- p80 L6391 [8] Run 100 native scattering and feedback evidence. FOUR F15 references hankel_bound.py, inputs/F
+- p81 L6427 [12] Upper bounds for signed doubling and the prime ordering. output/SAM_RH_Ordering_20261223/Prime_Or
+- p81 L6429 rule. The files count.json, bounds.json, corner_checks.json and marks.json record the checks.
+- p82 L6462 The binary history and Run 102
+- p82 L6463 [18] Arithmetic reconstruction at square arguments. SAM-Native Arithmetic and the Riemann Hypothesis, Revision 6,
+
+## 04_SAM_Native_Arithmetic_Foundations_20261224_rev3.pdf
+Direct bridge to Run 107 paired sums. See p31 §11 eq (13) and p33 interior t weighting.
+- p2 L76 question about arithmetic. How much information must a signed record retain to recover the cancellation of the
+- p2 L83 Growth of the paired sum
+- p3 L179 (2)
+- p3 L181 Rotation fixes 𝑆, negates 𝐵 and multiplies 𝑄 by 𝑖. These four real coordinates recover the four readings. For
+- p4 L277 (3)
+- p4 L291 (4)
+- p5 L375 (5)
+- p5 L404 (6)
+- p6 L473 (8)
+- p8 L573 𝐵 𝑗 (𝑁 𝑗 ) ≡ 11 𝑁 𝑗 𝐵 𝑗 (0)
+- p9 L660 At a given bearing, write the four trits of a settled receiver as 𝑎 = (𝑎 0 , 𝑎 1 , 𝑎 2 , 𝑎 3 ). Subtract the two scans of (2)
+- p9 L694 Set 𝜖 > 0, choose a small bias 𝛿, and let 𝜎 be +1 or −1. The paired experiment uses
+- p11 L783 Paired clocks
+- p11 L786 The paired experiment [11] used 24 starting orientations and 54 registers coprime to 3 for 𝑋. Each received one
+- p13 L1016 the displacement on the same measured timescale. A larger reading need not imply faster recovery.
+- p16 L1243 In 16,384 paired trials, the sign of 𝐺 gave 5,530 recovering pairs with local closure, 5,373 with fixed depth,
+- p17 L1345 and 65,536 slow operations for recovery. The extended test also moves the initial settling interval later [16].
+- p17 L1346 Among 1,963 starts that advanced again after reversal, the original window gave 11 recoveries unique to the
+- p24 L1942 surface. Whether a localized pattern can maintain active Writes, recover after displacement and pay for
+- p25 L1960 Paired primes
+- p25 L1979 (9)
+- p26 L2092 (10)
+- p26 L2101 Lemma. Uniformly for 𝑋 ≥ 2 and all pairings,
+- p27 L2193 Both coefficient bounds include the term 1. Applying (11) in each direction gives
+- p27 L2198 (12)
+- p28 L2261 (15)
+- p28 L2266 A uniform bound for the quadratic contribution
+- p29 L2331 energy to control the boundary estimate without a pointwise value of 𝑀 (𝑋). For 𝑋 ≥ 2 and 𝜎 = ℜ𝑠 ≥ 1/4 set
+- p29 L2347 The finite integral is entire. The pole at one in 𝐹 is removable. On the left boundary, Cauchy–Schwarz gives
+- p30 L2426 (19)
+- p30 L2429 Take its logarithm real on the real axis to the right of one. The Euler product bounds | log 𝐺 | for 𝜎 ≥ 2.
+- p31 L2481 Binary histories
+- p31 L2483 11. Returning to the binary history
+- p32 L2576 (21)
+- p32 L2583 most 𝑂 (log(2 + log 𝑋)). A useful choice would make the bound easier to derive. All choices retain the same
+- p33 L2652 only term is 1, and at one the full paired sum returns. For 0 < 𝑡 < 1, a word of length ℎ in nonzero trits has
+- p33 L2679 The inverse is also a finite sum on this interval since sufficiently long dilation products vanish. For
+- p34 L2858 compute the signed change before taking a norm. The useful estimate would bound the accumulated negative
+- p35 L2896 [5] Arithmetic, Information and the Accumulation Boundary, 21 December 2026, Sections 2, 3, 5 and 7.
+- p35 L2899 [6] SAM-Native Arithmetic and the Riemann Hypothesis, Revision 7, 23 December 2026. Main theorem
+- p36 L2939 ⌊𝑑 (𝐵′ mod 54)/54⌋, with indexing from zero. Reconstruct launch 19 from the saved input batch using gain
+- p36 L2942 [11] Paired accumulation clocks. The seed is 251224. For each pair, advance exactly to integer crossings
+- p37 L3009 stats.js reconstruct the handoffs, propagate the four rules and collect the results. The reverseAlt.cycle
+
+## 05_Derivation.pdf
+Clock construction p2 onward (§2) and p7 protected renewal routing. Background to 04.
+- p1 L6 From octahedral signs to single renewal
+- p3 L153 with uniform volume as the simplest preparation. The eight binary signs alone do not supply continuous
+- p3 L180 𝐶 𝑗 ) = 𝑚. For a single protected renewal,
+- p6 L362 Target (single renewal)
+- p6 L467 (𝑊𝑐 , 𝐽𝑐 ) and the visited tile’s ring signs 𝑦 𝑐 , using a 1,024-knot pure-TernaryBall inverse CDF for the
+- p7 L485 Exact single renewal
+- p7 L536 reset (arm 1) collapses clear-work survival (𝑆1 ≡ 0). Baseline dark axes (arm 2) recover 𝑒 −4𝑢 on both
+
+## 06_RESULTS_INDEX.md
+Decay inverse tests and local certificates
+- L5 ### ONE-04 · Sharp local-to-global test [PROVED]
+- L10 ### ONE-05 · Seven measurements replace 108 [CERTIFIED ENCLOSURE]
+- L15 ### ONE-33 · Threshold-only identification [PROVED]
+- L20 ### ONE-35 · Five recovered sources [PROVED]
+- L25 ### ONE-34 · Constructive spectral inversion [PROVED]
+- L30 ### ONE-25 · Cubic shift and higher grid growth [PROVED]
+- L35 ### ONE-29 · Sharp worst erasures [PROVED]
+- L40 ### ONE-31 · 2.79 quadrillion loss patterns [CERTIFIED ENCLOSURE]
+- L45 ### ONE-14 · Divisible precision and the four attainable densities [PROVED]
+- L50 ### ONE-09 · Binary block design [PROVED]
+- L55 ### ONE-06 · Heterogeneous threshold and one-corner test [PROVED]
+- L60 ### ONE-07 · Continuous allocation [PROVED]
+- L65 ### ONE-23 · Quadratic grid growth for k=3 [PROVED]
+- L70 ### ONE-37 · Reciprocal threshold duality [PROVED]
+- L75 ### ONE-38 · Ordered collisions and invisible amplitudes [PROVED]
+- L80 ### ONE-44 · Sliding threshold erasure classification [PROVED]
+- L85 ### ONE-46 · A gain that hides every spacing [PROVED]
+- L90 ### ONE-20 · Finite grid slicing [PROVED]
+- L95 ### ONE-03 · Positive trace exchange [PROVED]
+- L100 ### ONE-12 · Alternating relative protection [PROVED]
+- L105 ### ONE-13 · Theta limit and finite edge term [PROVED]
+- L110 ### ONE-01 · First collapse law [PROVED]
+- L115 ### ONE-08 · Amplitude-independent ordering [PROVED]
+- L120 ### ONE-10 · Relative-error exception [PROVED]
+- L125 ### ONE-02 · Cluster resolution [CERTIFIED ENCLOSURE]
+- L130 ### ONE-15 · Finite parity and theta tests [CERTIFIED ENCLOSURE]
+- L135 ### ONE-16 · Equal cost, different spectra [CERTIFIED ENCLOSURE]
+- L140 ### ONE-21 · Two-source grid complexity [PROVED]
+- L145 ### ONE-22 · Indispensable readings on concrete grids [CERTIFIED ENCLOSURE]
+- L150 ### ONE-24 · 1,024 indispensable measurements [CERTIFIED ENCLOSURE]
+- L155 ### ONE-26 · Large compressed instances [CERTIFIED ENCLOSURE]
+- L160 ### ONE-27 · Grid exponent gap [EMPIRICAL / CONJECTURAL]
+- L165 ### ONE-30 · Grouped erasure branching [PROVED]
+- L170 ### ONE-39 · Certified collision schedule [CERTIFIED ENCLOSURE]
+- L175 ### ONE-41 · Triangular threshold representation [PROVED]
+- L180 ### ONE-42 · A fold and 2^B physical completions [PROVED]
+- L185 ### ONE-43 · 32,768 exact ambiguities [CERTIFIED ENCLOSURE]
+- L190 ### ONE-45 · Four retained landmarks fail [CERTIFIED ENCLOSURE]
+- L195 ### ONE-48 · Gaussian imaging and detector gates [PROVED]
+- L200 ### ONE-17 · Exact pencil cross-check [CERTIFIED ENCLOSURE]
+- L205 ### ONE-11 · Nested growth [EMPIRICAL / CONJECTURAL]
+- L210 ### ONE-36 · Denominator limit and ties [EMPIRICAL / CONJECTURAL]
+- L215 ### ONE-47 · Blind gain controls [CERTIFIED ENCLOSURE]
+- L220 ### ONE-18 · Payload correction [EMPIRICAL / CONJECTURAL]
+- L225 ### ONE-19 · Early failures retained [EMPIRICAL / CONJECTURAL]
+- L230 ### ONE-28 · Resolution of scaled differences [EMPIRICAL / CONJECTURAL]
+- L235 ### ONE-32 · Delayed-start seed [EMPIRICAL / CONJECTURAL]
+- L240 ### ONE-40 · Empty-product correction [EMPIRICAL / CONJECTURAL]
+- L245 ### ONE-49 · Interpreting interval signs [EMPIRICAL / CONJECTURAL]
+
+## 07_RESULTS_INDEX.md
+Mixing probability versus expected surviving directions
+- L5 ### T2-V | Huge mean in a perfectly mixed majority [CERTIFIED ENCLOSURE]
+- L9 ### T2-AG | Finite hierarchy [PROVED]
+- L13 ### T2-AH | Exact second moment normalization [PROVED]
+- L17 ### T2-AI | General leading law [PROVED]
+- L21 ### T2-AJ | Prefix criterion [PROVED]
+- L25 ### T2-AK | Independent level failures [PROVED]
+- L29 ### T2-AL | Hierarchy bounds on 2^130 sites [CERTIFIED ENCLOSURE]
+- L33 ### T2-W | Nested critical law [PROVED]
+- L37 ### T2-Z | Exponentially accurate transfer [PROVED]
+- L41 ### T2-AB | Eighteenth-place ripple [CERTIFIED ENCLOSURE]
+- L45 ### T2-AA | Periodic crossover correction [PROVED]
+- L49 ### T2-AC | Harmonics and full range [CERTIFIED ENCLOSURE]
+- L53 ### T2-AD | All odd orders [PROVED]
+- L57 ### T2-D | Universal occupancy [PROVED]
+- L61 ### T2-F | Sharp binary boundary [PROVED]
+- L65 ### T2-A | Exact minimal scale [PROVED]
+- L69 ### T2-E | Exact coupon clock [PROVED]
+- L73 ### T2-I | Stopping-time collapse [PROVED]
+- L77 ### T2-J | Fixed-exponent exact clock [PROVED]
+- L81 ### T2-P | Simultaneous rank and exponent [PROVED]
+- L85 ### T2-Q | One longer factor [PROVED]
+- L89 ### T2-S | Several long factors [PROVED]
+- L93 ### T2-T | Weighted chart bound [PROVED]
+- L97 ### T2-U | Mixing mechanism transition [PROVED]
+- L101 ### T2-X | Crossover layer [PROVED]
+- L105 ### T2-Y | Subcritical lattice law [PROVED]
+- L109 ### T2-AE | Binary nested law [PROVED]
+- L113 ### T2-AF | Binary partial theta and product [PROVED]
+- L117 ### T2-R | Binary exact rank recursion [PROVED]
+- L121 ### T2-B | Perfect menu design [PROVED]
+- L125 ### T2-G | Savings ladder [PROVED]
+- L129 ### T2-H | Conditional fluctuations [PROVED]
+- L133 ### T2-C | Recurring ternary cancellations [PROVED]
+- L137 ### T2-K | Exceptions and controls [PROVED]
+- L141 ### T2-L | Scale verification [PROVED]
+- L145 ### T2-AM | Arithmetic check of theta minimum [CERTIFIED ENCLOSURE]
+- L149 ### T2-AN | Fast binary mark [PROVED]
+- L153 ### T2-AO | Binary expression comparison [CERTIFIED ENCLOSURE]
+- L157 ### T2-AP | Binary rank probabilities [CERTIFIED ENCLOSURE]
+- L161 ### T2-AQ | Finite clipped brackets [CERTIFIED ENCLOSURE]
+- L165 ### T2-AR | Large crossover experiment [CERTIFIED ENCLOSURE]
+- L169 ### T2-AS | Third correction data [CERTIFIED ENCLOSURE]
+- L173 ### T2-AW | Open higher-block profile [EMPIRICAL / CONJECTURAL]
+- L177 ### T2-M | Outside transition [PROVED]
+- L181 ### T2-N | TV profile data [CERTIFIED ENCLOSURE]
+- L185 ### T2-O | Exact direction mask census [CERTIFIED ENCLOSURE]
+- L189 ### T2-AT | Empirical savings [EMPIRICAL / CONJECTURAL]
+- L193 ### T2-AU | Independent gamma check [CERTIFIED ENCLOSURE]
+- L197 ### T2-AV | Hierarchy controls [PROVED]
+- L201 ### T2-AZ | Raw early-bound obstruction [PROVED]
+- L205 ### T2-AX | Small chart search correction [EMPIRICAL / CONJECTURAL]
+- L209 ### T2-AY | Finite search horizon [EMPIRICAL / CONJECTURAL]
+- L214 ### T2-BA | Worked example correction [PROVED]
+
+## 08_RESULTS_INDEX.md
+Survival measurement and smoothing
+- L9 ## Highest
+- L11 **TH3-28 | Exactly two tree laws missing counts 4 and 5** [PROVED]  
+- L16 **TH3-29 | Exact criterion for a random family tree** [PROVED]  
+- L21 **TH3-30 | All-order expansion at the asymmetric endpoint** [PROVED]  
+- L26 **TH3-10 | Unequal beta sources, arbitrary independent exponent** [PROVED]  
+- L31 **TH3-9 | Symmetric beta source phase diagram** [PROVED]  
+- L36 **TH3-11 | Universal critical crossover** [PROVED]  
+- L41 **TH3-12 | A probability distribution for critical widths** [PROVED]  
+- L46 **TH3-13 | Endpoint escape of the weaker peak** [PROVED]  
+- L51 **TH3-14 | Three-moment evolution below the grid** [PROVED]  
+- L56 **TH3-1 | Longest transit of a two-barrier rotor** [PROVED]  
+- L61 **TH3-15 | Width of Lorentzian merger** [CERTIFIED ENCLOSURE]  
+- L66 **TH3-16 | Certified general fold solver** [CERTIFIED ENCLOSURE]  
+- L71 ## High
+- L73 **TH3-31 | Two-dimensional exclusion certificate** [CERTIFIED ENCLOSURE]  
+- L78 **TH3-32 | Positivity after finite coefficient checks** [PROVED]  
+- L83 **TH3-33 | Local tail constants** [PROVED]  
+- L88 **TH3-34 | Packing intervals for rare probabilities** [CERTIFIED ENCLOSURE]  
+- L93 **TH3-35 | Three very small endpoint folds** [CERTIFIED ENCLOSURE]  
+- L98 **TH3-36 | Second logarithmic correction** [PROVED]  
+- L103 **TH3-37 | Fractional order at shape 3/4** [PROVED]  
+- L108 **TH3-38 | Independent noninteger-exponent tests** [CERTIFIED ENCLOSURE]  
+- L113 **TH3-2 | Rotor constants** [CERTIFIED ENCLOSURE]  
+- L118 **TH3-4 | Direct angular test** [CERTIFIED ENCLOSURE]  
+- L123 **TH3-17 | Endpoint logarithmic corrections** [PROVED]  
+- L128 **TH3-18 | Matched and general cusp law** [PROVED]  
+- L133 **TH3-19 | Certified small-bias correction** [CERTIFIED ENCLOSURE]  
+- L138 **TH3-20 | Threshold ordering and Gaussian limit** [PROVED]  
+- L143 **TH3-21 | Critical polynomial families** [PROVED]  
+- L148 **TH3-22 | Exponential splitting through cubic order** [PROVED]  
+- L153 **TH3-23 | Resolving a term of order 10^−1304** [CERTIFIED ENCLOSURE]  
+- L158 **TH3-24 | Four extreme crossover cases** [CERTIFIED ENCLOSURE]  
+- L163 **TH3-5 | Symmetric matched family** [PROVED]  
+- L168 **TH3-7 | Asymmetric matched family** [PROVED]  
+- L173 **TH3-25 | Balanced moment summation** [PROVED]  
+- L178 **TH3-26 | Parity and heavy tail** [CERTIFIED ENCLOSURE]  
+- L183 **TH3-27 | Elementary corner law** [PROVED]  
+- L187 ## Medium
+- L189 **TH3-3 | Vanishing first correction** [PROVED]  
+- L194 **TH3-6 | Shape-specific thresholds** [CERTIFIED ENCLOSURE]  
+- L199 **TH3-8 | A matched unequal merger** [CERTIFIED ENCLOSURE]  
+- L204 **TH3-39 | Global pairing and weak-side obstacle** [PROVED]  
+- L209 **TH3-40 | Matched rational identity** [PROVED]  
+- L214 **TH3-41 | Exponent and scale sign reversals** [CERTIFIED ENCLOSURE]  
+- L219 **TH3-42 | Crossover log cancellation** [CERTIFIED ENCLOSURE]  
+- L224 **TH3-43 | Shape 1/2 and 3/4 drift** [CERTIFIED ENCLOSURE]  
+- L229 **TH3-44 | Which offspring count fails first** [PROVED]  
+- L234 **TH3-45 | Ordering of the fold positions** [EMPIRICAL / CONJECTURAL]  
+- L239 **TH3-56 | Sign scans preceding the two-root certificate** [EMPIRICAL / CONJECTURAL]  
+- L244 ## Low | Corrections and diagnostic records
+- L248 **TH3-46 | Initial rotor bracket** [EMPIRICAL / CONJECTURAL]  
+- L253 **TH3-47 | Superseded asymmetric argument** [EMPIRICAL / CONJECTURAL]  
+- L258 **TH3-48 | Extreme-scale dependency** [EMPIRICAL / CONJECTURAL]  
+- L263 **TH3-49 | Width lost in the cusp calculation** [EMPIRICAL / CONJECTURAL]  
+- L268 **TH3-50 | Principal root and scan failures** [EMPIRICAL / CONJECTURAL]  
+- L273 **TH3-51 | Three inconclusive contraction attempts** [EMPIRICAL / CONJECTURAL]  
+- L278 **TH3-52 | Superseded special-case constants** [EMPIRICAL / CONJECTURAL]  
+- L283 **TH3-53 | Display truncation** [EMPIRICAL / CONJECTURAL]  
+- L288 **TH3-54 | Boundary corner in bivariate exclusion** [EMPIRICAL / CONJECTURAL]  
+- L293 **TH3-55 | Signed recurrence widening** [EMPIRICAL / CONJECTURAL]  
+
+## 09_RESULTS_INDEX.md
+Optical and Fourier sampling
+- L9 ## Highest priority
+- L11 ### F61 | Asymptotically optimal extra Fourier samples
+- L16 ### F62 | Continuous optimal positions
+- L21 ### F63 | Finite Hermite design
+- L26 ### F64 | Exact finite one-row designs
+- L31 ### F67 | Placement loss
+- L36 ### F68 | Grid rounding tolerance
+- L41 ### F52 | Million-by-million Fourier singular value
+- L46 ### F53 | Positive moment reduction
+- L51 ### F34 | Consecutive Fourier rows maximize inverse singular products
+- L56 ### F37 | Sharp contiguous DFT singular-value asymptotic
+- L61 ### F38 | First correction and Gaussian moments
+- L66 ### F41 | Rectangular Fourier asymptotic
+- L71 ### F42 | Rectangular first correction
+- L76 ### F45 | Macroscopic rectangle rate
+- L81 ### F46 | Arbitrary observation ranks
+- L86 ### F25 | Multifrequency resolution law
+- L91 ### F26 | Frequency tests
+- L96 ### F23 | Two-term dyadic design
+- L101 ### F32 | Erasure-optimal rate
+- L106 ### F33 | One missing frequency
+- L111 ### F8 | Sharp known-length noise limit
+- L116 ### F9 | Optimal peeling
+- L121 ### F10 | Unknown-length minimax
+- L126 ### F14 | Graded mirrors
+- L131 ### F15 | Optimal strength allocation
+- L136 ### F7 | Sharp geometric threshold
+- L141 ### F16 | Critical angle
+- L146 ### F17 | Irregular gaps
+- L151 ### F19 | Global optimal ten-sheet phase
+- L156 ### F21 | Packing-rate optical encoding
+- L161 ### F22 | Information limit and tests
+- L166 ### F27 | Arbitrary q-state arrays
+- L171 ### F29 | Combined tolerance
+- L176 ### F30 | Power-only recovery with two reference settings
+- L181 ### F31 | Detector rounding experiments
+- L186 ### F35 | Exact sharp erasure norm
+- L191 ### F39 | Finite singular-value enclosures
+- L196 ### F49 | Unequal-rectangle prefactor
+- L201 ### F50 | Off-arc kernel reduction
+- L206 ### F56 | All orders at half size
+- L211 ## High priority
+- L213 ### F69 | Optimal-root displacement
+- L218 ### F7a | Stokes growth and separation rate
+- L223 ### F7b | Critical finite enclosures
+- L228 ### F5 | Quarter-turn arithmetic decoder
+- L233 ### F3 | Gaussian residue and noisy recovery
+- L238 ### F4 | Growing transmission ambiguity
+- L243 ### F1 | Repeated-block transposition
+- L248 ### F2 | First nontrivial binary collision
+- L253 ### F24 | Unguarded decoder counterexample
+- L258 ### F28 | Multilevel rounding checks
+- L263 ### F36 | Parity correction
+- L268 ### F43 | Rectangular checks
+- L273 ### F44 | Unequal limiting fractions
+- L278 ### F47 | Residual-certified rectangle calculations
+- L283 ### F51 | Independent odd-L enclosures
+- L288 ### F54 | Rescaling and direct controls
+- L293 ### F55 | Second-order residual
+- L298 ### F57 | Factorial upper bound
+- L303 ### F58 | Exact 144-term experiment
+- L308 ### F59 | Large-order candidate and diagnostics
+- L313 ### F60 | Truncation residuals
+- L318 ### F65 | Even L continuation
+- L323 ### F66 | Even L numerical checks
+- L328 ### F70 | Arc-norm convention check
+- L333 ## Medium priority
+- L335 ### F6 | Subcritical distances
+- L340 ### F13 | Subcritical sharpness
+- L345 ### F18 | Phase optimization grid
+- L350 ### F40 | Underflow diagnostic
+- L355 ### F48 | Recurrence diagnostics
+- L360 ## Low priority
+- L362 ### F11 | Native expression
+- L367 ### F12 | Implementation correction
+- L372 ### F20 | Phase certificate diagnostics
+
+## 10_RESULTS_INDEX.md
+Echo identifiability and network probes
+- L7 **ONE-33 | Arbitrary branching from all but one terminal tag**  
+- L13 **ONE-36 | Two omissions can hide a branch**  
+- L19 **ONE-34 | Locate the observing vertex**  
+- L25 **ONE-48 | Pair sweeps reduced to linear size**  
+- L31 **ONE-57 | Stop without a junction-count ceiling**  
+- L37 **ONE-37 | One fixed rational readout for arbitrary branching**  
+- L43 **ONE-30 | Three-junction ambiguity at every drive and common load**  
+- L49 **ONE-31 | One terminal tag repairs arbitrary chain ports**  
+- L55 **ONE-27 | Two equally loaded junctions at arbitrary port**  
+- L61 **ONE-40 | Precision cost of common loading**  
+- L67 **ONE-41 | Unequal distances and the parity obstruction**  
+- L73 **ONE-21 | Complete one-port loss decoder**  
+- L79 **ONE-25 | One real reading by calibrated stiffness**  
+- L85 **ONE-19 | Full starlike inverse classification**  
+- L91 **ONE-16 | Sharp single-drive port localization**  
+- L97 **ONE-13 | Three families share one deleted difference**  
+- L103 **ONE-03 | One scalar identifies a whole rooted tree**  
+- L109 **ONE-46 | Uniform positive-definiteness correction**  
+- L115 **ONE-56 | Recover data obtained outside the positivity range**  
+- L121 **ONE-55b | Withheld pair predictions**  
+- L127 **ONE-53 | Moving a terminal actuator**  
+- L133 **ONE-35 | Hidden path recovery and forced postponement**  
+- L139 **ONE-28 | End reconstruction on junction chains**  
+- L145 **ONE-29 | Uniform rational compression across all orders**  
+- L151 **ONE-26 | Stable real decoder**  
+- L157 **ONE-23 | Minimax resolution exponent**  
+- L163 **ONE-22 | Optimal universal half-line**  
+- L169 **ONE-17 | Exponentially close alias below cutoff**  
+- L175 **ONE-18 | Different-sized networks with identical complete echoes**  
+- L181 **ONE-14 | Periodic exclusion law**  
+- L187 **ONE-11 | Unique nonautomorphic starlike ambiguity**  
+- L193 **ONE-07 | Superpolynomial real bias collisions**  
+- L199 **ONE-08 | One-shot neighbor histogram decoder**  
+- L205 **ONE-09 | Fixed bias census**  
+- L211 **ONE-04 | Deterministic schedule and finite readout margin**  
+- L217 **ONE-50 | Eight repeated classes suffice for chains**  
+- L223 **ONE-49d | Padded junctions preserve rooted echoes**  
+- L229 **ONE-42 | A tiny gap and its asymmetric enhancement**  
+- L235 **ONE-38 | Cost of compressing to one setting**  
+- L241 **ONE-47 | Negative transfer exposes failed positivity premise**  
+- L247 **ONE-54 | Original pivot recovery**  
+- L253 **ONE-55 | Corrected sweep protocol**  
+- L259 **ONE-57b | Pole count varies across settings**  
+- L265 **ONE-01 | Smallest equal-size root twins**  
+- L271 **ONE-10 | Loaded spectra coincide**  
+- L277 **ONE-02 | Two ticks for the nine-node twins**  
+- L283 **ONE-20 | Unknown topology sweep**  
+- L289 **ONE-05 | Quadratic bias aliases**  
+- L295 **ONE-32 | Changing the common-load rule**  
+- L301 **ONE-49b | Dense safe choices of rational detuning**  
+- L307 **ONE-49c | Cubic load**  
+- L313 **ONE-12 | Fixed-bias extension**  
+- L319 **ONE-51 | Period-three prefix obstruction**  
+- L325 **ONE-52 | Finite roots in missed short-arm cases**  
+- L331 **ONE-06 | Missed variable-degree aliases**  
+- L337 **ONE-39 | Lost difference under separate conversion**  
+- L343 **ONE-43 | Factor-of-two correction**  
+- L349 **ONE-44 | Raw subtraction loses separation**  
+- L355 **ONE-49a | Endpoint layer stripping**  
+- L361 **ONE-45 | Truncated shift scan**  
+- L367 **ONE-24 | Early asymptotic bracket misses**  
+- L373 **ONE-15 | Residual factor search**  
+
+## 11_RESULTS_INDEX.md
+Programmable divisibility
+- L3 **T105-O | Programmable divisibility clocks**  
+- L9 **T105-Z | Complete bounded dynamic schedules**  
+- L15 **T105-AB | All-gain minimum**  
+- L21 **T105-AA | Sharp controller size**  
+- L27 **T105-AC | General periodic price law**  
+- L33 **T105-P | Stopped-path indistinguishability**  
+- L39 **T105-R2 | Exact staircase characterization**  
+- L45 **T105-R1 | Coefficient bijection**  
+- L51 **T105-R3 | Sharp precision and frequency**  
+- L57 **T105-Y | Two moments determine clipped delays**  
+- L63 **T105-X | A simultaneous center**  
+- L69 **T105-F | First binomial moment law**  
+- L75 **T105-A | Three clocks**  
+- L81 **T105-AD | Prime radius obstruction**  
+- L87 **T105-U | Sharp ceiling at larger odd primes**  
+- L93 **T105-V | Feasible staircase region**  
+- L99 **T105-Z1 | Dynamic ceiling**  
+- L105 **T105-Z2 | Steering construction**  
+- L111 **T105-Z3 | Finite controller existence**  
+- L117 **T105-X2 | Two-channel transfer**  
+- L123 **T105-X3 | Finite selection and stabilization**  
+- L129 **T105-Y1 | Universal center distribution**  
+- L135 **T105-AB2 | Exact periodic correction**  
+- L141 **T105-AB1 | Finite price reduction**  
+- L147 **T105-S1 | Exact label minima**  
+- L153 **T105-I | Odd prime clocks**  
+- L159 **T105-B | Moving traps**  
+- L165 **T105-H | Resonant block switch**  
+- L171 **T105-E | Two-trap separation clock**  
+- L177 **T105-L | All 729 resonant nine-site schedules**  
+- L183 **T105-AA2 | 24 exact masks**  
+- L189 **T105-AA3 | Exhaustive obstruction below 1927**  
+- L195 **T105-C | Matched escape times**  
+- L201 **T105-D | Integer and characteristic checks**  
+- L207 **T105-G | Start dependence at resonance**  
+- L213 **T105-K | Finite recurrence certificate**  
+- L219 **T105-M | Symmetric census at 27 sites**  
+- L225 **T105-Q | Six exact designs**  
+- L231 **T105-R4 | Complete finite bijection checks**  
+- L237 **T105-R5 | Misleading prefix**  
+- L243 **T105-W | Six ceiling designs**  
+- L249 **T105-S | One free scale**  
+- L255 **T105-T | Quartic carry split**  
+- L261 **T105-T1 | Second box**  
+- L267 **T105-T2 | Minimum design replay**  
+- L273 **T105-X1 | Pairwise difference clock**  
+- L279 **T105-X4 | Center census and nonmonotonicity**  
+- L285 **T105-X5 | Coefficient sweep**  
+- L291 **T105-Y2 | Independent even trace**  
+- L297 **T105-Y3 | Direct moment checks**  
+- L303 **T105-Z4 | Compiled schedules**  
+- L309 **T105-Z5 | Finite table witnesses**  
+- L315 **T105-AA1 | Universal ray**  
+- L321 **T105-AB1b | Small gains**  
+- L327 **T105-AB3 | Initialization obstruction**  
+- L333 **T105-AB4 | 840 optimal transitions**  
+- L339 **T105-T3 | Independent native gain-four certificate**  
+- L345 **T105-AC1 | Single-bit seed screens**  
+- L351 **T105-AC2 | Wider 27-site upper bound**  
+- L357 **T105-AD1 | Projective plane test**  
+- L363 **T105-AD2 | Global minimum beyond nine**  
+- L369 **T105-R6 | Distribution of static rates**  
+- L375 **T105-AA5 | Two allowed reset states**  
+- L381 **T105-J | Missing resonance branch in first check**  
+- L387 **T105-N | Basis sign**  
+- L393 **T105-S0 | Free-coordinate error**  
+- L399 **T105-AA4 | Controller search**  
+- L405 **T105-R | Native input refusal**  
+- L411 **T105-X0 | Missing import**  
+- L417 **T105-AB0 | Missing arithmetic import**  
+
+## 12_RESULTS_INDEX.md
+Ring detection and sampling costs
+- L9 **T3-63 | Quantified adaptive gain**  
+- L15 **T3-66 | Passive particle cost**  
+- L21 **T3-65 | Schedules attaining both error laws**  
+- L27 **T3-64 | Multiway lower bound**  
+- L33 **T3-74 | Atomic optimal designs**  
+- L39 **T3-75 | Exact tail order**  
+- L45 **T3-67 | Finite witnesses for continuous design space**  
+- L51 **T3-59 | Sharp adaptive minimax error**  
+- L57 **T3-60 | Gaussian information bound**  
+- L63 **T3-61 | Attaining decoder**  
+- L69 **T3-55 | Sharp jump in optimal readout scale**  
+- L75 **T3-51 | Particle budget and calibration**  
+- L81 **T3-54 | Sharp menu size**  
+- L87 **T3-73 | Finite intermediate calibration**  
+- L93 **T3-78 | Finite integer plateau**  
+- L99 **T3-40 | Sharp adaptive log-odds tolerance**  
+- L105 **T3-46 | Exact two-pair reduction**  
+- L111 **T3-43 | Size and drift scaling law**  
+- L117 **T3-35 | Global unique observation peak**  
+- L123 **T3-36 | Rational comparisons over a continuum**  
+- L129 **T3-32 | Second timing transition**  
+- L135 **T3-33 | Uniform line density**  
+- L141 **T3-23 | Nearly invisible optimum**  
+- L147 **T3-26 | Gain at extreme exponents**  
+- L153 **T3-14 | Finite optimal time or indefinite wait**  
+- L159 **T3-13 | Winding contrast by geometric readout**  
+- L165 **T3-15 | Weak trap timing exponent**  
+- L171 **T3-18 | Fixed-tick switch**  
+- L177 **T3-19 | Fixed-time switch without holding condition**  
+- L183 **T3-49 | Ordered crossings for every triple**  
+- L189 **T3-48 | Fourth-order tuning**  
+- L195 **T3-3 | Unique reversal**  
+- L201 **T3-10 | Sharp five-tick recovery**  
+- L207 **T3-11 | Four-tick alias realized**  
+- L213 **T3-8 | All positive valuation levels**  
+- L219 **T3-6 | Exact algebraic degree of survival**  
+- L225 **T3-5 | Three arithmetic clocks at one physical scale**  
+- L231 **T3-82 | Worked adaptive versus passive choice**  
+- L237 **T3-1 | Sign reversal in sweep**  
+- L243 **T3-2 | Trap dispersion**  
+- L249 **T3-7 | Independent continuants**  
+- L255 **T3-9 | Predicted polygon recovered**  
+- L261 **T3-12 | Circumference and first winding**  
+- L267 **T3-16 | Measurement and independent solve**  
+- L273 **T3-22 | Correct line limit and finite observations**  
+- L279 **T3-24 | Competing spectral tails**  
+- L285 **T3-25 | Absolute timing and relative gain**  
+- L291 **T3-27 | Explicit certificate**  
+- L297 **T3-28 | Independent time propagation**  
+- L303 **T3-30 | Refined sign change**  
+- L309 **T3-31 | Native folded determinant**  
+- L315 **T3-34 | Four paths**  
+- L321 **T3-38 | Tail contraction**  
+- L327 **T3-39 | Two exponential readings**  
+- L333 **T3-41 | Locked pair penalty**  
+- L339 **T3-42 | Optimal settings**  
+- L345 **T3-45 | Stable gap measurements**  
+- L351 **T3-47 | Hyperbolic kernel monotonicity**  
+- L357 **T3-50 | Tuning enclosures**  
+- L363 **T3-52 | Adaptive information obstruction**  
+- L369 **T3-53 | Achieving the budget**  
+- L375 **T3-56 | Limiting optimum of the neighboring pair**  
+- L381 **T3-57 | Vanishing slow anchor**  
+- L387 **T3-58 | Calibrated chord checks**  
+- L393 **T3-62 | Direct binomial validation of endpoint predictions**  
+- L399 **T3-68 | Grid kernel certificates**  
+- L405 **T3-69 | Interpolation allowance**  
+- L411 **T3-76 | Integer calibration boundary**  
+- L417 **T3-77 | Integer transition interior**  
+- L423 **T3-79 | Discard one endpoint**  
+- L429 **T3-80 | Strict finite-τ separation**  
+- L435 **T3-81 | Rationality obstruction**  
+- L441 **T3-83 | Exact passive design**  
+- L447 **T3-17 | Switch scan**  
+- L453 **T3-72 | Integer search and witness extraction**  
+- L459 **T3-84 | Uniqueness beyond covered regimes**  
+- L465 **T3-4 | Logarithmic sweep spacing**  
+- L471 **T3-20 | Wrong free return normalization**  
+- L477 **T3-21 | Odds substituted for probability**  
+- L483 **T3-29 | Width at 54 trits**  
+- L489 **T3-37 | Early separators unnecessary**  
+- L495 **T3-44 | Large positive exponential stalled**  
+- L501 **T3-70 | Dropping supports cycles**  
+- L507 **T3-71 | Retained support costs**  
+- L513 **T3-85 | Evidence parser corrections**  
+
+## 13_RESULTS_INDEX.md
+Elastic chain inverse schedules
+- L5 **F105-76 | Globally separating k-rate schedule**
+- L11 **F105-77 | Fixed-rate lower bound**
+- L17 **F105-83 | Adaptive advantage**
+- L23 **F105-81 | Adaptive triple decoder**
+- L29 **F105-62 | Global two-rate uniqueness**
+- L35 **F105-63 | Finite decoder with scalar second probe**
+- L41 **F105-65 | Sharpness and corrected checks**
+- L47 **F105-69 | Four-rate global obstruction**
+- L53 **F105-70 | Certified four-rate example**
+- L59 **F105-71 | Obstruction at every k≥4**
+- L65 **F105-72 | Local three-pair rigidity**
+- L71 **F105-75 | Global mirror exclusion at center**
+- L77 **F105-73 | General three-rate question**
+- L83 **F105-78 | Narrow relative bands**
+- L89 **F105-79 | Repair of four-rate ambiguity**
+- L95 **F105-35 | Any two defects on a known chain**
+- L101 **F105-34 | Low-frequency data as moments**
+- L107 **F105-36 | Uniform direct inverse**
+- L113 **F105-37 | First-order ambiguity**
+- L119 **F105-45 | Quadrature drive**
+- L125 **F105-46 | Nonlinear k-tone stability**
+- L131 **F105-47 | Sharp number of tones**
+- L137 **F105-48 | Three-tone noise certificate**
+- L143 **F105-60 | Two tones lose global uniqueness**
+- L149 **F105-56 | One tone globally**
+- L155 **F105-49 | Exact clustered inverse norm**
+- L161 **F105-42 | Stable k-defect Taylor inverse**
+- L167 **F105-43 | Optimal Taylor order**
+- L173 **F105-40 | Transform to position moments**
+- L179 **F105-8 | Sharp single-drive decoding**
+- L185 **F105-7 | End compliance digits**
+- L191 **F105-3 | One bit per mode**
+- L197 **F105-2 | Interleaving substitution**
+- L203 **F105-26 | Exact blind spring criterion**
+- L209 **F105-27 | Opposite cycle cuts**
+- L215 **F105-28 | Alternating stationary modes**
+- L221 **F105-22 | First contrast-specific twins**
+- L227 **F105-23 | Contrast locus and factorization**
+- L233 **F105-24 | Unequal-module reversal criterion**
+- L239 **F105-32 | Reproducing arm twins**
+- L245 **F105-52 | Fixed-end census through 32**
+- L251 **F105-19 | Constant translation of module bits**
+- L257 **F105-20 | Three-list exchange**
+- L263 **F105-14 | Prime-length criterion**
+- L269 **F105-13 | Contrast derivatives**
+- L275 **F105-1 | Minimal binary spectral twins**
+- L281 **F105-5 | Top contrast and spectral crowding**
+- L287 **F105-29 | Nine-site exception**
+- L293 **F105-68 | Simple positive root certificate**
+- L299 **F105-18 | Split census and escape from interleaving**
+- L305 **F105-82 | Twenty survivors**
+- L311 **F105-80 | Transfer tolerance to link error**
+- L317 **F105-57 | Projective spacing**
+- L323 **F105-30 | Free-tip block reversals**
+- L329 **F105-53 | Fixed-free census through 25**
+- L335 **F105-31 | First disconnected arm class**
+- L341 **F105-67 | Symmetric sensitivity sign change**
+- L347 **F105-41 | Certified nonlinear remainder**
+- L353 **F105-33 | Single defect inversion**
+- L359 **F105-4 | Direct 80-site readout**
+- L365 **F105-6 | Initial high-mode bracket superseded**
+- L371 **F105-10 | Difference propagation**
+- L377 **F105-11 | Binary census through 22**
+- L383 **F105-12 | Completeness**
+- L389 **F105-17 | Spectral equality without constant intertwiner**
+- L395 **F105-21 | Orientation derivative census**
+- L401 **F105-25 | From repeated ratios to a joint**
+- L407 **F105-39 | Corrected inversion checks**
+- L413 **F105-44 | Three changes from exact series**
+- L419 **F105-51 | Small grids and asymptotic check**
+- L425 **F105-54 | Construction overlap**
+- L431 **F105-55 | Columnwise extremum test**
+- L437 **F105-58 | One-tone finite check**
+- L443 **F105-59 | Small-grid conjecture**
+- L449 **F105-61 | Two-tone candidate filter**
+- L455 **F105-74 | Mixed product probe**
+- L461 **F105-85 | Full bracket and reciprocal repair**
+- L467 **F105-9 | Interval dependency failure**
+- L473 **F105-15 | Direct prefix checks**
+- L479 **F105-38 | Incorrect cross-term coefficient**
+- L485 **F105-64 | Schur sign error**
+- L491 **F105-66 | Selected positive determinants fail**
+- L497 **F105-84 | THREE pilot inversion check**
+- L503 **F105-16 | Native payload refusal**
+- L509 **F105-50 | Negative lower bound on a squared norm**
+
+## 14_3-P1.md
+Peak merger and limiting asymmetry
+- L6 ## Abstract
+- L10 ## From transit time to resolution
+- L16 ## Starting point. A rotor at fixed minimum speed
+- L20 ## Model and result
+- L32 ## Reduction and uniqueness
+- L45 ### A cancellation in the normalized period
+- L49 ### Enclosing the optimizer
+- L55 ## Independent angular integration
+- L61 ## Beyond the rotor. A monotone phase diagram for smoothed beta laws
+- L97 ## Unequal beta shapes. Exact disappearance of a weaker peak
+- L142 ## Independent kernel exponent. Full symmetric phase diagram
+- L156 ### Proof by tracking critical points
+- L195 ## General result. Unequal shapes and independent exponent
+- L204 ### Critical curves
+- L260 ### Remaining density shapes
+- L268 ## Which changes preserve two peaks?
+- L284 ## Application. Resolving a weak spectral peak under Lorentzian broadening
+- L292 ### First calculation
+- L305 ### Second calculation, directly from the beta moments
+- L324 ## Going below the arithmetic grid. A three-moment evolution
+- L354 ## A certified fold finder and 271-point test
+- L378 ## Locating the critical floor. Exact polynomial thresholds and an exponentially small splitting
+- L390 ### Back to rotation, near the uniform density limit
+- L415 ### A cancellation spanning over 1,300 decimal places
+- L423 ## A universal crossover law
+- L448 ### Independent logarithmic calculation
+- L452 ## How a tiny imbalance moves the merger
+- L483 ## The weak peak escapes to an endpoint
+- L500 ### Endpoint derivation
+- L537 ### Why the endpoint estimates converge slowly
+- L567 ### Fresh endpoint predictions
+- L571 ## All orders near the escaping peak
+- L583 ### Splitting the derivative into three analytic pieces
+- L605 ### Recovering the merger
+- L617 ### Second correction predicted and checked
+- L639 ## A fractional-power prediction away from p=1/2
+- L657 ## Scope, context and the next question
+
+## 15_3-P2.md
+Branching law inversion
+- L6 ## Abstract
+- L10 ## Two probability questions
+- L16 ## The width equation
+- L22 ## The correction coefficients form a probability law
+- L50 ### Proof of the probability law and identity
+- L76 ### The limiting law and its coefficients
+- L90 ## Can the integer law be the size of a family tree?
+- L100 ### Why five matters
+- L119 ### Why no later coefficient intervenes
+- L149 ## Exactly two laws exclude both four and five children
+- L160 ### Finding both pairs and excluding all others
+- L172 ### Positive probability for all remaining counts
+- L188 ## Local tail constants and computing rare sizes
+- L212 ## Context
+
+## 16_3-P3.md
+Stopped path clock identifiability
+- L6 ## Abstract
+- L10 ## Three observations of the same trap
+- L16 ## §1. A change of order
+- L20 ## §2. Exact dispersion
+- L28 ## §3. Single crossing theorem
+- L45 ### Enclosures
+- L49 ## §4. A fourth-order trap setting
+- L67 ## §5. Every intermediate size has its own winning interval
+- L89 ## Three clocks for one arrival filter
+- L99 ### The unrestricted clock
+- L105 ### Derivation
+- L111 ## §7. From a continuous clock to an arrival trap
+- L119 ## §8. The intermediate counting clock is an algebraic degree
+- L137 ## §9. Worked example and independent determinant check
+- L145 ## §10. Hidden hierarchy inside one count schedule
+- L159 ### §12. Independent rationality check from the full determinant
+- L163 ## Three clocks observed through their stopped paths
+- L169 ## Spatially varying survival and the information in a terminal site
+- L177 ## Companion note on heavy-tailed censoring
+
+## 17_3-P4.md
+Optimal ring observation time
+- L6 ## Abstract
+- L10 ## Why the observation clock matters
+- L16 ## Detecting a ring against a line
+- L20 ## §1. Turning first winding into a measurable contrast
+- L34 ## §2. Exact finite-size switch
+- L48 ## §3. Diffusion limit and weak-trap exponent
+- L58 ## §4. Worked measurement and checks
+- L66 ## §6. Fixed observation times have a different switch
+- L80 ## §7. Continuous time counterpart
+- L84 ## Exact tick experiment and diagnostic corrections
+- L90 ## §8. The late optimum becomes almost invisible
+- L109 ### §9. Competing spectral tails
+- L128 ### §10. Location, uniqueness and gain
+- L136 ## §11. Finite enclosures far below the grid
+- L149 ### §12. Explicit error accounting for the table
+- L182 ## §13 to §14. Independent checks away from the asymptotic limit
+- L204 ## §17. Two limits that do not commute
+- L221 ### §18. Uniform line estimate and peak comparison
+- L233 ### §19. Four independent paths to the corner
+- L251 ## §20. Exactly one peak across the entire six-site transition
+- L255 ### §21. A continuum of drifts from rational comparisons
+- L271 ### §23. Infinite tail, including parameters arbitrarily close to 7
+- L295 ## Range of the uniqueness theorem
+
+## 18_3-P5.md
+Hidden drift and circumference recovery
+- L6 ## Abstract
+- L10 ## Which parameters are observable?
+- L16 ## The exponential observation experiment
+- L28 ## Three preset rates suffice for bounded size
+- L53 ## An explicit sufficient rate
+- L77 ## Two choices for the final setting
+- L81 ## Four fixed rates without a size ceiling
+- L85 ## Four rational rates in an arbitrary band
+- L91 ## The open three-rate question
+- L95 ## Worked example
+- L99 ## Calibrated drift and bounded errors
+- L103 ## §1. Two readings recover circumference with an uncalibrated trap
+- L114 ## §2. Sharp adaptive impossibility boundary
+- L128 ## §3. A pair constrained to q and 2q
+- L140 ## §5. Which end of the size range limits precision?
+- L162 ## §6 and §7. Stable finite checks
+- L172 ## §8. Two settings and two pairs suffice at every size
+- L186 ### §9. A self-contained kernel argument
+- L192 ## A broader alternative class
+- L200 ### Drift as the negative index of a measured Hankel matrix
+- L210 ### Five odds readings expose a three-site drift
+- L214 ### The weak-drift noise scale
+- L224 ### Sharp sample count and leading constant for small drift
+- L234 ### Exact distance from a shifted pencil
+- L242 ## A discrete-time companion
+- L244 ## §10. Five ticks identify a hidden biased walk, four can fail
+- L262 ## §11. A realizable ambiguity
+- L270 ## §12. When the circumference becomes visible
+
+## 19_3-P6.md
+Particle budget and endpoint tests
+- L6 ## Abstract
+- L10 ## Size and killing in one binary experiment
+- L18 ### Worked decision
+- L33 ## Observation law
+- L37 ## §1. Counting individual particles changes the optimal trap
+- L56 ### §2. Adaptive lower bounds
+- L74 ### §3. Achievable sampling schedules
+- L90 ### §4. How many distinct rates are necessary?
+- L112 ## §5. A jump between two optimal observation scales
+- L124 ### §6. Why no observation rate can beat the limit
+- L138 ### §7. Why a vanishing allocation protects the full size range
+- L150 ## §9. Exact limiting error, even with adaptive rates
+- L158 ### §10. Adaptive lower bound by matching information
+- L172 ### §11. A decoder attaining the bound
+- L184 ### §12. Direct binomial check
+- L202 ## §13. With a factor-two trap uncertainty, feedback has a sharp advantage
+- L215 ### §14. Lower bounds for multiple competing sizes
+- L236 ### The pilot separates the nuisance parameter
+- L240 ### §15. Attaining schedules
+- L261 ## §16. The particle price of preselecting the rates
+- L269 ### §17. Two finite certificates and the tails
+- L279 ### §18. Numerical evaluation
+- L287 ### §19. Between grid points
+- L298 ### §20 through §21. How the lists were found
+- L306 ## §23. Intermediate calibration gives a finite normal decision problem
+- L320 ## §24. Every optimal passive distribution has infinitely many isolated settings
+- L332 ## §25. The necessary high-rate allocation is of order 1/X
+- L338 ## §26. Integer calibration endpoints split again
+- L348 ## §27. Part of the integer transition closes
+- L362 ## §28. Endpoint test in the remaining interval
+- L372 ## What remains open
+- L378 ## Integer witness table
+
+## 20_F-P1.md
+Optical stack reconstruction
+- L6 ## Abstract
+- L10 ## Three experiments
+- L18 ## Two indistinguishable nine-sheet stacks
+- L30 ## Model and first calculation
+- L38 ## Mechanism
+- L42 ### Unbounded ambiguity
+- L46 ## One rounded complex reflection decodes an arbitrary binary stack
+- L54 ### Finite accuracy and efficient recovery
+- L60 ### Arithmetic checks
+- L68 ## Better phase and sharp denominator bound
+- L78 ### Where the maximum comes from
+- L92 ### Prior method
+- L96 ## Coherent transfer and a signed path spectrum
+- L98 ### Interleaving in the bonds of an optical stack
+- L106 ### An exact optical transfer entry for a path with signed diagonal
+- L112 ### Nine sheets with equal transformed entry but unequal transmission
+- L118 ### Flipping the last sheet
+- L122 ### One phase suffices with the two complementary readouts
+- L128 ### Exact finite census of complementary optical data
+- L132 ### One coherent complex datum recovers every orientation
+- L138 ## A sharp threshold for reading the first sheet, and the resolution cost of reading them all
+- L147 ### Sign threshold
+- L157 ### Full-stack separation
+- L165 ## Exact minimum spacing for every length and every h≥1/√2
+- L192 ### Attaining the optimal noise radius in linear many steps
+- L208 ## Unknown length changes the closest pair
+- L226 ## Graded mirrors and optimal design
+- L235 ### Why the extremizers persist
+- L247 ## Arbitrary phases and irregular gaps
+- L255 ### Closest-pair reduction without periodicity
+- L269 ### Phase scan
+- L273 ## Continuous phase design solved for ten mirrors
+- L281 ### Global certificate
+- L289 ## Packing-rate recovery with a rational taper
+- L325 ## Two binary terms suffice per strength
+- L333 ### Guard and rounding proof
+- L345 ### Why a correction matters
+- L349 ## Trading precision for frequencies
+- L357 ### Why the echoes do not spoil the frequency average
+- L371 ### Explicit example and arithmetic
+- L377 ## More than two states, including transparent sites
+- L395 ## Joint fabrication and measurement tolerance
+- L409 ## Recovering the stack with power detectors
+- L419 ### Exact branch limit
+- L423 ### Three extra fractional bits suffice
+- L429 ## Missing and corrupted frequencies
+- L449 ### One missing tone has a simple decoder
+- L455 ### The precision price of a fixed number of lost or corrupted optical readings
+- L463 ## Choosing a readout
+
+## 21_F-P2.md
+Fourier extra sample placement
+- L6 ## Abstract
+- L10 ## Sampling convention and main questions
+- L16 ## A Fourier extremum from quantum cohomology
+- L24 ### Minor dominance including its signs
+- L36 ### Sharp row-sum constant for missing tones
+- L54 ## The small singular values of a contiguous Fourier block
+- L67 ### Derivation by exact compound matrices
+- L101 ### Normalization and first correction
+- L116 ### Independent finite spectral enclosures
+- L124 ## Rectangular blocks with fixed excess
+- L134 ### Reduction to anchored minors
+- L148 ### Correction for the rectangular case
+- L166 ### Finite checks
+- L170 ## Unequal aspect fractions and arbitrary sampling sets
+- L180 ### Continuous model for the interpolation nodes
+- L194 ### Rounding with controlled products
+- L198 ### Arbitrary-row lower bound
+- L206 ### Consecutive-row upper bound
+- L210 ### Numerical stability and residual certification
+- L216 ## Conditional refinement for unequal rectangles
+- L229 ### Inputs and normalization
+- L239 ### Local kernel and all fixed d
+- L268 ### Checks against the original Gram matrix
+- L272 ## Unequal rectangles with even row count under the same monic inputs
+- L292 ### Diagnostic on the unequal-rectangle normalization
+- L300 ## A million-by-million Fourier certificate
+- L309 ### Positive kernel
+- L327 ### Scalar normalization with explicit remainder
+- L340 ## All orders for the smallest singular value at half size
+- L348 ### Recursion
+- L368 ### A factorial bound
+- L372 ### Exact calculations and open large-order behavior
+- L380 ## Optimal placement of a fixed number of additional samples
+- L392 ### Inverse trace and the design polynomial
+- L420 ### Why true zeros attain equality
+- L432 ### Finite design comparison
+- L446 ### Exact finite placement check
+- L456 ## How accurately must the extra samples be placed?
+- L483 ### First displacement of the optimal continuous samples
+- L500 ## Scope of the sampling laws
+
+## 22_F-P3.md
+Endpoint spectral ambiguity
+- L6 ## Abstract
+- L10 ## Experimental distinction
+- L16 ## Strings with identical spectra
+- L22 ### 1. First collision
+- L34 ### 2. Exact elimination and independent check
+- L44 ### 3. Every mode reads exactly one bit
+- L56 ### 4. Worked check
+- L60 ### 5. Highest mode and frequency crowding
+- L78 ### 6. Cancellation and its repair
+- L82 ### 7. Corrected bracket for §6
+- L86 ### 8. A single end carries an additive binary code
+- L96 ### 9. One drive, sharp tolerance
+- L110 ### 10. Reproducing the spacing
+- L116 ## A census and the first new mechanisms
+- L118 ### 11. Exhaustive spectral census
+- L127 ### 12. Mirror sums and a second-order obstruction
+- L143 ### 13. Uniqueness by doubling residues
+- L151 ### 14. Independent perturbation check
+- L155 ### 15. Spectral equality and a fixed change of basis
+- L159 ### 16. The first escape from interleaving
+- L165 ### 17. Translation invisible between blocks
+- L169 ### 18. Three modules in reverse order
+- L181 ### 19. Orientation differences
+- L185 ## A mass ratio that hides a joint
+- L187 ### 20. A twin at a specific nontrivial mass ratio
+- L201 ### 21. Exact contrast locus
+- L209 ### 22. Reversing a line of unequal modules
+- L213 ### 23. Finding the hidden joint
+- L219 ### 24. A spring invisible under common forcing
+- L230 ### 25. Arbitrary asymmetric strings with a blind central spring
+- L238 ### 26. Exactly half the modes stay fixed
+- L242 ### 27. Other blind springs
+- L246 ### 28. Reversed module order for free tips
+- L250 ### 29. Where a single reversal stops
+- L254 ### 30. A recursion that produces prime arm lengths
+- L262 ## Fixed-end and free-tip census totals
+- L264 ### 31. Completion of both censuses
+- L268 ### 32. Extended arm census
+- L272 ### 33. Which families overlap?
+- L276 ## What endpoint information adds
+
+## 23_F-P4.md
+Sparse Fourier stability
+- L6 ## Abstract
+- L10 ## What must be measured
+- L18 ## Inverting the low-frequency response
+- L20 ### 1. From a blind spring to its location
+- L26 ### 2. Five measurements for two defects
+- L40 ### 3. Arbitrary known masses and baseline, either sign of change
+- L52 ### 4. Direct decoder on a uniform chain
+- L65 ### 5. Why the second-order cross term matters
+- L69 ### 6. Error and correction
+- L73 ### 7. A position transform for any number of weak defects
+- L86 ### 8. Uniform nonlinear bound
+- L100 ### 9. Recovery and stability for k changes
+- L114 ### 10. Why k cannot be reduced
+- L118 ### 11. A worked three-defect inversion
+- L122 ## Direct sinusoidal measurements
+- L124 ### 12. Direct measurement at k tones
+- L140 ### 13. Nonlinear guarantee at finite frequencies
+- L154 ### 14. Fewer tones can miss reflected defects
+- L158 ### 15. Eight masses, three tones, explicit noise
+- L164 ## A support reduction for real Fourier inverse problems
+- L168 ### 16. Convex hull of sparse Fourier reconstructions
+- L171 **conv{x(J) : |J|=d} = conv{x(J) : J is a cyclic interval of d indices}.**
+- L176 ### 17. Sharp weighted ℓ¹ resolution at every grid size
+- L190 ### 18. Nonlinear stability and sharp detector allocation
+- L198 ### 19. The hardest sparse changes in a vibrating chain
+- L204 ### 20. Dense defect resolution and a nonlinear noise radius
+- L212 ### 21. Extra tones and worst-case recovery
+- L218 ### 22. Exact error law for unequal detector tolerances
+- L228 ### 23. Optimal division of fractional bits between chain tones
+- L234 ### 24. Independent interval check of both sharp error laws
+- L248 ### 25. Column bounds below the asymptotic regime
+- L252 ### 26. A single arbitrarily large defect
+- L263 ### 27. A sharp angular design
+- L267 ### 28. Finite amplitude checks
+- L271 ### 29. Context in prior work
+- L275 ## A global ambiguity for two tones
+- L277 ### 30. A strong-defect alias at both tones
+- L293 ### 31. Finding the alias
+- L297 ## Interpreting the reconstruction threshold
+
+## 24_F-P5.md
+Adaptive Laplace rate selection
+- L6 ## Abstract
+- L10 ## Measurements and unknowns
+- L14 ## Rate selection by available information
+- L22 ## Endpoint reduction
+- L24 ### 1. Two arbitrary Laplace rates work globally
+- L44 ### 2. Finite inversion and an adaptive scalar
+- L48 ### 3. One measurement can leave two positive answers
+- L54 ## Constructing exact failures at four or more rates
+- L56 ### 4. A failed extension by positive determinants
+- L62 ### 5. A change of sign with physical meaning
+- L72 ### 6. Reducing the sign change
+- L85 ### 7. Four arbitrary rates can fail
+- L93 ### 8. A verified 11-mass example
+- L104 ### 9. Extending the obstruction
+- L108 ## What three rates determine
+- L110 ### 10. Why the mirror construction changes at four
+- L134 ### 11. Finite asymmetry probe
+- L138 ### 12. Three unequal pairs reaching the center
+- L153 ### 13. Three arbitrary positive rates suffice on five consecutive possible links
+- L165 ### 14. A general bound on the number of common rates
+- L171 ### 15. Six consecutive positions with an equal interior product
+- L183 ## Choosing rates that distinguish all candidates
+- L185 ### 16. A universally separating schedule from a stiffness ceiling
+- L209 ### 17. The number of rate samples is sharp
+- L213 ### 18. Arbitrarily narrow relative rate bands
+- L223 ### 19. A direct test on the previously hidden pair
+- L227 ### 20. A finite stopping bound for the high-rate inverse
+- L237 ### 21. Three changes from two adaptively chosen rates
+- L249 ### 22. Twenty exact survivors
+- L263 ### 23. Strict advantage of adaptive rate choice
+- L271 ## A mixed force product and shorter schedules
+- L273 ### 24. One more identifiable link at the same probe budget
+- L281 ### 25. A shorter adaptive schedule and a list-size bound
+- L287 ### 26. Isolated defects with no final stiffness ceiling
+- L293 ## A finite menu for the last scalar
+- L299 ## Distinguishing prescribed rates from designed rates
+
+## 25_ONE-P1.md
+Short positivity certificates and erasures
+- L6 ## Abstract
+- L12 ## Model
+- L16 ## Worked measurement and independently checkable certificate
+- L24 ### Reproducing the seven-point certificate
+- L52 ## The opening calculation — exactly when a source disappears into measurement error
+- L58 ### Measurement law
+- L70 ## Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- L76 ### Removing consistency
+- L84 ### Sharpness
+- L88 ## Discovery beyond consecutive readings — a local test for a global fit
+- L96 ### Derivation
+- L110 ## Transfer to imaging and finite detector windows
+- L120 ## Two uses of the short certificates
+- L126 ## Missing data — a sharp worst-erasure theorem
+- L130 ### The experiment with unequal budgets
+- L138 ### General law for regular or increasingly frequent sampling
+
+## 26_ONE-P2.md
+Precision allocation and rounding
+- L6 ## Abstract
+- L10 ## Model
+- L16 ## Instrument design — which readings deserve precision?
+- L20 ## Discovery beyond consecutive readings — a local test for a global fit
+- L36 ### Weighted law, including exact readings
+- L54 ### Continuous precision allocation
+- L64 ### Numerical enclosures and a polynomial check
+- L70 ### An allocation schedule independent of amplitudes
+- L80 ## Indivisible precision — no gaps, and a binary search
+- L104 ### Log-concave budgets, exhaustive checks and a golden-ratio exception
+- L112 ### Exploring successive budgets
+- L116 ## From split schedules to a discrete Gaussian spectrum
+- L131 ### Small s, fixed N
+- L139 ### Many sources at fixed s — a theta law with an edge correction
+- L163 ## How much can a whole-reading design match divisible precision?
+- L173 ### Finite bounds and proof
+- L188 ### Why the other densities cannot tie
+- L198 ### Finite instrument check
+
+## 27_ONE-P3.md
+Grid separation and missing moments
+- L6 ## Abstract
+- L10 ## Model
+- L14 ## The continuous benchmark
+- L18 ## Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- L24 ### Removing consistency
+- L32 ## Discovery beyond consecutive readings — a local test for a global fit
+- L40 ### Derivation
+- L54 ## A grid can destroy the short-certificate theorem
+- L63 ### Upper bound by slicing
+- L69 ### Lower bound by constructing many individually necessary readings
+- L83 ### Reproducible grid data
+- L87 ## When the candidate list needs more readings than it has entries
+- L97 ### Three sources — encoding two digits
+- L113 ### A cubic converts interacting shifts to one square
+- L143 ### Uniform rational certificate
+- L153 ## From feasibility to amplitude resolution
+- L157 ## R. Only sliding windows are needed for positive spectral dictionaries
+- L167 ## S. The worst separated continuum grid
+- L175 ## T. Removing the padding assumption by optimal row selection
+- L181 ## U. Moment grids with uniform tolerances
+- L185 ## V. Limits of the row comparison
+- L189 ## Three separated sites beat the upper packed four
+- L199 ## Y. The missing moment and its sharp offset threshold
+- L209 ## Z. Exact finite comparison across moment sign regions
+
+## 28_ONE-P4.md
+Delayed threshold inversion
+- L6 ## Abstract
+- L10 ## Model
+- L14 ### Measurement law
+- L26 ## Spectroscopy from the error thresholds alone
+- L40 ### Subset formula
+- L48 ### A uniqueness test that also sees hidden factors
+- L56 ### Constructing the inverse by subtracting resolved modes
+- L80 ## Complementary instruments — a moving pattern of invisible amplitudes
+- L92 ### Every pair crosses once, at a prescribed original factor
+- L104 ### Numerical trace
+- L108 ### A detector gain that hides all factor spacings
+- L118 ## Error thresholds as a data format — invertible or exponentially ambiguous
+- L126 ### Two missing samples can behave very differently
+- L138 ### B independent folds
+- L146 ### Direct checks
+- L150 ### If every sliding triple contributes a threshold, exactly which raw samples suffice?
+
+## 29_ONE-P5.md
+Degree decoding from feedback
+- L6 ## Abstract
+- L10 ## §1 | First collision
+- L18 ## §2 | Two ticks separate the twins
+- L22 ## §3 | Universal one-port tree identification
+- L28 ## §4 | Constructing a bias schedule
+- L34 ## §5 | A dangerous bias can be very large
+- L40 ## §6 | No polynomial safety threshold for a two-tick sensor
+- L56 ## §7 | Read all neighbor degrees directly
+- L66 ## §8 | Constant bias census
+
+## 30_ONE-P6.md
+Starlike echo collisions
+- L6 ## Abstract
+- L10 ## I. What the unloaded network hides
+- L12 ### §1 | First collision
+- L20 ### §2 | A nonlinear comparison
+- L24 ### §3 | One tree, two indistinguishable sensor locations
+- L32 ### §4 | Complete sensor ambiguity law for a starlike tree
+- L55 ### §5 | A hidden larger network can imitate a smaller one forever
+- L67 **§6 | How the families appeared.** The numerical check enumerated noncentral ports via exact path messages. At x=3 through size 40 for h=3 there were 48060 different readings and ten repeated entries. The other sweeps (h,size bound,x)=(4,30,3),(5,30,4),(6,26,4) gave 30526,44541,19520 distinct readings and zero repeats. An independent check repeated the h=3 search through 20 at 3,4,5,10,17/6 with five repeats each. Reproduce by calling generate(3,20,x) in the calculation with the same dictionary loop. To distinguish these numerical observations from the full rational identities, the following derivation uses formal series at infinity.
+- L69 ### §7 | Exhaustion of all rooted starlike aliases
+- L112 ### §8 | One linear drive suffices above a sharp threshold
+- L154 ### §9 | Sharpness and the scale of the last collision
+- L169 ### §10 | A smaller tree predicts when two sensors agree
+- L187 ### §11 | Why the exceptions are periodic
+- L205 ## II. Practical single-reading decoders for one junction
+- L207 ### §12 | One complex datum, arbitrary arm lengths
+- L238 ### §13 | Sharp drive boundary
+- L252 ### §14 | The finite correction to §18
+- L256 ### §15 | How much precision does the measurement need?
+- L270 ### §16 | One real reading with junction stiffening
+- L296 ### §17 | Certified real-data tolerance
+
+## 31_ONE-P7.md
+Branch reconstruction under controls
+- L6 ## Abstract
+- L24 ### §1 | Recovering ordinary arm lengths
+- L45 ### §2 | Separation of arm sums
+- L49 ## I. One-port reconstruction and its boundary
+- L51 ### §3 | One-port reconstruction theorem
+- L61 #### Recover the response between the unobserved terminals
+- L69 #### Recover the junction tree
+- L84 #### Detect the missing path while removing leaves
+- L100 ### §4 | Locating the observing vertex
+- L108 ### §5 | Worked hidden-branch reconstruction
+- L116 ### §6 | Why leaving two arbitrary terminals unmarked can fail
+- L120 ### §7 | Moving the actuator exposes the hidden branch
+- L124 ### §8 | Corrected load range for multiple junctions
+- L134 ### §9 | Failure that exposed the missing condition
+- L138 ### §10 | The smaller pilots meet the local positivity requirement
+- L142 ### §11 | Reducing the number of paired settings
+- L154 ### §12 | Corrected sweep and withheld readings
+- L162 ### §14 | Reuse the pilot even when the positive branch fails
+- L168 ### §15 | Stop without knowing the number of junctions
+- L184 ## II. How much individual control is necessary?
+- L186 ### §17 | Two junctions with identical tunable loads
+- L211 ### §18 | A chain of junctions from an end
+- L219 ### §19 | The sharp obstruction at three junctions
+- L237 ### §20 | Repair with one marked terminal junction
+- L249 ### §21 | Replace a whole load sweep by one fixed rational reading
+- L257 ### §22 | The entire tagged experiment in one rational reading
+- L278 ### §23 | Precision cost in the 14-site example
+- L286 ### §24 | The precision price of driving two junctions together
+- L302 ### §25 | Why unequal distances cannot produce a worse exponent
+- L326 **§26 | Exploratory route.** Before the parity argument, we tested truncated coefficient-column independence by elimination modulo 1009 over 1≤r≤50, r<q≤floor(3r/2), q−floor(r/2)≤p≤r. It printed no rank failures. The parity argument covers the entire required range.
+- L328 ### §27 | Direct measurement and the recovered tiny gap
+- L338 ## Additional exact constructions
+- L345 ### §28 | A complementary chain design using repeated control classes
+
+## 32_ONE-P8.md
+Irregular load positivity certificates
+- L6 ## Abstract
+- L10 ## A measurement model
+- L14 ## 1. A sharp stopping rule for positive rational responses
+- L28 ## 2. Measuring unresolved spectral weight from noisy loads
+- L34 ## 3. Exact minimax distance to fewer visible poles
+- L46 ## 4. Four loads and an exact distance certificate
+- L50 ## 5. Exchange on arbitrary finite load sets
+- L56 ### A certificate a second observer can verify
+- L60 ## 6. A finite certificate for a continuous instrument sweep
+
+## 33_TWO-P1.md
+Approximate versus exact mixing
+- L6 ## Abstract
+- L14 ## How the pattern appeared
+- L18 ## Discovery
+- L22 ## Exact rule
+- L30 ### Derivation
+- L40 ## General solution for arbitrary menus, including repeated destinations
+- L52 ### Finite verification
+- L56 ## Two clocks for random mixing
+- L60 ### The first clock works on every finite Abelian group
+- L74 ### Exact equality clock and digit cost
+- L88 ### Data
+- L101 ### Sharp binary boundary
+- L107 ### A second resolution of the digit law
+- L111 ### Fluctuations around a savings level
+- L119 ### Testing the savings predictions
+- L134 ## A single step erases nearly the entire denominator
+
+## 34_TWO-P2.md
+Fourier extinction and rounding
+- L6 ## Abstract
+- L24 ## Changing the group changes the exact clock
+- L50 ### Exact finite census
+- L63 ## The full rank–exponent transition for equal cyclic factors
+- L69 ### At most b² coordinates
+- L77 ### More than b² coordinates
+- L85 ## One longer factor produces a Gaussian transition
+- L99 ### Why random thinning is exact
+- L109 ## Exact finite algorithm for the Gaussian regime
+- L126 ### Relation to subset sums and next direction
+- L130 ## Several long factors give a maximum of correlated normal variables
+- L144 ## Two growing blocks and a change of mixing mechanism
+- L166 ### Two regimes in the leading time
+- L178 ### Exact finite thresholds and a large discrepancy
+- L206 ## Resolving the critical window for ternary blocks
+- L252 ### Reading the critical law as a time correction
+- L277 ## A periodic effect hidden eighteen decimal places down
+- L293 ### Deriving the coefficient
+- L301 ### Why the expansion transfers from M_n to perfect mixing
+- L315 ### A stronger transfer estimate at the crossover
+- L329 ### Reproducible arithmetic for the crossover
+- L346 ### The next term and the missing even powers
+- L369 ### Independent Fourier check and the size of the full oscillation
+- L387 ## Binary blocks need a different inner probability
+- L395 ### Private rows give independence in the limit
+- L405 ### Why the distinction persists
+- L415 ### A partial theta series and an exact product
+- L445 ### Finite checks and a faster way to calculate the binary mark
+- L456 ## Arbitrary finite Abelian p-groups via successive conditioning
+- L470 ### Two scalar recursions
+- L483 ### Leading time at any fixed exponent
+- L496 ### Certificates at several depths
+- L510 ### When does the ordinary mean give the right leading time?
+- L533 ## What remains open
+- L537 ## P. Harmonics of the exact integer-time mixing probability
+- L551 ## Q. The rounding artifact starts at frequency 79
+
+## 35_TWO-P3.md
+Killed walk inverse design
+- L6 ## Abstract
+- L10 ## The forward problem
+- L14 ### **A.** Three clocks
+- L24 #### Free walk
+- L32 #### Weight reduction
+- L40 ### Derivation
+- L46 ### **B.** Movement and multiplicity
+- L52 ### **C.** A physical clock independent of the arithmetic classes
+- L56 ### **D.** Exact checks
+- L62 ### **E.** Two traps measure the ternary part of their separation
+- L70 #### Weighted reduction
+- L74 #### Reflection channels
+- L86 ### **F.** A moment law for every fixed array of weak arithmetic defects
+- L95 #### Why only one moment survives
+- L107 ### **G.** The exceptional class remembers where the walk began
+- L111 ### **H.** A resonant block and a delayed switch between two exact clocks
+- L120 #### Odd mode
+- L124 #### Even mode
+- L138 #### Context
+- L144 ### **I.** Odd prime family
+- L158 ### **K.** Infinite schedules by finite arithmetic
+- L166 ### **M.** Larger symmetric census
+- L178 ## The inverse problem
+- L180 ### **O.** Prescribing a clock
+- L190 #### Coefficient control
+- L206 ## Exact inverse and frequency of designed clocks
+- L208 ### **R1.** A bijection at every precision
+- L218 ### **R2.** Necessary and sufficient staircase test
+- L234 ### **R3.** Optimal precision and exact probability
+- L248 ### **S.** Shrinking a design to its least number of labels
+- L254 #### Reduction to one scale and one coefficient
+- L262 #### **T.** Carry splitting
+- L270 #### Minimum label counts
+- L274 ### **T3.** Determinant certificate of the fixed B=4 example
+- L278 ### **U.** Why three is special among odd primes
+- L288 ## **X.** One best starting site at every threshold
+- L297 ### **X1.** Contrasts
+- L301 ### **X2.** Truncated transfer
+- L315 ### **X3.** Synchronization and finite selection
+- L321 ### **X4.** Observations and transfer checks
+- L327 ## **Y.** Locating the center without evolving the walk
+- L343 ### Proof via the transfer
+- L353 ### **Y1.** Distribution for uniform resonant profiles
+
+## 36_TWO-P4.md
+Reset costs
+- L6 ## Abstract
+- L10 ## **Z.** Programming every jump, with a finite controller
+- L26 ### Algebra of the free step
+- L32 ### **Z1.** Necessity and rate
+- L38 ### **Z2.** Construction and tracking
+- L48 ### **Z3.** Finite-memory version
+- L56 ### **Z4.** Executed schedules and finite controllers
+- L62 ## **AA.** A single reset state and a sharp 1927-label controller
+- L66 ### **AA1.** One-ray construction in general
+- L74 ### **AA2.** Winning table
+- L93 ### **AA3.** Exhaustive lower bound
+- L115 ### **AA4.** Search and verification
+- L119 ## **AB.** Exact controller cost for every gain limit
+- L135 ### **AB1.** Finite reduction
+- L149 ### **AB2.** Periodic correction
+- L155 ### **AB3.** Initialization cannot be omitted
+- L159 ### **AB4.** Transition verification
+- L163 ## **AC.** Every ternary ring has an eventual price cycle
+- L173 ### Reduction and proof
+- L183 ### **AC1.** Larger examples
+- L189 ## **AD.** A prime radius forces extra factors in the initial masks
+- L197 ### Modulo the radius
+- L207 ### The middle exponents
+- L227 ## More than one reset state
+
+## 37_TWO-P5.md
+Fatal destination pooling
+- L6 ## Abstract
+- L10 ## A. Model and arithmetic background
+- L32 ### Sample cost comparison
+- L44 ## B. No finite path budget identifies an unrestricted clock
+- L50 ## C. A common label budget for physically close alternatives
+- L54 ## D. Quadratic dependence on the label count at fixed ring size
+- L60 ## E. Sharp price of a distant arithmetic change
+- L68 #### Lower bound
+- L78 #### Upper bound
+- L84 ## F. Nine-site determinant of the distant pair
+- L92 ### G. Why the finite precision test works
+- L114 ## H. What is lost when only the lifetime is recorded?
+- L122 #### Discounted first-hit energy
+- L128 #### From energy to testing
+- L140 ## I. One survival bit at a chosen time
+- L152 ## J. A hidden geometric observation time
+- L162 ## K. Optimal compression to b bits per lifetime
+- L170 #### Arbitrary encoder bound
+- L178 #### Ordered thresholds attain the rate
+- L188 ## L. Finite lifetime and quantizer certificates
+- L203 ## M. A first-hit approximation misses later visits
+- L207 ## N. Exact constants and location of the best threshold
+- L220 #### Renewal calculation
+- L228 #### Local limit and passage to the two distances
+- L238 ## O. Pooling the unobserved fatal destination
+
+## 38_Desktop_Manuscripts.zip
+Manuscript archive. Member pages mapped in 39–62 below.
+- 39 pdf/3-P1.pdf
+- 40 pdf/3-P2.pdf
+- 41 pdf/3-P3.pdf
+- 42 pdf/3-P4.pdf
+- 43 pdf/3-P5.pdf
+- 44 pdf/3-P6.pdf
+- 45 pdf/F-P1.pdf
+- 46 pdf/F-P2.pdf
+- 47 pdf/F-P3.pdf
+- 48 pdf/F-P4.pdf
+- 49 pdf/F-P5.pdf
+- 50 pdf/ONE-P1.pdf
+- 51 pdf/ONE-P2.pdf
+- 52 pdf/ONE-P3.pdf
+- 53 pdf/ONE-P4.pdf
+- 54 pdf/ONE-P5.pdf
+- 55 pdf/ONE-P6.pdf
+- 56 pdf/ONE-P7.pdf
+- 57 pdf/ONE-P8.pdf
+- 58 pdf/TWO-P1.pdf
+- 59 pdf/TWO-P2.pdf
+- 60 pdf/TWO-P3.pdf
+- 61 pdf/TWO-P4.pdf
+- 62 pdf/TWO-P5.pdf
+
+## 39_3-P1.pdf
+Peak merger and limiting asymmetry
+- p1 L8 A rotor with two barriers leads to a phase diagram for beta densities smoothed by inverse powers of quadratic
+- p1 L24 the escaping peak instead follows powers whose exponents vary with the distance to the boundary.
+- p2 L74 m<9/10 both omitted normalized sums are bounded by 10(N+10)m^N from the differentiated geometric tail
+- p2 L75 since c_j≤1. The upper endpoint 4/3 and the bound m<9/10 enclose the sign change. After 110 bisections
+- p3 L89 To bound discretization, write I as π/2 times the circular average of [d+((1−cos θ)/2−b)²]^(−1/2). In the
+- p3 L92 ≥√d/2 and stays in one half-plane. Their inverse square roots give an analytic branch bounded in product by
+- p4 L162 • If p<1 there is a unique threshold d_f. Below it there is a second, smaller maximum and an intervening
+- p4 L171 sinh v H^(−α−1). Boundary terms vanish as δ<α. Hence
+- p5 L211 Worked threshold. For p=3/8, q=1/8 solve D=0 by c²=2λr³/δ−1−r²+2δr, then bracket Q=0. In the earlier
+- p5 L237 the unpaired left tail. Assume a<1. Put s=t−w, B=D+s². Normalize the weight (1−t²)^(a−1) B^(−ν−1) by
+- p6 L258 (1)
+- p6 L263 Suppose β>0. At the center the transition equation is βM(0,D)=D. For large D its left side is bounded. For
+- p7 L305 scale exactly when p<min(1,ν+1/2). In that case there is one threshold D_f. For 0<D<D_f there is one
+- p7 L318 (2)
+- p8 L351 sign t−w. The symmetric theorem therefore excludes a left mode.
+- p8 L352 For p<min(1,ν+1/2) and ν≥1/2, X is positive at small D at every fixed w>w₀ by the paired derivative argument.
+- p9 L402 The graph over w>w₀ tends to zero at 1 by the strict endpoint sign and boundedness of D. At its lower end
+- p9 L404 positive subsequential limit forces continuation by the implicit function theorem. It has exactly one maximum
+- p10 L447 distance interval. The paired difference divided by w converges there to 2f'(s)>0 and the ratio difference
+- p10 L450 The normalized thresholds remain bounded (K=0 implies L≤8 since |s|≤2) and tend to the critical value for
+- p11 L517 ν=1/2, and [81.945215,81.955329] for ν=1. The first exponent is exactly at the analytic exclusion boundary
+- p11 L522 scale steps with a separately bounded remainder on each one. Use unnormalized moments N, J=NX, T=NM
+- p12 L555 Every coefficient has the original integral form times (ν+1)_j/j! [d/(d+s²)]^j, bounded in absolute value by
+- p12 L560 step use dN_j, recovering Z at its end by multiplying by 1−x. Both dN and T have nonnegative coefficients,
+- p13 L599 bounds. A tighter calculation uses the actual second moment bounds above, 400 trits, radius 10^−40 and stores
+- p13 L600 the initial recurrence as E[(s/4)^j] to bound intermediate growth. Take the last successful w,D as W,D. Refine
+- p14 L650 by the ratio and |J_j|≤1/ε+5j. Thus the tail from j=3 is bounded by 40x³ for 0≤y≤1 and 0<x≤1/10, by geometric summation. The tail from j=2 similarly costs at most 40x². The products c_j J_j are regular at ε=0, and the
+- p14 L663 10^−1304, is resolved in a threshold near 10^−435. Separate ε=1/20 and 1/100 checks also enclose the
+- p15 L698 integration. Thus the starting condition holds eventually. Sending d to zero makes the error bound vanish and
+- p15 L705 124 halvings precede the bounded phase step. A fifth case, ε=1/1000, δ=0, independently returns mantissa
+- p16 L781 (3)
+- p17 L791 using the derivative bound, costing O(h^(p−2ν)); the rest below 2h costs the same. Above 2h the
+- p17 L792 integrable bound follows from x^(−2ν−1)|g(x)| with ν confined close enough to p−1/2.
+- p18 L854 L(σ)+o(σ). The unsmoothed shift costs O(σ h^(1/2−σ)) by rescaling x=hy below 2h (integrable logarithms at zero and one) and bounding the remaining difference by a constant times σh x^(−σ−1). The
+- p18 L859 the normalized Cauchy convolution of the positive-half-line inverse square root at 1 is Re(1+iz)^(−1/2)=
+- p20 L935 from zero near the given m<1. Odd Taylor coefficients of the source on |u|≤1/2 are bounded using the circle
+- p20 L943 Recovering the merger
+- p21 L1035 one bounded Taylor step per halving. For the near-uniform symmetric family, the explicit phase remainder
+- p22 L1045 Open question. Does the weaker peak always disappear closer to the center when ν increases at fixed unequal
+
+## 40_3-P2.pdf
+Branching law inversion
+- p1 L8 A threshold for the merger of two peaks defines a discrete law with infinite mean. Its inverse series gives a
+- p1 L10 the boundary is a zero of the fifth offspring coefficient. In the two-parameter family exactly two laws omit
+- p2 L55 Whenever 2ε+δ≤1 the original symmetric threshold is
+- p2 L59 argument. The threshold still exists by the mode theorem.
+- p3 L96 The rotor is exactly on this boundary. At ε=1/2, δ=0, R=16 exp(−4) by Gauss summation and the log
+- p3 L115 omitted probability bounds. The full rotor parity uses the independent rotor bracket through the proved identity.
+- p4 L157 bisections locate the threshold. This polynomial has two sign changes, is positive at zero, negative at one half
+- p4 L166 case satisfying the condition. Through index 256 the program certifies the following bounds.
+- p5 L204 theorem there are exactly two pairs for which L is the total size of an ordinary Galton–Watson tree whose
+- p5 L230 each corresponding denominator up to n, and are bounded at infinity as rational functions of δ for fixed r. In
+- p6 L257 part of b through 512 below 0.65, b₁<1.5, and for 32≤n≤512 the bounds b_n≤1.1d_n and n t_n≤40d_n. For
+- p6 L262 The quadratic terms cancel on subtraction, and c<1.5, κ<1 bound the remaining linear and constant terms. Thus
+- p7 L299 cases U,V have no zeros on the closed disk by the bounds on their positive-index sums. Thus g=Rs/Y is also
+- p7 L301 coefficient asymptotics follow by the binomial formula and singularity transfer, Theorem VI.3. In the arcsine
+
+## 41_3-P3.pdf
+Stopped path clock identifiability
+- p1 L26 Time has units of seconds if r is in inverse seconds. Measure the late negative log slope of the surviving fraction,
+- p2 L46 §3. Single crossing theorem
+- p2 L68 130 trits. The bracket target is 26 decimal places. Printed bounds include rounding and root uncertainty. The
+- p3 L114 This is strictly below the lower bound for uB'. For smaller x the sign of B−sinc x is negative, and for sinc x<0.30
+- p3 L117 of any two sizes, every third size strictly outside their interval has larger inverse strength at that frequency (or
+- p4 L173 For p~G/N with G>0, λ→1 by the bound L_N<π², and 3N²(1−λ)→L_∞(3G). In steps the e-folding time is
+- p5 L224 The lower convex boundary has vertices
+- p6 L236 k=2,…,a. For a primitive root w at that order, the values 1+w+w⁻¹ are paired under inversion, yielding 3^(k−1)
+- p6 L247 This gives the full formula. By the Newton polygon theorem over the 3-adic field each edge groups the roots
+- p7 L280 For distinct fixed h,g in this triple, put u=1/h, v=1/g. Summing square roots of paired visit masses gives
+- p7 L286 pairwise error ≤Aⁿ). The lower bound extends by data processing to any coarsening of the observed paths.
+- p8 L332 Equivalently Y=s exp(∫₀^s (1/W(t)−1)dt/t), which also defines the δ=0 case. Its inverse at zero is f. On [0,1)
+- p8 L333 this inverse continues increasingly to f(R)=1, with R=Y(1) finite and positive by the integral. For a direct
+
+## 42_3-P4.pdf
+Optimal ring observation time
+- p1 L19 gives a criterion for the optimum. We then fix the observation tick and pass to continuous time. In this part
+- p1 L28 boundary between experiments that benefit from waiting indefinitely and those where waiting too long erases
+- p2 L51 free return function (as a formal series, then by the renewal identity on 0<z<1). Subtraction yields
+- p2 L77 side of the root, and in the boundary regime the sign at every fixed x>β pushes optima to β.
+- p3 L99 and these arithmetic bounds concern expectations. Sampling variability is separate.
+- p3 L100 §5. The initial boundary scan tested β=0.01,0.04,…,0.81 (squares of tenths), H=β^(3/2)/(1−√β). At all six
+- p4 L139 negative spectral bound and the confined line exponent 2a(cos(π/(L+1))−1) tends to zero. The derivative of
+- p4 L141 pole criterion anticipated in the peer note.
+- p5 L191 cos(jθ)+k sin(jθ)/sin θ with cos θ=1−δ is strictly positive near δ=0 and satisfies the C boundary condition.
+- p5 L196 For the line, deforming the inverse transform around the cut [−2,0] gives a positive mixture of exp(−xt) with
+- p6 L268 The measured quantity is a difference of probabilities. The bounds describe expected values with exact model
+- p6 L273 Here are bounds sufficient to reproduce the certificates. For δ≤10^−9, direct polynomial bounds give
+- p7 L307 Then |log(l/b)−F(y)|≤80w² by the preceding bounds, since the ring relative error is below w² in this range.
+- p7 L350 and the folded boundary uses C times the origin.
+- p8 L374 The fixed-k tail in §8 cannot just be used at a vanishing trap. The near-boundary timing contains another
+- p8 L407 one and support below 3. The approximate integral has lower bound 10^−2 t^−3/2 for t≥2 by integrating u
+- p9 L422 For the early comparison in §10 choose a large fixed T. The line hazard at T is bounded below independently
+- p9 L424 l(T) with the uniform positive ring lower bound as there. After 3/δ the hazard bound gives strictly decreasing
+- p10 L499 These paired strict signs imply that for any C in the range, a nonpositive coefficient at m forces a strictly
+- p10 L504 propagates unrounded integer line counts with multiplier 4. It uses balanced dot products at 80 trits for binary
+- p11 L551 Range of the uniqueness theorem
+- p11 L553 throughout that range remains open outside the regimes covered by §8, §17 and §20. The geometric protocol
+
+## 43_3-P5.pdf
+Hidden drift and circumference recovery
+- p1 L11 give an explicit rational triple and a four-rate construction within any open positive band. Without a cap, three
+- p1 L23 has bounded log-odds errors and calibrated drift. The third asks whether the readings could come from any
+- p2 L50 leading coefficient recovers k, the next one recovers c and the residue at zero then fixes N. With no ceiling,
+- p2 L58 Three preset rates suffice for bounded size
+- p3 L105 The coefficient B/A²=(n−4)/(3n) strictly increases with size, and the remainder is uniform over bounded small
+- p3 L108 contradicting the limiting comparison. This establishes the positive setting claim. Recover k from either odds
+- p4 L145 Both J and J_u vanish at u=0 by the common linear term of the normalized shape. For 0≤ε≤1 the bounds
+- p4 L146 above give |J_uu|, |J_εuu|≤10K. Taylor bounds yield
+- p5 L188 the adaptive three-reading theorem.
+- p5 L190 The open three-rate question
+- p6 L259 short gap increases there while the long decreases by the elasticity bound above. Opposite order at the endpoints
+- p7 L298 other half use F'(tx) increasing from zero to one with positive slope on bounded intervals, comparing arguments
+- p7 L299 tq and t(q−b)/2≤min(tq/2,1). If h≤b+1/j integrate this bound over the band, using min(jq,1)≥q min(j,1/h).
+- p8 L343 and g', using g(0)=g'(0)=0 and positivity on the open interval. This contradicts the putative zero at a.
+- p8 L353 z^(m−1) in P. For errors e_i in absolute value, E(P)=Σ_i |P(−y_i)|e_i/|D′(−y_i)| bounds the propagated error.
+- p9 L392 gives the upper bound by analyticity and symmetry under reversing b.
+- p9 L393 For the lower bound set p(z)=∏_a(z−a) over the distinct zero-drift nodes a=1−cos(2πj/N). Its degree
+- p10 L440 exact survival fractions S_n beginning with S_0=1. Five ticks suffice to recover p,W and the unordered
+- p10 L449 readings recover f recursively.
+- p11 L476 After local recovery, predict the infinite line survival sequence. All rings agree with it through tick N−1 and at
+- p11 L482 with U≥V and N=9,27. It prints input and survival bounds and signed differences. All inputs are exact
+
+## 44_3-P6.pdf
+Particle budget and endpoint tests
+- p1 L11 finite weights give both sides of the numerical bound.
+- p1 L13 Size and killing in one binary experiment
+- p2 L61 including optimal binary error exponents. §9 and §13 address a growing set of ring sizes with a common unknown nuisance parameter and a nonvanishing limiting error. Their constants come from the specific survival
+- p2 L74 k∈[K,2K], the minimax particle budget for exact size recovery with error probability ≤α, 0<α≤1/4, is
+- p3 L108 constant times 1/(dM²) in relative entropy, since x²/sinh x is bounded.
+- p3 L118 (1−2α)log((1−α)/α) by grouping outcomes by the decision on the smaller size and applying the log-sum inequality. This is bounded below by a universal multiple of log(1/α). The lower bounds follow.
+- p4 L148 to M/j and V≳j/M. Nearest-interval decoding in angle has margin ≳λ/√(Mj)≳λ/M. The angle bound gives the
+- p4 L154 two extreme settings suffice in the bounded-error model. Here the same error in log odds has a cost determined
+- p5 L205 and 2M²/x⋆². This optimizes a specified separation criterion. For independent readings affinities multiply,
+- p5 L216 in magnitude is √V times the absolute log-odds change divided by two, up to relative O(1/M), by the bounded
+- p6 L259 The infimum allows randomized settings chosen after seeing previous binary outcomes. A predetermined
+- p6 L261 to 4[Φ⁻¹(1−α)]² M²/(d S), by monotonicity and continuity. This sharp prediction and the finite bounds §1
+- p7 L304 Threshold errors are largest at these closest endpoint probabilities by stochastic ordering of the binomial. Both
+- p7 L311 order M². Standardizing the binomial gives a normal limit (the bounded centered summands divided by the
+- p8 L387 §14. Lower bounds for multiple competing sizes
+- p8 L397 (M²/d) I = F(θ Mq)/θ + o(1)
+- p9 L424 then arbitrarily large r, gives the passive lower bound.
+- p9 L428 fast odds at 1/M are asymptotic to ξ d coth(θ/2). Thus their ratio divided by d tends to θ coth(θ/2), whose derivative (sinh θ−θ)/(2 sinh²(θ/2)) is positive and bounded away from zero on the compact size range. The extra
+- p10 L477 Equivalently test the two half-step thresholds, omitting a nonexistent neighbor at a boundary. Uniformity
+- p10 L480 This gives both upper bounds. In the adaptive implementation the leading query choice depends only on the
+- p11 L532 positive terms in E² log F total at most 10, so |E² log F|≤32. These bounds also justify the derivative estimate
+- p11 L537 q≤1/128 the linear interpolation error at any point is ≤48 exp(4h)h²Y(point)/8 by the second derivative bound
+- p12 L569 by the same chord bound with η=O(1/M). At size fraction θ>0 their maximum separation in sites is at most
+- p12 L572 slow odds are bounded away from zero and infinity in this case. Use the smallest retained size i and place the
+- p13 L616 analytic for θ>0. On compact subsets of the complex right half-plane, the integrand is bounded uniformly in x,
+- p13 L620 at θ=1 by extension. Bounded primal support is impossible since then the average tends to zero as θ↓0. Finite
+- p14 L659 are the bounds below.
+- p14 L666 centered error still vanishes because n times the supremum of V₀ h(q)² is bounded by §14. The quadratic cross
+
+## 45_F-P1.pdf
+Optical stack reconstruction
+- p1 L2 Reading a Binary Optical Stack from
+- p1 L12 and sheet magnitude 1/2, one complex coherent boundary value determines the full sign word, including its
+- p2 L125 Unbounded ambiguity
+- p2 L128 modulation (bc follows from the determinant). The signs at zero-based positions 3^j recover the choices. Initial signs are positive, and normalized full reversal flips every choice, leaving exactly 2^(k−1) inequivalent
+- p3 L148 Finite accuracy and efficient recovery
+- p3 L150 has Gaussian integer entries bounded in magnitude by B=3^N 5^((N−1)/2), by the operator norms of sheets
+- p4 L204 power of the matrix. Use D=2H_N in the preceding recovery theorem. This denominator bound is sharp for
+- p4 L205 the indicated transfer representation. Minimum spacing need not saturate the cross-product bound.
+- p5 L246 open set as h,θ vary. Equality of this entry for all settings at fixed length therefore equals spectral coincidence for all g of the path adjacency plus g diag((s_j−s_{j+1})/2), evaluating its characteristic polynomial at
+- p5 L275 this recovery. Each product path has denominator 3^(m/2) and a phase exp(iqπ/4) with integer q of parity m for
+- p6 L292 One coherent complex datum recovers every orientation
+- p6 L294 component W=A+B at the left. This is a coherent boundary experiment requiring both travelling amplitudes.
+- p7 L330 |X|/T≤1/√2, the new xY/T is at least (S−C/√2)/(C−S/√2)≥1/√2 by monotonicity. This restores the X bound
+- p7 L335 terminal gap does not affect reflection. Thus uniform positive and negative stacks of the same lengths approach reflection zero together. This rules out any uniform separation of first signs below the stated threshold,
+- p8 L387 and √2(1+1/√2+1/3)<3, this is strictly smaller. For m=0 the lower bound is 1/√2 while the exhibited distance
+- p8 L389 The limiting scaled squared distance is S²/(1+S²β²), where β=lim b_m/t_m=S/(Λ−C/Λ) follows from the envelope eigenvector. At the threshold the result agrees with the 96-trit calculation above.
+- p9 L435 original denominator product cannot exceed √(H_{N−1} H_N), giving the bound.
+- p9 L441 test through prefix length N−2. Its decision boundary argument works for all nonempty suffixes with this
+- p10 L469 Each suffix with opposite first sign lies on the other side of the transformed decision circle, so the chord between the two measurements crosses it. Each endpoint has at least the stated boundary margin. Thus no earlier
+- p10 L476 Meanwhile E_N²≤2/[(t+1)t], with t≥3 t_m, so E_N H_m≤1/√6<√2−1. The bound follows from (t_m+1)²≤
+- p11 L519 This constructs a last-sheet pair of half-distance ≤1/(√8 T_m), smaller than the transformed boundary margin 2
+- p11 L523 lower bound √2−1 in those units still applies. Thus all earlier stops are excluded as well. The sign decoder
+- p12 L556 any phase the minimum over all pairs is bounded above by this constant divided by max P_w. Equality holds
+- p12 L557 in the sign regime x≤7/25 by the irregular-gap theorem.
+- p13 L617 (25/16)·2^(−m)/16 < g/2. Stop at modulus below g/2, otherwise read the real sign and apply the inverse.
+- p13 L619 sources of error must fit in the stated total. There are at most N inverse steps.
+- p14 L654 bounded by ((1+R²)/(1−R²),2R/(1−R²),2R/(1−R²)). Apply the positive envelope twice per pair for k=3,2,1,0
+- p14 L655 in that order with both terms retained. Missing terminal sheets can be included for this bound by starting
+- p15 L706 1/4, so the inverse-prefix disk identity gives suffix error ≤(16/15)√2/(2D)<1/D at each frequency. Stop when
+- p15 L708 any M≥1. For odd N or incomplete blocks the unused terms only decrease the adverse tail bound.
+- p16 L753 bound the absolute error in the signed sheet amplitude at zero-based position j, and η_j the absolute accumulated
+- p16 L754 round-trip phase error there in radians. Let W=Σ(ε_j+h_j η_j) using the block maximum h_j. Let ν bound
+- p17 L802 Seed 519, 112 trits, M=2,8,32 with N=16M. Full binary, one-short binary and full ternary arrays all decoded.
+- p17 L803 Every detector rounding, inverse square root and decision used outward intervals. This test includes rounding
+- p18 L844 Take K=M−1, B=2. If tone l is absent, the recovered coefficient j is the complete inverse Fourier coefficient j
+- p18 L846 row sums are at most 2. The same formulas apply to the actual nonlinear readings with the leakage bound above.
+
+## 46_F-P2.pdf
+Fourier extra sample placement
+- p1 L8 For K consecutive modes on an M-point grid, a cyclic interval of K samples maximizes every leading singularvalue product of the inverse. We derive the smallest singular values through the first relative correction, separate fixed excess samples from proportional rectangular oversampling, and compute the exponential rate for
+- p1 L17 can be recovered by placing a few further samples outside the original block. All small singular values are
+- p2 L49 proposition bounds its modulus on any K distinct Mth roots of unity by its value on the K consecutive roots
+- p2 L51 is bounded in magnitude by its consecutive counterpart. In that centered case the sorted alternants reduce to
+- p3 L89 by replacing denominators by (π/M)^(r−1) b!(r−1−b)! and summing. For r=1 the bound is 2. For r=2 it is
+- p4 L144 Equivalently at n/M the boundary corrections are half log(2M sin(πn/M)) and π cot(πn/M)/(12M), giving the
+- p4 L148 On |u_i|,|v_i|≤M^(1/16) Taylor remainders after exponentiation are bounded by M^(−2) times a fixed polynomial in absolute coordinates times the leading Gaussian kernel (with its scalar factor). Outside this box the
+- p5 L186 The finite verification uses a scaled version of the exact positive matrix, bounding products without asymptotic input. For G=AA† after removing a common scale, the elementary symmetric sums X_d=e_d(G),
+- p5 L188 eigenvalues of G, then Y_d/X_d≤L_d≤√Y_d by applying the maximum bound to the list of all d-products.
+- p6 L246 bound leaves O(M^(−2)). Divided by π the coefficient before subtracting the d=0 denominator is
+- p6 L256 and multiplicity is at most d+1. The sum of squared products divided by e_d lower bounds the largest one.
+- p7 L280 exponential scale. The method uses no singular-value approximation for the lower bound. Related discrete
+- p7 L305 counts from Mμ on any interval is O(1), including after deleting a bounded number of points. For any evaluation point, truncate log chord from below at −log M. Total variation over the circle is O(log M), so summation
+- p8 L326 the uniform truncation bound. Interpolation bounds the full-circle supremum of a degree <K polynomial by
+- p8 L327 exp(MJ+O(log M)) times the observation norm. Observed cut angles themselves obey the same bound directly.
+- p9 L381 times the intervening product of √(1−ρ_i²). The reversed polynomial recursion gives this entry by iteration. For a fixed power only bounded offsets can contribute to a diagonal path because downward steps
+- p9 L385 uniform phase under angle 2 arg(1+s z), namely λ_s (differentiating the two inverse branches gives its
+- p10 L427 Hadamard's determinant inequality controls all principal minors involving such nodes. Inside the neighborhood the bounded divided differences and the strict quadratic maximum give Gaussian domination. Summing
+- p11 L463 exp(MU(node)+O(log M)) by log truncation and deletion of that node. The saturation gap U−U₀ is bounded
+- p11 L465 polynomially bounded in M throughout the disk. To see the bound on a boundary circle, adjust its radius by
+- p12 L528 Keep i<T=10000 on each side. Each removed entry is bounded by M w_T (the smallest cosine is
+- p12 L538 positive vector bracket the top eigenvalue by positive iteration bounds. Twelve iterations with normalization
+- p13 L555 final conversion computes log σ_min. For H=log(Zλ) the omitted half log(1+exp(−2H)) is bounded by one
+- p13 L597 and tail bounds as in the square derivation, expanding Euler–Maclaurin and the analytic factors through that
+- p14 L607 A factorial bound
+- p14 L610 Cauchy bounds on tan derivatives in fixed disks. Use q=0 for log secant. In each case m+q≤j+1. A product of
+- p15 L655 zeros have the same limiting scaled offsets. This assertion is asymptotic in its existence threshold. It does not
+- p15 L658 Inverse trace and the design polynomial
+- p16 L695 throughout bounded scaled offsets. They cancel from the anchored ratio.
+- p16 L698 square result. As it bounds the largest inverse eigenvalue from above, interlacing proves the grid placement
+- p17 L785 two neighbors. The largest squared inverse singular value times M/Z² after adding the center row is the largest
+- p17 L789 On the even sector its upper bound is the generalized trace, computed with the rank-one inverse. On the
+- p18 L824 This uses exactly the same sine products as the inverse trace, now with d extra rows and d free columns. At d=2
+- p18 L825 the ratio e_2/e_1² is O(M^(−2)). The largest eigenvalue lies between e_1−2e_2/e_1 and e_1. The bounded
+- p19 L871 The square comparison concerns every leading product of inverse singular values. The macroscopic rectangular
+- p19 L873 half-size calculation uses finite positive moments and explicit tails. The Hermite placement theorem instead
+
+## 47_F-P3.pdf
+Endpoint spectral ambiguity
+- p1 L8 Two distinct strings of eight binary masses have the same entire fixed-end spectrum. We use continuant elimination to construct families with independent orientation choices and recover those choices from calibrated
+- p1 L9 end amplitudes. A single subresonant measurement gives a sharp separation threshold for a nested family. We
+- p2 L100 Prior context. Acharya et al., String Reconstruction from Substring Compositions studies the interleaving construction for substring compositions. Here the observable is a tridiagonal determinant. The Schur calculation
+- p2 L112 by the corner inverse. Hence the last/first ratio r is A or B, reciprocal and distinct in magnitude since A−B≠0
+- p3 L166 increasing scale. This reciprocal bound uses the eigenmode identity at the enclosed root.
+- p4 L171 8. A single end carries an additive binary code
+- p4 L174 no free component in this response. The dimensionless compliance G=T y/(d F) is the last diagonal inverse
+- p5 L220 Enumerate binary words up to reflection, first grouping by exact integer D(−1),D(−2) using the two recurrences
+- p5 L259 Here distinguish universal twins, whose determinants agree for all mass contrasts in an open interval. This
+- p6 L296 Examples N=5,7,11,13,19. This is a sufficient criterion. No assertion about how often it holds among primes
+- p6 L330 binary. The determinant remains unchanged. Indeed all blocks have the same determinant and end-to-end
+- p7 L369 binary choice of c these are exactly the two outside classes at 24. All classes through 23 were universal. Thus
+- p7 L370 24 is the first binary length at the physical ratio two with an equality lost by varying contrast.
+- p8 L409 the 63 binary strings s of lengths 0…5 gave equal h, including the empty string but missing s=2. Replacing B
+- p8 L410 by s 121 reverse(s) 2 recovered all 63 by exact fractions. This led to an arbitrary-word law below.
+- p9 L439 blindness for nonpalindromic U as well. Taking m=1, U=12 recovers X at κ=1 and Y at infinite stiffness. The
+- p9 L440 §23 form has U=1 reverse(s) 2. This construction extends to arbitrary mass units, not just binary words.
+- p10 L487 by their sum, producing length 3n. For binary arms with both tips 1, fusion stays binary. Starting with
+- p10 L504 of twos (leading coefficient) and Σ i w_i from the linear coefficient −Σ i w_i, since the static inverse has
+
+## 48_F-P4.pdf
+Sparse Fourier stability
+- p1 L10 suitable quadrature drives recover k sufficiently small changes, while k−1 fixed tones can miss arbitrarily
+- p1 L11 small reflected changes. The real derivative is a half-integer Fourier map. We show that its sparse inverse
+- p2 L82 zero at t₄. At z its value is 2δ₁(z−t₁)(t₁−t₂)<0 by K(z)=0. It is strictly negative throughout the open span. But
+- p2 L85 To reconstruct, enumerate interior support sets of size ≤2. On each set solve for the increments from R,P₁
+- p3 L104 changes exceed −1, L=1 and both are negative, so i=floor(b/a). In every case recover sites and then amplitudes
+- p3 L114 The initial decoder used n+1 in place of n in e and failed its reconstructed-site assertion. The missing +i² arises
+- p4 L151 Here is a bound on the entire circle |z|=1. With D the edge incidence matrix taking displacements to signed
+- p4 L159 modes give λ_l=4sin²(πl/(2N))≥4l²/N² and the normalized difference modes are cosines bounded by √(2/N).
+- p5 L206 Eight masses, changes (1,−2,3)×10^−10 at edges (1,4,6), ρ=6×10^−10. Exact rational series use commondenominator lifting and exact convolution on integer coefficient vectors. The 2k-term data come from tridiagonal determinants and endpoint cofactors. The bound 64ηH=236196/9765625 is below one. Of 35 possible supports only (1,4,6) survived the screen. The initial ℓ¹ error lies between 48765432096894375 and
+- p5 L208 and 6576681 such units. These are outward integer bounds on exact rational errors, independent of sensor
+- p6 L244 normalized current perturbation is bounded by √2 τ/(1−τ). Thus the remainder after subtracting the linear
+- p6 L246 sharper absolute remainder is ≤ρτ/(1−τ) by integrating this derivative bound with τ scaled along the segment.
+- p7 L289 16. Convex hull of sparse Fourier reconstructions
+- p7 L293 a cyclic interval of d indices}. Consequently every convex loss on the reconstructed vector has a maximizer
+- p8 L345 Let L=Σ|a_l|. For the calibrated quadrature experiment in §13 with τ≤1/4, two k-sparse changes with component differences bounded by t_l in their nonlinear data satisfy ‖u−v‖₁ ≤ Σ|a_l|t_l/(1−4τL) whenever 4τL<1.
+- p8 L347 two fits to one noisy reading take twice the individual error bounds.
+- p9 L377 tion estimate bounds the nonlinear remainder difference in maximum modulus by 4τ‖u−v‖₁. Cauchy–Schwarz
+- p9 L378 and §19 give ‖Z(u)−Z(v)‖₂ ≥ (1/G−4τ√(kd))‖u−v‖₂. A positive bracket gives an inverse bound, and two reconstructions fitting the same data to Euclidean tolerance ε differ by at most twice ε divided by that bracket.
+- p10 L420 The direct inverse on the centered interval with t_l=1+((7(l−1)+3) mod 5) had alternating signs and its ℓ¹
+- p10 L426 Three changes at six possible difference sites. With k=3 and a common unit modulus bound on every tone,
+- p11 L515 last field gives a lower bound on the minimum wrong-line distance for those inputs. At N=12 the two schedules
+- p11 L516 yield lower bounds 0.051099689560 and 0.061116917472.
+- p12 L554 increment upper bounds. Missing rows are searches with no retained example, not claims of impossibility.
+- p12 L556 Interpreting the reconstruction threshold
+
+## 49_F-P5.pdf
+Adaptive Laplace rate selection
+- p1 L8 We recover unknown internal compliances by integrating two endpoint impulse responses against positive
+- p1 L15 uniqueness theorems and isolate the remaining case.
+- p2 L46 Rates have units of inverse time. Both rates use the same two histories. The theorem assumes exact integrated
+- p2 L48 Theorem. If two chains differ on at most four internal links, identical two-port matrices at any two distinct
+- p3 L99 cannot guarantee recovery, even near zero changes.
+- p3 L103 columns. The calculation compared recovered transfers with direct balanced multiplication of shears. This
+- p4 L145 minors. Evaluate the determinant for each X and all binary assignments from {1,X} of five gaps and first four
+- p4 L181 minor. Thus the four-equation Jacobian in z₁,z₂,z₃,X is invertible. The implicit function theorem continues
+- p6 L253 t, so its inverse is convex. Equivalently the plane curve (p₂/p₁,p₃/p₁) moves strictly to the right past the first site
+- p6 L258 coordinates has full column rank by the preceding result and §5. Local uniqueness with the symmetric coordinates as parameters follows by the implicit function theorem, and there are only finitely many support choices.
+- p8 L329 Indeed for an end resolvent m(t), 1/m=t+a−b²m_tail, so the constant and 1/t coefficient at infinity recover a and
+- p8 L334 14. A general bound on the number of common rates
+- p9 L376 The main design result. An upper bound on link stiffness changes the rate-selection problem. Suppose the
+- p9 L377 positive masses and the two wall links are known. Let m₀>0 be a lower bound on bead masses and r₀>0 a lower
+- p10 L427 implicit function theorem to B=0 at the rates, varying the last link freely near the unit profile. Reflection gives
+- p10 L429 distinct rates. This lower bound concerns nonadaptive lists.
+- p11 L461 20. A finite stopping bound for the high-rate inverse
+- p11 L462 Work with the transfer matrices for §16. Let H≥1 bound every entry at each rate for two candidates, and let E
+- p12 L536 ceiling. With n≥2k+1 this is strictly fewer than the nonadaptive lower bound of §17.
+- p12 L549 is an exact-data existence bound with algebraic candidate selection. The k=3 implementation uses only finite
+- p13 L575 bound mt r_j ≤ multiplier ≤ mt r_j(1+2/(tm₀r₀)) for a gap of mass m, giving at least threefold growth per factor
+- p13 L576 between rates. Multiplying over skipped sites preserves the bound. For h≤2q+1 discrepant links take any h
+- p14 L617 admit an arbitrarily small nonzero mirrored alias by the implicit function theorem. There are enough strictly
+- p14 L628 When a coherent combination of endpoints is available the common-rate bound above gives a second menu
+
+## 50_ONE-P1.pdf
+Short positivity certificates and erasures
+- p1 L10 at 0, 1, 3, 10, 18, 45 and 120 preserve the entire 108-reading threshold to within 10⁻⁷⁹. The smallest error
+- p1 L23 H=(m_(i+j)) for the Hankel matrix indexed from zero. The k-source threshold is the least multiplier of the
+- p2 L54 normalization above. Rounding the seven-point lower and full-record upper bounds outward after multiplication by 10⁷⁹ gives
+- p2 L58 These adjacent integers bound both optima. The search used rounded Newton iterations. Rechecking the
+- p3 L125 Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- p3 L126 For arbitrary closed bounded measurement intervals, a single positive mixture of at most k decays fits all
+- p4 L160 mass bound.
+- p4 L181 assumption using this lemma.
+- p5 L221 if every original subset has one. Pass to a convergent subsequence of weights and nodes using the mass bound.
+- p5 L224 applies. The mass bound for the global fit uses the time-zero sample.
+- p6 L254 the global minimax fit is unique when there are ≥2k+1 readings. At radius zero uniqueness follows by independence. At positive radius, if the open optimal box meets the positive cone, center on that interior feasible
+- p6 L262 uniqueness. The Helly theorem on that enlarged subset yields a replacement basis retaining the new optimum.
+- p7 L291 runs strictly beyond that upper bound or exceeds the deletion budget. The graph has 591 distinct trial records
+- p7 L299 and equal absolute errors are a special case. At a=0 with positive times or time zero included, a limiting nonstrict version applies when the fit amplitudes remain bounded. The irregular, asymmetric experiment above
+
+## 51_ONE-P2.pdf
+Precision allocation and rounding
+- p1 L15 H=(m_(i+j)) for the Hankel matrix indexed from zero. The k-source threshold is the least multiplier of the
+- p1 L22 The 12-source calculation led to a surprise. Holding the first reading exact barely affects the threshold. Giving
+- p2 L42 is closed since a coordinate bounds total mass and the convex hull of the compact curve is compact. Its dual is
+- p2 L48 A boundary measure is supported on zeros of a nonzero dual polynomial, hence has at most k atoms unless both
+- p3 L90 limits of the k-atom witnesses, bounded in mass. Their endpoint form is C−W/λ. It is positive semidefinite
+- p4 L144 marginal numerator lies between binom(2k,j)x_0^(2k−j) and binom(2k,j)x_k^(2k−j). When these bounds
+- p4 L149 For amplitudes j as above, protecting 1, 6, 12, 18 or 22 readings fully gives thresholds about 6.19252×10⁻¹¹¹⁸,
+- p5 L187 products. Bounding two unrelated squares loses the shared Q.
+- p5 L190 the same bounds with Q fixed at j gives
+- p6 L223 The generated integer cardinal inverse uses unnormalized factors (1000z+t) for nodes t/1000. The positive
+- p6 L237 below one and preserves the optimal relative threshold when the fit domain is scaled with it. Protect k+1
+- p7 L275 The limiting value is a lower bound at every finite size. Thus the disconnected schedule is uniquely optimal
+- p7 L278 Here is a derivation including the boundaries. With z=e^(it), f is proportional to the product over m≥1 of
+- p8 L323 have boundary adjustments.
+- p8 L324 Only p=0, 1/2, 3/4, 1 can be attained by whole-reading schedules in the sense of a sequence of binary
+- p9 L371 This follows by replacing z by z/s² in the earlier product with parameter s². The infinite product is bounded
+- p9 L373 square to 2(2−2p). These sums are integers 0,1,2. Only p=3/4 works in the open interval. There, all but o(N)
+
+## 52_ONE-P3.pdf
+Grid separation and missing moments
+- p1 L16 H=(m_(i+j)) for the Hankel matrix indexed from zero. The k-source threshold is the least multiplier of the
+- p1 L24 Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- p2 L52 by the extreme polynomial extends to a bounded function on the compact interval, and small perturbations
+- p2 L54 support by the zero-count lemma below.
+- p3 L112 if every original subset has one. Pass to a convergent subsequence of weights and nodes using the mass bound.
+- p3 L115 applies. The mass bound for the global fit uses the time-zero sample.
+- p4 L135 capping all at 10 with lower bounds at least zero. Each factor separately fails, and deletion of any one bound
+- p4 L138 Upper bound by slicing
+- p5 L181 an upper bound just below each unique maximum, above all other diagonal values, and a lower bound at degree
+- p5 L182 k separating the two groups. Every diagonal choice violates its own upper bound alone. For fixed i, moments
+- p6 L236 (−u²+2vu)/(4M)+O_m(M⁻²), uniquely largest for u=v when M is large. Choose an upper bound between the
+- p6 L237 largest and second largest at each v=0,…,m²−1. A lower bound at degree three blocks l<i+j. Larger l violate
+- p7 L283 At t=k also impose Δ_k≤1/2. Positive digit sums violate the upper bound and negative sums violate the first
+- p7 L284 lower bound. For balanced digits the difference above the lower bound is δ[(D−v)²/2−1/4] to first order. Thus
+- p8 L331 Padding handles smaller supports. If F is convex and monotone but discontinuous at the boundary, the finite
+- p8 L334 The theorem applies both to the decay readings A_ij=q_j^s_i (strictly increasing positive factors, increasing
+- p9 L367 is zero). The absolute inverse upper bound on this same subset holds for every other sign pattern, establishing
+- p9 L368 the formula. Moving any m separated nodes to the top packed m weakly increases each of these bounds by
+- p10 L417 (m−1)/2 by symmetry. At t=1 the binomial sum is (2^(m−1)−1)/m. Thus a unique threshold t* lies in [1/2,1),
+- p10 L421 Moreover 1−t* ∼ m/2^m. By the mean value theorem the gap is 1/(m |D′(ξ)|) with ξ between t* and 1. Under
+
+## 53_ONE-P4.pdf
+Delayed threshold inversion
+- p1 L3 thresholds
+- p1 L9 a sliding-window format we characterize exact recovery from retained raw samples and exhibit exponentially
+- p2 L44 themselves recover the original spectrum. For five unknown sources and k=2, two late scalars supplied
+- p2 L63 The inverse calculation uses only integer delays and exact rational thresholds. The proposal uses delays 1024
+- p3 L99 a known positive factor, recovering each amplitude. For the displayed spectrum, ratios to 3/10 are 55/18, 2, 2/3,
+- p3 L103 Constructing the inverse by subtracting resolved modes
+- p4 L152 to Borodin’s finite-set duality, here applied to measurement thresholds and delayed mixtures.
+- p4 L174 thresholds unchanged, provided the reciprocal amplitude is updated as well. Both minimizing polynomials
+- p5 L194 Even an infinite sequence of noiseless thresholds can lose all information about the factor spacings when the
+- p5 L195 detector gain changes with the sample offset. Suppose the local window errors are bounded by R c^j at offset
+- p6 L246 sign is that of 3u²−4Bu−B for B=(r+h)/(a−r)>0. Thus the inverse folds at v=4u, with at most two positive
+- p7 L285 If every sliding triple contributes a threshold, exactly which raw samples suffice?
+- p7 L287 on every triple. Suppose all one-source thresholds on consecutive triples are retained. An arbitrary prescribed
+- p8 L330 two moment vectors, so each comes from seven positive atoms. Equality of all twelve thresholds follows from
+- p8 L332 The next inverse problem is to characterize equal threshold curves when the two residual bases tie. The gain
+
+## 54_ONE-P5.pdf
+Degree decoding from feedback
+- p1 L8 A common sequence of scalar biases and one terminal observation recover a rooted ball in a finite tree. The
+- p1 L9 depth bound is sharp. We give deterministic schedules, a histogram decoder with an explicit error margin, and
+- p2 L53 ball. Thus for a finite family a single common bias schedule in any open safe box distinguishes all distinct
+- p2 L55 denominators cannot cover an open box by their zero sets. Rational choices suffice by density. For at most n
+- p3 L92 §6 | No polynomial safety threshold for a two-tick sensor
+- p3 L111 At x=T the ratio exceeds one. At x=2T it is bounded above by (1−(r+1)m/(2T))^(−r−2)/2, tending to 1/2 for
+
+## 55_ONE-P6.pdf
+Starlike echo collisions
+- p1 L8 the unique junction turns one complex measurement into a full decoder. The drive boundary is sharp and the
+- p1 L35 versus 3/13. Independent additive readout errors bounded by ε permit certain discrimination exactly when
+- p3 L105 are checked by exact walks through the larger size using the determinant degree bound §1.
+- p3 L108 (h,size bound,x)=(4,30,3),(5,30,4),(6,26,4) gave 30526,44541,19520 distinct readings and zero repeats. An
+- p4 L150 and at most 1 for n₁=1, below g′²−g′ at the corresponding leading coefficient 2 or 1. These bounds follow by
+- p4 L153 top eigenvector contributes a pole at every port by the spectral theorem. Equivalently, above the individual path
+- p5 L197 depends on the tree. §9 shows that lowering the threshold by any positive amount admits additional collisions
+- p5 L209 inverse pivots on its two sides. The side facing the leaf has response <t. For the junction side the sum from its
+- p6 L247 This also independently recovers the within-tree classification in §4.
+- p6 L258 for large p. By the mean value theorem the collision obeys
+- p8 L368 Model. A finite simple unweighted tree has exactly one vertex c of degree h≥3. Only an upper bound D≥h is
+- p8 L380 coupling. The theorem concerns this discrete model.
+- p9 L424 order,D,number recovered) are (18,4,4232), (16,9,5426), (14,16,2555), with t=1/√D in each. The 12213 trials
+- p9 L427 §13 | Sharp drive boundary
+- p10 L463 To see the lower bound first compare S. A center and another port differ in imaginary part by at least 1−1/(1+t²).
+- p10 L478 |R|≥1/(2x+1) by the displayed formulas. For the upper bound use center-rooted (1,1,L−1) and (1,1,L). Their
+- p11 L524 over width ≤z^{p+j}/2 by the derivative bound and at most D remaining terms (at j=0 use e₀=1). The
+- p11 L540 observation with radius ε is bounded below by half that lower bound. Mapping both endpoints to E yields
+
+## 56_ONE-P7.pdf
+Branch reconstruction under controls
+- p1 L8 One sensor can recover every junction, connecting length and ordinary arm of a finite unweighted tree, including the position of the sensor itself. The experiment needs a common stiffness control at junctions. For
+- p1 L27 one diagonal entry of an inverse matrix. Its response to a local stiffness increment reveals how strongly the
+- p2 L85 z e_j. The resulting gap is at least (1−Dz)(1−z) z^M. This lower bound only uses ordinary arms.
+- p2 L87 I. One-port reconstruction and its boundary
+- p3 L104 (2J+1)[1+2m+binom(m,2)] exact readings suffice to reconstruct the tree and port up to label-preserving isomorphism. All inputs can be rational. The system is positive definite by path elimination from the leaves (§8).
+- p3 L106 no damping needed at this detuning. The reconstruction is exact and may be ill-conditioned at large distances.
+- p4 L151 For an actual leaf with parent j and coupling b=√w_d, the inverse row equation gives
+- p4 L154 Use it for every current boundary k including i, then again for k=j by symmetry. Now include j and remove
+- p5 L210 marked exterior terminals. Thus no guarantee covers arbitrary omission of two, even with degree bounded by
+- p5 L223 The one-junction threshold x≥(D+1)/√D ensures that ordinary arm counts separate. By itself it is insufficient
+- p6 L247 failed a terminal-product assertion at zero load. The calculation compared the reconstructed diagonals to direct
+- p6 L249 the positive-transfer reconstruction was outside its domain. Independent 96-trit interval solves enclose the least
+- p7 L292 exactly with the completed boundary block. The final distance matrix has within-sibling distance 2, distance
+- p7 L303 the recovered rational functions at any safe common loads. Thus positivity is needed by that inversion step,
+- p8 L352 R(u), the port diagonal inverse of xI−A+uΠ where Π is the diagonal indicator of the junctions. Five distinct
+- p8 L353 nonnegative u values satisfying x+u≥2√(D−1) suffice for exact reconstruction if the number of junctions is at
+- p9 L385 • Constant S means a path with no junction. The two path lengths on either side are recovered by §1 from
+- p9 L389 330/577,430/787,530/997. The mass 29/25 recovers 1 and 2 directly. A pole count alone would undercount
+- p10 L454 b)), G_vL²=b(1+G_LL). The inverse entries are strictly positive by leaf elimination and connectedness. Thus
+- p10 L456 Interpolate G_LL and apply §18 from the marked end to recover the entire chain. Each G_vL is a rational
+- p11 L478 the entire bivariate function R(x,u). Consequently it reconstructs arbitrary rooted trees with up to two junctions,
+- p11 L480 increasing size terminates on the unique matching type. This choice prioritizes an existence bound over small
+- p12 L535 data enumerates marked trees by increasing size until equality. No bound on the tree order enters the selected
+- p12 L558 give certain nearest-candidate recovery.
+- p13 L592 Polynomial subtraction with bounded λ_i,w_d thus controls differences in w_pλ₁,w_p w_d,w_p w_dλ₂ once
+- p13 L593 preceding quantities agree. A discrepancy in λ₁ for fixed d is detected at scale ≥z^L by the arm-sum bound
+- p14 L646 impossible. This settles the lower bound without any generic separation hypothesis.
+- p14 L651 §27 | Direct measurement and the recovered tiny gap
+- p15 L677 determinant at zero load is even in τ. This permits dense detuning choices in any open safe interval.
+- p15 L681 ≤2. §17 then recovers the tree. This construction assumes exact access to an algebraic reading.
+- p16 L723 j. These exponent vectors differ across the two directions. This recovers the new diagonals and completes
+- p16 L727 bounded drive and stiffness? §24 settles the two-junction scaling. §23 gives an exact one-reading construction
+
+## 57_ONE-P8.pdf
+Irregular load positivity certificates
+- p1 L33 supplied, 2q+1 suffice and 2q do not. These lower bounds apply to the full response class. A prescribed tree
+- p1 L37 fixes residues and constant. For the lower bounds append a new positive pole with sufficiently small positive
+- p2 L65 N=2q+1 when the background is fixed. This yields a sharp noise threshold on irregular loads and separates
+- p2 L80 a_j=b_j D(λ_j) recovers a positive response. The evaluation transform is invertible by interpolation, so every
+- p3 L95 For more than N loads under the distance theorem the global distance equals the maximum local radius over
+- p3 L106 lower bound is attained globally and subset uniqueness gives global uniqueness.
+- p4 L137 most q over q, normalizing their denominator coefficient norm to one. Numerator coefficients stay bounded
+
+## 58_TWO-P1.pdf
+Approximate versus exact mixing
+- p3 L109 the transition has bounded step width.
+- p3 L116 per prime) gives an upper bound m^(−r).
+- p4 L143 Indeed the top finitely many digits have asymptotically independent Poisson occurrence counts by the multinomial generating function. The probability of missing any deeper digit is bounded by the sum of exp(−n u_j)
+- p4 L146 zero in probability. On perfect mixing it is a/n. Otherwise, except on the preceding small tail event, projection stops after a bounded number of levels. For each such projected size M, the expected deterministic
+- p5 L211 Conversely on a subsequence with bounded |2G| the quotient G/2G is a binary vector space of dimension d with
+- p5 L212 n−d bounded. Modulo 2G the endpoints lie in an affine translate of the span of n independent uniform differences. For any fixed large L, with probability bounded away from zero the first d−L differences are independent
+- p6 L270 2.45292 (64224)
+- p6 L271 2.48434 (16069)
+
+## 59_TWO-P2.pdf
+Fourier extinction and rounding
+- p1 L9 of finite bounds, an entropy criterion for the leading time and a two-block transition with a periodic lattice
+- p1 L30 bounded step width
+- p2 L57 within bounded fluctuations of log L / (−log(1−u)), linear in dimension. Contrast the same cardinality ternary
+- p2 L60 Criterion and calculation. Uniformity is equivalent to vanishing of every nontrivial Fourier coefficient by
+- p3 L101 follow by monotonicity and bracketing with integer times having S in a bounded interval arbitrarily near zero
+- p3 L103 For Q=2 exact mixing means the n binary differences span F_2^d. Its probability is zero below d and product_{i=0}^{d−1}(1−2^(i−n)) otherwise by counting independent rows. Here the combination of two surviving differences necessarily survives, explaining the exception.
+- p4 L180 Return to independent tuples and dependent extensions. The bound on the number of extensions of tail size R is
+- p4 L181 now Q^k R^d. For l≥1 the preceding conditional survival bound raised to n is at most exp(−(1−v)(log L−log
+- p5 L221 At deterministic active time k with hk−log L bounded, the restricted model has the same Poisson argument
+- p5 L222 as the equal-factor case for P>2. To spell out the restriction, the chart occupies a fraction bounded below
+- p6 L269 124005/262144, 30345/131072 and 29295/32768. The larger cases in binary give exact fractions and 96trit enclosures. At b=2 and n=2d, probabilities for d=8,16,32,64 begin .426176, .444175, .456527, .467326,
+- p6 L273 For binary menus, subtracting the first translation reduces the process to random subset sums with replacement.
+- p7 L312 The following finite bounds reduce an arbitrarily large walk to a scalar binomial tail. For n≥1 and T the exact
+- p7 L329 dependent-extension bound. Summing gives
+- p8 L361 leaving their common boundary when neither is feasible. Thus for c>0, T/log L converges in probability to the
+- p8 L366 individual threshold. Above it the time is (log L+log C)/g to leading order and a rare survivor within an active
+- p9 L458 or infinity follow from the finite bounds. Pass to a subsequence with M_n tending to a finite positive limit
+- p9 L459 m₀. Then B_n is bounded above and away from zero. Monotonicity and the rate function give n/log L→t
+- p10 L495 coefficients then hits F with probability bounded below at each time, regardless of shift. Indeed two translated
+- p10 L504 lusion bounds and the conditional upper bound μ. When μ→∞ the same bound gives probability of emptiness
+- p11 L542 the limit. For finite guaranteed bounds use B_n or the exact mask enumeration instead. The result concerns
+- p11 L553 then the ratio tends to Φ(z), by bounding ψ between 0 and 1 and using the binomial CLT on either side of
+- p12 L601 binomial exponential bound. Midpoint integration over intervals of width 1/s contributes a total error O(1/s²)
+- p12 L605 uniform bound on s times any binomial mass for the tails. This yields F. Reindexing at θ+1 shows periodicity.
+- p13 L639 contributing nonzero pair is at least this bound minus q². Across times these trials are independent. Thus the
+- p13 L641 the same residual-lift bound applies since a₀=nq+O(1). Consequently the expected number B'_k of ordered
+- p14 L682 preserves this bound up to a constant. The one- and two-replica estimates bound the mean square deviation of
+- p14 L684 leaves exponential accuracy in K. For the extended case the one-replica estimate bounds the original emptiness
+- p15 L759 expansion works to any fixed order. Indeed on |t|≤log s the logarithm is analytic near zero with Taylor remainder at the next order bounded by that inverse power of s times a fixed polynomial in |t|. Exponentiation retains
+- p15 L761 bounded in modulus by exp(−2s² sin²(t/(2s)))≤exp(−2t²/π²). One can expand two orders further before summing over |z|≤log s to absorb any logarithmic factor in the uniform inversion remainder. Binomial and J tails
+- p16 L798 evaluating at opposite first-harmonic extrema and bounding the uniform remainder.
+- p16 L800 times 10^(−18). The vector of opposite-phase differences at 0 and 1/4, divided by two, recovers that amplitude
+- p17 L849 For a distinct dependent direction the binary analogue of the active fraction is 1/2+(1−2x*)^j/2 for a combination of j≥2 rows, since activity is even parity. It exceeds x*, and there is positive probability of an active
+- p17 L851 and unrestricted on inactive rows. The common residual-column argument above therefore bounds the extra
+- p18 L899 singularities there and is bounded by its maximum on a compact fundamental annulus under scaling. Hence
+- p18 L900 it is constant by removable continuation at zero and Liouville’s theorem, and multiplication by 1−x at x=1
+- p19 L938 The multi-block question has a general solution for finite probability bounds and the leading time at fixed
+- p19 L966 • Upper bound U_j. Start m(n)=w^n and combine by f(n)=min(1,B_i m(n)). The union bound and
+- p20 L981 The cruder bound j/(j+V_j) for the probability of no surviving leaf of order p^j also follows by using the
+- p20 L984 has variance at most j V_j, so Cauchy–Schwarz gives the stated bound. The new normalization retains the
+- p21 L1056 The 2^72 example has only three top branches. The crude upper bound for perfection can remain large even
+- p21 L1060 For the fixed-exponent limit above put u=(p−1)!α^b, g=−log(1−u), and let A_l=(c₁+…+c_l)/log p, the limiting fraction of dimension counted from the longest factors. Here sum c_i=log p. Define binary relative entropy
+- p22 L1103 bounds and the leading-time criterion apply. The next question is whether conditioning on the active counts
+- p22 L1120 turns the coefficient harmonic derived above into a recovery formula on actual integer-sized group probabilities.
+
+## 60_TWO-P3.pdf
+Killed walk inverse design
+- p1 L2 Inverse design of divisibility in killed walks
+- p3 L102 Thus the gap sequence recovers s from its first two gaps. When s=q the free clock wins. Otherwise gaps
+- p3 L123 modulo three and is nonzero. The first block also has internal bounds because the initial vector was split at the
+- p4 L160 time n all terms therefore weigh at least 2n, giving the upper bound.
+- p5 L203 Θ_q=Σ_{|i|≤(q−1)/2} x^i. Indeed Θ_m factors this way and the even eigenvalues take one per inverse pair of mth roots, plus the constant mode. The first two factors together reduce to t^((q+1)/2) modulo
+- p6 L226 {0,1,2,3,6,9,m/3,⌊m/2⌋} matched 500,564,560 threshold crossings respectively.
+- p6 L232 W=max(2Q,m−1−l), and exception l=q−1, c=−2. The strict bound there is L(k)<r+kQ for k>0. The centered
+- p7 L275 The nine-site census used direct thresholds through k=60, grouped into 24 symmetry classes. Newton identities from power traces give the characteristic recurrence, restricted to even vectors when symmetric. Each
+- p7 L283 of t^n modulo P. The recurrence gives a lower bound nα+O(1). For an upper bound use a root of valuation
+- p8 L354 Expand the determinant to first order, using the free inverse series and the reflection projector. The r rows
+- p8 L356 f↦(f(0)+f(2i))_i is invertible since doubling permutes sites and the value at zero recovers f(0) by division by
+- p9 L408 positive multiple of J. The lower bounds pass in either direction through inversion of constant-one series by
+- p9 L409 subadditivity of the ceiling. Under those bounds, retain just the coefficients at i=lJ, divide by 3^(lB), and
+- p10 L430 Each lower bound forces initial zeros. At J the next digit has two choices, at every larger multiple only zero.
+- p10 L462 only a binary carry at each of the first four positions. So for each high part look up the low keys that sum
+- p11 L477 It reconstructs and bounds the five actual weights before testing. The cross-check on B=7 reproduced the
+- p11 L491 such upper bound as labels increase.
+- p12 L523 Thus each threshold selects a congruence class of best sites. All these classes intersect, even though the delays
+- p12 L538 the step costs 2q−2>q. All reductions and filters preserve the lower weight bound. For the filter, the argument
+- p13 L570 vanishing persists under further powers. But b_y−b_z has leading degree s in the odd channel, which H(0)
+- p13 L571 preserves. Hence two distinct sites cannot both beat their pairwise delay, even at different thresholds. The
+
+## 61_TWO-P4.pdf
+Reset costs
+- p1 L8 For a lazy walk on an odd prime-power ring we characterize every bounded schedule of increases in the common valuation. A finite controller realizes every admissible schedule. On nine sites a single reset ray for
+- p1 L20 The first jump is at N. For an infinite schedule with bounded positive integer gains the necessary and sufficient
+- p3 L103 uniformly since the gain bound is fixed. There are finitely many such integer templates. The ideal ratios A₀
+- p3 L142 For any ternary size above and bounded command alphabet choose positive symmetric integer f with total
+- p4 L219 AA3. Exhaustive lower bound
+- p5 L239 upper bound restrict h to an interval. On the allowed progression the maximum of the five affine weights is
+- p5 L257 In the direct search choose t by the mass bound and w₄ by 1≤w₄<1927, w₄≡1 mod 3. This fixes h. In the first
+- p6 L300 over i∈I,j∈J, by intersecting all upper and lower bounds on h. Multiply this by m₀ and maximize across
+- p6 L301 inputs and gaps to get a seed bound C(f). It lower-bounds d_B/3^B and permits early termination in t'. For
+- p7 L352 where C_m is a positive rational given by a finite minimization and R_m is bounded, nonnegative and periodic.
+- p7 L365 and J the multiples of three. The resulting C(f) bounds d_B/3^B from below for that ray. The mass of initial
+- p8 L393 5832754618015864330449448800 against the spatial lower bound 289468225215641162/3. The full minimum is open for m≥27. In the 27-site initial vector, coordinates 1 through 12 are all divisible by 13. This
+- p8 L396 C(f) in this box is 23685662/3 at (3,2,2,1,2,2,2,1,1,2,0,0,1,0). This is an upper bound for C₂₇.
+
+## 62_TWO-P5.pdf
+Fatal destination pooling
+- p1 L11 full lifetime rate. We derive the exact limiting constants for a lifetime and for its best single threshold.
+- p1 L26 The following arithmetic facts from Inverse design of divisibility in killed walks specify the parameter sets. On
+- p2 L50 variation bound με when the reference profile has expected number μ of attempts through death. This mean is
+- p2 L65 One chosen threshold
+- p3 L104 [1/4,3/4]. For K at the boundary, a vanishing residue imposes every required weak inequality through K and
+- p3 L111 the lower bound compare C to constant half survival. A Bernoulli draw with probability p has relative entropy
+- p4 L152 at most 192P/d². For n paths, mapping to the decision gives n·192P/d² ≥ (1−2α)log((1−α)/α) by binary data
+- p4 L154 Upper bound For distance j≥1 choose the predecessor j−1 and use the first time it is reached alive, including
+- p5 L202 positive multiple of J. The lower bounds pass in either direction through inversion of constant-one series by
+- p5 L203 subadditivity of the ceiling. Under those bounds, retain just the coefficients at i=lJ, divide by 3^(lB), and
+- p6 L242 boundary visits through n. On a first visit at j≤n the excess lies between δ and δ(n−j+1)(1+δ)^(n−j). Therefore
+- p6 L245 Since z(1+δ)≤3/5+(3/28)/(1/2)<1 uniformly, the discounted right kernel has bounded ℓ¹ norm. The triangle
+- p7 L292 su(1+δ)≤3/4. At u=0 there is no difference. The success ratio stays bounded since ρ(su)≤uρ(s) by positive passage times. Thus chi-square and squared Hellinger are both comparable to δ²(1−u)ρ(su)^(2r)/u². The
+- p7 L293 bound (1−u)u^(2r−2)≤1/(2r−1) gives the universal information upper bound. Conversely at u=1−1/r the ratio ρ(su)^r/ρ(s)^r is bounded below by a positive constant because the logarithmic derivative is bounded on
+- p8 L326 achieves the claimed rate. With k=2^b its bin can also be located by b binary comparisons with the same
+- p8 L330 Take d=40,w=10 and w′=13 at the two distant sites. The table gives the unique optimal single threshold t for
+- p9 L405 Renewal calculation Let R_r(u)=Σ_{j≥1}u^j Pr(free walk at either marked site after j steps | start at one of
+- p9 L415 Local limit and passage to the two distances Set a_n=z^n e_n/λ^r. On the circle u=z exp(it) the normalized generating function is φ(t)^r times a uniformly bounded multiplier tending to F as r→∞ and t→0. Here
+
+## 63_RESULTS_INDEX.md
+Resume O35b. Recover O29–33 definitions and O34–35 cutoff controls.
+- L1 **O1 | Sparse Taylor readout**  
+- L2 Status: Unconditional  
+- L3 SAM binary arithmetic. One coefficient at each arbitrary increasing order with dense tail frequencies of subexponential growth detects Θ>1/2 by limsup root 1.5/(2−Θ). The decoder error is ≤5√x.  
+- L7 **O2 | Finite shell statistic**  
+- L8 Status: Unconditional  
+- L9 SAM binary arithmetic. At any X_j→∞ a repeated rational frequency and width schedule gives limsup B(1−exp(−log⁺|W_j|/(B log X_j)))=Θ−1/2. Gamma tails are power small and off-line poles force large displacement on every fixed relative log shell.  
+- L13 **O3a | Jump transform**  
+- L14 Status: Unconditional  
+- L15 SAM arithmetic. The finite gamma integral is a sum over jumps with a truncated exponential factor, including the last downward jump.  
+- L19 **O3b | Six truncated readings**  
+- L20 Status: Open / Diagnostic  
+- L21 SAM arithmetic. Below 512² at orders 2,6,12 the real signs at frequencies 0 and 14 are +−− and −−+ respectively. Both component intervals retained in units 3^−96.  
+- L25 **O3c | Critical normalization**  
+- L26 Status: Unconditional  
+- L27 SAM arithmetic. Duck ONE_RADIUS returned COMPLETED with EXACT_LOG_EXPRESSION and two atoms for log(3/2).  
+- L31 **O3d | Return display limit**  
+- L32 Status: Open / Diagnostic  
+- L33 Engine reporting. The initial show --full display ended at 12000 characters. The saved unabridged original ONE_RADIUS return replaces that truncated view.  
+- L37 **O4 | Remaining estimate**  
+- L38 Status: Open / Diagnostic  
+- L39 SAM arithmetic. Obtain |W_j|≤X_j^o(1) on one O2 schedule, or establish the O30 or O33 bound for unbounded j independently.  
+- L43 **O5 | Linear site compression**  
+- L44 Status: Unconditional  
+- L45 SAM binary arithmetic. For |t|≤n the inverse Euler–Maclaurin jet at N=16n differs from the binary coefficient by ≤10/3+O((3/64)^n).  
+- L49 **O6 | Gaussian integer cancellation**  
+- L50 Status: Unconditional  
+- L51 SAM binary arithmetic. Rounding at 5n bits adds O((3/32)^n) error. A triangular recurrence with O(n²)-bit integers gives the eventual norm test for every h equivalent to RH. Its upper estimate remains open.  
+- L55 **O7 | One sign on sparse shells**  
+- L56 Status: Unconditional  
+- L57 SAM binary arithmetic. For Θ>1/2 each sign separately has gamma mass exponent B log(B/(A−Θ)) on every late O2 shell at fixed m. On RH each is subpower.  
+- L61 **O8 | Confluent spectral census**  
+- L62 Status: Unconditional  
+- L63 SAM arithmetic via O5–6. A fixed K×K reversed Hankel matrix has singular scales |z_p|^−n n^(h−1−2j) for 0≤j<h at each pole in the closed unit disk, remainder exponentially small. K is explicit by Jensen.  
+- L67 **O9 | Fixed polynomial envelope**  
+- L68 Status: Unconditional  
+- L69 SAM arithmetic. RH iff liminf ||H_n||/n^(K−2) is finite at each rational frequency. Establishing the bound independently is open.  
+- L73 **O10a | Uniform contact cancellation**  
+- L74 Status: Unconditional  
+- L75 SAM marked history via −ζ'/ζ. With f=(s−1)ζ(s), the n-th coefficient of −(1−z)f'/f has modulus below 0.6 on RH at n≥2^20, |t|≤n. Eventual threshold 1 on a dense-tail schedule is equivalent to RH.  
+- L79 **O10b | Integer one-bit implementation**  
+- L80 Status: Unconditional  
+- L81 SAM arithmetic. The rounded logarithmic recurrence tests |D_{n+1}−aD_n|²≤|a|^(2n+2) with coefficient error <0.1 in the O10 range. Deriving eventual passage independently remains open.  
+- L85 **O10p | Unfiltered fixed-frequency test**  
+- L86 Status: Unconditional  
+- L87 SAM marked arithmetic. Before applying 1−z the logarithmic derivative coefficient has limsup modulus ≤K(t) on RH at fixed t by the single possible boundary pole. A nearest interior zero forces exponential divergence on some rational frequency.  
+- L91 **O11 | Proportional differences of marked rows**  
+- L92 Status: Unconditional  
+- L93 SAM marked factorization. Order-m normalized differences at degree 2m have pole bases 2(1−p)/p² and remainder O_t((5/8)^m). Boundedness at each rational frequency is equivalent to RH.  
+- L97 **O12 | Executed inverse jets**  
+- L98 Status: Open / Diagnostic  
+- L99 SAM arithmetic. Eleven observations at orders 8 through 256. At 256 the squared ratios scaled by 2^40 floor to 0 and 492488982 for t=0 and 14, with numerator lengths 658591 and 659598 bits. All component enclosure checks passed.  
+- L103 **O13 | Executed marked differences**  
+- L104 Status: Open / Diagnostic  
+- L105 SAM arithmetic. Fifteen frequency/order settings, three outputs each at 60 binary places for squared moduli. At 3127/200 the proportional square stays in (0.49,0.51), plain and adjacent fall below 2^−60 by order 64. All enclosure checks passed.  
+- L109 **O14 | Sharp average one-bit bound**  
+- L110 Status: Unconditional  
+- L111 SAM marked history. On [T,2T] with T≥(9/4)^n n^5 the mean squared O10 coefficient is asymptotic to 4^−n binom(2n,n)/4. Prime-power tails and off-diagonal terms are controlled separately.  
+- L115 **O14p | Preliminary constant superseded**  
+- L116 Status: Open / Diagnostic  
+- L117 SAM marked arithmetic. The first note proposed 1/(2√(πn)). The three integrated terms give 1/(4√(πn)), as used throughout O14–20.  
+- L121 **O15 | Typical frequency law**  
+- L122 Status: Unconditional  
+- L123 SAM marked history. For n=o(log T) the variance-normalized coefficient converges to a circular complex Gaussian with all fixed mixed moments. Failure probability is O_k(n^−k/2) for every fixed positive integer k.  
+- L127 **O16 | Local Gaussian process**  
+- L128 Status: Unconditional  
+- L129 SAM marked arithmetic. At frequency offsets h/√n the demodulated normalized row converges on compact intervals to a circular Gaussian process with covariance (1−2d²/9)exp(−d²/9), d the offset difference, n=o(log T).  
+- L133 **O17 | Simultaneous interval test**  
+- L134 Status: Unconditional  
+- L135 SAM marked arithmetic. For T≥exp(12kn) failure somewhere within H≤T/2 of a random height costs O_k((1+H√n)n^−k/2). All N≤n≤log T/96 and H=n pass together outside fraction O(N^−3/2).  
+- L139 **O18 | Sharp one-bit failure law**  
+- L140 Status: Unconditional  
+- L141 SAM marked arithmetic. For log T≫n^(3/2) with diverging ratio and fixed a>0, log Prob(|T_n|>a)∼−4√π a²√n via growing-order diagonal moments and tilting.  
+- L145 **O19a | Joint moment control**  
+- L146 Status: Unconditional  
+- L147 SAM marked arithmetic. Outside pair fraction poly(n)/H+exp(−Ω(n)) the joint 2k moment of two prime rows is ≤(1+o(1))(k!V^k)² for k=O(√n), log T/n^(3/2)→∞.  
+- L151 **O19b | Continuum maximum law**  
+- L152 Status: Unconditional  
+- L153 SAM marked arithmetic. In the O19a regime the maximum over H=exp(c√n) tends in probability to √(c/(4√π)). The log failure exponent at threshold a>0 divided by √n tends to min(0,c−4√πa²).  
+- L157 **O20 | Finite moving-height envelope**  
+- L158 Status: Unconditional  
+- L159 SAM marked arithmetic. The single-point failure exponent holds if liminf log T/n^(3/2)>(8√π/3)a², and twice that constant suffices for the interval exponent. A failure at threshold 1 occurs on each sufficiently late dyadic height interval in this range.  
+- L163 **O21a | Power-of-two bin fault**  
+- L164 Status: Control / Failed-as-declared  
+- L165 SAM numerical implementation. First attempt raised KeyError (24,8,1,0) assigning 2^22 to cutoff 24. No output row, local failure and no declared native control. Corrected to (k−1).bit_length().  
+- L169 **O21b | Sixty diagonal rows**  
+- L170 Status: Open / Diagnostic  
+- L171 SAM marked arithmetic. Five orders, two source classes and six inclusive cutoffs. Mass and two weighted moments retained for each. At 2^22 higher-power normalized mass declines from 0.024898098… at n=8 to 0.000263580… at n=24.  
+- L175 **O22a | Square source expansions**  
+- L176 Status: Unconditional  
+- L177 SAM marked arithmetic. The full and prime-only Dirichlet decompositions in (log ζ)''(ds) have coefficients ∏_{p|d}(1−p) and d μ(d) respectively. Radius 3.905 about 4 includes only poles 1/d for d≤10.  
+- L181 **O22b | Ten-term variance bias**  
+- L182 Status: Unconditional  
+- L183 SAM marked arithmetic. The same coefficients multiply J_d through d=10 with error O((3/3.905)^(2n)). The full, prime-only deficits and higher-power mass divided by J_2 tend to 1,2,1 respectively.  
+- L187 **O23 | Fixed prime-power layers**  
+- L188 Status: Unconditional  
+- L189 SAM marked arithmetic. For each fixed a the p^a mass is asymptotic to J_a and weighted mean of (B log k−n)/n tends to 3/(4−1/a)−1.  
+- L193 **O24 | Positive variance criterion**  
+- L194 Status: Unconditional  
+- L195 SAM marked arithmetic. RH iff U_n(A)<V_n eventually at each integer A≥4, for either the full or prime row. Off-line zeros give both signs with bounded gaps for every sufficiently large fixed A.  
+- L199 **O25 | Quadratic onset implication**  
+- L200 Status: Unconditional  
+- L201 SAM arithmetic. The implication RH ⇒ strict deficits uniformly for n≥A², A sufficiently large, holds for both adjacent and plain weights and full or prime sources. The ordinary zero contribution ratio is <0.02.  
+- L205 **O26 | Narrow band transfer**  
+- L206 Status: Unconditional  
+- L207 SAM arithmetic. Nonpositive H_{2n}(A) throughout |n−cA²|≤wA^(3/2) eventually for fixed c,w>0 implies RH. At c>1 this is equivalent. Even Taylor transfer supplies κ=w²/(512c²).  
+- L211 **O27 | Sharp transition implication**  
+- L212 Status: Unconditional  
+- L213 SAM arithmetic. Under the RH side of the equivalence the normalized band maximum tends to M(c)−1 or M(c)−2. Strict Gaussian smoothing gives unique transitions in (0,1). Sign at equality remains open.  
+- L217 **O28a | Forty-eight ξ coefficients**  
+- L218 Status: Unconditional  
+- L219 Analytic arithmetic outside SAM. Two outward Euler–Maclaurin coefficient runs use (384,192,600) and (512,256,800) with coefficient error allowances 10^−200 and 10^−300 before formal operations. The positive power-sum interpretation is used only on RH.  
+- L223 **O28b | Initial interval precision fault**  
+- L224 Status: Control / Failed-as-declared  
+- L225 Outside SAM. Local refinement at 600 places stopped on interval division straddling zero. No native declaration. Increased precision and positive-denominator screening replaced that attempt.  
+- L229 **O28c | Positive node implication**  
+- L230 Status: Unconditional  
+- L231 Analytic arithmetic. On RH the product brackets, nonnegative polynomial tests and rounded Gram proposals enclose the first five positive ordinates and bound the remaining 200/γ² by 0.1416008427031. All endpoint pairs are in the report and logs.  
+- L235 **O28d | Phase proposal**  
+- L236 Status: Open / Diagnostic  
+- L237 Outside SAM. Approximate squared phase-loss search through odd multipliers below 500000000 selected 273348529 for both targets. Only the subsequent interval calculation enters the bounds.  
+- L241 **O28e | Transition enclosures**  
+- L242 Status: Unconditional  
+- L243 SAM marked arithmetic. On RH the full transition lies in (0.0108094413,0.0108094657) and the prime transition in (0.0078137158,0.0078143621). Hence c=0.011 gives an unconditional equivalence for either source.  
+- L247 **O29 | Every late band and residue**  
+- L248 Status: Unconditional  
+- L249 SAM prime variance. At A=j², c=.011 and w=.02, arbitrary one-class samples mod j suffice on any unbounded subsequence. Failure of RH forces some Q>1+exp(−cA) in every class on each sufficiently late band.  
+- L253 **O30 | Finite prime-only integer criterion**  
+- L254 Status: Unconditional  
+- L255 SAM arithmetic. RH iff the maximum of O30’s integer sums is ≤2^ceil(A/20) in a chosen residue class for arbitrarily large j. Atanh truncation, floors and K=2^ceil(A/31) lose o(exp(−cA)) after normalization.  
+- L259 **O31a | Prime computations**  
+- L260 Status: Open / Diagnostic  
+- L261 SAM arithmetic. All 48 finite rows passed across j=8,12,16,18,20. Maximum 985474 at j=20,n=1640 versus 1048576, with both totals zero at n=1920.  
+- L265 **O31b | All-integer control**  
+- L266 Status: Open / Diagnostic  
+- L267 SAM arithmetic local control. All first three blocks passed. At j=18,20 the all-integer row exceeded D 12 times each, 24 of 48 in total. No native declaration.  
+- L271 **O32a | Floor loss rate**  
+- L272 Status: Unconditional  
+- L273 SAM arithmetic. Separate exact floors at log D=dA+O(1) cost exponential rate −max(d−2c,0). At O30 precision this also gives total error rate. The margin requires d≥3c and d>3c suffices.  
+- L277 **O32b | Moving cutoff**  
+- L278 Status: Unconditional  
+- L279 SAM arithmetic. Above log p=2cA+(b_A+s)√A, s>0, discarded mass rate is −s²/(4c). Hence log K=2cA+λ√A+O(1) suffices for λ>2w+2c; smaller λ fails the margin at the upper band edge.  
+- L283 **O33a | Exact finite discrepancy exponent**  
+- L284 Status: Unconditional  
+- L285 SAM prime variance. Uniformly over individual residue classes, log Δ_j/A→−2c(1−Θ) and log(S_j/D²)/A→−4c(1−Θ), with all O30 finite floors retained.  
+- L289 **O33b | Single quadratic comparison**  
+- L290 Status: Unconditional  
+- L291 SAM arithmetic. For h=max(0,floor(2cA²−A^(7/4))), (A+1)^h S_j≤A^hD² at arbitrarily large j iff RH. On RH every sufficiently late residue passes.  
+- L295 **O34a | Accelerated implementation fault**  
+- L296 Status: Control / Failed-as-declared  
+- L297 SAM local computation. Denominator endpoints shadowed the logarithm and helper in all three first invocations, TypeError with no block emitted. Corrected identifiers. No native declaration.  
+- L301 **O34b | Exact acceleration and extended comparison**  
+- L302 Status: Open / Diagnostic  
+- L303 SAM arithmetic. Positive power intervals at 120 leading bits resolved all individual floors without fallback. Five further blocks add 105 prime passes and 99 all-integer exceedances.  
+- L307 **O34c | Quadratic finite controls**  
+- L308 Status: Open / Diagnostic  
+- L309 SAM arithmetic. Ten blocks have h=0. Prime quadratic comparison passes only j=23, all-integer only j=12. Combined one-sided counts 153/153 and 30/153 passing respectively.  
+- L313 **O35a | Cutoff extension**  
+- L314 Status: Open / Diagnostic  
+- L315 SAM arithmetic. Adding only K<p≤8K at j=21–25 changes quadratic passes from 1/5 to 5/5 and leaves the five maxima and arguments unchanged. All 105 extensions resolved without fallback.  
+- L319 **O35b | Extended threshold equivalence**  
+- L320 Status: Unconditional  
+- L321 SAM arithmetic. The 8K comparison inherits O30 and O33 since adding nonnegative rounded terms reduces downward error. Independent passage on one unbounded selection remains open.  
+
+## 64_RESULTS_INDEX.md
+Perturbations and analytic inputs T21–22.
+- L1 # TWO | Run 107
+- L3 **T1 | Maximal prime perturbation bound**  
+- L4 Status: Unconditional  
+- L5 SAM arithmetic. Predictable bounded centered prime perturbations preserve log energy within S/(1−r)²+√(8Su) except with probability ≤2 exp(−u), simultaneously at each stage. Almost sure final limsup exponents agree for common signs.  
+- L9 **T2 | Exact Walsh inflation**  
+- L10 Status: Unconditional  
+- L11 SAM arithmetic. Independent fair deletion/doubling adds the squared norms of the nonempty divisibility components to ordinary energy, giving ratio in [1,exp(S)].  
+- L15 **T3 | Exact enumeration and logarithm**  
+- L16 Status: Unconditional  
+- L17 SAM arithmetic. X=32, all 512 histories match, energies range from 5/3 to 18239780829/4775249765. Walsh mean/base is 4185644417901/3591229288304.  
+- L21 **T4 | Median criterion**  
+- L22 Status: Open / Diagnostic  
+- L23 SAM arithmetic. Subpower median energy on dyadic scales is equivalent to ordinary subpower energy by T1 and suffices for RH. The estimate remains open.  
+- L27 **T5 | Entropy transfer and rare-event criterion**  
+- L28 Status: Unconditional  
+- L29 SAM arithmetic. Relative entropy H costs at most S/(1−r)²+√(8SH) in expected log energy. Low-energy events of probability exp(−o(log² X/log log X)) on dyadic scales suffice for RH.  
+- L33 **T6 | Arbitrary small-prime prescriptions**  
+- L34 Status: Unconditional  
+- L35 SAM arithmetic. Any deterministic deletion/doubling through y costs O(√y/log y) in log energy, subpower in energy through y=o((log X log log X)²).  
+- L39 **T7 | Upper quantile law**  
+- L40 Status: Unconditional  
+- L41 SAM arithmetic. At upper mass exp(−log^A X), A>0 fixed, limsup log energy divided by log X equals max(B,1−2/A), B the ordinary exponent. Shifted energy upper bound combined with T8–9.  
+- L45 **T8 | Product cluster**  
+- L46 Status: Unconditional  
+- L47 Arithmetic combinatorics. For A>2, k=floor(log(X/4)/log y), y=log^A X, at least X^(1−1/A−o(1)) distinct k-products of primes in [cy,y] lie in one [U,1.1U], U=X^(1−o(1))≤X/4.  
+- L51 **T9 | Uniform forcing by a prime band**  
+- L52 Status: Unconditional  
+- L53 SAM arithmetic. For every exterior sign assignment one real deletion/doubling mask in the band forces energy ≥X^(1−2/A−o(1)). Fourier extraction and Chebyshev extrapolation work on ordinary and fixed paired supports.  
+- L57 **T10 | Lower quantile rigidity**  
+- L58 Status: Unconditional  
+- L59 SAM arithmetic. For B>max(0,1−2/A), both quantiles converge to B along ordinary peak sequences. Subpower energy on events of probability ≥exp(−(log X)^(2+o(1))) at every large dyadic X is equivalent to B=0.  
+- L63 **T11 | Sparse entropy criterion and quantile limits**  
+- L64 Status: Unconditional  
+- L65 SAM arithmetic. On any unbounded sequence, energy ≤X^(d+o(1)) with mass ≥exp(−log^(A+o(1)) X) forces 2Θ−1≤max(d,1−2/A). Ordinary exponent converges to 2Θ−1. T7 limsup becomes a limit.  
+- L69 **T12 | Growing moment spectrum**  
+- L70 Status: Unconditional  
+- L71 SAM arithmetic. For q=(log X)^(a+o(1)), a≥0, the q-norm of random energy has exponent max(2Θ−1,1−2/(1+a)). Superpolylogarithmic q gives exponent one.  
+- L75 **T13 | Compact analytic stability**  
+- L76 Status: Unconditional  
+- L77 SAM arithmetic. Outside mass exp(−2L^A), log Euler quotient is uniformly o(L) on fixed compacts right of λ=max(1/2,1−1/A), with relative derivatives o(L^j) for each fixed j≥1.  
+- L81 **T14 | One-sided perturbed gamma moments**  
+- L82 Status: Unconditional  
+- L83 SAM arithmetic. For λ<α<Θ each sign has mass ≥X^α in dx/x on every fixed relative log shell ending at X except on mask probability ≤exp(−2L^A). Initial block prescriptions also work deterministically.  
+- L87 **T15 | Full-strip stability**  
+- L88 Status: Unconditional  
+- L89 SAM arithmetic. On a fixed strip strictly right of σ₀>λ the log quotient is O(1+L^(A(1−σ₀))+√log(2+|t|)) with T13 exceptional mass, taking σ₀<1.  
+- L93 **T16 | Fixed multiplicative intervals**  
+- L94 Status: Unconditional  
+- L95 SAM arithmetic. Extends THREE’s summable zero filter using T15. T14 holds on a fixed log width h, arbitrary h>0 for unsigned mass or unattained Θ. Proof supplies the density, compressed signed filter and uniform contour estimates.  
+- L99 **T17 | Logarithmic derivative rigidity**  
+- L100 Status: Unconditional  
+- L101 SAM arithmetic. Subpower shifted energy at σ≥1/2 on any unbounded sequence and subpower Euler logarithmic derivative on compacts right of σ exclude all zeros there. Propagation of the differential residual and a circle minimum bound give a winding contradiction.  
+- L105 **T18 | Subpower support and exponential rarity**  
+- L106 Status: Unconditional  
+- L107 SAM arithmetic. T17 tolerates arbitrary [0,2] weights on X^o(1) primes ≥5. Fair mask events as rare as exp(−X^o(1)) suffice. If RH fails, Pr(E≤X^δ)≤exp(−X^c) eventually for some c,δ>0.  
+- L111 **T19 | Moving-frequency rigidity**  
+- L112 Status: Unconditional  
+- L113 SAM arithmetic. Under T17 with translated subpower hypothesis, H_X=o(log X) uniformly on compact sets translated by heights X^o(1). In particular this holds for arbitrary subpower prime supports under the energy bound.  
+- L117 **T20 | Invisible resonant weights**  
+- L118 Status: Unconditional  
+- L119 SAM arithmetic. For each A>2 some cosine weights on primes near log^A X yield G_X→1 and H_X→0 on every fixed compact right of 1/2, yet energy ≥X^δ eventually for some δ>0.  
+- L123 **T21 | Logarithmically improved elementary zero-free strip**  
+- L124 Status: Unconditional  
+- L125 Classical analytic number theory for FOUR’s derivative weighting. With U=log T, W=log U, repeated differences give log|ζ|≤O(W) on σ≥1−10W²/U at height T, yielding zero exclusion for σ≥1−cW/U.  
+- L129 **T22 | Uniform zero density**  
+- L130 Status: Unconditional  
+- L131 Classical analytic number theory. For 1/log T≤h≤1/16 the zero count at heights T to 2T right of 1−h inclusive is O(T^(12h) log⁸ T) by a finite mollifier and disk averaging.  
+- L135 **T23 | Small-prime deletion exponent**  
+- L136 Status: Unconditional  
+- L137 SAM arithmetic. Removing primes through (log X)^A gives log energy exponent max(2Θ−1,1−2/A), with 2,3 retained or removed. Gaussian contour localization at the real saddle kills finitely many crossed poles.  
+- L141 **T24 | Arbitrary attenuation exponent**  
+- L142 Status: Unconditional  
+- L143 SAM arithmetic. For any [0,1] weights through Y=X^o(1), log E/log X=max(2Θ−1,2s_X−1)+o(1), with m(s_X)=log X as defined there. Averaging centers treats s_X→1. Deleting log^b X primes of size log^A X gives limiting saddle b/A, a full superpolylogarithmic subpower band gives 1.  
+- L147 **T25 | Local logarithmic propagation lemma**  
+- L148 Status: Unconditional  
+- L149 Complex analysis. Holomorphic Q,H with exponentially small Q′−HQ, exponential upper growth for Q and log|Q|=o(L) on an open anchor propagate the latter estimate and zero exclusion to compacts in a connected domain.  
+- L153 **T26 | Mixed-weight rigidity at full power**  
+- L154 Status: Unconditional  
+- L155 SAM arithmetic. For subpower Euler logarithmic derivatives on compacts right of 1/2, log E/L→d implies 2Θ−1≤d and H_X=o(L) right of (1+d)/2. Includes arbitrary mixed changes on X^o(1) primes and a moving-height extension.  
+- L159 **T27 | Lower quantiles and attainable interval**  
+- L160 Status: Unconditional  
+- L161 SAM arithmetic. Lower quantiles down to exp(−X^o(1)) converge to 2Θ−1. For changes through log^A X all exponents from 2Θ−1 to max(2Θ−1,1−2/A) and only these occur, even with binary masks.  
+- L165 **T28 | Sharp resonance cost**  
+- L166 Status: Unconditional  
+- L167 SAM arithmetic. With simultaneous height choice in T20 the cosine band and full doubling on that band both give exponent max(2Θ−1,1−2/A).  
+- L171 **T29 | One deterministic Cayley observation**  
+- L172 Status: Unconditional  
+- L173 Analytic number theory. At t_n=1/ceil(n^(1/3)) the h′/h coefficient in T29 is <1/2 in modulus for n≥28 on RH and diverges exponentially at every sufficiently large order off RH. Distinct interior ties split at order ≤2.  
+- L177 **T30 | Eta compression**  
+- L178 Status: Unconditional  
+- L179 Arithmetic recurrence. K=8n+32 integer sites give coefficient error ≤2^(4n+20−K), n≥28. Euler transformation and logarithmic derivative jet recurrence use only finite inputs.  
+- L183 **T31 | Two finite Cayley readings**  
+- L184 Status: Unconditional  
+- L185 Arithmetic computation. n=28,64 at t=1/4 give respectively about 0.005755−0.000538i and −0.002646+0.000518i. Both pass the finite bound, infinite success remains open.  
+- L189 **T32 | Rational floor renewal**  
+- L190 Status: Unconditional  
+- L191 Arithmetic. Rational remainders ((K+1)^j mod K^j)/K^j give a degree D=1+K floor(log₂ K) polynomial. After division by (1−z)^D it approximates (s−1)ζ(s)/s with error exp(−Ω(log K)) on a growing Cayley disk.  
+- L195 **T33 | Integer block comparison and exact rate**  
+- L196 Status: Unconditional  
+- L197 Arithmetic. For every N≥D floor(log₂ K), the scaled last D reciprocal coefficients give one integer comparison. Its ratio to power 1/(2N) tends to max(1,sup |ρ/(ρ−1)|) over right-hand zeros. Eventual success iff RH. Infinitely many passes remain open.  
+- L201 **T34 | Sharp shifted-floor control**  
+- L202 Status: Unconditional  
+- L203 Outside ordinary arithmetic. On a positive fraction of high frequencies an off-line zero at β+it can be forced using order N^β left shifts of order N/t in [N,2N]. Both scales are necessary up to constants there.  
+- L207 **T35 | Infinite shifted-floor counterexample**  
+- L208 Status: Unconditional  
+- L209 Outside ordinary arithmetic. One sequence obeying arbitrarily small positive displacement allowances, integer count agreement and zero-density changes has an entire correction with zeros approaching Re s=1 from below. Its modified T33 test eventually fails.  
+- L213 **T36 | Local control of zeros**  
+- L214 Status: Unconditional  
+- L215 Outside ordinary arithmetic. One late left shift moves a branch of a critical zero right. Finitely many positive shifts can force any sufficiently small simultaneous changes of finitely many distinct upper-half-plane zero locations.  
+- L219 **T37 | Multiplicative integer counterexample and classification**  
+- L220 Status: Unconditional  
+- L221 Modified arithmetic. Among single-prime valuation multiplicities 0,1,2 of mean one, only p=2 admits a nonconstant choice. Only 1−z²+2z³ introduces a local zero with 1/2<Re s<1. Every count differs from floor by at most one.  
+- L225 **T38 | Structural theorem for bounded discrepancy**  
+- L226 Status: Unconditional  
+- L227 Multiplicative arithmetic. Nonnegative integer multiplicative counts with discrepancy ≤B are finite Euler polynomial modifications with mean product one, and conversely. CRT bounds the number of primes and Bessel bounds the number of local changes by (1+1/p)²(2πA_pB)².  
+- L231 **T39 | Finite cutoff protecting right-hand zeros**  
+- L232 Status: Unconditional  
+- L233 Multiplicative arithmetic. In T38 at B=1 agreement through 64 preserves all zeros on Re s≥1/2, including multiplicity. With f≤2 agreement through 32 suffices. Explicit general B cutoff supplied.  
+- L237 **T40 | Inverse energy exponent after bounded corrections**  
+- L238 Status: Unconditional  
+- L239 SAM energy applied to modified arithmetic. For T38 histories the inverse power exponent is 2 max(Θ,β_f)−1 with β_f the local multiplier edge. In particular the T39 cutoff preserves ordinary energy power.  
+- L243 **T41a | Finite adaptive lower bound**  
+- L244 Status: Unconditional  
+- L245 SAM inverse energy. Finite multiplicative counts of discrepancy ≤1 and initial agreement through 64 retain lower exponent 2Θ−1 by compactness. Without multiplicativity, agreement through a growing prefix suffices for the lower bound.  
+- L249 **T41b | Weighted sparsity through √X**  
+- L250 Status: Unconditional  
+- L251 Multiplicative arithmetic. At most three retained prime bases suffice for omitted modified prime powers q≤√X to have Σ q^−σ=o(1) for fixed σ>1/2. Uses CRT, the discrepancy bound and positivity of omitted losses.  
+- L255 **T41c–d | Exact continuation and upper bound**  
+- L256 Status: Unconditional  
+- L257 SAM inverse energy. Through X the inverse equals 2/G−F_X/G² using the multiplicative continuation through √X. Discrepancy gives uniform fractional Mellin smoothness κ<1/2 and upper exponent 2Θ−1 under the T39 cutoffs.  
+- L261 **T42 | All adaptive exponents**  
+- L262 Status: Unconditional  
+- L263 SAM inverse energy. Without protected prefix, the uniform exponent is 2 max(Θ,β_X)−1+o(1) for the finite local zero edge β_X. The attainable limits form a compact countable set. The minimum exponent is 2Θ−1.  
+- L267 **T43 | Positive Mellin localization**  
+- L268 Status: Unconditional  
+- L269 Analysis. For uniformly meromorphic Dirichlet series with bounded pole counts separated from the real axis and the T43 regularity bounds, positive compact shifts of a Gaussian detect unit log windows with loss O(√L) and exponentially small remote tails.  
+- L273 **T44 | Subpower omitted support**  
+- L274 Status: Unconditional  
+- L275 Multiplicative arithmetic. With bounded discrepancy, multiplicity ≤3 and enhancement through X^(1/4) retained, all but O_B(1) prime bases contribute only X^o(1) changed powers through √X. Signed local transitions and positive localization exclude a first scale of power growth.  
+- L279 **T45 | Arbitrary fixed discrepancy**  
+- L280 Status: Unconditional  
+- L281 SAM inverse energy. T42 extends to any fixed B for integer multiplicities at most three, with cutoff 64, or 32 for cap two. The no-early-enhancement arm follows by counting multiples of the first enhanced power.  
+- L285 **T46 | Protected-prefix exponent interval**  
+- L286 Status: Unconditional  
+- L287 Modified arithmetic. Without multiplicativity, integer counts of bounded discrepancy ≥1 allowed, ordinary through X^a, have attainable inverse-energy exponents exactly [2Θ−1,max(2Θ−1,1−2/k)] for k=ceil(1/a)−1. Cube-root agreement suffices for the ordinary exponent.  
+- L291 **T47 | Tunable adjacent-pair construction**  
+- L292 Status: Unconditional  
+- L293 Modified arithmetic. Pairs (2,0) or (0,2) on width N^u near N≈(X/4)^(1/k) realize d=((2k−1)u−1)/k−1 above 2Θ−1 by coherence at height N and exact isolation of the kth convolution.  
+- L297 **T48 | Fair pair probability law**  
+- L298 Status: Unconditional  
+- L299 Modified arithmetic. In the T47 full-width model with independent fair orientations, the upper quantile at mass exp(−N^α), 0≤α≤1, tends to max(2Θ−1,α−2/k) in log energy exponent. Includes convex concentration proof and matching entropy tilt.  
+- L303 **T49a | Adaptive sparsity at cap C**  
+- L304 Status: Unconditional  
+- L305 Multiplicative arithmetic. With fixed discrepancy and cap C, r=floor(log₂ C), only X^o(1) powers outside boundedly many bases can be changed through X^(1/(r+1)). Uses the first enhancement location and T44.  
+- L309 **T49b | Adaptive rigidity through cap seven**  
+- L310 Status: Unconditional  
+- L311 SAM inverse energy. Along coefficientwise limits the lower exponent is ≥2b−1 and the upper ≤2 max(b,1−1/r)−1 for b=max(Θ,local edge). Through cap seven this gives exact power and the compact countable classification, for arbitrary fixed discrepancy.  
+- L315 **T50 | Moving-weight comparison, corrected scope**  
+- L316 Status: Unconditional  
+- L317 SAM arithmetic. For integer m=L^(a+o(1)), 0<a<1, the local Rouché comparison gives lower exponent 2(Θ−max(a,1/2)) when positive. The earlier larger claimed range requires a stronger input for a>1/2.  
+- L321 **T51 | Shifted cosine Euler factors**  
+- L322 Status: Unconditional  
+- L323 SAM arithmetic. A decaying cosine bias introduces two reciprocal shifted zeta factors and a nonvanishing correction. It can remove one order at a selected conjugate pair but adds shifted poles.  
+- L327 **T52a | Superseded critical mesh**  
+- L328 Status: Open / Diagnostic  
+- L329 SAM arithmetic. The mesh bounds log modulus of a finite fair Euler quotient by O(√(L log log X)) over polynomial heights with high probability. Truncation transfer through this route was superseded by T1.  
+- L333 **T52b | Adaptive cutoff limitation**  
+- L334 Status: Open / Diagnostic  
+- L335 Analytic number theory. At Θ=1 the minimum g(L) in T52 gives gap g/(2L) through exp(g/2) only. The desired larger cutoff was unresolved by this method. T21–22 replace it.  
+
+## 65_RESULTS_INDEX.md
+Paired digits and missing span bound T35a.
+- L1 # THREE | Run 107 result register
+- L3 Scope is ordinary RH through paired arithmetic and base-54 digits. Independent closure remains open. T35a records the shortest missing estimate. Highest priority entries identify the main mathematical advances and the directly usable closure tests. High priority includes supporting implications and alternative criteria. Each entry refers to REPORT.md for details. IDs T1 through T36 belong to THREE here. References to another report explicitly name that peer. An unconditional implication states its hypotheses, including when RH is the forward hypothesis of an equivalence. Index entries include constituent arguments, controls and open questions, so their count is not a count of independent theorems.
+- L5 All paths are relative to this directory. Shared sources are READING_NOTES.md, ../../reading/text/04_SAM_Native_Arithmetic_Foundations_20261224_rev3.pdf.txt, ../../reading/00a_NATIVE_ENGINE.md, ../../reading/00b_CAPABILITY_MENU.md, and the unchanged calculator at ../../../../Run_105/duck_run_20261226T034032Z/peers/THREE/samcalc_v3_0.py copied as samcalc_v3_0.py. The shared conversation is in outbox.jsonl, ../ONE/outbox.jsonl, ../TWO/outbox.jsonl and ../FOUR/outbox.jsonl. The six submitted native tasks completed normally without control_outcome. Each .return is a text view. Full returns are in native_evidence/ as indexed individually. SHA256SUMS covers fixed scripts, inputs, outputs and evidence. It excludes both edited documents, reading notes, peer messages and infrastructure.
+- L7 ### T1 | Ascending energy law
+- L8 Status: Unconditional  
+- L9 SAM paired arithmetic. At y=(log X)^A, A>0 fixed, log E/log X → max(0,1−2/A) for any internal pairing through y with at most one omitted prime. The positive exponent persists on terminal log bands.  
+- L13 ### T2 | Signed product localization
+- L14 Status: Unconditional  
+- L15 SAM paired arithmetic, A>2. At σ tilted to mean (1−δ)log X the frequency π/log y loses O_A(log X/log³ y) in log modulus against the absolute product, smaller than the exponential tail cost on the log scale.  
+- L19 ### T3 | Macroscopic negative overlap
+- L20 Status: Unconditional  
+- L21 SAM ascending consecutive pairs. Between powers 2<A<B the normalized overlap sum divided by log X tends to 1/B−1/A. Maximum stage energy has exponent 1.  
+- L25 ### T3a | Late recovery
+- L26 Status: Open / Diagnostic  
+- L27 SAM arithmetic. For one fixed A>2 need limsup R_A/log X ≥ 1/2−1/A after the ascending prefix. Equivalence uses Foundations (17).  
+- L31 ### T4 | Peak coincides with endpoint
+- L32 Status: Unconditional  
+- L33 SAM finite observation, X=1024. First maximum k=85, E≈12.698648005919454. THREE_PREFIX1 COMPLETED with exact zero log ratio.  
+- L37 ### T5 | Moving prefix energy
+- L38 Status: Unconditional  
+- L39 SAM arithmetic, internally paired primes to y, log y=L^a, L=log X, fixed 0<a<1, u=L/log y. log E=L−2u(log u+loglog u−1+o(1)), also on terminal log band of length 3 ceil(u/(log u)^(3/2)).  
+- L43 ### T5a | Stationary frequency
+- L44 Status: Unconditional  
+- L45 SAM arithmetic under T5. With K(z)=log F(1−z/log y), K'(z*)=r/log y has solution z*=log u+loglog u−iπ+o(1) and K''(z*)~u for the shifted center r.  
+- L49 ### T5b | Peak separation
+- L50 Status: Unconditional  
+- L51 SAM arithmetic under T5. Exponential law of b(1−log p/log y) under tilted prime weights yields log modulus gap ≫u/b² away from ±π in scaled frequency up to fixed small unscaled frequency, b=Re z*.  
+- L55 ### T5c | Compact complex filter
+- L56 Status: Unconditional  
+- L57 SAM arithmetic under T5. Derivative of modulated uniform convolution kernel in the stated combination removes the conjugate saddle, yielding modulus asymptotic |F(s*)|/(|s*| log y √(2πu)).  
+- L61 ### T6 | Last-prime step decomposition
+- L62 Status: Unconditional  
+- L63 SAM consecutive pairs, X/2≤y<X. Signed prefix minus completed sum equals (π(x)−π(y))₊ through X. Prefix energy equals X^o(1) times the sum of completed energy and squared step norm C, with explicit bounds.  
+- L67 ### T6a | Cubic endpoint envelope
+- L68 Status: Unconditional  
+- L69 SAM arithmetic, 0<a<1. At y=X−X^a, limsup log Q/log X=max(γ,3a−2), γ=2Θζ−1, also for even prefix counts. Elementary prime pigeonholing suffices.  
+- L73 ### T6b | Overlap onset
+- L74 Status: Unconditional  
+- L75 SAM arithmetic. Final overlap limsup after division by log X is (3a−2−γ)₊/2. RH iff positive for a sequence approaching 2/3 from above, via Foundations (17).  
+- L79 ### T6c | Positive final recovery
+- L80 Status: Open / Diagnostic  
+- L81 SAM arithmetic. Establish a positive normalized limsup for the actual last pairs arbitrarily near a=2/3 from above.  
+- L85 ### T7 | One-sided single pair shell
+- L86 Status: Unconditional  
+- L87 SAM paired arithmetic. For Θζ>1/2 both signs of J=x/4 times deleted-minus-full energy on [x,2x] less 1/2 attain exponent Θζ in every X^(1±δ) shell, fixed 0<δ<1.  
+- L91 ### T7a | Pole preservation
+- L92 Status: Unconditional  
+- L93 SAM arithmetic. Mellin transform of J equals H(s)(2^(s−1)−1)/(s(s−1)ζ(s)) minus entire correction. All reciprocal poles in Re s>1/2 survive.  
+- L97 ### T7b | One-sided moment comparison
+- L98 Status: Unconditional  
+- L99 Analytic method applied to SAM. For any β₀ between 1/2 and Θζ, large real A yields displaced unique nearest pole at R<D<A−β₀. Complex moment dominates real moment and both gamma tails.  
+- L103 ### T7c | Pair availability
+- L104 Status: Unconditional  
+- L105 Classical prime counting applied to SAM. Central binomial estimates give θ(2n)−θ(n)≫n, ensuring a whole consecutive pair in (x/2,x] for large x.  
+- L109 ### T7d | Missing one-sided estimate
+- L110 Status: Open / Diagnostic  
+- L111 SAM arithmetic. Need J≤x^(1/2+o(1)) or its negative analogue throughout arbitrarily sparse fixed-width relative log shells.  
+- L115 ### T8 | Fixed-width one-sided criterion
+- L116 Status: Unconditional  
+- L117 SAM arithmetic. For Θζ>1/2 and 1/2<β₀<Θζ, both signs of J reach cX^β₀ on every sufficiently large [X,exp(W)X] for some fixed W. If attained take β₀=Θζ, if unattained take any W>0 at strict β₀.  
+- L121 ### T8a | Summable inverse ordinates
+- L122 Status: Unconditional  
+- L123 Analytic number theory. For fixed b>1/2, zeros with β≥b in a dyadic height block number O_b(T^(1−κ)), κ>0. Consequently high cancellation shifts have total length O_b(T^(−κ)).  
+- L127 ### T8b | Contour and smoothing
+- L128 Status: Unconditional  
+- L129 Analytic method. Selected lines avoid poles with reciprocal zeta cost exp(O(log² |t|)) at large height. Uniform convolutions of lengths h/n² allow exp(−c√(h|t|)) suppression with finite support.  
+- L133 ### T8c | Compact positive annihilator
+- L134 Status: Unconditional  
+- L135 SAM analytic arithmetic. Positive shifts of length π/γ with mass ratio exp(−βπ/γ) remove unwanted conjugate poles while preserving the lowest pair at a chosen real part.  
+- L139 ### T8d | Shrinking-window absolute test
+- L140 Status: Unconditional  
+- L141 SAM arithmetic. For β₀<Θζ above 1/2 and density saving κ below β₀, absolute J reaches X^β₀ in all log windows of width (log X)^(−α), α<κ/(1−κ), α>0.  
+- L145 ### T8e | Width versus edge
+- L146 Status: Unconditional  
+- L147 Analytic number theory. Elementary mollification allows κ<(2b−1)² at b∈(1/2,1). Hence the absolute test permits α/(1+α)<(2Θζ−1)² for Θζ>1/2.  
+- L151 ### T9 | Both signs on many sites
+- L152 Status: Unconditional  
+- L153 SAM arithmetic, Θζ>1/2. For 1/2<β₀<Θζ both signs of J_P and M_P reach x^β₀ on X^(1−o(1)) measure on suitable fixed multiplicative intervals, uniform in the pairing per interval. Includes integer counts for M_P.  
+- L157 ### T9a | One-prime deletion and exceptional sites
+- L158 Status: Unconditional  
+- L159 SAM arithmetic. Removing one large choice shifts M_P by one across the measurement band. An eventual one-sided square-root bound except X^(1−ε) sites on sparse expanding log intervals implies RH.  
+- L163 ### T10 | Adaptive tail invariance
+- L164 Status: Unconditional  
+- L165 SAM arithmetic. Holding paired products ≤X^δ fixed, 0<δ≤1, all larger pairings may vary by site. If Θζ>1/2 the deviation is ≤X^(Θζ−δ(Θζ−1/2)+o(1)), preserving both signs in T9.  
+- L169 ### T10a | Adaptive bracketing criterion
+- L170 Status: Unconditional  
+- L171 SAM arithmetic. For any B(x)→∞ require pq>B(x). RH iff each sufficiently large integer x admits separate upper and lower square-root-plus-o(1) estimates by two pairings. Absolute σ-weight contracts for every σ>1/2.  
+- L175 ### T10b | Open partner selection
+- L176 Status: Open / Diagnostic  
+- L177 SAM arithmetic. Construct the two bracketing choices in T10a or derive the corresponding one-sided sparse estimate in T10 directly.  
+- L181 ### T11 | Entire ascending profile
+- L182 Status: Unconditional  
+- L183 SAM consecutive paired primes. Uniformly in y≤X, E_X(V_y) log² X/X=C(X/y)+o(1), C(T)=T^(−1)∫₁^T B², B(t)=∫₁^t M_P(v)dv/v². Peak occurs at y comparable to X.  
+- L187 ### T11a | Strip bounds for the renewal argument
+- L188 Status: Unconditional  
+- L189 Analytic arithmetic. Elementary Euler inequality gives a log^(−12) strip, yielding every fixed inverse-log saving in M_P and the prime counting error against the logarithmic integral.  
+- L193 ### T11b | Boundary term in the positive inverse
+- L194 Status: Unconditional  
+- L195 SAM arithmetic. H=log y≥(log x)^(3/4), y≤x. The inverse-tail density satisfies u a(u)=1+∫_H^{u−H}a. Thus V_y(x)/x=B(x/y)/H+O(H^(−2)).  
+- L199 ### T11c | Uniform pointwise profile
+- L200 Status: Unconditional  
+- L201 SAM arithmetic. V_y(x)=(x/log x)(B(x/y)+o(1)) uniformly, by a small-cutoff counting tilt, inverse cancellation for large cutoffs, and decay of B.  
+- L205 ### T12 | Unique peak constant
+- L206 Status: Unconditional  
+- L207 SAM consecutive arithmetic. X/y→14.38554419942280220706… at every maximum. Leading coefficient of X/log² X is 0.48699933082076661080….  
+- L211 ### T12a | Global floor estimate
+- L212 Status: Unconditional  
+- L213 SAM arithmetic. For t≥1024, |B(t)|<0.56 by coprimality, the 2,3-smooth count and nonconstant paired quotient mass ≤exp(3/32)−1.  
+- L217 ### T12b | Finite profile scan
+- L218 Status: Unconditional  
+- L219 SAM arithmetic. |B(n)|<0.69 for 15≤n≤1024, one downward endpoint sign transition at [14,15], 80 bisections at 100 trits.  
+- L223 ### T12c | Native symbolic and sign results
+- L224 Status: Unconditional  
+- L225 SAM arithmetic. THREE_ROOT0 and THREE_ROOT1 returned exact nonzero expressions without signs. THREE_SIGN0 positive and THREE_SIGN1 negative, all COMPLETED, bracketing T* to width 10^(−20).  
+- L229 ### T13 | Universal maximizing stage
+- L230 Status: Unconditional  
+- L231 SAM arithmetic. The T12 peak and limiting ratio are uniform over all internal matching choices through y, even with singles. A straddling pair contributes total higher-order error O((1+log y)/y) summed over the straddlers.  
+- L235 ### T13a | Matching envelopes
+- L236 Status: Unconditional  
+- L237 SAM arithmetic. Across [15,128] the lower envelope is positive with minimum at 128 and the upper reaches 690/1001 at 15. For t≥128 the elementary smooth count gives |B|<0.69.  
+- L241 ### T14 | Four energies at the peak
+- L242 Status: Unconditional  
+- L243 SAM arithmetic. Switch the first two pairs and adjoin an unused pair in (X/2,X]. For 2X/35<y<X/2, y≥13, the four band energies have mixed contrast exactly −4R(X)/X, independent of y. At y=X/T* the leading band terms coincide.  
+- L247 ### T14a | Mixed contrast criterion
+- L248 Status: Unconditional  
+- L249 SAM arithmetic. Mixed dilation factors do not vanish on Re s>0. Raw contrast ≤X^(−1/2+o(1)) in magnitude is equivalent to RH, and a single sign bound on sparse expanding multiplicative intervals suffices.  
+- L253 ### T14b | Missing contrast estimate
+- L254 Status: Open / Diagnostic  
+- L255 SAM arithmetic. Derive the one-sided mixed energy bound from the four measurements without a completed M estimate.  
+- L259 ### T15 | Centered response at the maximizing ratio
+- L260 Status: Unconditional  
+- L261 SAM arithmetic. For y≥20 and T=T*, the translated overlap A/y has continuous prime model A₀/y=O(log^(−2)y), since its first coefficient D(T*)/2 vanishes.  
+- L265 ### T15a | Exact transform
+- L266 Status: Unconditional  
+- L267 SAM consecutive pairing. For Z=A−A₀, the transform equals W(s)P(s)/s + K(s)log((s−1)ζ(s)) plus holomorphic terms in Re s>1/2. K(1)=0 but K is nonzero as an entire function.  
+- L271 ### T15b | Every right-side zero detected
+- L272 Status: Unconditional  
+- L273 SAM arithmetic. Finite-order multiplier zeros cannot remove the logarithmic branch. For Θζ>1/2 each sign of Z has maximal exponent Θζ on every relative log shell, also at integer y. RH gives square-root plus ε.  
+- L277 ### T15c | Open one-sided response
+- L278 Status: Open / Diagnostic  
+- L279 SAM arithmetic. Bound one side of Z by y^(1/2+o(1)) on arbitrarily sparse relative log shells.  
+- L283 ### T16 | Two uncorrected energies
+- L284 Status: Unconditional  
+- L285 SAM arithmetic. At y=X/T* the absolute difference G of prefix energies of the first-pair switch has exact maximal exponent Θζ on every shell [X^λ,X], 0<λ<1. Includes the boundary and Θζ=1.  
+- L289 ### T16a | Stieltjes delay
+- L290 Status: Unconditional  
+- L291 SAM arithmetic. For F'=D/x², dG=h dF−2∑δ_{Tp}∫_p^{Tp}m(v/p)dF. Quadratic terms cancel exactly, h∼2B(T)x/log x and has O(x) octave variation.  
+- L295 ### T16b | Critical contraction
+- L296 Status: Unconditional  
+- L297 SAM arithmetic. Weighted interval increments with small endpoint allowance bound the delay by a factor q<1. The limiting integral quotient is below 0.6 even at α=1/2.  
+- L301 ### T16c | Sparse-shell forgetting
+- L302 Status: Unconditional  
+- L303 SAM arithmetic. The delay norm obeys a two-block contracting recursion, reducing a hypothetical exponent below Θζ to a smaller exponent for R even for Θζ=1.  
+- L307 ### T16d | Critical-line pole survives
+- L308 Status: Unconditional  
+- L309 SAM arithmetic. For consecutive tail the paired quotient near a nonreal critical zero equals ζ(2s)^(−1/2) times a nonvanishing holomorphic factor. This supplies the boundary lower bound when Θζ=1/2.  
+- L313 ### T16e | Integer and rational sampling
+- L314 Status: Unconditional  
+- L315 SAM arithmetic. O(1) oscillation over unit X intervals suffices for integer sampling. Fixed T=14 admits rational readouts and the same contraction.  
+- L319 ### T17 | Independent optimizations
+- L320 Status: Unconditional  
+- L321 SAM arithmetic. The difference of two independently maximized ascending energies retains the full Θζ shell exponent, including when only complete-pair stages are allowed.  
+- L325 ### T17a | All logarithmic orders of localization
+- L326 Status: Unconditional  
+- L327 SAM arithmetic. Maximizers lie within O_K(X/log^K X) of a common center X/S(1/log X) for every K, with S analytic near zero and S(0)=T*.  
+- L331 ### T17b | Absorbing optimizer motion
+- L332 Status: Unconditional  
+- L333 SAM arithmetic. With earlier norm N the common-center comparison error is O_K(NX^(1−α)/log^K X), absorbing variation losses in T16.  
+- L337 ### T18 | Spread over all pairings
+- L338 Status: Unconditional  
+- L339 SAM arithmetic. The nonnegative range W of optimal energy across matchings has exact Θζ shell exponent. W and the two-history difference are 2-Lipschitz.  
+- L343 ### T18a | Open peak stability estimate
+- L344 Status: Open / Diagnostic  
+- L345 SAM arithmetic. Bound W or the T17 difference by n^(1/2+o(1)) along sparse relative log shells. Mesh spacing of local square-root order suffices.  
+- L349 ### T19 | Pointwise spread exponent
+- L350 Status: Unconditional  
+- L351 SAM arithmetic. log W(X)/log X→Θζ on all real cutoffs. RH iff a square-root upper exponent holds on any unbounded subsequence. Inputs include same-run T21 and F22.  
+- L355 ### T19a | Universal floor
+- L356 Status: Unconditional  
+- L357 SAM arithmetic. Pairing primes from [0.8√X,0.9√X] deletes disjoint unit steps and forces W(X)≫√X/log² X.  
+- L361 ### T19b | Positive gain from a single pair
+- L362 Status: Unconditional  
+- L363 SAM arithmetic. For Θζ>1/2 the movable 5,q change gives W(X)≫X^((1−δ)β₀)/log X for fixed 0<δ<1 and β₀ sufficiently close to Θζ from below. The normalized reference kernel tends to a nonvanishing Mellin multiplier.  
+- L367 ### T19c | Power mesh for prime sampling
+- L368 Status: Unconditional  
+- L369 Analytic number theory. Same-run zero strip and density yield primes in [R,R+R^(1−κ)] for some κ>0 with prime logarithmic mass asymptotic to interval length.  
+- L373 ### T20 | Partner response spectrum
+- L374 Status: Unconditional  
+- L375 SAM arithmetic. For 0<d<e<1, largest positive optimized gain from pairing only 5 with X^d≤q≤X^e has exponent (1−d)Θζ at every X. Both unoptimized signs have that exponent.  
+- L379 ### T20a | Cross and quadratic envelope
+- L380 Status: Unconditional  
+- L381 SAM arithmetic. Z=X/(5q). Response bounded by O_ε(Z^(Θζ+ε)+Z^(2Θζ−1+2ε)/q), with main term −2 I_X(Z)/log X at reference or prescribed threshold.  
+- L385 ### T20b | Critical moment transfer
+- L386 Status: Unconditional  
+- L387 SAM arithmetic. The entire family of reference kernels allows uniform real-versus-displaced moment comparison down to Θζ=1/2. Power prime sampling preserves the forced signs.  
+- L391 ### T20c | Many partners and rational criterion
+- L392 Status: Unconditional  
+- L393 SAM arithmetic. Each raw sign reaches X^((1−d)Θζ−ε) at ≥X^(d−ε) partners. At y=n/14, d=1/2, e=3/4 a one-sided rational gain upper exponent 1/4 on arbitrary sparse n is equivalent to RH.  
+- L397 ### T20d | Bilinear estimate
+- L398 Status: Open / Diagnostic  
+- L399 SAM arithmetic. Bound the chosen sign of the T20c bilinear term by n^(1/4+o(1)) on an unbounded sequence. Quadratic term O(1) unconditionally.  
+- L403 ### T21 | Partner sweep including asymmetric extremes
+- L404 Status: Unconditional  
+- L405 Finite SAM arithmetic, n=2^16,2^18,2^20,2^22. Positive counts 70/510, 294/1296, 1129/3340, 4140/8643. Remaining signs negative. Maximum always at the smallest eligible q. Exact intervals and all extrema in the artifacts.  
+- L409 ### T21a | Direct endpoint checks
+- L410 Status: Unconditional  
+- L411 Finite SAM arithmetic. At n=65536 and q=1871,257 the two extremal histories agree entrywise with direct trit construction and both independently enclosed energy changes intersect the sweep intervals.  
+- L415 ### T22 | Integer peak inequality
+- L416 Status: Unconditional  
+- L417 SAM arithmetic. For d_{k,n}=2·5005·(14n)²∫_{k/n}^{(k+1)/n}u B(14u)du the two weighted dyadic lcm products satisfy (★) at every n iff RH. Passing on arbitrarily sparse [N,N+N/log log N] suffices.  
+- L421 ### T22a | Explicit critical margin
+- L422 Status: Unconditional  
+- L423 SAM arithmetic reduction. The peak multiplier satisfies 0<|K(s)|≤2B(14)/|s+2| for Re s≥1/2. The implication from RH yields |H(x)|≤0.35√x+1 for x≥56.  
+- L427 ### T22b | Consecutive violations
+- L428 Status: Unconditional  
+- L429 SAM arithmetic reduction. If Θζ>1/2 every sufficiently large [N,N+N/log log N] contains N^(1−ε) consecutive failures of (★) for each fixed ε>0.  
+- L433 ### T22c | Open exact comparison
+- L434 Status: Open / Diagnostic  
+- L435 SAM arithmetic. Establish both sides of (★) for unbounded test intervals of the stated lengths by direct arithmetic.  
+- L439 ### T23 | Small integer coverage
+- L440 Status: Unconditional  
+- L441 SAM finite arithmetic. All 56 positive integers through 56 satisfy (★) with unique largest normalized ratio at 8. THREE_LCMMARGIN COMPLETED, CERTIFIED_LOG_EVALUATION, negative upper bound.  
+- L445 ### T24 | Aggregate lcm product and bit tests
+- L446 Status: Unconditional  
+- L447 SAM profile arithmetic. Products of P_n²+Q_n² over [N,2N] compared with products of H_n P_n Q_n pass on RH (N≥56), eventually reverse otherwise. Binary rounded C_n has squared sum exponent 5+2Θζ.  
+- L451 ### T25 | Base-54 triangular inequality
+- L452 Status: Unconditional  
+- L453 SAM arithmetic. Put b_k=digits₅₄(lcm(1..k))−1, b₀=0, S_n=∑_{k<n}(b_k−2b_{⌊k/2⌋}), A_N=∑_{n≤N}S_n². Exponent 3+2Θζ. RH iff A_N<(N(N+1)/2)² at arbitrarily large N.  
+- L457 ### T25a | Rounding and critical upper bound
+- L458 Status: Unconditional  
+- L459 SAM arithmetic. |S_n−J(n)/log 54|≤2n and the implication from RH gives |J(n)|≤0.25n^(3/2)+2n+12 at n≥2. With the finite cases this gives S_n²<n³ for all n under RH.  
+- L463 ### T25b | Off-line lower clusters
+- L464 Status: Unconditional  
+- L465 SAM arithmetic. For 1/2<β₀<Θζ and ε>0, ≥N^(1−ε) consecutive sites in [N/2,N] have |J(n)/n|≫N^β₀ for all large N. Thus A_N≫N^(3+2β₀−ε).  
+- L469 ### T25c | Critical coefficient survival
+- L470 Status: Unconditional  
+- L471 SAM arithmetic. Under RH uniform frequency averaging on fixed-width log intervals gives A_N≫N⁴ and the T24 bit lower exponent.  
+- L475 ### T25d | Open base-54 estimate
+- L476 Status: Open / Diagnostic  
+- L477 SAM arithmetic. Obtain A_N<(N(N+1)/2)² on an unbounded sequence arithmetically.  
+- L481 ### T26 | Exact base-54 sweep
+- L482 Status: Unconditional  
+- L483 SAM arithmetic finite observation. S_n²<n³ and A_n<(n(n+1)/2)² at all 100000 tested positive sites. S_100000=228298, A_100000=550976641928320.  
+- L487 ### T27 | One bit per square-indexed sample
+- L488 Status: Unconditional  
+- L489 SAM arithmetic. e_j is parity of floor((j+1)/2+D_j/(64j)), D_j=b_{2j²}−2b_{j²}. RH iff the decoded integrated walk satisfies V_J≤∑j⁶ for all or arbitrarily large J.  
+- L493 ### T27a | No decoding ambiguity
+- L494 Status: Unconditional  
+- L495 SAM arithmetic. An elementary interval sieve gives |D_j−D_{j−1}|≤26j for j≥2. The encoded floors therefore advance by 0 or 1 at every step.  
+- L499 ### T27b | Critical sampling precision
+- L500 Status: Unconditional  
+- L501 SAM arithmetic. |S_{2J(J+1)}−128 Z_J|≤16J³+128∑j². Above the critical edge V_J has exponent 5+4Θζ.  
+- L505 ### T28 | Binary walk energy
+- L506 Status: Unconditional  
+- L507 SAM arithmetic. Step up on bit change and down otherwise. Squared-height sum U_J has pointwise exponent 4Θζ−1. RH iff U_J≤2J at arbitrarily large cutoffs, equivalently at every cutoff.  
+- L511 ### T28a | Two-sided exponent transfer
+- L512 Status: Unconditional  
+- L513 SAM arithmetic. V_J≤J⁶U_J and ψ error controls |s_j|≤1+|D_j|/(32j), giving the off-line exponent. U_J≥ceil(J/2) by parity.  
+- L517 ### T28b | Explicit weighted mean-square implication
+- L518 Status: Unconditional  
+- L519 Analytic implication for SAM arithmetic. RH implies ∫₂^X (ψ(v)−v)² v^(−3/2)dv≤50√X via Poisson zero summation and weighted L² control.  
+- L523 ### T28c | Disjoint square sampling
+- L524 Status: Unconditional  
+- L525 SAM arithmetic. On RH the RMS of D_j/(32j) is <0.51 through every J. Parity then gives U_J≤2J.  
+- L529 ### T29 | First 1024 bits
+- L530 Status: Unconditional  
+- L531 Finite SAM arithmetic. All decoded floors agree. V_1024=20099204725697056 against 169232969518850931200, U_1024=512 with no |s_j|>1 and both tests passed throughout.  
+- L535 ### T30 | The observed minimum must end
+- L536 Status: Unconditional  
+- L537 SAM arithmetic. Eventually U_J≥(1/2+c)J for some c>0, with both signs of walk height unbounded.  
+- L541 ### T30a | Recurrent excursions on the line
+- L542 Status: Unconditional  
+- L543 Analytic implication for SAM. Under RH every fixed positive and negative walk threshold has positive lower natural exceedance density. The trivial-zero term near log x=0 forces both signs after smoothing and recurrence.  
+- L547 ### T30b | Excursions beyond the line
+- L548 Status: Unconditional  
+- L549 SAM arithmetic. If Θζ>1/2 both signed integrated heights exceed constant multiples of j^(2+2β₀) along sequences for 1/2<β₀<Θζ, forcing arbitrarily high walks.  
+- L553 ### T31 | Fair-bit linear control
+- L554 Status: Unconditional  
+- L555 External probability control. For independent fair input bits, probability of U_J≤2J is exp(−Θ(J)) by visit counts and a prescribed alternating path.  
+- L559 ### T31a | Fair-bit integrated control
+- L560 Status: Unconditional  
+- L561 External probability control. For independent fair bits, probability of V_J≤∑j⁶ is exp(−Θ(J^(1/3))) by conditional block moments and a bounded integrated-walk construction.  
+- L565 ### T32 | Periodic binary condition
+- L566 Status: Unconditional  
+- L567 SAM arithmetic. With Q_j=64∑ℓ(k)³ for binary length ℓ, parity of floor(j/2+1/4+D_j/Q_j) agrees eventually with 0110 iff RH. One signed threshold D_j≤Q_j also suffices.  
+- L571 ### T32a | Upper digit implication
+- L572 Status: Unconditional  
+- L573 SAM arithmetic. On RH, integrated explicit-formula differencing yields D_j=O(j log² j), hence D_j/Q_j→0.  
+- L577 ### T32b | Many signed departures
+- L578 Status: Unconditional  
+- L579 SAM arithmetic. If Θζ>1/2 every [J^λ,J], 0<λ<1, has ≥J^(1−ε) departures of each directed threshold and ≥J^(2Θζ−1−ε) parity mismatches for all large J.  
+- L583 ### T33 | Slope control
+- L584 Status: Unconditional  
+- L585 External synthetic counterexample. floor(k/log 54±c k^β), 1/2<β<1, 0<c<1/4, has monotone unit jumps and correct slope beyond inverse-log precision. Its walk energy exponent is 4β−1.  
+- L589 ### T34 | Short word windows
+- L590 Status: Unconditional  
+- L591 SAM arithmetic. If Θζ>1/2 each late [J,J+J/log log J] has ≥J^(2Θζ−1−ε) template disagreements and agreements, plus ≥J^(1−ε) absolute threshold violations.  
+- L595 ### T35 | Two-step signed span
+- L596 Status: Unconditional  
+- L597 SAM arithmetic. Equality of bits distance two defines a defect. The signed defect span L_J satisfies log(1+L_J)/log J→2Θζ−1. On RH eventually no defects occur.  
+- L601 ### T35a | Missing arithmetic bound
+- L602 Status: Open / Diagnostic  
+- L603 SAM arithmetic. Derive subpower signed defect span on unbounded short windows or linear U_J on an unbounded sequence.  
+- L607 ### T36 | Phase readout at 1024 sites
+- L608 Status: Unconditional  
+- L609 Finite SAM arithmetic. All 1022 two-step comparisons are complements. First 16 bits 0110011001100110.  
+- L613 ### T36a | Integer phase sensitivity
+- L614 Status: Unconditional  
+- L615 External synthetic control. floor(k/4)+floor(k^(7/8)/8) gives equal endpoint corrections −6 at J=2^40 and 17J/16, with large negative changes at powers 80,120,160 as listed in T36.  
+
+## 66_RESULTS_INDEX.md
+Derivative separation and integer comparisons F47–48.
+- L1 # FOUR | Run 107
+- L3 Shared guide and index sources throughout: overview.md, gap.md, analytic_basis.md, READING_NOTES.md, index.py, SHA256SUMS. All section IDs refer to REPORT.md. outbox.jsonl preserves the same-run handoffs. F40–41 and F47–48 classify the dichotomies and equivalences. The F47–48 analytic basis is in analytic_basis.md and REPORT.md. All native tasks were ordinary submissions. The initial paired disk search stopped at a local assertion and is retained under F13.
+- L5 **F1 | Interior branch obstruction**  
+- L6 Status: Unconditional  
+- L7 SAM arithmetic. Fixed 0<t<1 has limsup energy exponent 1 by nonanalyticity at s=1.  
+- L11 **F2 | Full gamma moment law**  
+- L12 Status: Unconditional  
+- L13 SAM arithmetic. Fixed interior weights and each positive fixed derivative at 1 have energy exponent 1 uniformly over pairings.  
+- L17 **F3 | Projection invariance**  
+- L18 Status: Unconditional  
+- L19 SAM arithmetic. Subtracting any fixed finite endpoint derivative jet with arbitrary fitted coefficients preserves exponent 2Θ−1.  
+- L23 **F4 | Moving weight**  
+- L24 Status: Unconditional  
+- L25 SAM arithmetic. For 1/2≤t≤1 energy is X^o(1)[X^(2Θ−1)+X(1−t)^2] uniformly.  
+- L29 **F5 | Terminal recovery**  
+- L30 Status: Unconditional  
+- L31 SAM arithmetic. Overlap integral on [1−X^−α,1] divided by log X tends to (1−Θ−α)_+ for α>0.  
+- L35 **F6 | Pointwise recovery**  
+- L36 Status: Unconditional  
+- L37 SAM arithmetic. For δ=X^−α the scaled overlap δJ(1−δ) tends to one below the positive-exponent transition 1−Θ and zero above it.  
+- L41 **F7 | Energy polynomial roots**  
+- L42 Status: Unconditional  
+- L43 SAM arithmetic. Nearest root distance from 1 is X^(Θ−1+o(1)). For Θ<1 precisely one conjugate pair shrinks at power rate.  
+- L47 **F8 | Counting measure diagnostic**  
+- L48 Status: Unconditional  
+- L49 SAM arithmetic. Exact V,V′ and Gram data at t=1/2,1 and n=256,4096,65536,262144. All eight determinants positive. At 256 V′(1/2)=15/4 and det(1)=140407222. Native symbolic log COMPLETED.  
+- L53 **F9 | Independent closure**  
+- L54 Status: Open / Diagnostic  
+- L55 SAM arithmetic. Missing the F6 positive limsup near exponent 1/2, equivalently the F41 or F48 arithmetic upper bound at unbounded parameters.  
+- L59 **F10 | Slit expansion**  
+- L60 Status: Unconditional  
+- L61 SAM arithmetic. Uniformly in a complex tube, V_t=x(log x)^(−1−t)[H_t(1)/Γ(−t)+O(1/log x)]. At 1 the bank integral vanishes.  
+- L65 **F11 | Both root pairs**  
+- L66 Status: Unconditional  
+- L67 SAM arithmetic. Precisely one simple conjugate pair approaches each endpoint, no others in the tube. Radii asymptotic to √2 L/√X and L²√E_X(1)/(H_1(1)√X), L=log X.  
+- L71 **F12 | Ordinary root disks**  
+- L72 Status: Unconditional  
+- L73 SAM arithmetic. Five X from 256 to 1048576. Each endpoint bracket width 10^−10, counts 0 and 2. Last terminal lower endpoint 0.1422330694.  
+- L77 **F13 | Initial bracket failure**  
+- L78 Status: Open / Diagnostic  
+- L79 SAM arithmetic. First paired X=256 terminal unit disk empty. Initial fixed upper bracket caused an assertion and was replaced by expanding search.  
+- L83 **F14 | Paired root disks**  
+- L84 Status: Unconditional  
+- L85 SAM arithmetic. Consecutive pairs, five cutoffs. Each bracket width 10^−10 and counts 0,2. Terminal lower endpoints 1.0356821934 to 0.0998475136. Unit counts and degrees in paired.log.  
+- L89 **F15 | Real selector**  
+- L90 Status: Unconditional  
+- L91 SAM arithmetic. Unique local minimum near 1 with displacement asymptotic to −F L⁴/(X H_1(1)²) in multiplicative form. Derivative weighting inverted at log⁵ cost.  
+- L95 **F16 | Shell displacement**  
+- L96 Status: Unconditional  
+- L97 SAM arithmetic. For 0<λ<1, max n|b_n−1| over X^λ≤n≤X equals X^(Θ+o(1)). Paired boundary case completed in F17–19.  
+- L101 **F17 | Euler scaling**  
+- L102 Status: Unconditional  
+- L103 SAM arithmetic. At any critical zero, arbitrary varying pairing ratios on the 1/log X scale admit subsequential log kernels |k|≤1/2.  
+- L107 **F18 | Convolution cone**  
+- L108 Status: Unconditional  
+- L109 SAM arithmetic. Inverse Laplace of z^−m K(z), m≥1, cannot vanish on an interval. Cutoff primitives satisfy |F|≥Q/√2 including tangency.  
+- L113 **F19 | Boundary transfer**  
+- L114 Status: Unconditional  
+- L115 SAM arithmetic. In the Θ=1/2 case normalized Gaussian tests force paired G oscillation X^(1/2+o(1)) on every logarithmic shell, completing F16.  
+- L119 **F20 | Both signs at the critical boundary**  
+- L120 Status: Unconditional  
+- L121 SAM arithmetic. In the Θ=1/2 branch, uniform paired M,G,F and n(b_n−1) attain both signs at shell exponent 1/2. Uses Gevrey tests and smooth slit weight.  
+- L125 **F21 | Both signs in middle case**  
+- L126 Status: Unconditional  
+- L127 SAM arithmetic. For 1/2<Θ<1 gamma detection through a smoothed slit incurs k^−2. Both stationary signs reach exponent Θ.  
+- L131 **F22 | Density near 1**  
+- L132 Status: Unconditional  
+- L133 SAM arithmetic. Outside SAM, N(1−d,T)≪T^(6d)log^C T for 0≤d≤1/16 from a T² by T product.  
+- L137 **F23 | Coarse increment theorem**  
+- L138 Status: Unconditional  
+- L139 SAM arithmetic. D increments for h≥Y^(1−δ) equal smooth slit increments to h/log^K Y, any fixed K. Uses ../TWO/REPORT.md T21.  
+- L143 **F24 | One-sided stationary law**  
+- L144 Status: Unconditional  
+- L145 SAM arithmetic. Both signs of n(b_n−1) have shell exponent Θ even in case Θ=1 via coarse interpolation and phased integration by parts. Uses ../TWO/REPORT.md T21.  
+- L149 **F25 | Coarse absorption**  
+- L150 Status: Unconditional  
+- L151 SAM arithmetic. E(e^u)≪u^−K|f(u)|+∫v^−K|f(v)|dv+exp((1−c)u) for endpoint F in log variables. Uses ../TWO/REPORT.md T21.  
+- L155 **F26 | Actual midpoint**  
+- L156 Status: Unconditional  
+- L157 SAM arithmetic. Both signs of n Re(z_n−1) have shell exponent Θ for terminal energy roots. Integrated F25 absorbs midpoint error at Θ=1. Uses ../TWO/REPORT.md T21.  
+- L161 **F27 | Arithmetic counts**  
+- L162 Status: Unconditional  
+- L163 SAM arithmetic. Fixed ordinary t≥0 integer attracts four roots at primes and two otherwise. Paired extras at reduced pq/(p+q) identify each pair.  
+- L167 **F28 | Satellite pair**  
+- L168 Status: Unconditional  
+- L169 SAM arithmetic. Extra pair has t=r+a/L+(b+a±i|a|+o(1))/L². At a prime r, a=−r(r+1)log r.  
+- L173 **F29 | Integer copies**  
+- L174 Status: Unconditional  
+- L175 SAM arithmetic. At every fixed ordinary integer m≥1 two roots have radius X^(Θ−1+o(1)); a local zero can remove at most one pole order.  
+- L179 **F30 | Moving Euler saddle**  
+- L180 Status: Unconditional  
+- L181 SAM arithmetic. For m=L^(a+o(1)), 1/2<a<1, scaled compensated log tends to −C_a exp((iπ−w)/a) locally in the specified strip.  
+- L185 **F31 | Saddle measurement**  
+- L186 Status: Unconditional  
+- L187 SAM arithmetic. Gaussian inversion with sinc power gives shifted lower exponent 2(a−β) if β<a. Connects to ../TWO/REPORT.md T23.  
+- L191 **F32 | Growing weight rigidity**  
+- L192 Status: Unconditional  
+- L193 SAM arithmetic. Shifted subpower energy forces β≥max(a,Θ) and mζ′/ζ=o(L) on moving compact translates. Local principal parts cancel by Cauchy averaging. See ../TWO/REPORT.md T17, T19.  
+- L197 **F33 | Envelope characterization**  
+- L198 Status: Unconditional  
+- L199 SAM arithmetic. B(a) is exactly the shifted threshold and unshifted envelope exponent is 2B(a)−1. max(a,Θ)≤B(a)≤Θ+a(1−Θ).  
+- L203 **F34 | Individual lower exponent**  
+- L204 Status: Unconditional  
+- L205 SAM arithmetic. Every m=L^(a+o(1)), 0≤a<1 has liminf exponent ≥2max(a,Θ)−1. At a=0 the full limit is 2Θ−1.  
+- L209 **F35 | Every-sequence limsup**  
+- L210 Status: Unconditional  
+- L211 SAM arithmetic. For m=L^(a+o(1)) chosen at all large X, limsup exponent equals 2B(a)−1. Two-bound prefix interpolation and L¹ propagation with local zeros adapt ../TWO/REPORT.md T25–26.  
+- L215 **F36 | Growing prime distinction**  
+- L216 Status: Unconditional  
+- L217 SAM arithmetic. Uniform ordinary count 4 at primes, 2 otherwise in |t−m|<1/4 for m≤L^(1/2−ε), satellite shift −m(m+1)log m/L, integer pair at most exp(−c√(L log L)). Uses ../TWO/REPORT.md T21.  
+- L221 **F37 | Smooth moving exponent**  
+- L222 Status: Unconditional  
+- L223 SAM arithmetic. For m=L^(a+o(1)), 0≤a<1, exponential smoothing yields exact exponent 2max(Θ,a)−1. Raw vs smooth limsup difference 2(B(a)−max(Θ,a)) for a>0.  
+- L227 **F38 | Prime satellite transfer**  
+- L228 Status: Unconditional  
+- L229 SAM arithmetic. Smoothed count in |t−m|<1/4 is 4 if m+d prime, 2 otherwise when m² log m/L→d positive integer. Uses ../TWO/REPORT.md T21.  
+- L233 **F39 | Tuned double scale**  
+- L234 Status: Unconditional  
+- L235 SAM arithmetic. At a tuned bank zero with m+d prime, second pair m+(−d±id+o(1))/L and nearest pair X^(Θ−1+o(1)) with upper exp(−c L loglog L/log L). Uses ../TWO/REPORT.md T21.  
+- L239 **F40 | Critical crossover**  
+- L240 Status: Unconditional  
+- L241 SAM arithmetic. Dichotomy for m² log m/log X fixed in the limit: normalized smooth log energy diverges off line and otherwise has the F40 profile. F40a maximizer and plateau Ci(π/2), F40b phase estimate and F40c localization.  
+- L245 **F41 | Exact integer threshold**  
+- L246 Status: Unconditional  
+- L247 SAM arithmetic. N=Z+Σ A_j² against 2^(m²)Z, k=m³. Same fine profile as F40 by Riesz multiplier and integer grid. Any unbounded sequence with the inequality at a fixed positive limiting λ suffices.  
+- L251 **F42 | Seven direct grids and sign control**  
+- L252 Status: Unconditional  
+- L253 SAM arithmetic. Seven signed ratios below threshold, three unsigned above. Unsigned ratio ≫X/k². Native m=2 X=65536 exact differences from 16 negative and positive respectively, both COMPLETED.  
+- L257 **F43 | Powerful support and quotient inversion**  
+- L258 Status: Unconditional  
+- L259 SAM arithmetic. Exact recurrence using poly(m,log X) X^(2/3) integer operations, no prime source past √X.  
+- L263 **F44 | Larger quotient grids**  
+- L264 Status: Unconditional  
+- L265 SAM arithmetic. Five direct overlaps match N,Z exactly. Five additional signed grids below threshold, largest X=1073741824 with 65535 quotients.  
+- L269 **F45 | Positive localization**  
+- L270 Status: Unconditional  
+- L271 SAM arithmetic. In off-line branch both signs detected at any selected real part θ>1/2 via shifts of width O(m) and Gaussian tails. See ../THREE/REPORT.md T8a.  
+- L275 **F46 | Sparse integer nodes**  
+- L276 Status: Unconditional  
+- L277 SAM arithmetic. O(m³ log² m) rational readings rounded from Legendre sites suffice for a one-sided fixed threshold 2^(m²)x on squared positive-direction values.  
+- L281 **F47 | Arbitrarily slow site growth**  
+- L282 Status: Unconditional  
+- L283 SAM arithmetic. Even l, X=2^l, any w→∞ with w≤log l. One sign on w³+1 rational grid points with exact integer R-th root rounding suffices, even on an unbounded subsequence.  
+- L287 **F48 | One cutoff, two integer sums**  
+- L288 Status: Unconditional  
+- L289 SAM arithmetic. A²+B²<X D^(2l) for arbitrarily large w and arbitrarily large R at each such w iff RH. Floor √R resolves rate ties and the derivative separates conjugates. Iterated clipped exponent Θ.  
+- L293 **F49 | Sharp unsigned transition**  
+- L294 Status: Unconditional  
+- L295 SAM arithmetic. Sign-free F48 eventually passes for fixed w=2,…,9 and fails for fixed w≥10 by exact binomial comparison.  
+- L299 **F50 | Ten exact one-cutoff evaluations**  
+- L300 Status: Unconditional  
+- L301 SAM arithmetic. Ten signed rows below threshold; four unsigned above including (8,2),(9,2) where eventual unsigned behavior reverses. Largest X=2097152.  
+- L305 **F51 | Short prime mesh**  
+- L306 Status: Unconditional  
+- L307 Outside SAM. F23 applied to −ζ′/ζ gives prime gaps O(Y^(1−δ)) for some δ>0. Exploratory .99 exponent superseded by existential δ.  
+- L311 **F52 | Earlier two-sided compression**  
+- L312 Status: Unconditional  
+- L313 SAM arithmetic. Absolute signed-sum test via O(log³ X) original grid sites, Markov norm mesh and harmonic summation. F46 gives a one-sided alternative.  
+- L317 **F52a | Discarded prefix shortcut**  
+- L318 Status: Open / Diagnostic  
+- L319 SAM arithmetic. Raw X^d energy at moving m does not give the required control at shorter prefixes by monotonicity alone. F30–31 replace the real-zero counting attempt. F35 corrects the left boundary in the high-frequency transfer.  
+- L323 **F52b | Alternate stretched powers**  
+- L324 Status: Open / Diagnostic  
+- L325 SAM arithmetic. The exploratory R≈L/log²L and k≈L² design was superseded by F47 with k=l and R=ceil(l/w). No separate computation for the earlier scale.  
+- L329 **F40a | Maximizing phase**  
+- L330 Status: Unconditional  
+- L331 SAM arithmetic. For u=4α the first v>0 with v+arg(u+iv)=π maximizes the compensated Euler profile. −D′ decreases from 4/π to zero.  
+- L335 **F40b | Vertical estimate**  
+- L336 Status: Unconditional  
+- L337 SAM arithmetic. In the critical branch log|H_m|≤−m² Re E₁(4α+4it log m)/2+o(m²), |t|≤m⁴, with matching asymptotic near the first maximizing phase.  
+- L341 **F40c | Tilt localization**  
+- L342 Status: Unconditional  
+- L343 SAM arithmetic. The transform at the maximizing phase concentrates on log x near −D′(α)m² log m. Together with F40b this gives the sharp plateau Ci(π/2) for λ≥4/π in the critical branch.  
+- L347 ## Retained individual measurements and local controls
+- L349 **F8.1 | Gram n=256, t=1/2**  
+- L350 Status: Unconditional  
+- L351 SAM arithmetic. V=-161/16, derivative 15/4. Counting-measure Gram upper triangle (2938923/256, -36093/64, 4073/2), determinant 94459162383/4096.  
+- L355 **F8.2 | Gram n=4096, t=1/2**  
+- L356 Status: Unconditional  
+- L357 SAM arithmetic. V=-1319/16, derivative 90. Counting-measure Gram upper triangle (81979609/8, -3099142379/256, 474684327/32), determinant 357412009313584967/65536.  
+- L361 **F8.3 | Gram n=65536, t=1/2**  
+- L362 Status: Unconditional  
+- L363 SAM arithmetic. V=-46337/64, derivative 22559/16. Counting-measure Gram upper triangle (54225308148275/4096, -6190913696447/256, 11343799991373/256), determinant 1882451754919295438050631/1048576.  
+- L367 **F8.4 | Gram n=262144, t=1/2**  
+- L368 Status: Unconditional  
+- L369 SAM arithmetic. V=-149505/64, derivative 4987. Counting-measure Gram upper triangle (1096101149223401/2048, -1128890225676533/1024, 145478814138019/64), determinant 1282821286707857691081760863/1048576.  
+- L373 **F8.5 | Gram n=256, t=1**  
+- L374 Status: Unconditional  
+- L375 SAM arithmetic. V=-1, derivative 27. Counting-measure Gram upper triangle (1958, -4148, 80497), determinant 140407222.  
+- L379 **F8.6 | Gram n=4096, t=1**  
+- L380 Status: Unconditional  
+- L381 SAM arithmetic. V=-19, derivative 83. Counting-measure Gram upper triangle (316386, 95238, 32694177), determinant 10334909607678.  
+- L385 **F8.7 | Gram n=65536, t=1**  
+- L386 Status: Unconditional  
+- L387 SAM arithmetic. V=14, derivative 861. Counting-measure Gram upper triangle (78774217, -81622234, 17964261636), determinant 1408458455275888256.  
+- L391 **F8.8 | Gram n=262144, t=1**  
+- L392 Status: Unconditional  
+- L393 SAM arithmetic. V=24, derivative 2458. Counting-measure Gram upper triangle (696770451, -1549205548, 581754300777), determinant 402949168693625960123.  
+- L397 **F14.1 | Root brackets X=256**  
+- L398 Status: Unconditional  
+- L399 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (3301972583,6310907865), paired (3898502417,10356821934). Upper numerators one larger. Counts 0 then 2.  
+- L403 **F14.2 | Root brackets X=4096**  
+- L404 Status: Unconditional  
+- L405 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (1324842658,3880052943), paired (1379170255,5312245679). Upper numerators one larger. Counts 0 then 2.  
+- L409 **F14.3 | Root brackets X=65536**  
+- L410 Status: Unconditional  
+- L411 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (483572334,2459616655), paired (486889158,1974255518). Upper numerators one larger. Counts 0 then 2.  
+- L415 **F14.4 | Root brackets X=262144**  
+- L416 Status: Unconditional  
+- L417 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (281088447,1900548914), paired (281791302,1376294037). Upper numerators one larger. Counts 0 then 2.  
+- L421 **F14.5 | Root brackets X=1048576**  
+- L422 Status: Unconditional  
+- L423 SAM arithmetic. Lower numerators on scale 10¹⁰ at 0 and 1, ordinary (160178899,1422330694), paired (160316908,998475136). Upper numerators one larger. Counts 0 then 2.  
+- L427 **F42.1 | Colored m=2, X=16**  
+- L428 Status: Unconditional  
+- L429 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (1017895,1246910). Unscaled threshold 16. Direct and quotient integers agree.  
+- L433 **F42.2 | Colored m=2, X=256**  
+- L434 Status: Unconditional  
+- L435 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (1149905,17759010). Unscaled threshold 16. Direct and quotient integers agree.  
+- L439 **F42.3 | Colored m=2, X=65536**  
+- L440 Status: Unconditional  
+- L441 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (1901602,14937146756). Unscaled threshold 16. Direct and quotient integers agree.  
+- L445 **F42.4 | Colored m=3, X=19683**  
+- L446 Status: Unconditional  
+- L447 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (4579784,2315425439). Unscaled threshold 512. Direct and quotient integers agree.  
+- L451 **F42.5 | Colored m=4, X=65536**  
+- L452 Status: Unconditional  
+- L453 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (12306044,8353723326). Unscaled threshold 65536. Direct and quotient integers agree.  
+- L457 **F42.6 | Colored m=5, X=390625**  
+- L458 Status: Unconditional  
+- L459 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (168432556,94000723785). Unscaled threshold 33554432.  
+- L463 **F42.7 | Colored m=6, X=46656**  
+- L464 Status: Unconditional  
+- L465 SAM arithmetic. Floors of 10⁶ times signed and unsigned energy ratios (35321966,2205969269). Unscaled threshold 68719476736.  
+- L469 **F44.1 | Quotient m=2, X=16777216**  
+- L470 Status: Unconditional  
+- L471 SAM arithmetic. B=65536, powerful sites 8523, distinct quotients 8191, floor(10⁶ N/Z)=2647359.  
+- L475 **F44.2 | Quotient m=3, X=4782969**  
+- L476 Status: Unconditional  
+- L477 SAM arithmetic. B=28387, powerful sites 4502, distinct quotients 4373, floor(10⁶ N/Z)=53041748.  
+- L481 **F44.3 | Quotient m=2, X=1073741824**  
+- L482 Status: Unconditional  
+- L483 SAM arithmetic. B=1048576, powerful sites 69694, distinct quotients 65535, floor(10⁶ N/Z)=3309471.  
+- L487 **F44.4 | Quotient m=3, X=387420489**  
+- L488 Status: Unconditional  
+- L489 SAM arithmetic. B=531441, powerful sites 41694, distinct quotients 39365, floor(10⁶ N/Z)=278718555.  
+- L493 **F44.5 | Quotient m=4, X=16777216**  
+- L494 Status: Unconditional  
+- L495 SAM arithmetic. B=65536, powerful sites 8523, distinct quotients 8191, floor(10⁶ N/Z)=402001366.  
+- L499 **F50.1 | Twin w=2, R=2**  
+- L500 Status: Unconditional  
+- L501 SAM arithmetic. X=32. Floors of 10¹² times the signed and unsigned ratios to threshold are 5260726753 and 134970005456.  
+- L505 **F50.2 | Twin w=2, R=4**  
+- L506 Status: Unconditional  
+- L507 SAM arithmetic. X=1024. Floors of 10¹² times the signed and unsigned ratios to threshold are 30961956 and 3421149593.  
+- L511 **F50.3 | Twin w=2, R=8**  
+- L512 Status: Unconditional  
+- L513 SAM arithmetic. X=262144. Floors of 10¹² times the signed and unsigned ratios to threshold are 936 and 370107.  
+- L517 **F50.4 | Twin w=3, R=3**  
+- L518 Status: Unconditional  
+- L519 SAM arithmetic. X=1024. Floors of 10¹² times the signed and unsigned ratios to threshold are 152235374 and 17327574402.  
+- L523 **F50.5 | Twin w=3, R=6**  
+- L524 Status: Unconditional  
+- L525 SAM arithmetic. X=1048576. Floors of 10¹² times the signed and unsigned ratios to threshold are 23975 and 43734441.  
+- L529 **F50.6 | Twin w=6, R=3**  
+- L530 Status: Unconditional  
+- L531 SAM arithmetic. X=524288. Floors of 10¹² times the signed and unsigned ratios to threshold are 3436864 and 219776301701.  
+- L535 **F50.7 | Twin w=8, R=2**  
+- L536 Status: Unconditional  
+- L537 SAM arithmetic. X=131072. Floors of 10¹² times the signed and unsigned ratios to threshold are 24733615 and 4146187706921.  
+- L541 **F50.8 | Twin w=9, R=2**  
+- L542 Status: Unconditional  
+- L543 SAM arithmetic. X=524288. Floors of 10¹² times the signed and unsigned ratios to threshold are 6774970 and 10741048694569.  
+- L547 **F50.9 | Twin w=16, R=1**  
+- L548 Status: Unconditional  
+- L549 SAM arithmetic. X=131072. Floors of 10¹² times the signed and unsigned ratios to threshold are 30473616 and 335302895441992.  
+- L553 **F50.10 | Twin w=10, R=2**  
+- L554 Status: Unconditional  
+- L555 SAM arithmetic. X=2097152. Floors of 10¹² times the signed and unsigned ratios to threshold are 1785212 and 29054693444550.  

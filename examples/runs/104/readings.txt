@@ -1,0 +1,19 @@
+# Run 104. Search the engine and prior work selectively.
+# 01 | Current instrument (use this for all new work)
+volume ../../samcalc/samcalc_package/samcalc_v2_1.py
+# 02–03 | General numerical exploration and methods
+volume ../../output/SAMcalc_Random_20261225/REPORT.md
+volume ../../output/SAMcalc_Stress_II_20261225/REPORT.md
+# 04–08 | General benchmarks, exact checks, extreme values and balanced products
+volume ../../samcalc/samcalc_package/tests/benchmark_general/benchmark_general.py
+volume ../../output/SAMcalc_Random_20261225/exact.py
+volume ../../output/SAMcalc_Random_20261225/stress.py
+volume ../../output/SAMcalc_Stress_II_20261225/paths.py
+volume ../../output/SAMcalc_Stress_II_20261225/order.py
+# 09 | Transferable matrix elimination technique from Run 103
+volume ../Run_103/duck_run_20261226T001407Z/peers/TWO/paired.py
+# 10–11 | Reference examples of factored high-precision evaluation & ReceiptLog usage (technique only; not target topics)
+volume ../../samcalc/samcalc_package/tests/benchmark_rev6_kernel/benchmark_rev6_kernel.py
+volume ../../samcalc/samcalc_package/sam_gaussian_kernel.py
+# 12 | Legacy module for replay of earlier scripts only (do not use for new work)
+volume ../../samcalc/samcalc_package/samcalc.py

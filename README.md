@@ -4,6 +4,8 @@
 
 Both tools grew out of the Substrate Accumulation Model (SAM), a research project that asks how local interactions can store and transmit information. You can start with ordinary arithmetic.
 
+[Explore seven Duck runs and 64 manuscripts](examples/runs/README.md)
+
 ## Pick an edition
 
 | I want to… | Start here |

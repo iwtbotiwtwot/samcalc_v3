@@ -1,0 +1,31 @@
+# FOUR | Results by significance
+
+- F22. Perfect restored eight-bit code with a fixed action bit and two selectable phase predicates. One phase test fails at all horizons. perfect_reader.py/log, two_28_468.json, lower.py/log, twophase.py/log. Next optimize noisy physical routing.
+- F27. One arbitrary wrong bit including corner corrected with the minimum 12 answers, 20 turns achieved. robustfast.json, validate_lie.py/log, reroute.py/log. Next handle physical turn faults.
+- F28. Fixed F22 detector family needs 13 answers when the corner is fallible. fixed.cpp and fixed*.log, protect.py with robust.log, all_thirteen.py/log. Next identify a minimal extra predicate.
+- F29. Keeping robustall.json splits requires exactly 22 detector settings plus corner. Two 22-turn constructions. free_cover.py/log, predicate_cover.py/log and covered_route.py/log. Next vary the tree.
+- F24. At fixed eight-bit output, bounded phase error changes minimum turns from 6 to 8 to impossible, thresholds atan(1/3) and atan(1/2). angular.py/log, angleplan.py/log, angleverify.py/log, jitter.py/log. Next allow redundancy.
+- F25. Nine answers remove phase-angle measurement entirely. Eight turns and twice-action 28 jointly attained with dark flag and programmable action. pruned.py/log, pruned28.json, verify_short.py/log. Next correct a faulty answer.
+- F26. One adversarial wrong answer corrected with 11 detector bits plus trusted corner, hitting the sphere bound. lies.py, lie0fixed11.json, validate_lie.py/log. Next combine phase jitter with faults.
+- F19. Adaptive restored tile readout jointly minimizes worst turns (6) and twice-action (24), using ternary channels. ternarycost.py/log, coarse1.json, replay.py. Next allow turn faults.
+- F18. XYZXYZYY returns all 256 bytes intact and reads them with one corner bit, two phase trits and eight action trits. tile_reader.py/log, sequence.py/log, phase_lower.py/log, dark.py/log and simple.py/log. Next scan alternative closed loops.
+- F20. Fixed binary phase/action partitions reach 6 turns and twice-action 24. Only four action subsets permit six-turn adaptive readout. binary.cpp, bit1.log, bit4.log, tiny.py/log. Next reduce controller storage.
+- F21. Restoring six-turn adaptive tile tomography requires exactly eight fixed binary phase/action queries beyond one corner bit. Worst twice-action 24 simultaneously. readback.py/log, capbits1.json, bits.py/log. Next test redundancy against jitter.
+- F23. Restoring occupied bytes alone leaves six-turn minimum but lowers optimal twice-action to 20 with adjustable offsets. stable.py/log, stable_verify.py/log, globalcost.py/log. Next test compressed measurements.
+- F7. Arbitrary complex fields with a common reference yield equally spaced direct intensities for one complete quarter-turn group only. REPORT.md, quartets.py/log, primecheck.py/log. Next quantify the unavoidable spacing defect.
+- F4. Optimal one-ring readout, 90 classes for adjacent launch at n=4 and Euler construction for 4|n. REPORT.md, single.cpp/log and euler.py/log. Next classify all longer optima.
+- F17. One equality-pattern trit repairs arbitrary tie order in all 94,464 moving-wave records, and one bit cannot. ties_all.cpp/log, colors.py/log, codes.txt and trit_verify.py/log. Next minimize auxiliary encoder storage.
+- F16. On THREE dense records weak ranks need 12 sensors, strict sorting with arbitrary ties decodes from tick 33. ordinal.py, orders.cpp, rankverify.py/log, untied.cpp/log, erase.cpp/log. Next thin the layout at early times.
+- F15. Exact gain-uncertainty plateau from 2% through 2.5%. frontier.py/log and plateau.py/log. Maximal boundaries in plate_edges.py and plate_edges.log. Next test drift across multiple readings.
+- F13. Optimal independent multiplicative tolerance √1022/572 for the uniform adjacent-launch quadrature alphabet. gain_certificate.py/log, gain.py and optimize.py. Next couple gain and additive errors.
+- F14. With unknown common gain, optimal independent relative error is about 0.925874%. projective.py/log, projective_verify.py/log. Next map the remaining calibration frontier.
+- F9. Exact minimum span at unit decision gap for strong common reference and free fields, with unique reverse matching. REPORT.md, matching.py/log, span.py/log, exactspan.py/log. Next locate first matching transition.
+- F8. Exact strong-reference minimax ladder deviations L(L−1)/m for free fields and 288/m at L=16 for the adjacent launch. REPORT.md, defect.py/log. Next weaken the reference threshold.
+- F10. Max normalized direct gap 1/268 through W=2048 and local congruence criterion. spacing.cpp, spacing2048.log, checkspacing.py/log and congruence.py/log. Extension to W=4096 gives 8/2143, see high.log and coverage table. Next derive a global bound without a coefficient cutoff.
+- F12. Joint raw detector decoding reduces 16n−1 worst-error midpoint ties to the unavoidable one. receiver.py, tie.py/log, joint_test.py/log, reflected_test.py/log. Next study correlated channel errors.
+- F11. Tested table-free inverse and noise ties for the Euler receiver. receiver.py, receiver_test.py/log. Next compress joint inversion.
+- F5. Mixed block construction gives at least 2^k inequivalent optimal rings of length 4k. blocks.py and blocks.log. Next classify compatible block joins.
+- F6. One-ring unit reference plus adjacent unit launch has sharp single-intensity peak 320. cycle.cpp/log and direct.py/log. Next bound the peak for longer rings.
+- F3. Balanced quadrature achieves optimal 16n-level spacing at fixed ring weight norm for separated unit launches, n divisible by four, d odd. REPORT.md and balanced.py/log (n=4). Next classify non-coprime launch shifts.
+- F1. Minimum peak 250 for 64 distinct Gaussian integer intensities, fixed three-unit launch. REPORT.md, pack.cpp, pack.log, verify.py, verify.log. Next vary launch amplitudes.
+- F2. Reference removal and site alignment each reduce uniform information to 15/4 bits for this receiver. verify.log and *.return. Next distinguish unavoidable from wiring-dependent losses.

@@ -1,0 +1,1 @@
+At v=1/2 alternating defects j=0,1,2 give asymptotic offsets 4+4c, (14+16c)/3, (56+64c)/5. The third layout wins when c<−7/8. On opposite sides at −9/10 and −17/20 use n=1000 and compare j=1,2 by scale-adaptive Schur brackets.
