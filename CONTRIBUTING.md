@@ -9,6 +9,10 @@ Start with a question a new reader might ask. A clearer example, a reproducible 
 - Put runnable teaching examples in [examples](examples/). Include a question, command, expected answer and explanation.
 - Put background material in [docs](docs/). Define a technical word when you first use it.
 
+## Sharing contributions
+
+Contribute work you have the right to share under the [terms for that material](LICENSING.md). Identify any third-party material and include its source and applicable terms.
+
 ## Check a change
 
 From the repository root on Linux with Python 3.12, run

@@ -26,4 +26,4 @@ Sean Brady, *Foundations of SAM-Native Arithmetic*, Revision 5, December 26, 202
 
 ## Publication status
 
-This is a pre-release. The distribution license for the software and reuse terms for the manuscript are pending.
+This is a pre-release. The software uses Apache 2.0 and the manuscript uses CC BY 4.0. See the [reuse guide](../LICENSING.md).

@@ -9,6 +9,7 @@ description = "Duck Essential, Research and Native with SAMcalc"
 readme = "Duck/EDITIONS.md"
 requires-python = ">=3.12"
 dependencies = []
+license = {text = "Apache-2.0"}
 classifiers = ["Operating System :: POSIX :: Linux", "Programming Language :: Python :: 3"]
 
 [project.scripts]
@@ -20,6 +21,7 @@ samcalc = "duck_essential.calculator.samcalc_v3_0:main"
 
 [tool.setuptools]
 include-package-data = false
+license-files = ["LICENSE", "NOTICE", "LICENSES/*.txt"]
 packages = ["duck_essential", "duck_essential.calculator", "duck_essential.example"]
 
 [tool.setuptools.package-dir]

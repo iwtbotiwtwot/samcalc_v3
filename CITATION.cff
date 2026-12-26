@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite Duck and SAMcalc using this record. For a specific experiment, include the run number and commit."
+type: software
+title: "Duck and SAMcalc"
+authors:
+  - family-names: Brady
+    given-names: Sean
+repository-code: "https://github.com/iwtbotiwtwot/samcalc_v3"
+license: Apache-2.0

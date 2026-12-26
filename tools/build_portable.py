@@ -28,6 +28,10 @@ with tempfile.TemporaryDirectory() as tmp:
     staging = Path(tmp)
     with zipfile.ZipFile(wheel) as archive:
         archive.extractall(staging, [k for k in archive.namelist() if k.startswith("duck_essential/")])
+        for name in ("LICENSE", "NOTICE", "CC-BY-4.0.txt", "CC0-1.0.txt"):
+            member, = (k for k in archive.namelist()
+                       if ".dist-info/" in k and Path(k).name == name)
+            (staging / name).write_bytes(archive.read(member))
     for edition in ("Essential", "Research", "Native"):
         target = wheel.with_name(f"Duck-{edition}-{version}.pyz")
         (staging / "__main__.py").write_text(bootstrap.replace("EDITION", edition.lower()))
