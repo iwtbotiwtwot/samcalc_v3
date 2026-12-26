@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Offline test double. Speak the small subset of the CLI protocol Duck needs."""
+import json
+from pathlib import Path
+import sys
+
+from measure import compare, count
+
+args = sys.argv[1:]
+name = Path.cwd().name
+prompt = sys.stdin.read()
+print(json.dumps(dict(type="thread.started", thread_id="demo-" + name)))
+print(json.dumps(dict(type="turn.started")))
+if "===== READING =====" in prompt:
+    message = "READY"
+elif "===== TARGET =====" in prompt and not Path("REPORT.md").exists():
+    message = {"ONE": compare, "TWO": count}[name]()
+    Path("REPORT.md").write_text(message + "\n")
+    if Path("record").exists():
+        import subprocess
+        expression = "54 / 2" if name == "ONE" else "3 ** 4"
+        subprocess.run(["./calculate", expression], check=True, stdout=subprocess.DEVNULL)
+        title = "Opposite directions" if name == "ONE" else "All four-digit records"
+        subprocess.run(["./record", title, message, "--status", "finding", "--artifact",
+                        "REPORT.md", "--artifact", "calculations.jsonl"], check=True,
+                       stdout=subprocess.DEVNULL)
+else:
+    message = "Finished."
+Path(args[args.index("-o") + 1]).write_text(message)
+print(json.dumps(dict(type="item.completed", item=dict(id="1", type="agent_message", text=message))))
+print(json.dumps(dict(type="turn.completed", usage=dict(input_tokens=0, cached_input_tokens=0, output_tokens=0))))

@@ -1,0 +1,2969 @@
+#!/usr/bin/env python3
+"""GEN7 Duck.
+
+One command starts N Codex peers, gives them the same briefing, method and
+reading, opens one timed window on a target, lets them work and exchange
+notes, closes on time, and joins the peers' reports into one file.
+
+    duck -s 3000 -m 6.1 -e xhigh -p 4 -t target.md -r reading.txt \
+         -b briefing.md -M method.md
+
+The program is the lead: it adds only the mechanics of the run (folder,
+clock, notes, report file, the engine's menu). Everything else the peers are
+told comes from the operator's files, word for word.
+"""
+
+import argparse
+import datetime as dt
+import fnmatch
+import glob
+import hashlib
+import json
+import os
+import re
+import shlex
+import shutil
+import signal
+import subprocess
+import sys
+import threading
+import time
+from pathlib import Path
+
+VERSION = "7.5.3"
+
+NAMES = ["ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVEN", "EIGHT",
+         "NINE", "TEN", "ELEVEN", "TWELVE"]
+CONTROLLERS = [f"G6_{i:02d}" for i in range(1, 13)]
+EFFORTS = ["low", "medium", "high", "xhigh", "max", "ultra"]
+OPERATOR = "OPERATOR"
+PROGRAM = "PROGRAM"
+
+MIN_TURN = 20        # do not start a new turn with less than this left (s)
+IDLE_TURN = 45       # a continuation turn shorter than this counts as idle (s)
+MAX_FAILS = 5        # consecutive failed turns before a peer is left alone
+POLL = 0.5
+
+RUN_PREFIX = "duck_run_"            # the run's working folder, beside the operator's documents
+REPORT_PREFIX = "DUCK_REPORT_"      # the single combined report, beside the operator's documents
+NOTES_FILE = "READING_NOTES.md"     # each peer's own notes from the reading step, in its folder
+AGENTS_FILE = "AGENTS.md"           # the run's own AGENTS.md: the operator's file, copied into the run folder
+METHOD_FILE = "method.md"           # the usual name of the method; one beside the target and not given is pointed out
+ROOT_MARKER = ".duck_run"           # marks the run folder as the project, so Codex loads that AGENTS.md and no other
+
+CODEX = os.environ.get("DUCK_CODEX", "codex")
+MODELS_CACHE = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "models_cache.json"
+ENGINE_DEFAULT = os.environ.get(
+    "DUCK_ENGINE", "")
+ENGINE_CLI_MAX = 1500       # the standard window; also the longest the engine's own prepare command takes
+ENGINE_START_LIMIT = 330    # seconds allowed for the engine to come up (its own bound is 300)
+ENGINE_SLICE = os.environ.get("DUCK_ENGINE_SLICE", "sam-r3.slice")   # what the engine runs inside on this machine
+
+_print_lock = threading.RLock()   # re-entrant: Ctrl-C may print while a print is in progress
+
+
+def say(text=""):
+    with _print_lock:
+        print(text, flush=True)
+
+
+def die(text):
+    sys.exit("duck: " + text)
+
+
+def utc(epoch):
+    return dt.datetime.fromtimestamp(epoch, dt.timezone.utc).strftime("%H:%M:%S")
+
+
+def iso(epoch):
+    return dt.datetime.fromtimestamp(epoch, dt.timezone.utc).isoformat(timespec="seconds") if epoch else None
+
+
+def mmss(seconds):
+    seconds = max(0, int(seconds))
+    return f"{seconds // 60:02d}:{seconds % 60:02d}"
+
+
+def kb(n):
+    return f"{n / 1024:.1f} KB" if n < 1024 * 1024 else f"{n / 1024 / 1024:.1f} MB"
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def read_text(path):
+    try:
+        return Path(path).read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return ""
+
+
+def runner_identity():
+    """Which copy of this program is running: its file hash and, when it is under git, its commit."""
+    here = Path(__file__).resolve()
+    info = {"version": VERSION, "path": str(here), "sha256": sha256(here), "git_commit": None,
+            "changed_since_commit": None}
+    try:
+        git = ["git", "-C", str(here.parent)]
+        head = subprocess.run(git + ["rev-parse", "HEAD"], capture_output=True, text=True, timeout=10)
+        if head.returncode == 0:
+            info["git_commit"] = head.stdout.strip()
+            status = subprocess.run(git + ["status", "--porcelain", "--", "."], capture_output=True, text=True,
+                                    timeout=10)
+            info["changed_since_commit"] = bool(status.stdout.strip())
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+    return info
+
+
+# --------------------------------------------------------------------------
+# model and effort
+
+
+def load_models():
+    try:
+        data = json.loads(MODELS_CACHE.read_text())
+        return {m["slug"]: m for m in data.get("models", []) if "slug" in m}
+    except (OSError, ValueError, TypeError):
+        return {}
+
+
+def resolve_model(name, models):
+    """6.1 -> gpt-6.1-sol; terra -> gpt-6.1-terra; full names pass through."""
+    n = name.strip().lower()
+    if n.endswith((".md", ".txt")) or "/" in n:
+        die(f"-m takes a model, and '{name}' looks like a file. "
+            "The method file goes after -M (capital) or --method.")
+    if not models:                       # no model list on this machine: trust the name
+        return "gpt-6.1-sol" if n == "6.1" else n
+    candidates = [n, f"gpt-{n}", f"gpt-{n}-sol", f"gpt-6.1-{n}"]
+    for c in candidates:
+        if c in models:
+            return c
+    known = ", ".join(sorted(models))
+    die(f"'{name}' is not a model this Codex knows. Known: {known}")
+
+
+def check_effort(effort, model, models):
+    if effort not in EFFORTS:
+        die(f"'{effort}' is not an effort. Use one of: {', '.join(EFFORTS)}")
+    levels = [l.get("effort") for l in models.get(model, {}).get("supported_reasoning_levels", [])]
+    if levels and effort not in levels:
+        die(f"{model} does not offer effort '{effort}'. It offers: {', '.join(levels)}")
+
+
+# --------------------------------------------------------------------------
+# reading list
+
+
+HOW = re.compile(r"^(volume|data)(?:\s*[:=]\s*|\s+)(.+)$", re.IGNORECASE)
+
+
+def _list_entries(path):
+    """Read a file as a reading list: one path per line, each optionally starting with
+    'volume' (read for the target, with notes) or 'data' (read in full and kept in mind).
+    A line starting with # is ignored.
+    Returns (found, missing) with found = [(how or None, path)], or None when the file
+    is not readable text or has no entries."""
+    p = Path(path)
+    try:
+        if p.stat().st_size > 256 * 1024:
+            return None
+        lines = p.read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeDecodeError):
+        return None
+    entries = [l.strip() for l in lines if l.strip() and not l.strip().startswith("#")]
+    if not entries:
+        return None
+
+    def locate(text):
+        full = os.path.expanduser(text.strip().strip('"\''))
+        for base in (p.parent, Path.cwd()):          # beside the list first, then where duck was started
+            cand = full if os.path.isabs(full) else str(base / full)
+            if os.path.exists(cand) or glob.glob(cand, recursive=True):
+                return cand
+        return None
+
+    found, missing = [], []
+    for e in entries:
+        m = HOW.match(e)
+        hit = locate(m.group(2)) if m else None
+        if hit is not None:
+            found.append((m.group(1).lower(), hit))
+            continue
+        hit = locate(e)                               # no prefix (or a file whose own name starts with the word)
+        if hit is not None:
+            found.append((None, hit))
+        else:
+            missing.append(e)
+    return found, missing
+
+
+def _duck_output(path):
+    """True for files this program wrote on an earlier run (a run folder or a combined report)."""
+    p = Path(path)
+    return any(part.startswith(RUN_PREFIX) for part in p.parts) or fnmatch.fnmatch(p.name, REPORT_PREFIX + "*.md")
+
+
+def resolve_reading(tokens, given_separately):
+    """Files, folders, wildcards and list files -> (ordered files, how each is read, notes).
+
+    How a file is read is 'volume' or 'data'; 'data' unless a list line (or a
+    volume:PATH on the command line) says otherwise. A folder or wildcard never
+    pulls in the target, briefing, method or AGENTS.md (they are given separately), the
+    output of an earlier duck run, or this program's own files. A file named
+    outright is always taken."""
+    files, how_read, notes, seen = [], {}, [], set()
+    skipped = {"separate": [], "earlier": 0, "program": 0}
+    separate = {os.path.realpath(p) for p in given_separately if p}
+    program_dir = Path(__file__).resolve().parent
+
+    def add(path, named, how):
+        real = os.path.realpath(path)
+        if real in seen or not os.path.isfile(real):
+            return
+        if not named:
+            if real in separate:
+                skipped["separate"].append(Path(real).name)
+                return
+            if _duck_output(real):
+                skipped["earlier"] += 1
+                return
+            if Path(real).is_relative_to(program_dir):
+                skipped["program"] += 1
+                return
+        seen.add(real)
+        files.append(Path(real))
+        how_read[real] = how or "data"
+
+    def take_list(path, entries, depth, how):
+        found, missing = entries
+        if missing or not found:
+            die(f"the reading list {path} names " + (f"{len(missing)} path(s) that were not found:\n      "
+                + "\n      ".join(missing) if missing else "no files")
+                + "\n      A path in the list is taken from the list's own folder, or written in full."
+                + "\n      A line may start with 'volume' or 'data'.")
+        notes.append(f"{path} is a list of {len(found)} entries")
+        for entry_how, e in found:
+            expand(e, depth + 1, how=entry_how or how)
+
+    def expand(token, depth=0, named=True, how=None):
+        token = os.path.expanduser(token)
+        m = re.match(r"^(volume|data):(.+)$", token, re.IGNORECASE)
+        if m and depth == 0 and not os.path.exists(token):        # volume:PATH or data:PATH on the command line
+            how, token = m.group(1).lower(), os.path.expanduser(m.group(2))
+        if token.startswith("@"):
+            take_list(token[1:], _list_entries(token[1:]) or ([], []), depth, how)
+        elif os.path.isdir(token):
+            for root, dirs, names in os.walk(token):
+                dirs[:] = sorted(d for d in dirs if not d.startswith("."))
+                for n in sorted(names):
+                    if not n.startswith("."):
+                        add(os.path.join(root, n), False, how)
+        elif os.path.isfile(token):
+            # A text file named outright is a reading list when its lines are paths that exist.
+            is_list = depth == 0 and named and Path(token).suffix.lower() in ("", ".txt", ".list", ".lst")
+            entries = _list_entries(token) if is_list else None
+            if entries and entries[0] and len(entries[0]) >= len(entries[1]):
+                take_list(token, entries, depth, how)
+            else:
+                add(token, named, how)
+        else:
+            hits = sorted(glob.glob(token, recursive=True))
+            if not hits:
+                die(f"reading: nothing found at '{token}'")
+            for h in hits:
+                expand(h, depth + 1, named=False, how=how)
+
+    for t in tokens:
+        expand(t)
+    if skipped["separate"]:
+        notes.append("left out of the reading because they are not reading (target, briefing, method, AGENTS.md): "
+                     + ", ".join(sorted(set(skipped["separate"]))))
+    if skipped["earlier"]:
+        notes.append(f"left out of the reading: {skipped['earlier']} file(s) written by earlier duck runs")
+    if skipped["program"]:
+        notes.append(f"left out of the reading: {skipped['program']} file(s) of the duck program itself")
+    return files, how_read, notes
+
+
+LIGATURES = {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi", "\ufb04": "ffl",
+             "\ufb05": "st", "\ufb06": "st"}
+
+
+def measure_reading(files):
+    """Word counts for the reading, and the text of each PDF, page by page.
+
+    The program extracts PDF text once so that every peer can read and search it
+    without doing the extraction itself."""
+    tool = shutil.which("pdftotext")
+    info = {}
+    for f in files:
+        d = {"kind": "other", "words": None, "pages": None}
+        try:
+            if f.suffix.lower() == ".pdf":
+                d["kind"] = "pdf"
+                if tool:
+                    out = subprocess.run([tool, "-enc", "UTF-8", str(f), "-"], capture_output=True, timeout=600)
+                    text = out.stdout.decode("utf-8", "replace") if out.returncode == 0 else ""
+                    for joined, plain in LIGATURES.items():     # so that a search for "first" finds "\ufb01rst"
+                        text = text.replace(joined, plain)
+                    pages = text.split("\f") if text else []
+                    if pages and not pages[-1].strip():
+                        pages.pop()
+                    words = sum(len(page.split()) for page in pages)
+                    if words:                       # a scanned PDF gives no text: the peers open it directly
+                        d["pages"], d["words"] = pages, words
+            else:
+                data = f.read_bytes()
+                if b"\0" not in data[:65536]:
+                    d["kind"], d["words"] = "text", len(data.decode("utf-8", "replace").split())
+        except (OSError, subprocess.TimeoutExpired):
+            pass
+        info[str(f)] = d
+    return info
+
+
+def machine_skills(peers_dir):
+    """Codex skills installed on this machine that Codex would offer to a peer: the
+    user's own (~/.agents/skills, ~/.codex/skills) and any .agents/skills folder in
+    the folders above the peers. Skills that ship with Codex itself are not listed.
+    Returns [(name, path of its SKILL.md)]."""
+    codex_home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
+    places = [Path(os.environ.get("DUCK_SKILLS") or Path.home() / ".agents" / "skills"), codex_home / "skills"]
+    places += [d / ".agents" / "skills" for d in [peers_dir, *peers_dir.parents]]
+    found, seen = [], set()
+    for place in places:
+        try:
+            folders = sorted(d for d in place.iterdir() if not d.name.startswith("."))
+        except OSError:
+            continue
+        for folder in folders:
+            doc = folder / "SKILL.md"
+            if not doc.is_file():
+                continue
+            name = folder.name
+            lines = read_text(doc).splitlines()
+            if lines and lines[0].strip() == "---":            # the name Codex uses is in the file's header
+                for line in lines[1:40]:
+                    if line.strip() == "---":
+                        break
+                    m = re.match(r"^name:\s*(.+)$", line)
+                    if m:
+                        name = m.group(1).strip().strip("\"'") or name
+                        break
+            if name not in seen:
+                seen.add(name)
+                found.append((name, str(doc)))
+    return found
+
+
+# --------------------------------------------------------------------------
+# process control
+
+
+def _descendants(pid):
+    kids = {}
+    for d in os.listdir("/proc"):
+        if d.isdigit():
+            try:
+                with open(f"/proc/{d}/stat") as f:
+                    ppid = int(f.read().rsplit(")", 1)[1].split()[1])
+                kids.setdefault(ppid, []).append(int(d))
+            except (OSError, ValueError, IndexError):
+                pass
+    out, stack = [], [pid]
+    while stack:
+        for k in kids.get(stack.pop(), []):
+            out.append(k)
+            stack.append(k)
+    return out
+
+
+def kill_tree(proc):
+    """Stop a process and everything it started."""
+    pids = [proc.pid] + _descendants(proc.pid)
+    for sig, wait in ((signal.SIGTERM, 4.0), (signal.SIGKILL, 2.0)):
+        for p in pids:
+            try:
+                os.kill(p, sig)
+            except OSError:
+                pass
+        end = time.time() + wait
+        while time.time() < end:
+            if proc.poll() is not None and not any(os.path.exists(f"/proc/{p}") for p in pids[1:]):
+                return
+            time.sleep(0.1)
+
+
+# --------------------------------------------------------------------------
+# where each peer's own commands run (--resources)
+#
+# A peer is one Codex session, and everything it computes on its own runs as a child of that
+# session. With a resources file the session is started inside an allowance of processors and
+# memory, on this machine or on another one reached over ssh. Nothing else of the run moves:
+# the program, the clock, the notes, the folders, the engine and the report stay on this machine.
+# Without a resources file none of this code runs.
+
+HERE = "here"
+LOGIN_PROBE = "duck-login-check"        # a model name that does not exist (see codex_on)
+
+PROBE = r'''echo "home=$HOME"
+echo "host=$(hostname)"
+echo "online=$(cat /sys/devices/system/cpu/online)"
+echo "avail_kb=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo)"
+echo "now=$(date +%s.%N)"
+for t in systemd-run systemctl taskset bwrap rsync; do command -v $t >/dev/null 2>&1 || echo "missing=$t"; done
+for c in /sys/devices/system/cpu/cpu[0-9]*; do echo "core=${c##*/cpu} $(cat $c/topology/core_id 2>/dev/null)"; done
+awk '$3 == "fuse.sshfs" {print "mount=" $1 " " $2}' /proc/mounts
+for d in "$HOME"/.codex/skills/*/; do
+  [ -f "$d/SKILL.md" ] || continue
+  n=$(sed -n '2,40s/^name:[[:space:]]*//p' "$d/SKILL.md" | head -1)
+  echo "skill=${n:-$(basename "$d")}"
+done
+exit 0
+'''
+
+
+def cpu_list(text):
+    """'0-5,12-14' -> [0, 1, 2, 3, 4, 5, 12, 13, 14]"""
+    cpus = set()
+    for part in text.replace(" ", "").split(","):
+        if part:
+            low, _, high = part.partition("-")
+            cpus.update(range(int(low), int(high or low) + 1))
+    return sorted(cpus)
+
+
+def cpu_text(cpus):
+    """[0, 1, 2, 12] -> '0-2,12'"""
+    cpus, out, i = sorted(cpus), [], 0
+    while i < len(cpus):
+        j = i
+        while j + 1 < len(cpus) and cpus[j + 1] == cpus[j] + 1:
+            j += 1
+        out.append(str(cpus[i]) if i == j else f"{cpus[i]}-{cpus[j]}")
+        i = j + 1
+    return ",".join(out)
+
+
+def is_under(path, folder):
+    path, folder = str(path), str(folder).rstrip("/")
+    return path == folder or path.startswith(folder + "/")
+
+
+class Machine:
+    """A machine a peer's commands run on: this one, or another reached over ssh."""
+
+    def __init__(self, name, target=None, key=None, codex=None):
+        self.name, self.target, self.key, self.codex = name, target, key, codex
+        self.here = target is None
+        self.label = "this machine" if self.here else name
+        self.host = self.codex_note = ""
+        self.avail = 0
+        self.shared = self.mount = self.codex_home = None   # another machine: the folder both machines have
+        self.skills = []                                    # Codex skills installed there
+
+    def argv(self, command):
+        """A command for this machine, as it is started from here."""
+        if self.here:
+            return list(command)
+        ssh = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "-o", "ServerAliveInterval=15",
+               "-o", "ServerAliveCountMax=4"]
+        if self.key:
+            ssh += ["-i", self.key]
+        return ssh + [self.target, shlex.join(command)]
+
+    def call(self, command, timeout=60):
+        return subprocess.run(self.argv(command), capture_output=True, text=True, timeout=timeout)
+
+
+def allowance_argv(unit, allowance, life):
+    """Start what follows inside the allowance: these processors, this much memory and no swap.
+    A command that goes over the memory is ended by the system alone (the rest goes on), and
+    nothing in the allowance outlives `life` seconds, even if this program is gone by then."""
+    return ["systemd-run", "--user", "--scope", "--quiet", "--collect", "--unit", unit,
+            "-p", f"MemoryMax={allowance['bytes']}", "-p", "MemorySwapMax=0",
+            "-p", f"CPUQuota={len(allowance['cpus']) * 100}%", "-p", "OOMPolicy=continue",
+            "-p", "TimeoutStopSec=4", "-p", f"RuntimeMaxSec={life}",
+            "--", "taskset", "-c", cpu_text(allowance["cpus"])]
+
+
+def view_argv(m, cwd):
+    """On another machine: the shared folder at the path it has on this machine, so that every path
+    the program hands out means the same file there. That machine's own home is left out of view,
+    except Codex's own folder (its login and its session records)."""
+    top = "/" + Path(m.shared).parts[1]
+    view = ["bwrap", "--dev-bind", "/", "/", "--tmpfs", top]
+    if is_under(m.codex_home, top):
+        view += ["--bind", m.codex_home, m.codex_home]
+    return view + ["--bind", m.mount, m.shared, "--chdir", str(cwd), "--"]
+
+
+def load_resources(path, peer_names):
+    """Read a resources file: `machine NAME user@address [key=FILE] [codex=PATH]` lines and one
+    `PEER MACHINE PROCESSORS GIB` line for each peer."""
+    path = Path(path).resolve()
+    machines, peers = {HERE: Machine(HERE)}, {}
+    for n, raw in enumerate(read_text(path).splitlines(), 1):
+        w = raw.split("#", 1)[0].split()
+        if not w:
+            continue
+        where = f"{path.name}, line {n}"
+        if w[0].lower() == "machine":
+            extra = dict(x.split("=", 1) for x in w[3:] if "=" in x)
+            if len(w) < 3 or "@" not in w[2] or len(extra) != len(w) - 3 or set(extra) - {"key", "codex"}:
+                die(f"{where}: a machine line reads: machine NAME user@address key=FILE   (for example: "
+                    "machine i9 user@worker.example.org key=~/.ssh/id_i9)")
+            if w[1].lower() == HERE:
+                die(f"{where}: '{HERE}' always means this machine and needs no machine line")
+            key = os.path.expanduser(extra["key"]) if extra.get("key") else None
+            if key and not os.path.isfile(key):
+                die(f"{where}: key file not found: {key}")
+            machines[w[1]] = Machine(w[1], w[2], key, extra.get("codex"))
+        else:
+            name = w[0].upper()
+            try:
+                if len(w) != 4 or name not in NAMES:
+                    raise ValueError
+                cpus, gib = cpu_list(w[2]), float(w[3])
+                if not cpus or gib <= 0:
+                    raise ValueError
+            except ValueError:
+                die(f"{where}: a peer line reads: PEER MACHINE PROCESSORS GIB   (for example: ONE i9 0-5,12-14 8, "
+                    f"or THREE {HERE} 2-4,10-12 8)")
+            if name in peers:
+                die(f"{where}: {name} already has a line")
+            peers[name] = {"machine": w[1], "cpus": cpus, "gib": gib, "bytes": int(gib * 1024 ** 3), "cores": None}
+    for name, a in peers.items():
+        a["machine"] = HERE if a["machine"].lower() == HERE else a["machine"]
+        if a["machine"] not in machines:
+            die(f"{path.name}: {name} is placed on '{a['machine']}', and no machine line names it "
+                f"(this machine is '{HERE}')")
+    missing = [n for n in peer_names if n not in peers]
+    if missing:
+        die(f"{path.name} has no line for {', '.join(missing)}. Every peer of the run needs one.")
+    return {"file": path, "sha256": sha256(path), "machines": machines,
+            "peers": {n: peers[n] for n in peer_names}}
+
+
+def codex_on(m):
+    """The same Codex on another machine. Returns the line for the summary."""
+    try:
+        here = Path(shutil.which(CODEX)).resolve()
+        if not m.codex and is_under(here, m.shared):          # the very same file, in the shared folder
+            m.codex = str(here)
+            return "the same file as here, in the shared folder"
+        home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex").resolve()
+        version = subprocess.run([CODEX, "--version"], capture_output=True, text=True, timeout=30).stdout.strip()
+        if not m.codex:
+            if not (is_under(here, home) and here.parent.name == "bin"):
+                die(f"cannot tell where the same Codex is on {m.label}: here it is {here}. "
+                    f"Add codex=/its/path/there to the machine line.")
+            m.codex = m.codex_home + "/" + str(here.relative_to(home))
+            release = str(Path(m.codex).parents[1])
+            if m.call(["test", "-x", m.codex]).returncode != 0:   # that release is not there yet: copy it, once
+                say(f"Copying {version} to {m.label} (beside its own Codex, which is left as it is) ...")
+                ssh = "ssh -o BatchMode=yes" + (f" -i {shlex.quote(m.key)}" if m.key else "")
+                m.call(["mkdir", "-p", release])
+                copy = subprocess.run(["rsync", "-a", "-e", ssh, str(here.parents[1]) + "/", f"{m.target}:{release}/"],
+                                      capture_output=True, text=True, timeout=900)
+                if copy.returncode != 0:
+                    die(f"could not copy Codex to {m.label}: " + (copy.stderr.strip().splitlines() or ["no reason given"])[-1])
+        there = m.call([m.codex, "--version"]).stdout.strip()
+        if there != version:
+            die(f"Codex on {m.label} is '{there or 'not found'}' ({m.codex}) and here it is '{version}'. "
+                "The peers must all be the same Codex.")
+        # Is it signed in, and does the sign-in still work? `codex login status` says yes to a sign-in that has
+        # run out. Asking for a model that does not exist costs nothing and tells the two apart: a working
+        # sign-in is answered by the service, about the model; one that has run out fails before that.
+        ask = m.call(["sh", "-c", "cd /tmp && echo OK | " + shlex.join(
+            [m.codex, "exec", "--json", "--ephemeral", "--skip-git-repo-check",
+             "-m", LOGIN_PROBE, "-"])], timeout=120)
+        said = ""
+        for line in ask.stdout.splitlines():
+            try:
+                ev = json.loads(line)
+            except ValueError:
+                continue
+            if ev.get("type") in ("error", "turn.failed"):
+                said = str(ev.get("message") or (ev.get("error") or {}).get("message") or said)
+        if LOGIN_PROBE not in said:
+            said = said or (ask.stderr.strip().splitlines() or ["no answer"])[-1]
+            die(f"Codex on {m.label} did not get through to its service: {' '.join(said.split())[:300]}\n"
+                f"      If that is its sign-in, sign in there once. From a terminal on this machine:\n"
+                f"        {' '.join(shlex.quote(w) for w in m.argv([m.codex, 'login', '--device-auth'])[:-1])} -t "
+                f"{shlex.quote(m.target)} {shlex.quote(m.codex)} login --device-auth\n"
+                f"      It prints a web address and a code; the sign-in itself is done in a browser on any machine.")
+        return f"{version}, the same as here; signed in (asked the service)"
+    except (OSError, subprocess.TimeoutExpired) as e:
+        die(f"could not check Codex on {m.label} ({e!r})")
+
+
+def check_resources(res, out_dir, stamp, engine, add_dirs):
+    """Before anything is spent: every machine answers, has the processors and the memory, takes
+    the allowance, and (another machine) has the shared folder, the same clock and the same Codex."""
+    back = f"Leave --resources out to run every peer on this machine without limits, as before."
+    for m in sorted({a["machine"] for a in res["peers"].values()}, key=lambda n: n != HERE):
+        m = res["machines"][m]
+        mine = {n: a for n, a in res["peers"].items() if a["machine"] == m.name}
+        t0 = time.time()
+        try:
+            p = m.call(["sh", "-c", PROBE], timeout=45)
+        except (OSError, subprocess.TimeoutExpired) as e:
+            die(f"{m.label} does not answer ({e!r}). {back}")
+        t1 = time.time()
+        if p.returncode != 0:
+            die(f"{m.label} does not answer: " + (p.stderr.strip().splitlines() or ["no reason given"])[-1] + f"\n      {back}")
+        facts = {}
+        for line in p.stdout.splitlines():
+            k, _, v = line.partition("=")
+            facts.setdefault(k, []).append(v)
+        gone = [t for t in facts.get("missing", []) if t in ("systemd-run", "systemctl", "taskset")
+                or (not m.here and t in ("bwrap", "rsync"))]
+        if gone:
+            die(f"{m.label} lacks the program(s) the allowance is made with: {', '.join(gone)}")
+        m.host = facts["host"][0]
+        online = set(cpu_list(facts["online"][0]))
+        core = dict(c.split()[:2] for c in facts.get("core", []) if len(c.split()) >= 2)
+        taken = {}
+        for name, a in mine.items():
+            if not set(a["cpus"]) <= online:
+                die(f"{res['file'].name}: {name} is given processors {cpu_text(a['cpus'])}, and {m.label} has "
+                    f"{cpu_text(online)}")
+            for c in a["cpus"]:
+                if c in taken:
+                    die(f"{res['file'].name}: processor {c} of {m.label} is given to both {taken[c]} and {name}")
+                taken[c] = name
+            a["cores"] = len({core.get(str(c), str(c)) for c in a["cpus"]})
+        m.avail = int(facts["avail_kb"][0]) * 1024
+        total = sum(a["bytes"] for a in mine.values())
+        if total > m.avail * 9 // 10:
+            die(f"{m.label} has {m.avail / 1024 ** 3:.1f} GiB of memory free, and the peers placed on it are given "
+                f"{total / 1024 ** 3:g} GiB in all (at most 90% of what is free). Free some memory there, or lower "
+                f"the figures in {res['file'].name}.")
+        if not m.here:
+            off = float(facts["now"][0]) - (t0 + t1) / 2
+            if abs(off) > 2 + (t1 - t0) / 2:
+                die(f"the clock of {m.label} differs from this machine's by {off:+.0f} s. The window's clock and the "
+                    "times on the notes would not agree; set its clock first.")
+            m.codex_home = facts["home"][0] + "/.codex"
+            m.skills = [s.strip().strip("\"'") for s in facts.get("skill", []) if s.strip()]
+            for mount in facts.get("mount", []):                # an sshfs mount there of a folder here
+                source, _, point = mount.partition(" ")
+                folder = source.partition(":")[2].replace("\\040", " ").rstrip("/")
+                if folder and is_under(out_dir, folder) and len(folder) > len(m.shared or ""):
+                    m.shared, m.mount = folder, point.replace("\\040", " ")
+            if not m.shared:
+                die(f"{m.label} does not have this folder mounted: {out_dir}\n      A peer placed there works in the "
+                    "run folder over an sshfs mount of this machine's folder. None of its sshfs mounts holds it.")
+            needs = [("the engine", engine.root), ("the engine's Python", engine.python.parent.parent.resolve())] \
+                if engine else []
+            for what, path in needs + [("--add-dir", d) for d in add_dirs]:
+                if not is_under(path, m.shared):
+                    die(f"{what} ({path}) is outside the folder {m.label} shares with this machine ({m.shared}); "
+                        "a peer placed there could not reach it")
+            probe = out_dir / f".duck_link_{stamp}"             # the same file at the same path, both ways
+            token = hashlib.sha256(os.urandom(16)).hexdigest()
+            try:
+                probe.write_text(token)
+                reply = m.call(view_argv(m, out_dir) + ["sh", "-c", f"cat {shlex.quote(str(probe))} && "
+                               f"printf back > {shlex.quote(str(probe) + '.back')}"])
+                ok = reply.stdout == token and read_text(str(probe) + ".back") == "back"
+            except (OSError, subprocess.TimeoutExpired):
+                ok, reply = False, None
+            finally:
+                for f in (probe, Path(str(probe) + ".back")):
+                    f.unlink(missing_ok=True)
+            if not ok:
+                die(f"{m.label} cannot read and write {out_dir} at that same path: "
+                    + ((reply.stderr.strip().splitlines() or ["the file it saw was not the file written here"])[-1]
+                       if reply else "no answer"))
+            if engine:                                          # the project's Python must answer there as it does here
+                version = [engine.python, "--version"]
+                try:
+                    there = m.call(view_argv(m, out_dir) + [str(v) for v in version]).stdout.strip()
+                    here = subprocess.run(version, capture_output=True, text=True, timeout=30).stdout.strip()
+                except (OSError, subprocess.TimeoutExpired):
+                    there, here = "", "?"
+                if there != here:
+                    die(f"the engine's Python answers '{here}' here and '{there or 'nothing'}' on {m.label} "
+                        f"({engine.python}); a peer placed there could not use it or reach the engine")
+            m.codex_note = codex_on(m)
+        name, a = next(iter(mine.items()))                      # the allowance itself, tried for a moment
+        trial = allowance_argv(f"duck-{stamp}-check-{m.name}", a, 60) \
+            + ([] if m.here else view_argv(m, out_dir)) + ["true"]
+        try:
+            r = m.call(trial)
+        except (OSError, subprocess.TimeoutExpired) as e:
+            die(f"{m.label} did not take the allowance of {name} ({e!r})")
+        if r.returncode != 0:
+            die(f"{m.label} did not take the allowance of {name}: "
+                + (r.stderr.strip().splitlines() or ["no reason given"])[-1]
+                + ("\n      Run duck from your normal terminal." if m.here else ""))
+
+
+def release_allowances(run):
+    """End whatever of this run is still running inside a peer's allowance, on every machine used."""
+    res = run.cfg.get("resources")
+    for name in sorted({a["machine"] for a in res["peers"].values()}) if res else []:
+        try:
+            res["machines"][name].call(["systemctl", "--user", "stop", f"duck-{run.cfg['run_id']}-*.scope"], timeout=40)
+        except (OSError, subprocess.TimeoutExpired):
+            pass
+
+
+def runs_on(peer):
+    """One sentence for a peer: where its commands run and what they may use."""
+    a, m = peer.allowance, peer.machine
+    threads = len(a["cpus"])
+    size = (f"{a['cores']} cores ({threads} threads)" if a["cores"] and a["cores"] != threads else f"{threads} processors") \
+        + f" and {a['gib']:g} GiB of memory"
+    place = "this machine, the one the program runs on" if m.here else f"a second machine ({m.name})"
+    return f"Your commands run on {place}, inside an allowance that is yours alone: {size}."
+
+
+# --------------------------------------------------------------------------
+# peer-side helper scripts (written into each peer's folder)
+
+POST_SCRIPT = '''#!/usr/bin/env python3
+import json, sys, time
+NAME = {name!r}
+OUTBOX = {outbox!r}
+text = sys.stdin.read().strip() if sys.argv[1:] == ["-"] else " ".join(sys.argv[1:]).strip()
+if not text:
+    sys.exit('usage: ./post "a note for the other peers"   (or: ./post - <<EOF ... EOF for a long one)')
+with open(OUTBOX, "a") as f:
+    f.write(json.dumps({{"t": time.time(), "from": NAME, "text": text[:6000]}}) + "\\n")
+print("posted to the other peers")
+'''
+
+INBOX_SCRIPT = '''#!/usr/bin/env python3
+import json, os, sys
+SOURCES = {sources!r}
+CURSOR = {cursor!r}
+CLOCK = {clock!r}
+show_all = "--all" in sys.argv
+try:
+    seen = json.load(open(CURSOR))
+except Exception:
+    seen = {{}}
+try:
+    opens = json.load(open(CLOCK)).get("opens")
+except Exception:
+    opens = None
+notes = []
+for who, path in SOURCES.items():
+    try:
+        lines = open(path).read().splitlines()
+    except OSError:
+        lines = []
+    start = 0 if show_all else seen.get(who, 0)
+    for line in lines[start:]:
+        try:
+            notes.append(json.loads(line))
+        except ValueError:
+            pass
+    seen[who] = len(lines)
+notes.sort(key=lambda n: n.get("t", 0))
+for n in notes:
+    when = f"{{int(n['t'] - opens)}} s into the window" if opens else "before the window"
+    print(f"[{{n.get('from')}}, {{when}}] {{n.get('text')}}")
+if not notes:
+    print("no notes yet" if show_all else "no new notes")
+if not show_all:
+    json.dump(seen, open(CURSOR, "w"))
+'''
+
+CLOCK_SCRIPT = '''#!/usr/bin/env python3
+import json, time
+try:
+    c = json.load(open({clock!r}))
+except Exception:
+    c = {{}}
+now = time.time()
+if not c.get("opens"):
+    print("the window is not open yet")
+elif now < c["closes"]:
+    print(f"window open: {{int(c['closes'] - now)}} seconds remaining")
+elif now < c.get("grace_ends", 0):
+    print(f"window closed: {{int(c['grace_ends'] - now)}} seconds left to put REPORT.md in order")
+else:
+    print("the run is over")
+'''
+
+SEARCH_SCRIPT = r'''#!/usr/bin/env python3
+"""./search: find text in the reading files."""
+import bisect, re, sys
+FILES = @@FILES@@        # [name as listed, path of its searchable text or None, "pdf" | "text" | "other", the file]
+PAGE = re.compile(r"^===== page (\d+) =====$")
+LIMIT = 40
+USAGE = """usage:
+  ./search PHRASE          every place in the reading where PHRASE occurs (case and line breaks do not matter)
+  ./search -r REGEX        the same for a regular expression
+  ./search -f 03 PHRASE    only in the file whose name starts with 03 (also with -r)
+  ./search -p 03 57        print page 57 of file 03 as extracted text (PDFs)
+  ./search -l              list the reading files"""
+
+
+def load(path, paged):
+    """Every line of a file as (page or None, line number, text)."""
+    rows, page, n = [], None, 0
+    for line in open(path, encoding="utf-8", errors="replace"):
+        m = PAGE.match(line.strip()) if paged else None
+        if m:
+            page, n = int(m.group(1)), 0
+            continue
+        n += 1
+        rows.append((page, n, line.rstrip("\n")))
+    return rows
+
+
+def pick(prefix):
+    hits = [f for f in FILES if f[0].startswith(prefix)]
+    if len(hits) != 1:
+        sys.exit("no single reading file starts with " + repr(prefix) + " (./search -l lists them)")
+    return hits[0]
+
+
+def search(pattern, only):
+    shown = total = 0
+    counts, skipped = [], []
+    for name, path, kind, _ in FILES:
+        if only and not name.startswith(only):
+            continue
+        if not path:
+            skipped.append(name)
+            continue
+        rows = load(path, kind == "pdf")
+        starts, parts, pos = [], [], 0
+        for _, _, text in rows:
+            t = " ".join(text.split())
+            starts.append(pos)
+            parts.append(t)
+            pos += len(t) + 1
+        blob = " ".join(parts)
+        hits = 0
+        for m in pattern.finditer(blob):
+            hits += 1
+            if shown < LIMIT:
+                shown += 1
+                page, n, _ = rows[bisect.bisect_right(starts, m.start()) - 1]
+                a, b = max(0, m.start() - 110), min(len(blob), m.end() + 110)
+                where = ("p." + str(page) + " line " + str(n)) if page else ("line " + str(n))
+                print(name + "  " + where + ": ..." + blob[a:b] + "...")
+        if hits:
+            counts.append(name + " " + str(hits))
+        total += hits
+    if not total:
+        print("no hits" + (" in the files that can be searched" if skipped else ""))
+    else:
+        print("hits by file: " + "; ".join(counts))
+        if total > shown:
+            print("shown: the first " + str(shown) + " of " + str(total) + ". Narrow the phrase, or use -f.")
+    if skipped:
+        print("not searchable as text (open them directly): " + ", ".join(skipped))
+
+
+def main():
+    a = sys.argv[1:]
+    if a == ["-l"]:
+        for name, path, kind, source in FILES:
+            if not path:
+                print(name + "  (" + kind + ", not searchable as text)  " + source)
+            elif kind == "pdf":
+                rows = load(path, True)
+                print(name + "  (pdf, " + str(max([r[0] or 0 for r in rows] or [0])) + " pages; text: " + path + ")")
+            else:
+                print(name + "  (text, " + str(len(load(path, False))) + " lines)")
+        return
+    if len(a) == 3 and a[0] == "-p" and a[2].isdigit():
+        name, path, kind, source = pick(a[1])
+        if kind != "pdf" or not path:
+            sys.exit(name + " has no pages as extracted text; open it directly: " + source)
+        lines = [text for page, _, text in load(path, True) if page == int(a[2])]
+        print("\n".join(lines) if lines else "no page " + a[2] + " in " + name)
+        print("[" + name + " page " + a[2] + ", as extracted text. The page itself is in " + source + "]")
+        return
+    only, regex = None, False
+    while a and a[0] in ("-f", "-r"):
+        if a[0] == "-f":
+            if len(a) < 2:
+                sys.exit(USAGE)
+            only, a = pick(a[1])[0], a[2:]
+        else:
+            regex, a = True, a[1:]
+    if not a:
+        sys.exit(USAGE)
+    text = " ".join(a)
+    try:
+        pattern = re.compile(text if regex else " ".join(re.escape(w) for w in text.split()), re.IGNORECASE)
+    except re.error as e:
+        sys.exit("not a valid regular expression: " + str(e))
+    search(pattern, only)
+
+
+main()
+'''
+
+NATIVE_SCRIPT = r'''#!/usr/bin/env python3
+"""./native: this peer's line to the native engine."""
+import hashlib, json, os, subprocess, sys
+SAM = @@SAM@@
+RUN = @@RUN@@
+NAME = @@NAME@@
+CONTROLLER = @@CONTROLLER@@
+BINDING = @@BINDING@@
+USAGE = """usage:
+  ./native submit TASK.json   send a task to the engine and print its answer
+  ./native returns            list every result so far (all peers), oldest first
+  ./native show KEY           print one result (add --full for every field)
+  ./native binding            print this run's source_binding
+  ./native status             one line on the engine's state"""
+
+
+def sha(path):
+    return hashlib.sha256(open(path, "rb").read()).hexdigest()
+
+
+def submit(path):
+    task = json.load(open(path))
+    if not isinstance(task, dict):
+        sys.exit("a task is one JSON object")
+    filled = []
+    for key, value in (("controller", CONTROLLER), ("target_id", "PARENT"), ("source_binding", BINDING)):
+        if key not in task:
+            task[key] = value
+            filled.append(key)
+    if task.get("kind") == "native" and isinstance(task.get("payload"), dict) \
+            and "source_binding" not in task["payload"]:
+        task["payload"]["source_binding"] = task["source_binding"]
+        filled.append("payload.source_binding")
+    if task.get("kind") == "gen6_job" and task.get("job_path"):
+        job_path = os.path.abspath(task["job_path"])
+        task["job_path"] = job_path
+        if "job_sha256" not in task:
+            job = json.load(open(job_path))
+            changed = False
+            for key, value in (("source_binding", task["source_binding"]),
+                               ("law_namespace", task["source_binding"].get("law_namespace"))):
+                if key not in job and value is not None:
+                    job[key] = value
+                    changed = True
+                    filled.append("job." + key)
+            if changed:
+                json.dump(job, open(job_path, "w"), indent=1)
+            task["job_sha256"] = sha(job_path)
+            filled.append("job_sha256")
+    out = os.path.abspath(os.path.splitext(path)[0] + ".submitted.json")
+    json.dump(task, open(out, "w"), indent=1)
+    reply = subprocess.run([SAM, "duck", "submit", "--run", RUN, "--file", out, "--peer", NAME],
+                           capture_output=True, text=True)
+    if filled:
+        print("filled in: " + ", ".join(filled) + "  (the task as sent: " + out + ")")
+    answer = reply.stdout.strip()
+    if not answer:                      # the engine's command itself failed: show its last line, not a traceback
+        tail = [l for l in reply.stderr.splitlines() if l.strip()]
+        answer = "the engine did not take the request: " + (tail[-1].strip() if tail else "no answer")
+    print(answer)
+    try:
+        status = json.loads(reply.stdout).get("status")
+    except ValueError:
+        status = None
+    if status == "ACCEPTED":
+        print("ACCEPTED means admitted, not computed. The result arrives as a return: ./native show "
+              + str(task.get("key")))
+    elif status == "PENDING":
+        print("PENDING: the engine has not answered yet. Check ./native returns before sending anything twice.")
+
+
+def returns():
+    folder = os.path.join(RUN, "native_returns")
+    rows = []
+    for name in os.listdir(folder) if os.path.isdir(folder) else []:
+        path = os.path.join(folder, name)
+        try:
+            rows.append((os.path.getmtime(path), path, json.load(open(path))))
+        except (OSError, ValueError):
+            pass
+    return sorted(rows, key=lambda r: r[0])
+
+
+BOOKKEEPING = ("implementation", "portable_bundle", "request", "native_payload")
+
+
+def slim(value, left_out):
+    """The return without code-file hashes, the portable copy of the result, and echoes of the input."""
+    if isinstance(value, dict):
+        out = {}
+        for k, v in value.items():
+            if k in BOOKKEEPING and v not in (None, {}, []):
+                left_out.add(k)
+            else:
+                out[k] = slim(v, left_out)
+        return out
+    if isinstance(value, list):
+        return [slim(v, left_out) for v in value]
+    return value
+
+
+def main():
+    a = sys.argv[1:]
+    if len(a) == 2 and a[0] == "submit":
+        submit(a[1])
+    elif a == ["returns"]:
+        rows = returns()
+        for _, path, r in rows:
+            error = r.get("error")
+            print(" | ".join(str(x) for x in (r.get("key"), r.get("status") or r.get("kind"), r.get("authored_by"),
+                  r.get("operation"), ("error: " + " ".join(str(error).split())[:160]) if error else "")))
+        if not rows:
+            print("no returns yet")
+    elif len(a) in (2, 3) and a[0] == "show" and a[2:] in ([], ["--full"]):
+        hits = [(path, r) for _, path, r in returns() if r.get("key") == a[1]]
+        if not hits:
+            sys.exit("no return with key " + a[1] + " yet (./native returns lists what has arrived)")
+        path, r = hits[-1]
+        full = a[2:] == ["--full"]
+        left_out = set()
+        text = json.dumps(r if full else slim(r, left_out), indent=1)
+        print(text[:12000])
+        if len(text) > 12000:
+            print("... cut at 12000 characters")
+        if left_out:
+            print("left out of this view (bookkeeping and copies of your own input): " + ", ".join(sorted(left_out))
+                  + ". ./native show " + a[1] + " --full prints everything.")
+        print("the whole return is the file " + path)
+        if r.get("record_file"):
+            print("full record: " + str(r["record_file"]))
+    elif a == ["binding"]:
+        print(json.dumps(BINDING, indent=1))
+    elif a == ["status"]:
+        def there(name):
+            return os.path.exists(os.path.join(RUN, name))
+        if there("RUNTIME_RESULT.json") or there("COMPLETE.json") or there("FINALIZATION_RESULT.json"):
+            print("the engine has finished; nothing more is admitted")
+        elif there("ROUND1_ADMISSION_CLOSED.json"):
+            print("admission is closed; tasks admitted earlier may still be finishing")
+        elif there("ROUND1_START.json"):
+            print("the engine is live and admitting tasks")
+        else:
+            print("the engine has not started yet (it starts when the window opens)")
+    else:
+        sys.exit(USAGE)
+
+
+main()
+'''
+
+
+# --------------------------------------------------------------------------
+# the native engine behind the capability menu
+
+ENGINE_NOTE = r'''# The native engine in this run
+
+This note is written by the program that runs the window. It says how the engine is reached in
+this run. The mathematics of each operation is in the engine's own contracts.
+
+Engine: @@LABEL@@, installed at @@ROOT@@.
+Menu: @@MENU_NAME@@ in this folder (@@MENU_DESC@@).
+
+The menu is part of the required reading of this run, and the engine is available to every peer
+for the whole window.
+
+## When it is live
+
+The engine starts when the window opens and stops admitting tasks when the window closes.
+Each peer is bound to one of its controllers. `./native status` says in one line where it stands.
+
+## Sending a task
+
+Write the task as a JSON file in your own folder, then:
+
+    ./native submit my_task.json
+
+`./native` fills in your controller, `target_id` and this run's `source_binding` when you leave
+them out, and prints the engine's answer:
+
+- ACCEPTED: admitted. It is not yet computed. The result arrives as a return.
+- REJECTED: refused at admission, with the reason. Nothing ran.
+- PENDING: no answer within ten seconds. Look at `./native returns` before sending anything twice.
+
+`./native returns` lists every return so far, from every peer. `./native show KEY` prints one,
+without the engine's code hashes and the copies of the input (`--full` prints every field).
+You may read and build on any peer's return.
+
+This run's source_binding (`./native binding` prints it):
+
+```json
+@@BINDING@@
+```
+
+## Task forms
+
+One operation from the menu:
+
+```json
+@@NATIVE_EXAMPLE@@
+```
+
+The payload is the operation's own, as its contract states it. Most contracts take
+`source_binding`, `precision_bits` and `data`; `./native` adds the source_binding to the payload
+when it is absent.
+
+A program of several operations (`kind` `gen6_job`). The task names a job file:
+
+```json
+{"kind": "gen6_job", "key": "ONE_PROGRAM_1", "purpose": "why", "job_path": "my_job.json"}
+```
+
+A complete job file:
+
+```json
+@@JOB_EXAMPLE@@
+```
+
+`./native` adds `law_namespace` and `source_binding` to the job file when they are absent, and the
+file's sha256 to the task. `sources` are the files the operands come from, each with its `path` and
+`sha256`. Inside a payload, `{"$source": true}` stands for the bound source and
+`{"$step": "id", "path": [...]}` for a value from an earlier step. A step's `checks` may also test
+a returned value, for example `{"predicate": "exact_equal", "path": ["closed"], "value": true}`.
+A recipe embedded in a program is wrapped as `{"$literal": recipe}`.
+
+Reusable methods: `GEN5_METHOD_ADMIT` takes `data.recipe` (schema `GEN5_METHOD_RECIPE_V1`);
+`GEN5_METHOD_COMPILE` takes the admitted method's `result_ref` as `method_ref` with its inputs;
+`GEN5_METHOD_EXECUTE` takes the compile output as `compiled_ref`. A recipe cannot nest
+METHOD_EXECUTE.
+
+The engine's constructions (`kind` `gen6_construct`, with a `construction` name) and continuations
+(`gen6_reservoir`, `gen6_resume`) are also admitted; their shapes are in the engine's code and
+contracts.
+
+## Rules the engine enforces
+
+- Every task needs a `key` no task has used before, a `purpose`, and a source_binding.
+- You submit only for your own controller.
+- `"because": ["KEY", ...]` names completed results that prompted a task. A payload may bind an
+  earlier result with `{"$result": "KEY", "path": [...]}`.
+- A failed task stays on the record. Send the corrected task under a new key.
+- `"supersedes": "OLD_KEY"` may be added only when the new task replaces a first attempt of your own
+  that was admitted, has returned FAILED, and was not declared as a control. A task refused at
+  admission (REJECTED) has no return and cannot be superseded: send the corrected task under a new
+  key without `supersedes`. A control is not superseded, a completed task is not superseded, a
+  first attempt is superseded once, and the superseding task is not itself a control.
+- A task that needs more than about 256 MiB declares `"estimated_memory_bytes"`. In this run the
+  engine has about @@ROOM@@ GiB of working room in total, across all peers.
+
+## Declaring a control
+
+A control is a task you expect not to complete in the ordinary way. It says so in the task, beside
+`key`. The engine checks the declaration at admission and refuses a task whose declaration is not
+in one of these forms:
+
+- The engine is expected to fail the task: `"expected_status": "FAILED"` (or `"REFUSED"`).
+  `"expected_reason"` may be added, only together with one of those two. The engine looks for it,
+  character for character, inside its own error text, so it must be the engine's wording and not a
+  description in yours. When a check inside a `gen6_job` program fails, the engine's error contains
+  `Native result failed declared check: STEP_ID`. An operation that rejects its input gives its own
+  message, for example `Probabilities must be exact nonnegative values summing to one`. If you do
+  not know the engine's wording, leave `expected_reason` out.
+- The engine is expected to complete the task with an unresolved status, as a singular solve
+  completes with `INVERTIBILITY_UNRESOLVED`: `"expected_status": "COMPLETED"` with
+  `"expected_output_status": "THAT_STATUS"`.
+- `"expected_failed_check": "STEP_ID"` goes only with `"expected_status": "FAILED"` on a
+  `GEN5_METHOD_EXECUTE` task, and names the recipe step whose check must fail. In a `gen6_job`
+  program a failed check is an engine error: declare it with `expected_reason` as above.
+
+The engine writes its own verdict on a declared control into the return, as `control_outcome`
+(`./native show KEY` prints it): `FAILED_AS_DECLARED` when the task failed as declared,
+`FAILED_AGAINST_DECLARATION` when it failed in another way or for another reason than declared,
+and the same pair for COMPLETED and REFUSED. A bare `FAILED` status does not say which of the two
+it was; `control_outcome` does.
+
+## Where to look
+
+- Contracts: each menu group names its contract file under @@ROOT@@.
+- The engine's code for tasks and programs: @@ROOT@@/SAM_PROJECT/gen6_duck_t500/
+  (`native_contracts.py`, `worker.py`, `runtime.py`).
+- Returns: @@RUN@@/native_returns/
+- The shared board: @@RUN@@/BOARD.json
+- Python for building operands or checking a file: @@PYTHON@@
+
+A task the engine accepted is not a mathematical result until its return has arrived and you have
+read it. Keep failed attempts and their reasons in your report.
+'''
+
+NATIVE_EXAMPLE = ('{"kind": "native", "key": "ONE_LOG_1000", "operation": "GEN5_LOG_EXPRESSION",\n'
+                  ' "purpose": "why this is being computed",\n'
+                  ' "payload": {"precision_bits": 256, "data": {"terms": [{"argument": "1000", "coefficient": "1"}]}}}')
+
+JOB_EXAMPLE = ('{"schema": "SAM_ONE_PRINCIPLE_NATIVE_JOB_V1",\n'
+               ' "objective": "what this program establishes",\n'
+               ' "precision_bits": 256,\n'
+               ' "sources": [{"path": "/full/path/of/the/file/the/operands/come/from", "sha256": "its sha256"}],\n'
+               ' "steps": [{"id": "log1000", "operation": "GEN5_LOG_EXPRESSION", "purpose": "why this step",\n'
+               '            "payload": {"source_binding": {"$source": true}, "precision_bits": 256,\n'
+               '                        "data": {"terms": [{"argument": "1000", "coefficient": "1"}]}},\n'
+               '            "checks": [{"predicate": "native_contract"}]}],\n'
+               ' "readouts": {"log1000": {"status": "DERIVED_NATIVE", "value": {"$step": "log1000", "path": []}}}}')
+
+
+def allowance_short(limits, lanes):
+    """What the engine's own start check would refuse, in plain words; an empty list if it would pass.
+    `limits` are the properties of the slice the engine runs inside; `lanes` are (name, processors or
+    None, bytes) for the engine and for its helpers. The rule is the engine's own
+    (SAM_PROJECT/gen6_duck_t500/resources.py, environment): a lane's processors are among those the
+    slice names, the slice has swap off, and its memory ceiling is a number no smaller than the lane's."""
+    short, named = [], set()
+    try:
+        for item in limits.get("AllowedCPUs", "").replace(",", " ").split():
+            low, _, high = item.partition("-")
+            named.update(range(int(low), int(high or low) + 1))
+    except ValueError:
+        named = set()
+    if not named:
+        short.append("it names no processors")
+    if limits.get("MemorySwapMax") != "0":
+        short.append("swap is not switched off")
+    ceiling = limits.get("MemoryMax", "")
+    if not ceiling.isdigit():
+        short.append("it has no memory ceiling")
+    for name, cpus, size in lanes:
+        if named and cpus and not set(cpus) <= named:
+            short.append(f"{name} uses processors {cpu_text(cpus)} and it names {cpu_text(named)}")
+        if ceiling.isdigit() and int(ceiling) < size:
+            short.append(f"{name} is set to {size / 1024 ** 3:g} GiB and its memory ceiling is "
+                         f"{int(ceiling) / 1024 ** 3:.1f} GiB")
+    return short
+
+
+class Engine:
+    """The ironclad native engine (GEN6 Duck runtime): checked, prepared, started and stopped by this program."""
+
+    def __init__(self, root, memory_gib, helper_gib, namespace):
+        self.root = Path(root).expanduser().resolve()
+        self.sam = self.root / "sam"
+        self.python = self.root / ".venv" / "bin" / "python"
+        self.memory_gib, self.helper_gib, self.namespace = memory_gib, helper_gib, namespace
+        self.identity, self.menu = {}, None
+        self.run = None
+        self.config = {}
+        self.binding = {}
+        self.changes = {}
+        self.proc = None
+        self.log = None
+        self.early_end_noted = False
+        self.stop_reason = ""
+        self.outcome = {}
+
+    def env(self):
+        return dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
+
+    def call(self, *args, timeout=180):
+        return subprocess.run([str(self.sam), *args], cwd=self.root, capture_output=True, text=True,
+                              timeout=timeout, env=self.env())
+
+    def label(self):
+        i = self.identity
+        return f"Duck {i.get('duck', '?')} / core {i.get('gen6_core', '?')} ({i.get('revision', '?')})"
+
+    # ---- before anything is spent
+
+    def preflight(self):
+        hint = " To run without the engine and its menu, add --menu none."
+        if not self.sam.is_file():
+            die(f"no engine found at {self.root}. Name its folder with --engine." + hint)
+        try:
+            verdict = json.loads(self.call("verify", timeout=600).stdout)
+        except (ValueError, subprocess.TimeoutExpired, OSError) as e:
+            die(f"the engine's own verify check did not answer ({e!r})." + hint)
+        if verdict.get("status") != "PASS":
+            die("the engine did not pass its own verify check, so it is not started." + hint)
+        self.identity = verdict.get("identity", {})
+        try:
+            self.menu = json.loads(self.call("duck", "capabilities").stdout)["native_menu"]
+        except (ValueError, KeyError, subprocess.TimeoutExpired, OSError) as e:
+            die(f"the engine did not give its capability catalogue ({e!r})." + hint)
+        try:
+            q = subprocess.run(["systemctl", "--user", "list-units", "sam-r3-gen6-duck-*", "--state=active",
+                                "--no-legend", "--plain"], capture_output=True, text=True, timeout=20)
+        except (OSError, subprocess.TimeoutExpired) as e:
+            die(f"cannot reach the service manager the engine runs under ({e!r}). Run duck from your normal terminal.")
+        if q.returncode != 0:
+            die("cannot reach the service manager the engine runs under. Run duck from your normal terminal. "
+                + q.stderr.strip())
+        busy = [l.split()[0] for l in q.stdout.splitlines() if l.strip()]
+        if busy:
+            die("another engine run is active (" + ", ".join(busy) + "). Wait for it to finish, or add --menu none.")
+        avail = next((int(l.split()[1]) * 1024 for l in read_text("/proc/meminfo").splitlines()
+                      if l.startswith("MemAvailable:")), 0)
+        if avail and self.memory_gib * 1024 ** 3 > avail * 9 // 10:
+            die(f"the engine is set to {self.memory_gib} GiB but only {avail / 1024 ** 3:.1f} GiB of memory is free "
+                "(its figure must be at most 90% of what is free). Close something, or lower --engine-memory.")
+        self.check_allowance([("the engine", None, self.memory_gib * 1024 ** 3),
+                              ("the engine's helper lane", None, self.helper_gib * 1024 ** 3)])
+
+    def check_allowance(self, lanes):
+        """Stop before anything is spent if the engine would refuse to start when the window opens.
+        The engine reads its allowance only then, after the peers have done their reading."""
+        try:
+            q = subprocess.run(["systemctl", "--user", "show", ENGINE_SLICE,
+                                "--property=AllowedCPUs,MemoryMax,MemorySwapMax"],
+                               capture_output=True, text=True, timeout=20)
+        except (OSError, subprocess.TimeoutExpired) as e:
+            die(f"cannot read the engine's allowance on this machine ({e!r}). Run duck from your normal terminal.")
+        if q.returncode != 0:
+            die("cannot read the engine's allowance on this machine. Run duck from your normal terminal. "
+                + q.stderr.strip())
+        short = allowance_short(dict(l.split("=", 1) for l in q.stdout.splitlines() if "=" in l), lanes)
+        if short:
+            die("the engine would refuse to start when the window opens: its allowance on this machine is not in place.\n"
+                f"      The engine runs inside {ENGINE_SLICE}, which must name its processors, a memory ceiling and no swap.\n"
+                f"      As it stands: {'; '.join(short)}.\n"
+                "      After a restart this means the allowance had been set only until the next restart. The values that\n"
+                f"      stay belong in a file in ~/.config/systemd/user/{ENGINE_SLICE}.d/ (the manual, under \"The engine\n"
+                "      and its menu\", says what goes in it).\n"
+                "      Nothing was spent. To run without the engine and its menu, add --menu none.")
+
+    def working_room_gib(self):
+        # the engine's own admission arithmetic: 90% of the cap, less a floor for each of 12 controllers
+        return (self.memory_gib * 1024 ** 3 * 9 // 10 - 13 * 268435456 - 134217728) / 1024 ** 3
+
+    def render_menu(self, spec):
+        """spec is 'full' or the path of a specialized menu. Returns (markdown, one-line description)."""
+        ops, groups = self.menu["operations"], self.menu["groups"]
+        chosen = None
+        if spec != "full":
+            text = read_text(spec)
+            names = [l.strip() for l in text.splitlines() if l.strip() and not l.strip().startswith("#")]
+            group_ids = {g["id"] for g in groups}
+            if names and all(n in ops or n in group_ids for n in names):
+                chosen = ({n for n in names if n in ops}
+                          | {o for g in groups if g["id"] in names for o in g["operations"]})
+            else:
+                return text.strip() + "\n", f"specialized, given as written in {Path(spec).name}"
+        i = self.identity
+        if chosen is None:
+            head = ["# Complete installed capability menu", "",
+                    f"Duck {i.get('duck')} / core {i.get('gen6_core')}. All {len(ops)} operation descriptions "
+                    "follow; inspect the exact contract before use."]
+            desc = f"full: {len(ops)} operations in {len(groups)} groups"
+        else:
+            head = ["# Capability menu for this run", "",
+                    f"Duck {i.get('duck')} / core {i.get('gen6_core')}. {len(chosen)} of the engine's {len(ops)} "
+                    "operations follow; inspect the exact contract before use."]
+            desc = f"specialized: {len(chosen)} of {len(ops)} operations, chosen in {Path(spec).name}"
+        limits = self.menu.get("numerical_limits") or {}
+        lines = head + [f"Contract paths are relative to {self.root}."]
+        if limits:
+            lines += ["Engine limits: " + ", ".join(f"{k} {v}" for k, v in limits.items()) + "."]
+        lines += [""]
+        for g in groups:
+            listed = [o for o in g["operations"] if chosen is None or o in chosen]
+            if listed:
+                lines += [f"## {g['id']}: {g['title']}", "", g["use_for"], "", "Contract: " + g["contract"], ""]
+                lines += [f"- {o}: {ops[o]}" for o in listed] + [""]
+        return "\n".join(lines), desc
+
+    def prepare(self, cfg, peer_names, sources):
+        rd = cfg["run_dir"]
+        edir = rd / "engine"
+        edir.mkdir()
+        target = rd / "input" / "target.md"
+        self.binding = dict(kind="GEN7_DUCK", campaign=cfg["run_id"], law_namespace=self.namespace,
+                            target_sha256=sha256(target))
+        plan = dict(law_namespace=self.namespace, scope="GEN7_DUCK", show_constructions="all",
+                    question=dict(text=cfg["target_text"], show_constructions="all", root_submissions="peers",
+                                  peers={n: CONTROLLERS[k] for k, n in enumerate(peer_names)}, answer_kinds=[]),
+                    research=dict(mode="focused"), round1=[], source_binding=self.binding,
+                    sources=[dict(path=str(f), sha256=sha256(f)) for f in sources])
+        (edir / "PLAN.json").write_text(json.dumps(plan, indent=1) + "\n")
+        try:
+            p = self.call("duck", "prepare", "--target", str(target), "--plan", str(edir / "PLAN.json"),
+                          "--round-seconds", str(min(cfg["seconds"], ENGINE_CLI_MAX)), "--round-count", "1",
+                          "--name", "gen7_" + cfg["run_id"], "--local-memory-gib", str(self.memory_gib),
+                          "--helper-memory-gib", str(self.helper_gib), "--topology", "12/6", timeout=600)
+            (edir / "prepare.log").write_text(p.stdout + p.stderr)
+            self.run = Path(json.loads(p.stdout)["run"])
+        except (ValueError, KeyError, subprocess.TimeoutExpired, OSError):
+            tail = [l for l in read_text(edir / "prepare.log").splitlines() if l.strip()]
+            die("the engine refused to prepare this run: " + (tail[-1] if tail else "no answer")
+                + f"\n      Nothing was spent. Details: {edir / 'prepare.log'}")
+        self.config = json.loads((self.run / "CONFIG.json").read_text())
+        shutil.copyfile(self.run / "CONFIG.json", edir / "CONFIG_AS_PREPARED.json")
+        try:                    # the allowance again, now against the processors this prepared run names
+            m = self.config["cpu_map"]
+            lanes = [("the engine", sorted({m["coordinator_cpu"], *m["worker_cpus"]}), int(self.config["local_memory_bytes"])),
+                     ("the engine's helper lane", sorted({m["helper_coordinator_cpu"], *m["helper_cpus"]}),
+                      int(self.config["helper_memory_bytes"]))]
+        except (KeyError, TypeError, ValueError):
+            lanes = None        # prepared in a form this program does not know: left to the engine
+        if lanes:
+            self.check_allowance(lanes)
+        if cfg["seconds"] > ENGINE_CLI_MAX:      # the operator's -s is applied as given (Sean Brady, 2026-11-11)
+            self.changes["round_seconds"] = cfg["seconds"]
+        if not os.access(str(self.config.get("helper_python", "")), os.X_OK):
+            self.changes["helper_python"] = str(self.python)
+        if self.changes:        # settings of this one unstarted run; the installed engine is not touched
+            self.config.update(self.changes)
+            for path in (self.run / "CONFIG.json", Path(self.config["helper_run"]) / "CONFIG.json"):
+                path.write_text(json.dumps(self.config, indent=2) + "\n")
+            shutil.copyfile(self.run / "CONFIG.json", edir / "CONFIG_AS_RUN.json")
+
+    def note(self, menu_name, menu_desc):
+        text = ENGINE_NOTE
+        for key, value in (("LABEL", self.label()), ("ROOT", str(self.root)), ("MENU_NAME", menu_name),
+                           ("MENU_DESC", menu_desc), ("BINDING", json.dumps(self.binding, indent=1)),
+                           ("NATIVE_EXAMPLE", NATIVE_EXAMPLE), ("JOB_EXAMPLE", JOB_EXAMPLE), ("ROOM", f"{self.working_room_gib():.1f}"),
+                           ("RUN", str(self.run)), ("PYTHON", str(self.python))):
+            text = text.replace(f"@@{key}@@", value)
+        return text
+
+    # ---- the window
+
+    def why(self):
+        for name in ("FAILURE.json", "AUTOMATIC_WAIT_FAILURE.json", "LAUNCH_RESULT.json"):
+            try:
+                d = json.loads((self.run / name).read_text())
+            except (OSError, ValueError):
+                continue
+            text = d.get("error") or d.get("stderr") or ""
+            if str(text).strip():
+                return f"{name}: " + " ".join(str(text).split())[:400]
+        try:
+            status = json.loads((self.run / "FINALIZATION_RESULT.json").read_text()).get("status")
+            if status:
+                return "it ended " + str(status)
+        except (OSError, ValueError):
+            pass
+        tail = [l.strip() for l in read_text(self.log.name if self.log else "").splitlines()
+                if any(c.isalpha() for c in l)]
+        return tail[-1][:400] if tail else "no reason recorded"
+
+    def start(self, log_path, aborted):
+        """Start the engine and wait for its clock. Returns the wall-clock time its window closes."""
+        self.log = open(log_path, "wb")
+        self.proc = subprocess.Popen([str(self.sam), "duck", "deploy", "--run", str(self.run)], cwd=self.root,
+                                     stdout=self.log, stderr=subprocess.STDOUT, start_new_session=True,
+                                     env=self.env())
+        mark = self.run / "ROUND1_START.json"
+        limit = time.time() + ENGINE_START_LIMIT
+        start = None
+        while start is None:
+            if aborted():
+                raise RuntimeError("stopped by the operator while it was starting")
+            if mark.exists():
+                try:
+                    start = json.loads(mark.read_text())
+                except ValueError:
+                    pass
+            if start is None:
+                if self.proc.poll() is not None:
+                    raise RuntimeError("it stopped while starting (" + self.why() + ")")
+                if time.time() > limit:
+                    raise RuntimeError(f"it did not come up within {ENGINE_START_LIMIT} s")
+                time.sleep(0.25)
+        left = (start["deadline_monotonic_ns"] - time.monotonic_ns()) / 1e9
+        if not 0 < left <= start["seconds"] + 5:
+            left = start["seconds"]
+        return time.time() + left
+
+    def alive(self):
+        return self.proc is not None and self.proc.poll() is None
+
+    def runtime_over(self):
+        return any((self.run / n).exists() for n in ("RUNTIME_RESULT.json", "FINALIZATION_RESULT.json", "COMPLETE.json"))
+
+    def request_stop(self, reason):
+        if self.run is None or self.proc is None or self.runtime_over():
+            return
+        self.stop_reason = self.stop_reason or reason
+        try:
+            self.call("duck", "stop", "--run", str(self.run), timeout=40)
+        except (subprocess.TimeoutExpired, OSError):
+            pass
+
+    def stop_units(self):
+        for key in ("unit", "helper_unit"):
+            try:
+                subprocess.run(["systemctl", "--user", "stop", self.config[key] + ".service"],
+                               capture_output=True, text=True, timeout=45)
+            except (KeyError, OSError, subprocess.TimeoutExpired):
+                pass
+
+    def units_active(self):
+        active = []
+        for key in ("unit", "helper_unit"):
+            try:
+                q = subprocess.run(["systemctl", "--user", "is-active", self.config[key] + ".service"],
+                                   capture_output=True, text=True, timeout=15)
+                if q.stdout.strip() in ("active", "activating", "deactivating"):
+                    active.append(self.config[key])
+            except (KeyError, OSError, subprocess.TimeoutExpired):
+                pass
+        return active
+
+    def finish(self, drain_until):
+        """Let admitted work drain until drain_until, then end the engine and confirm its services are gone."""
+        if self.proc is None:
+            return
+
+        def wait(seconds, until=lambda: False):
+            end = time.time() + seconds
+            while self.proc.poll() is None and time.time() < end and not until():
+                time.sleep(0.5)
+
+        wait(max(0, drain_until - time.time()), self.runtime_over)
+        if self.proc.poll() is None and not self.runtime_over():
+            self.request_stop("asked to stop at the end of the closing time, with admitted work still running")
+            wait(120, self.runtime_over)
+        if self.proc.poll() is None and not self.runtime_over():
+            self.stop_reason += "; its services had to be stopped directly"
+            self.stop_units()
+            wait(60)
+        wait(600)                     # the engine's own wrap-up (records, custody, release)
+        if self.proc.poll() is None:
+            self.stop_reason += "; its wrap-up did not end within 10 minutes and was cut"
+            self.stop_units()
+            kill_tree(self.proc)
+        try:
+            self.log.close()
+        except OSError:
+            pass
+
+        def load(name):
+            try:
+                return json.loads((self.run / name).read_text())
+            except (OSError, ValueError):
+                return {}
+        final, release = load("FINALIZATION_RESULT.json"), load("RESOURCE_RELEASE.json")
+        left = self.units_active()
+        if left:
+            self.stop_units()
+            left = self.units_active()
+        status = final.get("status") or ("COMPLETE" if (self.run / "COMPLETE.json").exists() else "UNKNOWN")
+        self.outcome = dict(status=status,
+                            counts=final.get("outcome_counts") or load("OUTCOME_LEDGER.json").get("counts") or {},
+                            resource_release=release.get("status") or final.get("resource_release") or "UNKNOWN",
+                            release_error=" ".join(str(final.get("release_error") or "").split())[:240],
+                            services_still_active=left, stop_reason=self.stop_reason.strip("; "),
+                            run=str(self.run))
+
+
+# --------------------------------------------------------------------------
+# the run
+
+
+class Run:
+    def __init__(self, cfg):
+        self.cfg = cfg
+        self.dir = cfg["run_dir"]
+        self.engine = cfg.get("engine")
+        self.opens = None
+        self.closes = None
+        self.grace_ends = None
+        self.abort = False
+        self.phase = "reading"
+        self.peers = []
+        self.log_lock = threading.Lock()
+
+    def log(self, **event):
+        event["t"] = round(time.time(), 2)
+        with self.log_lock:
+            with open(self.dir / "log.jsonl", "a") as f:
+                f.write(json.dumps(event) + "\n")
+
+    def write_clock(self):
+        tmp = self.dir / "clock.json.tmp"
+        tmp.write_text(json.dumps({"opens": self.opens, "closes": self.closes,
+                                   "grace_ends": self.grace_ends}))
+        tmp.replace(self.dir / "clock.json")
+
+    def remaining(self):
+        return (self.closes - time.time()) if self.closes else None
+
+    def program_note(self, text):
+        """A factual notice from the program to every peer's inbox."""
+        with open(self.dir / "board" / f"{OPERATOR}.jsonl", "a") as f:
+            f.write(json.dumps({"t": time.time(), "from": PROGRAM, "text": text}) + "\n")
+        self.log(event="program_note", text=text)
+
+
+class Peer:
+    def __init__(self, run, name):
+        self.run = run
+        self.name = name
+        self.controller = CONTROLLERS[NAMES.index(name)]
+        self.dir = run.dir / "peers" / name
+        self.tdir = run.dir / "transcripts" / name
+        self.outbox = self.dir / "outbox.jsonl"
+        self.cursor = self.dir / ".inbox_cursor.json"
+        self.thread_id = None
+        self.turns = 0
+        self.state = "starting"
+        self.ready = False
+        self.reading_reply = ""
+        self.reading_secs = None
+        self.reading_cut = False
+        self.reading_why = ""
+        self.last_message = ""
+        self.closing_completed = False
+        self.done = False
+        self.usage = {"input_tokens": 0, "cached_input_tokens": 0, "output_tokens": 0,
+                      "reasoning_output_tokens": 0}
+        self.usage_sessions = {}        # Codex session id -> the latest running total it reported
+        self.usage_by_turn = []         # the peer's running total after each completed turn
+        self.last_turn_uncounted = False
+        self.commands = 0
+        self.shown_bytes = 0            # how much text the peer's commands have printed to it
+        self.at_file = ""               # the reading file its latest command named
+        self.proc = None
+        res = run.cfg.get("resources")  # with a resources file: this peer's allowance and the machine it is on
+        self.allowance = res["peers"][name] if res else None
+        self.machine = res["machines"][self.allowance["machine"]] if res else None
+        self.unit = None                # the allowance of its latest turn, as the machine's service manager names it
+        self.unit_over = True
+
+    # ---- where its commands run (only with a resources file)
+
+    def placed(self, cmd, stop_at):
+        """The Codex command as it is started: inside the peer's allowance, on its machine.
+        Without a resources file it is started exactly as given."""
+        if not self.allowance:
+            return cmd
+        self.end_turn()                 # a turn that failed or was cut leaves nothing behind for the next
+        self.unit = f"duck-{self.run.cfg['run_id']}-{self.name}-{self.turns:02d}"
+        self.unit_over = False
+        held = allowance_argv(self.unit, self.allowance, max(120, int(stop_at() - time.time()) + 120))
+        m = self.machine
+        if m.here:
+            return held + cmd
+        env = ["env", "PYTHONDONTWRITEBYTECODE=1"] if self.run.engine else []
+        return m.argv(held + view_argv(m, self.dir) + env + [m.codex] + cmd[1:])
+
+    def end_turn(self, proc=None):
+        """Stop a turn and everything it started, on the machine it runs on."""
+        if self.unit and not self.unit_over:
+            try:
+                r = self.machine.call(["systemctl", "--user", "stop", self.unit + ".scope"], timeout=25)
+                self.unit_over = r.returncode in (0, 5)        # 5: that machine has no such unit any more
+            except (OSError, subprocess.TimeoutExpired):
+                pass                    # not confirmed: tried again before this peer's next turn, and at the end
+        if proc is not None:
+            kill_tree(proc)
+
+    # ---- notes
+
+    def sources(self):
+        s = {p.name: str(p.outbox) for p in self.run.peers if p is not self}
+        s[OPERATOR] = str(self.run.dir / "board" / f"{OPERATOR}.jsonl")
+        return s
+
+    def unread(self, advance):
+        try:
+            seen = json.loads(self.cursor.read_text())
+        except (OSError, ValueError):
+            seen = {}
+        notes = []
+        for who, path in self.sources().items():
+            lines = read_text(path).splitlines()
+            for line in lines[seen.get(who, 0):]:
+                try:
+                    notes.append(json.loads(line))
+                except ValueError:
+                    pass
+            seen[who] = len(lines)
+        if advance and notes:
+            self.cursor.write_text(json.dumps(seen))
+        notes.sort(key=lambda n: n.get("t", 0))
+        return notes
+
+    def notes_posted(self):
+        return len(read_text(self.outbox).splitlines())
+
+    def report_path(self):
+        for p in sorted(self.dir.iterdir()) if self.dir.exists() else []:
+            if p.is_file() and p.name.lower() == "report.md":
+                return p
+        return self.dir / "REPORT.md"
+
+    def report_size(self):
+        try:
+            return self.report_path().stat().st_size
+        except OSError:
+            return 0
+
+    def reading_notes_size(self):
+        try:
+            return (self.dir / NOTES_FILE).stat().st_size
+        except OSError:
+            return 0
+
+    def note_file(self, command):
+        """Remember which reading file a command names (the last one in it), for the console."""
+        best = -1
+        for r in self.run.cfg["reading"]:
+            i = command.rfind(r["name"])
+            if i > best:
+                best, self.at_file = i, r["name"]
+
+    def count_usage(self, usage, kind):
+        """Codex reports a session's running total at the end of each turn, not that turn's own
+        tokens. A peer's count is therefore the latest figure of its session (of each session, if
+        it had to start a second one), and a turn stopped at a deadline is in the next figure."""
+        got = {k: v for k, v in (usage or {}).items() if isinstance(v, int)}
+        if not got:
+            return
+        self.usage_sessions[self.thread_id or ""] = got
+        total = {}
+        for figures in self.usage_sessions.values():
+            for k, v in figures.items():
+                total[k] = total.get(k, 0) + v
+        self.usage = total
+        self.usage_by_turn.append({"turn": self.turns, "kind": kind, **total})
+        self.last_turn_uncounted = False
+
+    # ---- one Codex turn
+
+    def turn(self, prompt, kind, stop_at):
+        """Run one turn. stop_at() returns the epoch at which it must be stopped.
+        Returns dict(ok, killed, secs, message, why)."""
+        run, cfg = self.run, self.run.cfg
+        self.turns += 1
+        stem = self.tdir / f"turn_{self.turns:02d}_{kind}"
+        Path(f"{stem}.prompt.md").write_text(prompt)
+        last = Path(f"{stem}.last.txt")
+        roots = [str(d) for d in cfg["add_dirs"]]
+        if run.engine and run.engine.run:
+            roots.append(str(run.engine.run / "control"))      # where a peer's task requests are written
+        common = ["--json", "--skip-git-repo-check",
+                  "-m", cfg["model"],
+                  "-c", f'model_reasoning_effort="{cfg["effort"]}"',
+                  "-c", 'sandbox_mode="workspace-write"']
+        if cfg["agents"]:                       # the run folder is the project: Codex gives the peer its AGENTS.md
+            common += ["-c", f'project_root_markers=["{ROOT_MARKER}"]',
+                       "-c", f"project_doc_max_bytes={cfg['agents_budget']}"]
+        else:                                   # the run has no AGENTS.md: Codex gives the peer none
+            common += ["-c", "project_doc_max_bytes=0"]
+        if roots:
+            common += ["-c", "sandbox_workspace_write.writable_roots=" + json.dumps(roots)]
+        skills = [s["name"] for s in cfg["skills_hidden"]]
+        skills += [s for s in (self.machine.skills if self.machine else []) if s not in skills]
+        if skills:                              # the machines' Codex skills are not part of a run
+            common += ["-c", "skills.config=[" + ",".join(
+                "{name=" + json.dumps(s) + ",enabled=false}" for s in skills) + "]"]
+        if cfg["no_web"]:                       # Codex's web search, and the search tool of the account's "apps"
+            common += ["-c", 'web_search="disabled"', "-c", "features.apps=false"]
+        for kv in cfg["codex_config"]:
+            common += ["-c", kv]
+        common += ["-o", str(last), "-"]
+        if self.thread_id:
+            cmd = [CODEX, "exec", "resume", self.thread_id] + common
+        else:
+            cmd = [CODEX, "exec"] + common
+        cmd = self.placed(cmd, stop_at)
+        started = time.time()
+        events_path = Path(f"{stem}.events.jsonl")
+        killed = False
+        failed_event = None
+        message = ""
+        with open(events_path, "wb") as out, open(f"{stem}.stderr.txt", "wb") as err:
+            try:
+                proc = subprocess.Popen(cmd, cwd=self.dir, stdin=subprocess.PIPE, stdout=out,
+                                        stderr=err, start_new_session=True,
+                                        env=run.engine.env() if run.engine else None)
+            except OSError as e:
+                self.run.log(peer=self.name, event="spawn_failed", error=str(e))
+                return {"ok": False, "killed": False, "secs": 0.0, "message": "", "why": str(e)}
+            self.proc = proc
+            try:
+                proc.stdin.write(prompt.encode())
+                proc.stdin.close()
+            except OSError:
+                pass
+            offset, partial = 0, b""
+            while True:
+                rc = proc.poll()
+                with open(events_path, "rb") as f:
+                    f.seek(offset)
+                    chunk = f.read()
+                offset += len(chunk)
+                lines = (partial + chunk).split(b"\n")
+                partial = lines.pop()
+                for raw in lines:
+                    try:
+                        ev = json.loads(raw)
+                    except ValueError:
+                        continue
+                    t = ev.get("type")
+                    if t == "thread.started" and not self.thread_id:
+                        self.thread_id = ev.get("thread_id")
+                    elif t == "turn.completed":
+                        self.count_usage(ev.get("usage"), kind)
+                    elif t in ("turn.failed", "error"):
+                        failed_event = ev
+                    elif t == "item.started":
+                        item = ev.get("item") or {}
+                        if item.get("type") == "command_execution":
+                            self.note_file(str(item.get("command") or ""))
+                    elif t == "item.completed":
+                        item = ev.get("item") or {}
+                        if item.get("type") == "agent_message":
+                            message = item.get("text") or message
+                        elif item.get("type") == "command_execution":
+                            self.commands += 1
+                            self.shown_bytes += len(str(item.get("aggregated_output") or "").encode("utf-8", "replace"))
+                if rc is not None:
+                    break
+                if self.run.abort or time.time() >= stop_at():
+                    killed = True
+                    self.end_turn(proc)
+                    continue
+                time.sleep(POLL)
+            self.proc = None
+        secs = time.time() - started
+        final = read_text(last).strip() or message
+        if final:
+            self.last_message = final
+        ok = (not killed) and proc.returncode == 0 and failed_event is None
+        if ok:
+            self.unit_over = True               # it ended by itself; what it left running is left, as without allowances
+        else:
+            self.end_turn()
+        if killed:
+            self.last_turn_uncounted = True     # until a later turn of the session reports its running total
+        self.run.log(peer=self.name, event="turn", kind=kind, n=self.turns, ok=ok, killed=killed,
+                     secs=round(secs, 1), exit=proc.returncode,
+                     error=(failed_event or {}).get("message") if failed_event else None)
+        why = ""
+        if not ok and not killed:
+            why = str((failed_event or {}).get("message") or "")
+            if not why:
+                tail = [l for l in read_text(f"{stem}.stderr.txt").splitlines() if l.strip()]
+                why = tail[-1] if tail else f"exit code {proc.returncode}"
+        return {"ok": ok, "killed": killed, "secs": secs, "message": final, "why": " ".join(why.split())[:300]}
+
+    # ---- the peer's whole life
+
+    def main(self):
+        run, cfg = self.run, self.run.cfg
+        try:
+            self._reading()
+            while run.opens is None:
+                if run.abort:
+                    return
+                time.sleep(0.2)
+            if not self.ready:
+                return
+            stopped = self._window()
+            while time.time() < run.closes and not run.abort:
+                time.sleep(0.2)
+            snap = self.tdir / "REPORT.at_close.md"
+            if self.report_size():
+                shutil.copyfile(self.report_path(), snap)
+            if run.abort:
+                return
+            self.state = "closing"
+            res = self.turn(closing_prompt(cfg, stopped), "closing", lambda: run.grace_ends)
+            self.closing_completed = res["ok"]
+        except Exception as e:  # a peer must never take the run down
+            run.log(peer=self.name, event="peer_error", error=repr(e))
+            say(f"  {self.name}: internal error ({e!r}); its report so far is kept")
+        finally:
+            self.state = "done" if self.ready else "out"
+            self.done = True
+
+    def _reading(self):
+        run, cfg = self.run, self.run.cfg
+        self.state = "reading"
+        started = time.time()
+        limit = started + cfg["read_timeout"]
+        prompt = reading_prompt(cfg, self)
+        for attempt in (1, 2):
+            res = self.turn(prompt, "reading", lambda: limit)
+            if res["ok"]:
+                self.ready = True
+                break
+            self.reading_why = res["why"]
+            if res["killed"] and self.thread_id and not run.abort:
+                self.ready = True          # the session exists; it read what it could
+                self.reading_cut = True
+                break
+            if run.abort or time.time() >= limit:
+                break
+            if self.thread_id:
+                prompt = ("Your reading turn was interrupted. Go on with the reading as you were asked, "
+                          "then reply as asked (READY or PROBLEM on the first line).")
+            time.sleep(3)
+        self.reading_reply = self.last_message
+        self.reading_secs = time.time() - started
+        self.state = "ready" if self.ready else "out"
+
+    def _window(self):
+        """Work turns until the window closes. Returns True if the last turn was cut."""
+        run, cfg = self.run, self.run.cfg
+        self.unread(advance=True)          # nothing posted before the window counts as new
+        prompt = window_prompt(cfg, run, self)
+        fails = idle = 0
+        first = True
+        while not run.abort and (first or run.remaining() > MIN_TURN):   # the first turn carries the target
+            self.state = "working"
+            res = self.turn(prompt, "window", lambda: run.closes)
+            if res["killed"]:
+                return True
+            if not res["ok"]:
+                fails += 1
+                if fails == 1:
+                    say(f"  {self.name}: a turn failed ({res['why']}); trying again")
+                if fails >= MAX_FAILS:
+                    say(f"  {self.name}: {fails} failed turns in a row; left alone until the window closes")
+                    self.state = "down"
+                    return False
+                self.state = "retrying"
+                time.sleep(min(60, 5 * fails))
+            else:
+                fails = 0
+                idle = idle + 1 if (res["secs"] < IDLE_TURN and not first) else 0
+            first = False
+            if idle >= 2:
+                # The peer has twice had nothing more to do. Let it rest; wake it on news.
+                self.state = "resting"
+                while not run.abort and run.remaining() > MIN_TURN and not self.unread(advance=False):
+                    time.sleep(1)
+                idle = 0
+            if run.remaining() <= MIN_TURN:
+                break
+            prompt = continue_prompt(run, self.unread(advance=True))
+        self.state = "waiting"
+        return False
+
+
+# --------------------------------------------------------------------------
+# what the peers are told (mechanics only; the rest is the operator's files)
+
+
+def reading_prompt(cfg, peer):
+    names = [p.name for p in peer.run.peers]
+    others = [n for n in names if n != peer.name]
+    out = [f"You are peer {peer.name}, one of {len(names)} peers ({', '.join(names)}) in a Duck run. "
+           + ("Every peer receives this same text; only the name differs." if not peer.allowance else
+              "Every peer receives this same text; only the name and the paragraph on where its commands run differ."),
+           "",
+           f"Your folder is the current directory ({peer.dir}). You can write only there. "
+           "Everything else is read-only to you"
+           + (f", including the other peers' folders ({', '.join('../' + n for n in others)})." if others else "."),
+           ""]
+    if peer.allowance:
+        m = peer.machine
+        out += [runs_on(peer) + " A command that takes more memory than that is ended by the system; your session "
+                "and your other commands go on."
+                + ("" if m.here else
+                   f" The folder {m.shared} is the program machine's own, reached from yours at the same path over "
+                   "a direct link: it holds this run, the reading, the engine and the project's files, and every "
+                   "path under it means the same file for every peer. Nothing else of the program machine's disk "
+                   "is on yours. /tmp is your machine's own, and the other peers do not see it."),
+                ""]
+    out += [f"The run has three steps: (1) reading, now, untimed; (2) one timed window of {cfg['seconds']} "
+            "seconds of work on the target; (3) a short closing step."]
+    if cfg["agents"]:
+        out += ["", f"This run has its own AGENTS.md: {cfg['run_dir'] / AGENTS_FILE}. Codex gave you its text at the "
+                    "start of this session. It is the AGENTS.md of this run."]
+    if cfg["briefing_text"]:
+        out += ["", "===== BRIEFING =====", cfg["briefing_text"].strip()]
+    if cfg["method_text"]:
+        out += ["", "===== METHOD =====", cfg["method_text"].strip()]
+    reading_dir = cfg["run_dir"] / "reading"
+    def line(r):
+        size = f"about {r['words']:,} words" if r["words"] else kb(r["bytes"])
+        if r["kind"] == "pdf" and r["text"]:        # the program has already turned the PDF into text
+            return f"  {r['name']}  ({r['pages']} pages, {size}). Read its text: text/{Path(r['text']).name}"
+        return f"  {r['name']}  ({size})"
+    listed = lambda kind: [line(r) for r in cfg["reading"] if r["read_as"] == kind]
+    volumes, data = listed("volume"), listed("data")
+    search = ("./search PHRASE finds every place in the reading files where the phrase occurs and gives the file and "
+              "the page (counted from the first page of the file) or line. ./search on its own lists its other forms.")
+    pdf_text = []
+    if any(r["kind"] == "pdf" and r["text"] for r in cfg["reading"]):
+        pdf_text = ["The text of each PDF has already been taken out for you, page by page (every page starts with a "
+                    f"line ===== page N =====), into {reading_dir / 'text'}. Read that text, not the PDF: there is no "
+                    "need to extract it again. Raised and lowered symbols are flattened in it (x squared appears as "
+                    "x2) and the layout of equations and tables is lost: where the exact form matters, look at that "
+                    "page in the PDF itself."]
+    if not cfg["reading"]:
+        out += ["", "===== READING =====", "There is no reading for this run. Reply with READY on the first line."]
+    elif not volumes:
+        out += ["", "===== READING =====",
+                f"Read every file below in full and keep it in mind. They are in {reading_dir}:"] + data + pdf_text
+        out += [search,
+                "The clock has not started and reading time is not counted. Do not write your report yet.",
+                "When you are done, reply with READY on the first line if you read every file in full; "
+                "otherwise PROBLEM on the first line, then which files and why. "
+                "Then one line per file saying what it is."]
+    else:
+        out += ["", "===== TARGET =====", cfg["target_text"].strip(), "",
+                "The target is shown now so that you can read the volumes for it. Work on it begins when the window "
+                "opens.",
+                "", "===== READING =====",
+                f"The files are in {reading_dir}." + (" They are of two kinds, read in this order." if data else ""),
+                "",
+                "VOLUMES" + (", first" if data else "") + ". Read these, in the order given, for what bears on the target:"]
+        out += volumes
+        out += [f"You are not expected to hold the volumes in memory. As you read, keep reading notes in {NOTES_FILE} "
+                "in your folder: for each volume, what in it bears on the target and exactly where it is (file, page or "
+                "section, equation or table number), so that you can reopen the place during the window. Write the "
+                "notes as you go, file by file, not at the end: over a long reading your earlier context may be "
+                "condensed, and the notes are what remains. The files stay where they are for the whole run."]
+        out += pdf_text + [search]
+        if data:
+            out += ["",
+                    "DATA, after the volumes. Read every one of these in full and keep it in mind: you are expected to "
+                    "have their whole content at hand when the window opens. They come last so that they are fresh:"]
+            out += data
+        out += ["",
+                "The clock has not started and reading time is not counted. This step is reading and notes only: "
+                "do not start work on the target and do not write REPORT.md yet.",
+                "When you are done, reply with READY on the first line if you got through every file; "
+                "otherwise PROBLEM on the first line, then which files and why. "
+                "Then one line per file saying what it is."]
+    return "\n".join(out) + "\n"
+
+
+def window_prompt(cfg, run, peer):
+    lines = [
+        f"The window is open. It closes in {int(run.remaining())} seconds, at {utc(run.closes)} UTC.",
+        "",
+        "===== TARGET =====",
+        cfg["target_text"].strip(),
+        "",
+        "===== HOW THE RUN WORKS =====",
+        "- REPORT.md in your folder is your report. Write it as you go and keep it current: "
+        "when the window closes, the peers' REPORT.md files are joined, as they stand, into the single "
+        "report of this run. Nothing else you write is delivered.",
+    ]
+    if cfg.get("study"):
+        role = cfg["study"]["roles"].get(peer.name)
+        if role:
+            lines.append("Your assigned focus: " + role)
+        lines += [
+            "Use ./calculate 'sqrt(2)' --digits 24 for a logged SAMcalc calculation.",
+            "For every finding, open question, control or failed approach, run ./record 'Title' "
+            "'Short summary' --status finding --artifact relative/path (status: finding, open, "
+            "control or failed; repeat --artifact for related files). Keep REPORT.md current too.",
+        ]
+    if cfg.get("essential"):
+        lines.append("- SAMcalc is available here. Run python3 samcalc_v3_0.py --calc 'sqrt(2)' "
+                     "or import samcalc_v3_0 in Python. Record the calculation and its inputs if used.")
+    if any(r["read_as"] == "volume" for r in cfg["reading"]):
+        lines += [
+            f"- Your reading notes on the volumes are in {NOTES_FILE}, and the reading files are still in "
+            f"{cfg['run_dir'] / 'reading'}. ./search PHRASE finds a passage in them; reopen a file whenever you "
+            "need its exact text."]
+    if any(r["read_as"] == "data" for r in cfg["reading"]):
+        lines += [
+            "- The data files of your reading are to be held in full. If you no longer have one whole, read it again."]
+    lines += [
+        "- ./clock prints the seconds remaining.",
+        "- ./post \"text\" sends a note to every other peer. ./inbox prints the notes you have not yet seen. "
+        "A note is for something another peer could build on, a dead end and why it is one, or a check of "
+        "another peer's result. Look at your inbox between lines of work.",
+        "- You may read the other peers' folders, including their REPORT.md, at any time.",
+    ]
+    if peer.allowance:
+        lines += ["- " + runs_on(peer) + ("" if peer.machine.here else
+                                          f" The folder {peer.machine.shared} is the same for every peer, at the same "
+                                          "path; /tmp is your machine's own.")]
+    if run.engine:
+        lines += [
+            "- The native engine is live for this window and stops admitting tasks when it closes. "
+            "./native submit TASK.json sends it a task; ./native returns and ./native show KEY read results. "
+            "The engine note and the capability menu in your reading have the details."]
+    lines += [
+        "- Use the whole window. If your turn ends while time remains you will be asked to continue.",
+        "- When the window closes your turn is stopped where it stands, and you get a short closing turn "
+        "to put REPORT.md in order.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def format_notes(run, notes):
+    out = []
+    for n in notes:
+        when = f"{int(n.get('t', 0) - run.opens)} s into the window" if run.opens else "before the window"
+        out.append(f"[{n.get('from')}, {when}] {n.get('text')}")
+    return out
+
+
+def continue_prompt(run, notes):
+    out = [f"The window is still open: {int(run.remaining())} seconds remain (it closes at {utc(run.closes)} UTC)."]
+    out += (["New notes:"] + format_notes(run, notes)) if notes else ["No new notes."]
+    out += ["Continue."]
+    return "\n".join(out) + "\n"
+
+
+def closing_prompt(cfg, stopped):
+    text = ("The window has closed" + ("; your turn was stopped at the deadline" if stopped else "") + ". "
+            "Start no new work.\n")
+    if cfg.get("study"):
+        text += "Reconcile ./record entries against REPORT.md, including failed and open findings.\n"
+    if cfg.get("engine"):
+        text += ("The engine admits nothing new. Results of tasks it admitted before the close may still "
+                 "arrive during this turn (./native returns).\n")
+    text += (f"You have {cfg['grace']} seconds to put REPORT.md in order so that it can be read on its own. "
+             "It is joined with the other peers' reports exactly as you leave it. Reply DONE when it is final.\n")
+    return text
+
+
+# --------------------------------------------------------------------------
+# setup
+
+
+def write_peer_tools(run, peer):
+    if run.cfg.get("study"):
+        for name in ("calculate", "record"):
+            dst = peer.dir / name
+            shutil.copyfile(Path(__file__).with_name("peer_record.py"), dst)
+            dst.chmod(0o700)
+    if run.cfg.get("essential"):
+        base = Path(__file__).resolve().parent
+        calc = base / "calculator" if (base / "calculator").is_dir() else base.parent / "SAMcalc"
+        shutil.copyfile(calc / "samcalc_v3_0.py", peer.dir / "samcalc_v3_0.py")
+    clock = str(run.dir / "clock.json")
+    tools = {
+        "post": POST_SCRIPT.format(name=peer.name, outbox=str(peer.outbox)),
+        "inbox": INBOX_SCRIPT.format(sources=peer.sources(), cursor=str(peer.cursor), clock=clock),
+        "clock": CLOCK_SCRIPT.format(clock=clock),
+    }
+    if run.cfg["reading"]:
+        files = [[r["name"], r["text"], r["kind"], str(run.dir / "reading" / r["name"])] for r in run.cfg["reading"]]
+        tools["search"] = SEARCH_SCRIPT.replace("@@FILES@@", repr(files))
+    engine = run.engine
+    if engine:
+        script = NATIVE_SCRIPT
+        for key, value in (("SAM", str(engine.sam)), ("RUN", str(engine.run)), ("NAME", peer.name),
+                           ("CONTROLLER", peer.controller), ("BINDING", engine.binding)):
+            script = script.replace(f"@@{key}@@", repr(value))
+        tools["native"] = script
+    for name, body in tools.items():
+        p = peer.dir / name
+        p.write_text(body)
+        p.chmod(0o755)
+
+
+def type_target():
+    if sys.stdin.isatty():
+        say("Type the target. Finish with a line holding only a period, or Ctrl-D.")
+    lines = []
+    for line in sys.stdin:
+        if line.strip() == "." and sys.stdin.isatty():
+            break
+        lines.append(line)
+    text = "".join(lines).strip()
+    if not text:
+        die("no target given")
+    return text + "\n"
+
+
+HELP_TOP = """\
+GEN7 Duck: Codex peers, one timed window, one combined report.
+
+  duck -t target.md -r reading.txt -b briefing.md -M method.md
+  duck -s 3000 -m 6.1 -e xhigh -p 4 -t target.md -r reading.txt -b briefing.md -M method.md
+
+The first line is the standard run: 1500 s, 4 peers, gpt-6.1-sol at xhigh, full menu.
+"""
+
+HELP_BOTTOM = """\
+WHAT HAPPENS
+  1. It checks the engine, shows what it understood (the model, every reading file)
+     and waits for Enter. Nothing is spent before that.
+  2. Reading, not timed. Volumes: every peer is shown the target and reads them for
+     it, keeping reading notes in its own folder; the notes say what matters and
+     where, and ./search finds any passage again. Data: read in full, after the
+     volumes, and kept in mind. Then the peer answers READY.
+  3. The window. The engine starts, the peers work on the target until the clock runs
+     out. Their notes to each other appear on your screen as they are posted.
+  4. The close. The program stops every peer at the deadline, then gives each one
+     up to --grace seconds to tidy its report. Then it stops the engine.
+  5. The result: one file, each peer's report word for word under its name.
+     Its path is the last line printed.
+
+WHERE THINGS GO
+  Keep the target, briefing, method and readings together in one folder. The output
+  goes into that same folder (the folder of the target file; --out names another):
+    DUCK_REPORT_<date>.md    the report: every peer's report in one file
+    duck_run_<date>/         the record: what the peers were given, each peer's own
+                             folder, every prompt and answer, the engine's files
+  A later run in the same folder does not read these back in as reading by accident.
+
+WHAT GOES IN THE THREE FILES
+  Plain text. No header block, no settings: the program reads none from them.
+    target.md     the question, and nothing else
+    briefing.md   the background the peers need
+    method.md     how you want them to work
+  Everything in them is passed to every peer word for word.
+  Leave out: the window length, where to write the report, how to post notes, how to
+  call the engine, and the paths of the reading files. The program tells the peers
+  those itself, and a second version in your files could contradict it.
+
+THE RUN'S OWN AGENTS.md
+  Codex peers look for a file named AGENTS.md and follow it. Given none, they go
+  looking through the folders above them and follow whatever they find there.
+    -a FILE       your AGENTS.md for this run. Codex gives it to every peer, word for
+                  word, as the AGENTS.md of the run, when the peer's session starts
+    (no -a)       a file named AGENTS.md beside the target is used, if there is one
+    -a none       no AGENTS.md, even if one is beside the target
+  With one in use, Codex is told the run folder is the whole project, so no AGENTS.md
+  from the folders above reaches the peers through Codex. They can still open any file
+  on the disk, so say in yours what the other instruction files on this machine are
+  to them. A starter to copy and edit is beside the program: AGENTS.starter.md
+
+READINGS
+  -r reading.txt                     a text file holding one path per line (the simplest)
+  -r paper.pdf notes/ chapter*.md    or any number of files, folders and wildcards
+  -r .                               everything in the folder (the target, briefing
+                                     and method are left out: they are given separately)
+  In a list file a path is taken from the list's own folder, or written in full. A line
+  may be a file, a folder or a wildcard; a line starting with # is ignored. If a line
+  names something that does not exist, the program stops and says which.
+  Start a line with how the file is to be read:
+      volume books/volume_II.pdf      a long work. The peers are shown the target and read
+                                      it for what bears on the target, keeping reading
+                                      notes; they are not expected to hold it in memory
+      data   results/table_7.md       smaller and to the point. Read in full and kept in
+                                      mind; read after the volumes so that it is fresh
+  A line with neither word is data. On the command line: -r volume:book.pdf data:table.md
+  The peers read copies; your files are not touched.
+  List the volumes most important first: they are read in that order. A long reading
+  takes long (--read-timeout, 3600 s, is the most the step may take; a peer still
+  reading then goes on with what it has). A Codex 6.1 peer can hold about 500 thousand
+  tokens at once, about 350 thousand words, and needs room to work in: keep the data
+  well under that, and mark anything long as a volume.
+  Any mix of file types: .md, .txt, .tex and other text files are read directly.
+  A .pdf needs no converting by you: the program takes its text out once, page by
+  page, and the peers read and search that text. The conversion flattens raised and
+  lowered symbols (x squared comes out as x2); the peers are told so. Where a work is
+  heavy with equations and you have its source (.tex or .md), the source is the
+  exact text: list it in place of the PDF.
+
+THE ENGINE AND ITS MENU
+  As standard the native engine is live for the window and every peer gets its complete
+  capability menu as required reading, with a note on how to call it.
+    --menu full        the complete menu (the standard; you need not type it)
+    --menu FILE        a specialized menu. FILE either lists group or operation names,
+                       one per line (the program writes out that part of the menu),
+                       or is a menu you wrote, given to the peers as it is
+    --menu none        no engine and no menu: a thinking-only window
+  The program checks the engine before asking for Enter, starts it when the window
+  opens, and stops it at the end. --engine-memory sets its memory cap (16 GiB).
+  The window is 1500 s unless you give -s. Whatever -s you give is used as given: past
+  1500 s (where the engine's own setup command stops) the program sets the length in
+  that one run's settings file. The installed engine is never changed.
+
+THE PEERS' PROCESSORS AND MEMORY
+  A peer is one Codex session, and what it computes on its own (its scripts, the
+  project's Python) runs inside that session. As standard every session runs on this
+  machine with no limit. A resources file gives each peer its own allowance, on this
+  machine or on a second one:
+    -R FILE       (--resources FILE) one line for each peer:
+                      ONE    i9    0-5,12-14   8
+                      THREE  here  2-4,10-12   8
+                  the peer, the machine, its processors as the machine numbers them,
+                  its memory in GiB. "here" is this machine. Any other machine has a line
+                      machine i9 user@worker.example.org key=~/.ssh/the_key_file
+    (no -R)       no allowances: the run is as it was before this option existed
+  Only where the peers' own commands run changes. The program, the clock, the notes,
+  the folders, the report and the engine stay on this machine: the engine is still the
+  one engine, with its own memory cap (--engine-memory), for every peer.
+  A peer on the second machine works in the same run folder, at the same path, over
+  that machine's mount of this machine's folder, with the same Codex. The program
+  checks all of it before asking for Enter and says what it found.
+
+WHILE IT RUNS
+  type a line, Enter    sent to every peer as a note (each sees it at its next
+                        inbox check, not instantly)
+  Ctrl-C once           close the window now; you still get the report
+  Ctrl-C twice          stop at once and join whatever exists
+
+MODELS AND EFFORT
+  -m 6.1 is gpt-6.1-sol; -m terra is gpt-6.1-terra; a full Codex model name also works.
+  -e is one of: low, medium, high, xhigh, max, ultra.
+  Capital -M is the method file. Small -m is the model.
+
+THE PEERS' LIMITS
+  A peer can write only in its own folder (and the system's temporary folder) and can
+  read any file on this machine. It reaches the engine only by sending it tasks. To
+  let peers write somewhere else as well, name the folder with --add-dir.
+  The web: a peer's commands have no network, but Codex gives every peer two tools
+  that search the web on their own (its web search, and the search tool that comes
+  with the account's "apps"). A peer used one in the run of 2026-11-12.
+    --no-web      switches both off. Without it the peers can search the web.
+  Codex skills installed on this machine (yours, in ~/.agents/skills) are switched off
+  for the peers, so a peer is steered by the briefing, the method, the reading and
+  the target and not by a skill written for other sessions. The summary before the
+  start names the skills switched off.
+
+A CHEAP FIRST TRY
+  duck -s 300 -e low -p 2 -t target.md -r your_reading.md -b briefing.md -M method.md
+
+Full manual: {readme}
+"""
+
+
+def parse_args(argv):
+    readme = Path(__file__).resolve().parent / "README.md"
+    ap = argparse.ArgumentParser(
+        prog="duck", formatter_class=argparse.RawDescriptionHelpFormatter, add_help=False,
+        usage="duck [-s SECONDS] [-m MODEL] [-e EFFORT] [-p PEERS] [-t TARGET]\n"
+              "            [-r PATH ...] [-b BRIEFING] [-M METHOD] [--menu full|FILE|none] [-R RESOURCES]",
+        description=HELP_TOP, epilog=HELP_BOTTOM.format(readme=readme))
+    g = ap.add_argument_group("the run")
+    g.add_argument("-s", "--seconds", type=int, default=ENGINE_CLI_MAX, metavar="SECONDS",
+                   help=f"length of the window in seconds (default {ENGINE_CLI_MAX})")
+    g.add_argument("-m", "--model", nargs="+", default=["6.1"], metavar="MODEL",
+                   help="peer model (default 6.1)")
+    g.add_argument("-e", "--effort", default=None, metavar="EFFORT", help="how hard the peers think (default xhigh)")
+    g.add_argument("-p", "--peers", type=int, default=4, metavar="PEERS", help="number of peers, 1 to 12 (default 4)")
+    g = ap.add_argument_group("the files")
+    g.add_argument("-t", "--target", metavar="FILE", help="the target; leave out and the program asks you to type it")
+    g.add_argument("-r", "--reading", nargs="+", action="append", default=[], metavar="PATH",
+                   help="the reading: a text file listing one path per line, or files, folders and wildcards")
+    g.add_argument("-b", "--briefing", metavar="FILE", help="the briefing")
+    g.add_argument("-M", "--method", metavar="FILE", help="the method (capital M)")
+    g.add_argument("-a", "--agents", metavar="FILE|none",
+                   help="the run's own AGENTS.md (default: AGENTS.md beside the target, if there is one)")
+    g.add_argument("--out", metavar="DIR", help="folder for the report and the run record (default: the target's folder)")
+    g.add_argument("-R", "--resources", metavar="FILE",
+                   help="where each peer's own commands run and how many processors and how much memory they get "
+                        "(default: no file; every peer on this machine without limits)")
+    g = ap.add_argument_group("the engine")
+    g.add_argument("--menu", default="full", metavar="full|FILE|none",
+                   help="capability menu for the peers (default full)")
+    g.add_argument("--study", help="Research or Native assignment file")
+    g.add_argument("--essential", action="store_true",
+                   help="use literal reading files and supply SAMcalc to each local peer")
+    g.add_argument("--engine", default=ENGINE_DEFAULT, metavar="DIR", help="the engine's folder")
+    g.add_argument("--engine-memory", type=int, default=16, metavar="GIB", help="the engine's memory cap in GiB (default 16)")
+    g.add_argument("--helper-memory", type=int, default=6, metavar="GIB", help="its helpers' memory cap in GiB (default 6)")
+    g.add_argument("--namespace", default="SAM_land", metavar="NAME", help="law namespace for engine tasks (default SAM_land)")
+    g = ap.add_argument_group("less used")
+    g.add_argument("--grace", type=int, default=300, metavar="S", help="seconds each peer gets to tidy up after the window (default 300)")
+    g.add_argument("--read-timeout", type=int, default=3600, metavar="S", help="longest the reading step may take (default 3600)")
+    g.add_argument("--add-dir", action="append", default=[], metavar="DIR",
+                   help="an extra folder the peers may write in (repeatable)")
+    g.add_argument("--no-web", action="store_true",
+                   help="switch off the peers' two ways of searching the web (they are on unless you say this)")
+    g.add_argument("--codex-config", action="append", default=[], metavar="KEY=VALUE",
+                   help="an extra Codex setting for every peer (repeatable)")
+    g.add_argument("-y", "--yes", action="store_true", help="start without waiting for Enter")
+    g.add_argument("-h", "--help", action="help", help="show this help")
+    g.add_argument("--version", action="version", version=f"GEN7 Duck {VERSION}")
+    if not argv:
+        ap.print_help()
+        sys.exit(0)
+    return ap.parse_args(argv)
+
+
+def build_config(args):
+    models = load_models()
+    model_tokens = list(args.model)
+    effort = args.effort
+    if len(model_tokens) == 2 and model_tokens[1].lower() in EFFORTS and effort is None:
+        effort = model_tokens.pop().lower()          # the "-m 6.1 xhigh" form
+    if len(model_tokens) != 1:
+        die("-m takes one model (and the method file goes after -M, capital)")
+    model = resolve_model(model_tokens[0], models)
+    effort = (effort or "xhigh").lower()
+    check_effort(effort, model, models)
+    if not 1 <= args.peers <= len(NAMES):
+        die(f"-p must be between 1 and {len(NAMES)}")
+    if args.seconds < 10:
+        die("-s is the window in seconds; it must be at least 10")
+    if shutil.which(CODEX) is None:
+        die(f"cannot find the Codex program ('{CODEX}')")
+    for label, path in (("target", args.target), ("briefing", args.briefing), ("method", args.method)):
+        if path and not os.path.isfile(path):
+            die(f"{label} file not found: {path}")
+    agents, agents_how = None, "none given"
+    if args.agents and args.agents.lower() == "none":
+        agents_how = "-a none"
+    elif args.agents:
+        if not os.path.isfile(args.agents):
+            die(f"AGENTS.md file not found: {args.agents}")
+        agents, agents_how = Path(args.agents).resolve(), "-a"
+    elif args.target and (Path(args.target).resolve().parent / AGENTS_FILE).is_file():
+        agents, agents_how = Path(args.target).resolve().parent / AGENTS_FILE, "found beside the target"
+    if agents and not read_text(agents).strip():
+        die(f"the AGENTS.md file is empty: {agents}")
+    beside = Path(args.target).resolve().parent / AGENTS_FILE if args.target else None   # never swept in as reading
+    tokens = [t for group in args.reading for t in group]
+    if args.essential:
+        reading = list(dict.fromkeys(Path(t).resolve() for t in tokens))
+        if not all(f.is_file() for f in reading):
+            die("Essential needs a regular file for each reading.")
+        how_read, notes = {str(f): "data" for f in reading}, []
+    else:
+        reading, how_read, notes = resolve_reading(
+            tokens, [args.target, args.briefing, args.method, agents, beside])
+    method_unused = None                # a method file beside the target that the command does not give to the run
+    if args.target and not args.method:
+        read_anyway = {f.resolve() for f in reading}
+        for f in sorted(Path(args.target).resolve().parent.iterdir()):
+            if f.name.lower() == METHOD_FILE and f.is_file() and f.resolve() not in read_anyway:
+                method_unused = f
+                break
+    if any(f.suffix.lower() == ".pdf" for f in reading):
+        say("Extracting the text of the PDFs ...")
+    reading_info = measure_reading(reading)
+    add_dirs = []
+    for d in args.add_dir:
+        if not os.path.isdir(d):
+            die(f"--add-dir: not a folder: {d}")
+        add_dirs.append(Path(d).resolve())
+    if args.out:
+        out_dir = Path(args.out).expanduser().resolve()
+    elif args.target:
+        out_dir = Path(args.target).resolve().parent
+    else:
+        out_dir = Path.cwd()
+    if not out_dir.is_dir():
+        die(f"output folder not found: {out_dir}")
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    while (out_dir / (RUN_PREFIX + stamp)).exists() or (out_dir / f"{REPORT_PREFIX}{stamp}.md").exists():
+        time.sleep(1)
+        stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    menu = args.menu
+    if menu not in ("full", "none") and not os.path.isfile(menu):
+        die(f"--menu takes full, none, or a menu file; '{menu}' is not a file")
+    engine = None
+    if menu != "none":
+        if not args.engine:
+            die("Set --engine DIR or DUCK_ENGINE for the native engine, or use --menu none for peers only.")
+        engine = Engine(args.engine, args.engine_memory, args.helper_memory, args.namespace)
+        say("Checking the engine ...")
+        engine.preflight()
+    resources = None
+    if args.resources:
+        if not os.path.isfile(args.resources):
+            die(f"resources file not found: {args.resources}")
+        resources = load_resources(args.resources, NAMES[:args.peers])
+        say("Checking the peers' machines ...")
+        check_resources(resources, out_dir, stamp, engine, add_dirs)
+    return {
+        "resources": resources,
+        "study": json.loads(read_text(args.study)) if args.study else None,
+        "essential": args.essential, "model": model, "effort": effort, "peers": args.peers, "seconds": args.seconds,
+        "grace": args.grace, "read_timeout": args.read_timeout,
+        "target": args.target, "briefing": args.briefing, "method": args.method, "method_unused": method_unused,
+        "agents": agents, "agents_how": agents_how, "no_web": args.no_web,
+        # Codex cuts project instructions off at this many bytes (32 KiB unless told otherwise)
+        "agents_budget": max(65536, 2 * agents.stat().st_size) if agents else 0,
+        "reading_src": reading, "reading_how": how_read, "reading_notes": notes, "reading_info": reading_info,
+        "add_dirs": add_dirs,
+        "context_window": models.get(model, {}).get("context_window"),
+        "codex_config": args.codex_config, "out_dir": out_dir, "run_id": stamp,
+        "run_dir": out_dir / (RUN_PREFIX + stamp), "report": out_dir / f"{REPORT_PREFIX}{stamp}.md",
+        "menu": menu, "engine": engine, "yes": args.yes, "runner": runner_identity(),
+        "skills_hidden": [{"name": n, "path": f} for n, f in machine_skills(out_dir / (RUN_PREFIX + stamp) / "peers")],
+    }
+
+
+def preflight(cfg):
+    total = sum(p.stat().st_size for p in cfg["reading_src"])
+    engine = cfg["engine"]
+    r = cfg["runner"]
+    say(f"GEN7 Duck {VERSION}" + (f"  (commit {r['git_commit'][:10]}"
+                                  + (", with changes not yet committed" if r["changed_since_commit"] else "") + ")"
+                                  if r["git_commit"] else "  (not under version control)"))
+    say(f"  peers     {cfg['peers']} x {cfg['model']} at {cfg['effort']}")
+    say(f"  window    {cfg['seconds']} s ({mmss(cfg['seconds'])}), then up to {cfg['grace']} s to close")
+    say(f"  target    {cfg['target'] or '(typed)'}")
+    say(f"  briefing  {cfg['briefing'] or '(none)'}")
+    say(f"  method    {cfg['method'] or '(none)'}")
+    if cfg["method_unused"]:
+        name = cfg["method_unused"].name
+        say(f"            NOTE: {name} is in the target's folder and is not part of this run (the command has no -M).")
+        say(f"            To give it to every peer, add: -M {name}")
+    if cfg["agents"]:
+        words = len(read_text(cfg["agents"]).split())
+        say(f"  AGENTS.md {cfg['agents']}  ({cfg['agents_how']}; {words:,} words)")
+        say("            given to every peer by Codex as the AGENTS.md of the run; no other is loaded")
+    else:
+        say(f"  AGENTS.md (none: {cfg['agents_how']}) Codex gives the peers no AGENTS.md; they may look for one "
+            "on the disk themselves")
+    if engine:
+        cfg["menu_text"], cfg["menu_desc"] = engine.render_menu(cfg["menu"])
+        say(f"  engine    {engine.label()}, verified; memory cap {engine.memory_gib} GiB "
+            f"(about {engine.working_room_gib():.1f} GiB of working room)")
+        say(f"            {engine.root}")
+        if cfg["seconds"] > ENGINE_CLI_MAX:
+            say(f"            the {cfg['seconds']} s window is set in this run's own engine settings "
+                f"(the engine's setup command stops at {ENGINE_CLI_MAX} s)")
+        say(f"  menu      {cfg['menu_desc']}; required reading for every peer")
+    else:
+        say("  engine    off (--menu none): a thinking-only window")
+    res = cfg["resources"]
+    if res:
+        say(f"  resources {res['file']}")
+        for name, a in res["peers"].items():
+            m = res["machines"][a["machine"]]
+            say(f"            {name:<7}{m.label:<14}{a['cores']} cores, {len(a['cpus'])} threads "
+                f"(processors {cpu_text(a['cpus'])}), {a['gib']:g} GiB")
+        for m in sorted({a["machine"] for a in res["peers"].values()}, key=lambda n: n != HERE):
+            m = res["machines"][m]
+            given = sum(a["bytes"] for a in res["peers"].values() if a["machine"] == m.name) / 1024 ** 3
+            free = m.avail / 1024 ** 3
+            if m.here:
+                say(f"            this machine ({m.host}): {free:.1f} GiB of memory free; its peers are given {given:g} GiB")
+                if engine and given + engine.memory_gib > free:
+                    say(f"            NOTE: with the engine's cap of {engine.memory_gib} GiB that is {given + engine.memory_gib:g} GiB "
+                        f"of ceilings against {free:.1f} GiB free. They are ceilings, not reservations: if all were "
+                        "filled at once the system would end the largest job. --engine-memory lowers the engine's.")
+            else:
+                say(f"            {m.name} ({m.target}, {m.host}): {free:.1f} GiB of memory free; its peers are given {given:g} GiB")
+                say(f"              it has {m.shared} at the same path (over its mount {m.mount})")
+                say(f"              Codex there: {m.codex_note}")
+        say("            the engine is as before: one engine on this machine, for every peer" if engine else
+            "            (no engine in this run)")
+    info, how = cfg["reading_info"], cfg["reading_how"]
+
+    def amount(kind):
+        files = [f for f in cfg["reading_src"] if how[str(f)] == kind]
+        words = sum(info[str(f)]["words"] or 0 for f in files)
+        return len(files), words, (f"{round(words / 1000):,} thousand words" if words >= 10000 else f"{words:,} words")
+    say(f"  reading   {len(cfg['reading_src'])} file(s) of yours, {kb(total)}")
+    n_vol, _, size_vol = amount("volume")
+    n_data, words_data, size_data = amount("data")
+    if n_vol:
+        say(f"            {n_vol} volume file(s), about {size_vol}: read for the target, with reading notes and ./search")
+    if n_data:
+        say(f"            {n_data} data file(s), about {size_data}: read in full and kept in mind")
+    holds = int(cfg["context_window"] / 1.4) if cfg["context_window"] else None    # rule of thumb: 1.4 tokens a word
+    if holds and words_data > holds // 3:
+        say(f"            NOTE: a {cfg['model']} peer holds roughly {holds // 10000 * 10} thousand words at once and needs "
+            "room to work in.")
+        say("            That is too much data to keep in mind. Put 'volume' in front of the large files in the list.")
+    unread = [Path(k).name for k, d in info.items() if d["words"] is None]
+    if unread:
+        say("            (no text could be taken from: " + ", ".join(unread) + "; the peers open these directly)")
+    for n in cfg["reading_notes"]:
+        say(f"            ({n})")
+    for f in cfg["reading_src"]:
+        say(f"            {how[str(f)]:<6}  {f}  ({kb(f.stat().st_size)})")
+    if cfg["skills_hidden"]:
+        say("  skills    Codex skills on this machine, not offered to the peers: "
+            + ", ".join(s["name"] for s in cfg["skills_hidden"]))
+    say("  web       " + ("off for the peers (--no-web)" if cfg["no_web"] else
+                          "the peers can search the web with Codex's own tools (--no-web switches that off)"))
+    say(f"  output    {cfg['report']}")
+    say(f"            {cfg['run_dir']}/")
+    if not cfg["yes"] and sys.stdin.isatty():
+        try:
+            input("Press Enter to start, Ctrl-C to cancel. ")
+        except (KeyboardInterrupt, EOFError):
+            say("\ncancelled; nothing was started")
+            sys.exit(1)
+
+
+def make_run(cfg, peer_names):
+    rd = cfg["run_dir"]
+    rd.mkdir()
+    for sub in ("input", "reading", "board", "peers", "transcripts"):
+        (rd / sub).mkdir()
+    hashes = {}
+    (rd / "input" / "target.md").write_text(cfg["target_text"])
+    hashes["target"] = sha256(rd / "input" / "target.md")
+    for label in ("briefing", "method"):
+        text = read_text(cfg[label]) if cfg[label] else ""
+        cfg[f"{label}_text"] = text
+        if cfg[label]:
+            dest = rd / "input" / f"{label}{Path(cfg[label]).suffix or '.md'}"
+            shutil.copyfile(cfg[label], dest)
+            hashes[label] = sha256(dest)
+    if cfg["agents"]:                       # the operator's file, byte for byte, at the top of the run folder
+        shutil.copyfile(cfg["agents"], rd / AGENTS_FILE)
+        (rd / ROOT_MARKER).write_text("GEN7 Duck run folder. Codex is told that a folder holding this file is the "
+                                      "project root, so the AGENTS.md beside it is the only one it loads.\n")
+        hashes["agents"] = sha256(rd / AGENTS_FILE)
+    cfg["reading"] = []
+    width = max(2, len(str(len(cfg["reading_src"]))))
+    for i, src in enumerate(cfg["reading_src"], 1):
+        name = f"{i:0{width}d}_{src.name}"
+        copy = rd / "reading" / name
+        shutil.copyfile(src, copy)
+        d = cfg["reading_info"][str(src)]
+        text = None
+        if d["pages"]:                      # a PDF: its text, page by page, for reading and for ./search
+            (rd / "reading" / "text").mkdir(exist_ok=True)
+            text = rd / "reading" / "text" / (name + ".txt")
+            text.write_text("".join(f"===== page {n} =====\n{page.rstrip()}\n\n" for n, page in enumerate(d["pages"], 1)))
+        elif d["kind"] == "text":
+            text = copy
+        cfg["reading"].append({"name": name, "source": str(src), "bytes": src.stat().st_size,
+                               "sha256": sha256(copy), "read_as": cfg["reading_how"][str(src)],
+                               "kind": d["kind"], "words": d["words"],
+                               "pages": len(d["pages"]) if d["pages"] else None,
+                               "text": str(text) if text else None})
+    for d in cfg["reading_info"].values():
+        d["pages"] = None                   # written out; no need to keep the text in memory
+    (rd / "board" / f"{OPERATOR}.jsonl").touch()
+    cfg["hashes"] = hashes
+
+    engine = cfg["engine"]
+    if engine:
+        zero = "0" * width
+        menu_name, note_name = f"{zero}b_CAPABILITY_MENU.md", f"{zero}a_NATIVE_ENGINE.md"
+        (rd / "reading" / menu_name).write_text(cfg["menu_text"])
+        sources = sorted((rd / "input").iterdir()) + [rd / "reading" / menu_name] \
+            + [rd / "reading" / r["name"] for r in cfg["reading"]]
+        engine.prepare(cfg, peer_names, sources)
+        (rd / "reading" / note_name).write_text(engine.note(menu_name, cfg["menu_desc"]))
+        front = []
+        for name, source in ((note_name, "written by the program"),
+                             (menu_name, f"the engine's catalogue ({cfg['menu']})")):
+            f = rd / "reading" / name
+            front.append({"name": name, "source": source, "bytes": f.stat().st_size, "sha256": sha256(f),
+                          "read_as": "data", "kind": "text", "words": len(read_text(f).split()), "pages": None, "text": str(f)})
+        cfg["reading"] = front + cfg["reading"]
+    return rd
+
+
+# --------------------------------------------------------------------------
+# the result
+
+
+def peer_report(peer):
+    if not peer.ready:
+        return "_No report: this peer did not get through the reading step._"
+    final = read_text(peer.report_path()) if peer.report_size() else ""
+    snap = read_text(peer.tdir / "REPORT.at_close.md")
+    if not peer.closing_completed and snap.strip() and len(snap) > len(final):
+        return ("_This peer's closing turn did not finish; this is its report as it stood when the window closed._\n\n"
+                + snap.strip())
+    if final.strip():
+        return final.strip()
+    if peer.last_message.strip():
+        return "_This peer wrote no REPORT.md; its last message follows._\n\n" + peer.last_message.strip()
+    return "_No report._"
+
+
+def combine(run):
+    parts = [f"# Duck report {run.cfg['run_id']}"]
+    for peer in run.peers:
+        parts += ["---", f"## Peer {peer.name}", peer_report(peer)]
+    out = run.cfg["report"]
+    out.write_text("\n\n".join(parts) + "\n")
+    return out
+
+
+def write_record(run, started, finished):
+    cfg, engine = run.cfg, run.engine
+    record = {
+        "duck": VERSION, "runner": cfg["runner"], "run_id": cfg["run_id"], "command": sys.argv,
+        "model": cfg["model"], "effort": cfg["effort"], "seconds": cfg["seconds"], "grace": cfg["grace"],
+        "started": iso(started), "window_opened": iso(run.opens), "window_closed": iso(run.closes),
+        "finished": iso(finished), "report": str(cfg["report"]),
+        "inputs_sha256": cfg["hashes"], "reading": cfg["reading"], "menu": cfg["menu"],
+        "agents_md": None if not cfg["agents"] else {
+            "source": str(cfg["agents"]), "how": cfg["agents_how"], "copy": str(run.dir / AGENTS_FILE),
+            "given_by": f'Codex project instructions; project_root_markers=["{ROOT_MARKER}"]'},
+        "codex_skills_not_offered": cfg["skills_hidden"],
+        "web_search_for_peers": "off (--no-web)" if cfg["no_web"] else "on",
+        "resources": None if not cfg["resources"] else {
+            "file": str(cfg["resources"]["file"]), "sha256": cfg["resources"]["sha256"],
+            "what_it_places": "each peer's Codex session and the commands it runs; the engine is not placed by it",
+            "machines": {m.name: {"host": m.host, "reached_by": m.target or "this machine",
+                                  "memory_free_at_start_bytes": m.avail, "shared_folder": m.shared,
+                                  "its_mount_of_it": m.mount, "codex": m.codex, "codex_checked": m.codex_note or None,
+                                  "codex_skills_there_not_offered": m.skills}
+                         for m in cfg["resources"]["machines"].values()
+                         if any(a["machine"] == m.name for a in cfg["resources"]["peers"].values())},
+            "peers": {n: {"machine": a["machine"], "processors": cpu_text(a["cpus"]), "threads": len(a["cpus"]),
+                          "cores": a["cores"], "memory_bytes": a["bytes"]}
+                      for n, a in cfg["resources"]["peers"].items()}},
+        "engine": None if not engine else {
+            "root": str(engine.root), "identity": engine.identity, "run": str(engine.run) if engine.run else None,
+            "memory_gib": engine.memory_gib, "helper_memory_gib": engine.helper_gib,
+            "namespace": engine.namespace, "source_binding": engine.binding,
+            "settings_of_this_run_only": engine.changes, "outcome": engine.outcome},
+        "peers": {p.name: {"thread_id": p.thread_id, "controller": p.controller if engine else None,
+                           "ready": p.ready, "turns": p.turns,
+                           "reading_seconds": round(p.reading_secs or 0, 1),
+                           "reading_notes_bytes": p.reading_notes_size(),
+                           "notes_posted": p.notes_posted(), "report_bytes": p.report_size(),
+                           "closing_completed": p.closing_completed,
+                           "commands": p.commands, "text_shown_bytes": p.shown_bytes,
+                           "usage": p.usage, "usage_running_total_by_turn": p.usage_by_turn,
+                           "last_turn_stopped_not_in_usage": p.last_turn_uncounted} for p in run.peers},
+        "usage_note": "Codex reports a session's running total at the end of each turn. A peer's usage is the latest "
+                      "figure of its session; input_tokens includes cached_input_tokens.",
+        "usage_total": {k: sum(p.usage.get(k, 0) for p in run.peers)
+                        for k in ("input_tokens", "cached_input_tokens", "output_tokens", "reasoning_output_tokens")},
+    }
+    (run.dir / "run.json").write_text(json.dumps(record, indent=1, default=str) + "\n")
+
+
+# --------------------------------------------------------------------------
+# console
+
+
+def status_line(run):
+    bits = []
+    for p in run.peers:
+        if not p.ready and run.opens:
+            bits.append(f"{p.name} out")
+        else:
+            bits.append(f"{p.name} {p.state}, {p.notes_posted()} notes, report {kb(p.report_size())}")
+    if run.engine and run.engine.run:
+        try:
+            n = len(os.listdir(run.engine.run / "native_returns"))
+        except OSError:
+            n = 0
+        bits.append(f"engine {n} returns")
+    return " | ".join(bits)
+
+
+class Board:
+    """Prints peers' notes on the console as they are posted."""
+
+    def __init__(self, run):
+        self.run = run
+        self.seen = {}
+
+    def show_new(self):
+        for p in self.run.peers:
+            lines = read_text(p.outbox).splitlines()
+            for line in lines[self.seen.get(p.name, 0):]:
+                try:
+                    n = json.loads(line)
+                except ValueError:
+                    continue
+                text = " ".join(str(n.get("text", "")).split())
+                if len(text) > 400:
+                    text = text[:400] + " ..."
+                say(f"  [{mmss(self.run.remaining() or 0)} left] {p.name}: {text}")
+                self.run.log(event="note", peer=p.name, text=n.get("text"))
+            self.seen[p.name] = len(lines)
+
+
+def operator_input(run):
+    """A line typed during the window goes to every peer as a note."""
+    for line in sys.stdin:
+        text = line.strip()
+        if not text:
+            continue
+        if run.phase != "window":
+            say("  (not sent: notes reach the peers only while the window is open)")
+            continue
+        with open(run.dir / "board" / f"{OPERATOR}.jsonl", "a") as f:
+            f.write(json.dumps({"t": time.time(), "from": OPERATOR, "text": text}) + "\n")
+        run.log(event="operator_note", text=text)
+        say("  (sent to every peer; each sees it at its next inbox check)")
+
+
+# --------------------------------------------------------------------------
+
+
+def main(argv=None):
+    args = parse_args(argv if argv is not None else sys.argv[1:])
+    cfg = build_config(args)
+    preflight(cfg)
+    cfg["target_text"] = read_text(cfg["target"]) if cfg["target"] else type_target()
+    if not cfg["target_text"].strip():
+        die("the target is empty")
+    started = time.time()
+    peer_names = NAMES[:cfg["peers"]]
+    rd = make_run(cfg, peer_names)
+    run = Run(cfg)
+    engine = run.engine
+    run.peers = [Peer(run, n) for n in peer_names]
+    for p in run.peers:
+        p.dir.mkdir(parents=True)
+        p.tdir.mkdir(parents=True)
+    for p in run.peers:
+        write_peer_tools(run, p)
+    run.log(event="start", run_id=cfg["run_id"], model=cfg["model"], effort=cfg["effort"],
+            peers=peer_names, seconds=cfg["seconds"], engine=str(engine.run) if engine else None)
+    say(f"\nRun folder: {rd}")
+    if engine:
+        say(f"Engine run: {engine.run}")
+        if "helper_python" in engine.changes:
+            say("  (this run's helper interpreter is set to the engine copy's own .venv; the default path is absent there)")
+
+    presses = {"n": 0}
+
+    def on_interrupt(signum, frame):
+        presses["n"] += 1
+        now = time.time()
+        if run.phase == "reading":
+            run.abort = True
+        elif run.phase == "window" and presses["n"] == 1:
+            say("\n  Ctrl-C: closing the window now (press again to stop at once)")
+            run.closes = now
+            run.grace_ends = now + cfg["grace"]
+            run.write_clock()
+            if engine:
+                threading.Thread(target=engine.request_stop, args=("the operator closed the window early",),
+                                 daemon=True).start()
+        else:
+            say("\n  Ctrl-C: stopping at once")
+            run.closes = min(run.closes or now, now)
+            run.grace_ends = now
+            run.abort = True
+    signal.signal(signal.SIGINT, on_interrupt)
+    signal.signal(signal.SIGTERM, on_interrupt)
+
+    threads = [threading.Thread(target=p.main, name=p.name, daemon=True) for p in run.peers]
+    for t in threads:
+        t.start()
+    if sys.stdin.isatty():
+        threading.Thread(target=operator_input, args=(run,), daemon=True).start()
+
+    # ---- reading (outside the clock)
+    say(f"Reading: {len(cfg['reading'])} file(s), {cfg['peers']} peers. The clock has not started.")
+    announced = set()
+    last_status = time.time()
+    has_volumes = any(r["read_as"] == "volume" for r in cfg["reading"])
+
+    def kept(p):        # what the peer took in, and what it wrote down: two different things
+        took = f"its commands showed it {kb(p.shown_bytes)} of text"
+        return took + (f"; its reading notes are {kb(p.reading_notes_size())}" if has_volumes else "")
+
+    def at(p):          # where a peer still reading stands
+        return f"{p.name} " + (f"at {p.at_file}, " if p.at_file else "") + f"{kb(p.shown_bytes)} of text so far"
+    while not run.abort:
+        for p in run.peers:
+            if p.reading_secs is not None and p.name not in announced:
+                announced.add(p.name)
+                first = (p.reading_reply.strip().splitlines() or [""])[0].strip()
+                if not p.ready:
+                    say(f"  {p.name} failed in the reading step and is out of the run ({p.reading_why})")
+                elif p.reading_cut:
+                    say(f"  {p.name} was still reading at the {cfg['read_timeout']} s limit; it goes on with what it "
+                        f"read ({kept(p)})")
+                elif first.upper().startswith("READY"):
+                    say(f"  {p.name} ready ({mmss(p.reading_secs)}, {kept(p)})")
+                else:
+                    reply = " ".join(p.reading_reply.split())[:500]
+                    say(f"  {p.name} reports a reading problem ({mmss(p.reading_secs)}): {reply}")
+        if len(announced) == len(run.peers):
+            break
+        if time.time() - last_status >= 60:
+            last_status = time.time()
+            waiting = [at(p) for p in run.peers if p.name not in announced]
+            say(f"  ... still reading ({mmss(time.time() - started)}): {' | '.join(waiting)}")
+        time.sleep(0.3)
+
+    def end_early(text, code):
+        run.abort = True
+        for t in threads:
+            t.join(timeout=15)
+        release_allowances(run)
+        if engine:
+            engine.finish(time.time())
+        write_record(run, started, time.time())
+        say(text)
+        return code
+
+    if run.abort:
+        return end_early("Stopped during reading. The window never opened; there is no report.", 130)
+    if not any(p.ready for p in run.peers):
+        return end_early(f"No peer got through the reading step. See {rd / 'transcripts'} for what Codex said.", 2)
+
+    # ---- the window
+    if engine:
+        say("\nStarting the engine ...")
+        try:
+            closes = engine.start(rd / "engine" / "deploy.log", lambda: run.abort)
+        except Exception as e:
+            return end_early(f"The engine did not start: {e}\nThe window never opened; there is no report. "
+                             f"The engine's own files are in {engine.run}", 3)
+    else:
+        closes = time.time() + cfg["seconds"]
+    now = time.time()
+    run.closes = closes
+    run.grace_ends = run.closes + cfg["grace"]
+    run.phase = "window"
+    run.write_clock()
+    run.opens = now
+    run.write_clock()
+    run.log(event="window_open", closes=run.closes)
+    working = [p.name for p in run.peers if p.ready]
+    say(f"\nWindow open: {round(run.remaining())} s, closes at {utc(run.closes)} UTC. Peers: {', '.join(working)}."
+        + (" The engine is live." if engine else ""))
+    board = Board(run)
+    last_status = time.time()
+    while time.time() < run.closes and not run.abort:
+        board.show_new()
+        if engine and not engine.early_end_noted and not engine.alive() and run.remaining() > 5:
+            engine.early_end_noted = True
+            say(f"  [{mmss(run.remaining())} left] The engine has stopped ({engine.why()}). "
+                "The window goes on without it.")
+            run.program_note("The native engine has stopped and admits nothing further in this window. "
+                             "Returns already written remain readable (./native returns). "
+                             "This is a notice from the program, not a direction.")
+        if time.time() - last_status >= 60:
+            last_status = time.time()
+            say(f"[{mmss(run.remaining())} left] {status_line(run)}")
+        time.sleep(1)
+    board.show_new()
+
+    # ---- closing
+    run.phase = "closing"
+    run.log(event="window_closed")
+    if not run.abort:
+        say(f"\nWindow closed. Each peer has up to {cfg['grace']} s to put its report in order.")
+    said = set()
+
+    def announce():
+        for p in run.peers:
+            if p.done and p.ready and p.name not in said:
+                said.add(p.name)
+                how = "done" if p.closing_completed else "closing turn did not finish"
+                say(f"  {p.name} {how} (report {kb(p.report_size())})")
+    while not all(p.done for p in run.peers) and time.time() < run.grace_ends + 20:
+        announce()
+        time.sleep(0.5)
+    if not run.abort:
+        announce()
+    run.abort = True                       # anything still running stops here
+    for t in threads:
+        t.join(timeout=15)
+    for p in run.peers:
+        if p.proc is not None:
+            p.end_turn(p.proc)
+    release_allowances(run)
+
+    out = combine(run)
+    if engine:
+        say("Stopping the engine ...")
+        engine.finish(time.time())
+        o = engine.outcome
+        counts = ", ".join(f"{v} {k.lower().replace('_', ' ')}"
+                           for k, v in sorted(o.get("counts", {}).items())) or "no tasks"
+        say(f"Engine: {counts}; ended {o.get('status')}; resources released: {o.get('resource_release')}"
+            + (f" ({o['release_error']})" if o.get("release_error") else "")
+            + (f"; {o['stop_reason']}" if o.get("stop_reason") else ""))
+        if o.get("services_still_active"):
+            say("  WARNING: engine services still active: " + ", ".join(o["services_still_active"]))
+    finished = time.time()
+    write_record(run, started, finished)
+    tin = sum(p.usage.get("input_tokens", 0) for p in run.peers)
+    tcache = sum(p.usage.get("cached_input_tokens", 0) for p in run.peers)
+    tout = sum(p.usage.get("output_tokens", 0) for p in run.peers)
+    cut = [p.name for p in run.peers if p.last_turn_uncounted]
+    say(f"\nTokens: {tin:,} in (of which {tcache:,} cached), {tout:,} out"
+        + (f"; the last turn of {', '.join(cut)} was stopped before it ended and is not in this count" if cut else ""))
+    say(f"Report: {out}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        sys.exit("\nduck: cancelled")

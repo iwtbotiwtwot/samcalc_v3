@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sam-duck"
+version = "0.2.0"
+description = "Duck Essential, Research and Native with SAMcalc"
+readme = "Duck/EDITIONS.md"
+requires-python = ">=3.12"
+dependencies = []
+classifiers = ["Operating System :: POSIX :: Linux", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+duck = "duck_essential.essential:main"
+duck-research = "duck_essential.research:main"
+duck-native = "duck_essential.native:main"
+sam-duck = "duck_essential.essential:main"
+samcalc = "duck_essential.calculator.samcalc_v3_0:main"
+
+[tool.setuptools]
+include-package-data = false
+packages = ["duck_essential", "duck_essential.calculator", "duck_essential.example"]
+
+[tool.setuptools.package-dir]
+duck_essential = "Duck"
+"duck_essential.calculator" = "SAMcalc"
+"duck_essential.example" = "examples/first-investigation"
+
+[tool.setuptools.package-data]
+duck_essential = ["duck", "README.md", "ESSENTIAL.md", "EDITIONS.md", "AGENTS.starter.md"]
+"duck_essential.example" = ["peer", "target.md", "README.md"]

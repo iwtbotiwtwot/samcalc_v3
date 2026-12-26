@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Stand-in for `codex exec` so the Duck's clockwork can be tested without spending tokens.
+Behaviour depends on the peer's folder name (ONE, TWO, THREE) to exercise each path."""
+import json, os, subprocess, sys, time, uuid
+a = sys.argv[1:]
+assert a[0] == "exec", a
+resume = a[1] == "resume"
+tid = a[2] if resume else "fake-" + uuid.uuid4().hex[:8]
+last = a[a.index("-o") + 1]
+me = os.path.basename(os.getcwd())
+open(".fake_argv", "a").write(json.dumps(a) + "\n")     # what the program passed, for the test to look at
+try:                                                    # where this call ran and inside what allowance, for the test
+    group = open("/proc/self/cgroup").read().strip().split("::")[-1]
+    limit = open("/sys/fs/cgroup" + group + "/memory.max").read().strip()
+except OSError:
+    group, limit = "?", "?"
+open(".fake_where", "a").write(json.dumps({"host": os.uname().nodename, "cwd": os.getcwd(), "unit": os.path.basename(group),
+                                           "memory_max": limit, "processors": sorted(os.sched_getaffinity(0))}) + "\n")
+prompt = sys.stdin.read()
+state = f".fake_{me}_calls"
+calls = int(open(state).read()) if os.path.exists(state) else 0
+open(state, "w").write(str(calls + 1))
+
+def emit(**e): print(json.dumps(e), flush=True)
+def finish(text):
+    emit(type="item.completed", item={"id": "i", "type": "agent_message", "text": text})
+    n = calls + 1     # like Codex: the session's running total so far, not this turn's own tokens
+    emit(type="turn.completed", usage={"input_tokens": 100 * n, "cached_input_tokens": 50 * n, "output_tokens": 10 * n, "reasoning_output_tokens": 0})
+    open(last, "w").write(text); sys.exit(0)
+def add(text): open("REPORT.md", "a").write(text + "\n")
+def sh(*cmd): r = subprocess.run(list(cmd), capture_output=True, text=True); return (r.stdout + r.stderr).strip()
+
+if "===== READING =====" in prompt or "reading turn was interrupted" in prompt:
+    if me == "THREE" and calls == 0:
+        sys.exit(1)                                   # first attempt dies before a session exists
+    volumes = "\nVOLUMES" in prompt
+    assert ("===== TARGET =====" in prompt) == volumes       # the target is shown early only for reading volumes
+    emit(type="thread.started", thread_id=tid); emit(type="turn.started"); time.sleep(1)
+    for kind in ("item.started", "item.completed"):       # one command, as Codex reports it: 6 bytes of text shown
+        emit(type=kind, item={"id": "c", "type": "command_execution", "command": "cat ../../reading/01_a.md",
+                              "aggregated_output": "alpha\n"})
+    if volumes:
+        assert "READING_NOTES.md" in prompt and prompt.index("\nVOLUMES") < prompt.index("\nDATA")
+        open("READING_NOTES.md", "a").write(f"{me}: reading notes\n")
+    finish("READY\n(read everything)")
+emit(type="thread.started", thread_id=tid); emit(type="turn.started")
+if prompt.startswith("The window is open"):
+    assert "===== TARGET =====" in prompt
+    if me == "THREE": sys.exit(1)                     # every window turn fails
+    add(f"{me}: first finding; clock says: " + subprocess.run(["./clock"], capture_output=True, text=True).stdout.strip())
+    subprocess.run(["./post", f"hello from {me}"], check=True)
+    if os.path.exists("search"):
+        add(f"{me}: search: " + sh("./search", "ALPHA").replace("\n", " / "))
+    if os.path.exists("native"):                      # an engine is attached: send it one task and read the answer
+        key = f"{me}_LOG_1000"
+        payload = {"precision_bits": 256, "data": {"terms": [{"argument": "1000", "coefficient": "1"}]}}
+        if me == "ONE":                               # one operation
+            json.dump({"kind": "native", "key": key, "operation": "GEN5_LOG_EXPRESSION",
+                       "purpose": "stand-in peer checks the line to the engine", "payload": payload}, open("t1.json", "w"))
+        else:                                         # a program of operations, as the engine note gives it
+            import hashlib
+            open("operands.txt", "w").write("log of 1000\n")
+            json.dump({"schema": "SAM_ONE_PRINCIPLE_NATIVE_JOB_V1", "objective": "stand-in program", "precision_bits": 256,
+                       "sources": [{"path": os.path.abspath("operands.txt"),
+                                    "sha256": hashlib.sha256(open("operands.txt", "rb").read()).hexdigest()}],
+                       "steps": [{"id": "log1000", "operation": "GEN5_LOG_EXPRESSION", "purpose": "stand-in step",
+                                  "payload": dict(payload, source_binding={"$source": True}),
+                                  "checks": [{"predicate": "native_contract"}]}],
+                       "readouts": {"log1000": {"status": "DERIVED_NATIVE", "value": {"$step": "log1000", "path": []}}}},
+                      open("job1.json", "w"))
+            json.dump({"kind": "gen6_job", "key": key, "purpose": "stand-in program", "job_path": "job1.json"}, open("t1.json", "w"))
+        add(f"{me}: native status: " + sh("./native", "status"))
+        add(f"{me}: native submit: " + sh("./native", "submit", "t1.json").replace("\n", " / "))
+        for _ in range(40):
+            if key in sh("./native", "returns"): break
+            time.sleep(1)
+        add(f"{me}: native returns: " + sh("./native", "returns").replace("\n", " / "))
+        add(f"{me}: native show: " + sh("./native", "show", key)[:600].replace("\n", " "))
+    if me == "ONE":
+        subprocess.Popen(["sleep", "1000"]); time.sleep(1000)   # must be cut at the deadline, child too
+    finish("turn over")
+if prompt.startswith("The window is still open"):
+    if me == "THREE": sys.exit(1)
+    add(f"{me}: continued; inbox: " + subprocess.run(["./inbox"], capture_output=True, text=True).stdout.strip().replace("\n", " / "))
+    add(f"{me}: prompt carried notes: " + ("yes" if "New notes:" in prompt else "no"))
+    finish("continued")
+if prompt.startswith("The window has closed"):
+    if me == "TWO":
+        open("REPORT.md", "w").write("TWO: half-rewritten\n"); time.sleep(1000)   # closing turn hangs mid-rewrite
+    add(f"{me}: closing line (stopped at deadline: {'stopped at the deadline' in prompt})")
+    finish("DONE")
+sys.exit(3)

@@ -1,0 +1,230 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=0.94in,top=.93in,bottom=.91in,headheight=16pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage{amsmath,newtxtext,newtxmath,sourcesanspro,booktabs,tabularx,tikz,fancyhdr,microtype}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Foundations of SAM-Native Arithmetic | Revision 5},pdfauthor={Sean Brady}}
+\definecolor{ink}{HTML}{152E43}\definecolor{sea}{HTML}{006D68}\definecolor{clay}{HTML}{A74420}\definecolor{muted}{HTML}{476175}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\small\color{sea}SUBSTRATE ACCUMULATION MODEL}
+\fancyhead[R]{\sffamily\small\color{muted}Native arithmetic\quad / \quad Revision 5}
+\fancyfoot[L]{\sffamily\small\color{muted}\topic}\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\linespread{1.065}\raggedbottom
+\newcommand{\topic}{Signs and numbers}
+\newcommand{\head}[1]{\par\addvspace{8pt}{\sffamily\bfseries\large\color{sea}#1\par}\nobreak}
+\newcommand{\leaf}[2]{\clearpage\renewcommand{\topic}{#2}\pdfbookmark[1]{#2}{leaf#1}{\sffamily\bfseries\fontsize{23}{26}\selectfont{\color{clay}#1}\quad #2\par}\vspace{2pt}}
+\newcommand{\note}[1]{\par\addvspace{7pt}\begingroup\setlength{\fboxsep}{10pt}\colorbox{sea!7}{\parbox{\dimexpr\linewidth-20pt}{\sffamily #1}}\par\endgroup}
+\newcommand{\fig}[1]{{\small\sffamily\color{muted}#1\par}}
+\newcommand{\lab}[1]{\textsf{\textbf{\color{clay}#1}}}
+\newcommand{\tr}{\overline{1}}
+\begin{document}\color{ink}
+\pdfbookmark[1]{Signs and numbers}{start}
+{\sffamily\bfseries\fontsize{24}{27}\selectfont Foundations of SAM-Native Arithmetic\par}
+{\sffamily\color{muted}Sean Brady\quad $\cdot$\quad December 26, 2026\par}
+\head{1\quad How two signs make a digit}
+Watch a regular octahedron turn about a line through opposite vertices. Four faces lie above its equator and four below. From a fixed direction, read one face from each ring, turn the octahedron a quarter revolution and read again. Four readings cover all eight faces.
+
+In the Substrate Accumulation Model (SAM), each face carries a sign, $+1$ or $-1$. At position $j$ the upper and lower signs are $r_j$ and $t_j$. The receiver takes half their difference,
+\[
+m_j=\frac{r_j-t_j}{2}\in\{-1,0,+1\}.
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small,>=Stealth]
+\coordinate (T) at (0,1.68);\coordinate (D) at (0,-1.68);
+\coordinate (L) at (-1.8,.14);\coordinate (R) at (1.8,-.14);
+\coordinate (F) at (-.52,-.52);\coordinate (H) at (.52,.52);
+\fill[sea!20] (T)--(L)--(F)--cycle;\fill[sea!45] (T)--(F)--(R)--cycle;
+\fill[clay!17] (D)--(L)--(F)--cycle;\fill[clay!35] (D)--(F)--(R)--cycle;
+\draw[dashed,muted] (L)--(H)--(R) (T)--(H)--(D);
+\draw[thick] (T)--(L)--(D)--(R)--cycle (L)--(F)--(R) (T)--(F)--(D);
+\draw[->,sea,thick] (.95,1.55) arc (0:274:.95 and .23);
+\draw[->,thick] (2.1,0)--(3,0);
+\foreach \y/\tx in {1.37/Position,.58/Upper ring,-.16/Lower ring,-1.12/Difference}
+\node[anchor=west] at (3.34,\y) {\tx};
+\foreach \j/\r/\t/\m in {0/+/+/0,1/-/-/0,2/-/-/0,3/+/-/1}{
+\pgfmathsetmacro{\u}{6.1+1.28*\j}
+\node[muted] at (\u,1.37) {$\j$};
+\node[fill=sea!12,circle,minimum size=6mm] at (\u,.58) {$\r$};
+\node[fill=clay!12,circle,minimum size=6mm] at (\u,-.16) {$\t$};
+\node at (\u,-1.12) {$\m$};}
+\draw[muted] (3.34,-.61)--(10.46,-.61);
+\end{tikzpicture}
+\end{center}
+\fig{Figure 1\quad A scan in time order. Both kinds of agreement give zero. In the last column the upper sign is positive and the lower sign is negative, giving $+1$.}
+\head{Balanced ternary}
+A digit with these three values is a \emph{balanced trit}. Write $\tr$ for $-1$. In ordinary positional notation the rightmost place has weight one and each place to the left weighs three times as much. For example,
+\[
+(1\tr1)_{\rm bal}=9-3+1=7,\qquad
+(\tr1\tr)_{\rm bal}=-9+3-1=-7.
+\]
+Negating each trit reverses the sign of the number. Addition works by carrying. Since $1+1=3-1$, write $\tr$ in the current place and carry $1$ to the next.
+Four places give $3^4=81$ integers. The largest is $1+3+9+27=40$, the smallest is $-40$, and zero lies exactly in the middle.
+\note{\lab{Reading order}\quad A scan lists the earliest trit first. With weights $1,3,9,27$, the scan $(0,0,0,1)$ has value $27$, written $(1000)_{\rm bal}$. A physical switch gives these same four positions a different set of weights.}
+\leaf{2}{What a quarter turn changes}
+For a ring $s=(s_0,s_1,s_2,s_3)$ choose the positive turn to bring $s_1$ to the starting bearing. The new reading is $(s_1,s_2,s_3,s_0)$. Compare opposite faces and put the two differences on perpendicular axes,
+\[
+Q(s)=\underbrace{\frac{s_0-s_2}{2}}_{x}
+ +i\,\underbrace{\frac{s_3-s_1}{2}}_{y},\qquad i^2=-1.
+\]
+After a turn the coordinates become $(-y,x)$. This is exactly multiplication by $i$, since $i(x+iy)=-y+ix$. Each coordinate has three possible values.
+\begin{center}
+\begin{tikzpicture}[x=1.08cm,y=.87cm,>=Stealth]
+\foreach \v in {-1,0,1}{\draw[muted!30] (-1.4,\v)--(1.4,\v) (\v,-1.35)--(\v,1.35);}
+\foreach \x/\y/\a in {-1/1/-1+i,0/1/i,1/1/1+i,-1/0/-1,0/0/0,1/0/1,-1/-1/-1-i,0/-1/-i,1/-1/1-i}
+\node[fill=white,inner sep=2pt] at (\x,\y) {$\a$};
+\draw[->,thick,clay] (.95,.25) arc (15:74:.98);
+\node[anchor=west,sea,font=\sffamily\bfseries] at (2.4,.96) {Four turns of the lower ring in Figure 1};
+\node[anchor=west] at (2.4,.04) {$1\ \longrightarrow\ i\ \longrightarrow\ -1\ \longrightarrow\ -i\ \longrightarrow\ 1$};
+\node[anchor=west,font=\sffamily\small] at (2.4,-.9) {The center remains fixed under every turn.};
+\end{tikzpicture}
+\end{center}
+\head{From orientation to switch work}
+The switch model reads the lower ring first and the upper ring second. Call their signed costs $C_T$ and $C_R$, measured in units of reference work $W_0$. An earlier sign has had longer to rotate before the final reading. With phase advance $\delta$ per step, a contribution $k$ steps old carries a factor $\cos(k\delta)$.
+
+The SAM hold and dwell give $\delta=\pi+\arccos(-1/3)$, so $\cos\delta=1/3$. The common starting cost cancels on subtraction. The four-sample rule becomes
+\[
+\frac{C_R-C_T}{4}=\sum_{j=0}^3 m_j\cos((3-j)\delta).
+\]
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Position $j$ &0&1&2&3\\
+Steps old $3-j$ &3&2&1&0\\
+Cosine & $-23/27$ & $-7/9$ & $1/3$ & $1$\\
+\midrule
+Weight after multiplying by 27 & $-23$ & $-21$ & $9$ & $27$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For instance, $\cos(2\delta)=2(1/3)^2-1=-7/9$. Multiplying by 27 clears every denominator and gives the integer work record
+\[
+\boxed{A_4=\frac{27}{4}(C_R-C_T)=-23m_0-21m_1+9m_2+27m_3.}
+\]
+\lab{Example}\quad The scan $(1,1,-1,0)$ has positional value $1+3-9=-5$. Its work record is $-23-21-9=-53$. The difference comes entirely from how the receiver weights the elapsed turns.
+\leaf{3}{The Base-54 wheel}
+A wheel stores the remainder after division by 54. Starting at zero, a step back lands on 53. Thus $-53$ and $1$ occupy the same position. We write $-53\equiv1\pmod{54}$. Multiplication also moves us around the wheel.
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[muted!40] (0,0) circle (2.05);
+\foreach \v [count=\j from 0] in {1,5,25,17,31,47,19,41,43,53,49,29,37,23,7,35,13,11}{
+\pgfmathsetmacro{\a}{90-20*\j}
+\ifnum\j<9\def\col{sea}\else\def\col{clay}\fi
+\node[fill=\col!10,text=\col,font=\sffamily\bfseries\small,circle,inner sep=0pt,minimum size=6.1mm] at (\a:2.05) {\v};}
+\draw[->,sea,thick] (128:1.42) arc (128:52:1.42);
+\draw[->,clay,thick] (232:1.42) arc (232:308:1.42);
+\node[sea] at (0,.47) {$\times 5$};
+\node[clay] at (0,-.47) {$\times 11$};
+\node[anchor=west,text width=7.3cm] at (3,0) {\sffamily\small
+\textbf{The 18 invertible residues}\\[5pt]
+Starting at 1, multiply by 5 and keep the remainder. After 25 comes 17 because $125=2\cdot54+17$.\\[6pt]
+Opposite entries sum to 54. Nine steps reverse the sign and eighteen return to the start.\\[6pt]
+Multiplying by 11 retraces one step because $5\cdot11=54+1$.};
+\end{tikzpicture}
+\end{center}
+\fig{Figure 2\quad The multiplication cycle contains every residue coprime to 54. The work remainder can also take the other 36 residues, including 0 and 27.}
+\head{Why 54 appears in the work calculation}
+Rescale each cosine by its own denominator. The cosine addition rule gives
+\[
+ c_k=3^k\cos(k\delta),\quad c_0=c_1=1,\quad c_{k+2}=2c_{k+1}-9c_k.
+\]
+The sequence begins $1,1,-7,-23,17,241,329,\ldots$. Each term is odd. From $c_1$ onward the nonzero residues alternate between $1$ and $-1$ modulo 3, because $c_{k+1}\equiv-c_k\pmod3$ for $k\ge1$. Thus $c_k+c_{k-1}$ is even and divisible by three for $k\ge2$. It follows that
+\[
+c_{k+1}-11c_k=-9(c_k+c_{k-1})\equiv0\pmod{54}.
+\]
+At $k=2$ the difference is exactly 54. Starting at $c_2\equiv47$, the remainders run backward along the diagram through $31,17,25,5,1$.
+\head{A second period}
+Attach a quarter turn to each backward step. The multiplier becomes $11i$, with both coordinates reduced modulo 54. After 18 steps the residue returns while $i^{18}=-1$. The combined lag returns after 36 steps. This lag measures how far a contribution has traveled through the recurrence.
+\note{\lab{Nine pairs}\quad If a reader treats opposite residues as equivalent, the wheel closes in nine steps. On the nine-point grid of page 2, a quarter turn instead returns every point to its start in four steps. The operation determines the period.}
+\leaf{4}{What the receiver remembers}
+The last place in a four-trit scan has weight 27. On a wheel of size 54, adding 27 or subtracting 27 gives the same answer. A second reading can distinguish these two directions. Define the work phase
+\[
+\omega=i^{A_4},\qquad
+\begin{array}{c|rrrr}
+ A_4\bmod4&0&1&2&3\\ \hline
+ \omega&1&i&-1&-i
+\end{array}
+\]
+\head{Two displays with the same held energy}
+The following switch records both start with held energy $332W_0/27$. The costs exchange places when the final trit changes sign.
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Display & Scan & $C_T$ & $C_R$ & $A_4$ & Remainder & Phase\\\midrule
+70 & $(0,0,0,1)$ & $95/27$ & $203/27$ & $27$ & $27$ & $-i$\\
+100 & $(0,0,0,-1)$ & $203/27$ & $95/27$ & $-27$ & $27$ & $i$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For display 70, $C_R-C_T=4$. For display 100 the gap is $-4$. The extra phase recovers which switch cost more.
+\head{Decoding a complete scan}
+Take the earlier record $A_4=-53$. Suppose only its remainder $1$ and phase $-i$ survive. Reduce the remainder modulo $27$ and read the first three trits one at a time. At each step, the next coefficient is invertible modulo three.
+\begin{align*}
+1&\equiv-23m_0-21m_1+9m_2\pmod{27} &&\Rightarrow m_0=1,\\
+(1+23)/3=8&\equiv-7m_1+3m_2\pmod9 &&\Rightarrow m_1=1,\\
+(8+7)/3=5&\equiv m_2\pmod3 &&\Rightarrow m_2=-1.
+\end{align*}
+Here $5$ leaves remainder $2$, the same as $-1$ modulo three. The recovered terms already sum to $-53$, which gives phase $-i$. The last term $27m_3$ must be zero modulo four. Only $m_3=0$ works.
+\note{\lab{The information count}\quad There are $3^4=81$ difference words. Each of the 27 possible prefixes gives one residue for a zero ending and a second residue shared by the two signed endings. The phase separates all 27 shared pairs. Together the readings distinguish all 81 words.}
+The original eight signs contain more information. At each zero trit the two common signs, $(+,+)$ and $(-,-)$, remain indistinguishable.
+\leaf{5}{When the next turn occurs}
+A running receiver needs a clock and a rule for acting at a tick. SAM assigns a local accumulation $\mathcal A$ and a clock rate $\sqrt{1-\mathcal A}$ in reference units. The clock saves the unused fraction $\phi$ of a tick. At a constant rate over time $\Delta t$,
+\[
+ u=\phi+\Delta t\sqrt{1-\mathcal A},\qquad N=\lfloor u\rfloor,\qquad \phi'=u-N.
+\]
+\begin{center}
+\begin{tikzpicture}[x=8cm,y=1cm,>=Stealth,font=\small\sffamily]
+\draw[muted!35,line width=4pt] (0,0)--(1.5,0);
+\draw[sea,line width=4pt] (.75,0)--(1,0);
+\draw[clay,line width=4pt] (1,0)--(1.25,0);
+\foreach \x/\v in {0/0,.75/{3/4},1/1,1.25/{5/4}}{\draw (\x,-.14)--(\x,.14);\node[below] at (\x,-.14) {$\v$};}
+\node[sea] at (.75,.48) {Start};\node at (1,.48) {Tick};\node[clay] at (1.25,.48) {Finish};
+\end{tikzpicture}
+\end{center}
+\fig{Figure 3\quad With $\mathcal A=3/4$ the clock runs at half speed. One reference unit takes the accumulated reading from $3/4$ to $5/4$. One tick executes and $1/4$ carries forward.}
+If the tick changes the rate, advance only to the crossing, update the state and use the new rate for the time remaining.
+\head{One integer carries both readings}
+The remainder modulo 54 and the phase modulo four agree on parity. The least common multiple of 54 and 4 is 108, so a single register $B=A_n\bmod108$ carries both. After at least four samples, appending a trit $m$ at position $n$ gives
+\[
+\boxed{B'\equiv65B-27(-1)^e m\pmod{108},\qquad e=n\bmod2.}
+\]
+Modulo 54 this is $11B+27m$. Modulo four it is $B+(-1)^em$. The alternating sign comes from $3^j\equiv(-1)^j\pmod4$ and $c_k\equiv1\pmod4$ in the work sum $A_n=\sum_{j=0}^{n-1}3^jm_jc_{n-1-j}$.
+\head{From an integer to a motion}
+In the receiver experiment, read column $B\bmod4$. The trit $-1,0,+1$ selects the $X,Y,Z$ axis respectively. Execute $B'\bmod4$ positive quarter turns, flip the parity and advance the lag by one step modulo 36.
+
+\lab{Example}\quad Use the signs in Figure 1 with $B=27$ and $e=0$. Column 3 supplies $m=1$. Then $65(27)-27=1728=16(108)$. The new register is zero. The command is zero turns about $Z$, yet the clock, lag and parity have advanced.
+\note{The settled tile retains eight signs ($W8$). The local opening $X1$ allows an active $W9$ state before settlement. The receiver carries its register and clock forward. A fixed register has only 108 states, so longer histories require separate storage for full recovery.}
+\leaf{6}{Depth and the scale of a turn}
+A clock counts operations. \emph{Depth} $g$ counts advances of a partition's account under the closure rule. Hold the partition label $p>0$ fixed. The receiver uses two coordinates, one expanding and the other contracting,
+\[
+ P=p\,12^g,\qquad Q_d=p/12^g,\qquad P Q_d=p^2.
+\]
+The subscript distinguishes $Q_d$ from the ring coordinate on page 2. Each depth advance multiplies $P$ by $12=2^2\cdot3$ and divides $Q_d$ by 12. Removing all factors of two and three from $P$ therefore leaves the same integer at every depth.
+\head{Two readings of the same partition}
+In the QP093A catalog the two native amounts are $M_-=5P/4$ and $M_+=6P/4$. The observed amounts include a correction that depends on the partition,
+\[
+ M_{{\rm obs},-}=M_-+\frac{5p^2}{48},\qquad
+ M_{{\rm obs},+}=M_+-\frac{6p^2}{48}.
+\]
+Their observed difference is $G=M_{{\rm obs},+}-M_{{\rm obs},-}=P/4-11p^2/48$. Follow $p=2$ through the three recorded depths.
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}crcccc@{}}
+\toprule
+Depth $g$ & $P$ & $Q_d$ & $P Q_d$ & $(M_-,M_+)$ & Gap $G$\\\midrule
+0&2&2&4&$(5/2,3)$&$-5/12$\\
+1&24&$1/6$&4&$(30,36)$&$61/12$\\
+2&288&$1/72$&4&$(360,432)$&$853/12$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+A receiver reading only the sign of $G$ detects the first advance. A receiver reading the magnitude detects the second as well. The catalog contains 21 complete pairs across depths 0, 1 and 2. A successor must be available for the prototype to advance.
+\head{The same turn at a different depth}
+In the matched exchange model take energy $E=P$ and coupling $\kappa=\pi Q_d/(2p^2)$. Then $\kappa E=\pi/2$ at every depth. Each exchange of unlike face signs contributes $1/2$ to the action $A_{\rm ex}$, and like signs contribute zero. The delay is $\delta t=\pi A_{\rm ex}/(2P)$.
+\note{\lab{A closed revolution}\quad In the recorded byte 67 example, four quarter turns restore the faces with total action seven. For that sequence at $p=2$, the delay falls from $7\pi/4$ to $7\pi/48$ on the first depth advance. The same rotation takes one twelfth the time under this coupling.}
+\vfill
+\fig{\textbf{Further reading}\quad \emph{Foundations of SAM-Native Arithmetic}, rev. 4, \S\S1--3, 4A, 4I and 4N (Run 79 and Stage IV.4). \emph{SAM-Native Arithmetic III}, \S\S1--2 (QP093A). \emph{Arithmetic, Information and Observation}, rev. 2, opening octahedral example.}
+\end{document}
