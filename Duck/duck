@@ -2045,12 +2045,14 @@ def window_prompt(cfg, run, peer):
         "when the window closes, the peers' REPORT.md files are joined, as they stand, into the single "
         "report of this run. Nothing else you write is delivered.",
     ]
-    if cfg.get("study"):
-        role = cfg["study"]["roles"].get(peer.name)
+    if cfg.get("study") or cfg.get("essential"):
+        role = (cfg.get("study") or {}).get("roles", {}).get(peer.name)
         if role:
             lines.append("Your assigned focus: " + role)
         lines += [
             "Use ./calculate 'sqrt(2)' --digits 24 for a logged SAMcalc calculation.",
+        ]
+    lines += [
             "For every finding, open question, control or failed approach, run ./record 'Title' "
             "'Short summary' --status finding --artifact relative/path (status: finding, open, "
             "control or failed; repeat --artifact for related files). Keep REPORT.md current too.",
@@ -2108,8 +2110,7 @@ def continue_prompt(run, notes):
 def closing_prompt(cfg, stopped):
     text = ("The window has closed" + ("; your turn was stopped at the deadline" if stopped else "") + ". "
             "Start no new work.\n")
-    if cfg.get("study"):
-        text += "Reconcile ./record entries against REPORT.md, including failed and open findings.\n"
+    text += "Reconcile ./record entries against REPORT.md, including failed and open findings.\n"
     if cfg.get("engine"):
         text += ("The engine admits nothing new. Results of tasks it admitted before the close may still "
                  "arrive during this turn (./native returns).\n")
@@ -2123,11 +2124,10 @@ def closing_prompt(cfg, stopped):
 
 
 def write_peer_tools(run, peer):
-    if run.cfg.get("study"):
-        for name in ("calculate", "record"):
-            dst = peer.dir / name
-            shutil.copyfile(Path(__file__).with_name("peer_record.py"), dst)
-            dst.chmod(0o700)
+    for name in (("calculate", "record") if run.cfg.get("study") or run.cfg.get("essential") else ("record",)):
+        dst = peer.dir / name
+        shutil.copyfile(Path(__file__).with_name("peer_record.py"), dst)
+        dst.chmod(0o700)
     if run.cfg.get("essential"):
         base = Path(__file__).resolve().parent
         calc = base / "calculator" if (base / "calculator").is_dir() else base.parent / "SAMcalc"
@@ -2705,6 +2705,14 @@ def write_record(run, started, finished):
                         for k in ("input_tokens", "cached_input_tokens", "output_tokens", "reasoning_output_tokens")},
     }
     (run.dir / "run.json").write_text(json.dumps(record, indent=1, default=str) + "\n")
+    try:
+        from results_index import collect, write_new
+        index = collect(run.dir, record)
+        write_new(run.dir / "results_index.json", index)
+        say(f"Results index: {run.dir / 'results_index.json'} ({len(index['entries'])} entries)")
+    except (ImportError, OSError, ValueError, KeyError, TypeError) as exc:
+        say(f"WARNING: could not write the results index: {exc}")
+
 
 
 # --------------------------------------------------------------------------

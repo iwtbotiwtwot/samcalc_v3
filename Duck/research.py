@@ -28,6 +28,7 @@ def options(native):
     p = argparse.ArgumentParser(prog="duck-" + name, description=f"Duck {name.title()} | Try demo first.")
     p.add_argument("--version", action="version", version=f"Duck {name.title()} {VERSION}")
     commands = p.add_subparsers(dest="action", required=True)
+    commands.add_parser("index", help="collect, inspect, export and validate results indexes")
     commands.add_parser("calc", help="use SAMcalc directly, e.g. calc 'sqrt(2)'")
     commands.add_parser("setup", help="set the shared workspace and model")
     doctor = commands.add_parser("doctor", help="check local prerequisites")
@@ -165,7 +166,7 @@ def main(argv=None, native=False):
     if not argv:
         p.print_help()
         return 0
-    if argv[0] == "calc":
+    if argv[0] in ("calc", "index"):
         return essential.main(argv)
     args = p.parse_args(argv)
     try:

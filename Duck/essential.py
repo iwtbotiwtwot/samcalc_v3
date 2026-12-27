@@ -160,6 +160,7 @@ def main(argv=None):
     init.add_argument("--model")
     sub.add_parser("doctor", help="check the installation and Codex login status")
     sub.add_parser("demo", help="run an offline exercise with two scripted peers")
+    sub.add_parser("index", help="collect, inspect, export and validate results indexes")
     sub.add_parser("calc", help="use SAMcalc, e.g. duck calc 'sqrt(2)'")
     start = sub.add_parser("start", help="plan or start an investigation")
     start.add_argument("question", nargs="?")
@@ -173,6 +174,8 @@ def main(argv=None):
         return 0
     if argv[0] == "--demo":
         argv[0] = "demo"
+    if argv[0] == "index":
+        return subprocess.call([sys.executable, str(BASE / "results_index.py"), *argv[1:]])
     if argv[0] == "calc":
         rest = argv[1:]
         if rest and not rest[0].startswith("--"):

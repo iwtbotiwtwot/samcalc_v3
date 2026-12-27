@@ -1,0 +1,29 @@
+{
+  "schema": "duck-results-index/v1",
+  "visibility": "public",
+  "author": "Duck offline demo",
+  "license": "CC0-1.0",
+  "source_index": "sha256:6d5969eb19b42b2e37228f1d92a04cfe0a40a64cdda86b9cad441e85515f1c62",
+  "question": "",
+  "parents": [],
+  "entries": [
+    {
+      "id": "ONE-1",
+      "title": "Opposite directions",
+      "summary": "(0, 0, 0, 1) gives work 27, wheel 27, phase -i.\n(0, 0, 0, -1) gives work -27, wheel 27, phase i.",
+      "status": "finding",
+      "evidence": [
+        {
+          "sha256": "9efdbcc0386a5dcc0a158d4ab473673a2a6f314a04ce7ff154e104dbf8b86a87",
+          "bytes": 97
+        },
+        {
+          "sha256": "287af61a3f373f60649f762db8a8c64d848d0a747b36a9f5cdaf373769425b3e",
+          "bytes": 200
+        }
+      ],
+      "links": []
+    }
+  ],
+  "index_id": "sha256:c05568a2045f5664b72668daa3e171cca791a138df41fc6e52b98a67c38d916c"
+}

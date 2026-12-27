@@ -6,6 +6,10 @@ Both tools grew out of the Substrate Accumulation Model (SAM), a research projec
 
 [Explore seven Duck runs and 64 manuscripts](examples/runs/README.md)
 
+## Share research results
+
+[Portable results indexes and the proposed public exchange](docs/RESULTS_EXCHANGE.md) let you cite and reuse selected findings, open questions and controls. Exports are local and explicitly reviewed before sharing.
+
 ## Use, share and cite
 
 Duck and SAMcalc are open source under [Apache 2.0](LICENSE). Original papers, guides and illustrations use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Original experimental data use [CC0](LICENSES/CC0-1.0.txt).
