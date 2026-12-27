@@ -90,6 +90,11 @@ def finish(job, returncode):
         lines[4:4] = ["## Check these items", ""] + ["- " + msg for msg in warnings] + [""]
     (job / "RESULTS_INDEX.md").write_text("\n".join(lines))
     dump(job / "results.json", dict(entries=rows, warnings=warnings, runner_exit=returncode))
+    overview = ["# Study summary", "", lines[2], "", f"{len(rows)} structured entries across {len(study['peers'])} scheduled peers.", ""]
+    for row in rows[:5]:
+        overview.extend([f"## {row['title']}", "", row["summary"], ""])
+    overview.extend(["- " + msg for msg in warnings])
+    (job / "SUMMARY.md").write_text("\n".join(overview))
     dump(job / "manifest.json", dict(algorithm="sha256", files=inventory(job)))
     print(f"{len(rows)} structured entries. Index: {job / 'RESULTS_INDEX.md'}")
     for msg in warnings:

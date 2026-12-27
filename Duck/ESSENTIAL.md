@@ -1,4 +1,4 @@
-# Duck Essential 0.2.0
+# Duck Essential 0.3.0
 
 Duck gives several workers the same question, lets them share findings and collects their reports. Each worker is a **peer**. SAMcalc is the numerical calculator available to each peer.
 
@@ -9,17 +9,17 @@ Start with the example. You need a Linux machine with Python 3.12 or newer. The 
 **One file.** In the folder containing the download, run
 
 ```sh
-python3 Duck-Essential-0.2.0.pyz demo
+python3 Duck-Essential-0.3.0.pyz demo
 ```
 
-For any command below, replace `duck` with `python3 Duck-Essential-0.2.0.pyz`. You can move or delete the file. Your saved investigations stay in your workspace.
+For any command below, replace `duck` with `python3 Duck-Essential-0.3.0.pyz`. You can move or delete the file. Your saved investigations stay in your workspace.
 
 **Installed commands.** If you have Python's venv and pip available, create a dedicated environment so your other tools keep their names.
 
 ```sh
 python3 -m venv .duck-env
 . .duck-env/bin/activate
-python3 -m pip install --no-index ./sam_duck-0.2.0-py3-none-any.whl
+python3 -m pip install --no-index ./sam_duck-0.3.0-py3-none-any.whl
 duck demo
 ```
 

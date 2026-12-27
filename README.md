@@ -4,6 +4,8 @@
 
 Both tools grew out of the Substrate Accumulation Model (SAM), a research project that asks how local interactions can store and transmit information. You can start with ordinary arithmetic.
 
+[**Duck Research Exchange**](research/README.md) · [Browse studies](https://github.com/SAMresearchproject/Duck-Research-Exchange) · [Submit research](https://github.com/SAMresearchproject/Duck-Research-Exchange/blob/main/CONTRIBUTING.md)
+
 [Explore seven Duck runs and 64 manuscripts](examples/runs/README.md)
 
 ## Use, share and cite
@@ -70,4 +72,4 @@ In about ten seconds, **Duck** collects two reports. One worker shows the two jo
 | Understand how the two tools work together | [First investigation](examples/first-investigation/README.md) |
 | Check the code or improve an explanation | [Contributing](CONTRIBUTING.md) |
 
-Duck Essential 0.2.0 includes the Duck 7.5.3 runner and SAMcalc 3.0.0. The research archive, model services and native compute engine are separate. [Source and release notes](docs/sources.md).
+Duck Essential 0.3.0 includes the Duck 7.5.3 runner and SAMcalc 3.0.0. The research archive, model services and native compute engine are separate. [Source and release notes](docs/sources.md).

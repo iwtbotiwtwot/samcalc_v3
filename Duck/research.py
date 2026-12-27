@@ -13,7 +13,7 @@ import tempfile
 from . import archive, essential, native as slc
 
 NAMES = "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE".split()
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 
 def file(name):
@@ -28,6 +28,8 @@ def options(native):
     p = argparse.ArgumentParser(prog="duck-" + name, description=f"Duck {name.title()} | Try demo first.")
     p.add_argument("--version", action="version", version=f"Duck {name.title()} {VERSION}")
     commands = p.add_subparsers(dest="action", required=True)
+    for action in ("publish", "search", "import", "continue"):
+        commands.add_parser(action, help="Duck Research Exchange · " + action)
     commands.add_parser("calc", help="use SAMcalc directly, e.g. calc 'sqrt(2)'")
     commands.add_parser("setup", help="set the shared workspace and model")
     doctor = commands.add_parser("doctor", help="check local prerequisites")
@@ -162,6 +164,12 @@ def execute(workspace, study, demo):
 def main(argv=None, native=False):
     p = options(native)
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] in {"publish", "search", "import", "continue"}:
+        if __package__:
+            from . import exchange
+        else:
+            import exchange
+        return exchange.main(argv)
     if not argv:
         p.print_help()
         return 0

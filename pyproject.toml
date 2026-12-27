@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sam-duck"
-version = "0.2.0"
+version = "0.3.0"
 description = "Duck Essential, Research and Native with SAMcalc"
 readme = "Duck/EDITIONS.md"
 requires-python = ">=3.12"

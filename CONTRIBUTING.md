@@ -37,9 +37,10 @@ Use Python 3.12 on Linux with pip, setuptools 64+ and wheel installed. From a fr
 ```sh
 python3 -m pip wheel . --no-index --no-deps --no-build-isolation -w dist
 python3 tools/build_portable.py
-python3 dist/Duck-Essential-0.2.0.pyz demo
+python3 dist/Duck-Essential-0.3.0.pyz demo
 python3 -B Duck/tests/test_essential.py
 python3 -B Duck/tests/test_editions.py
+python3 -B Duck/tests/test_exchange.py
 ```
 
 The portable application takes its code from the wheel. The tests use a local scripted CLI stand-in, including during sign-in and investigation checks. To exercise an installed command instead of the source, set `TEST_DUCK` to its absolute path before running the tests.

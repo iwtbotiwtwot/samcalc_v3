@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Introduction](README.md)
 
+## Duck 0.3.0
+
+All three editions include the [Duck Research Exchange](../research/README.md) client. Research and Native now write a study summary beside the results index. The GEN7 runner and SAMcalc arithmetic are unchanged.
+
 ## Research and Native 0.2.0
 
 The two editions use a shared runner and study format. Local checks covered scripted peers, evidence links, log replay, detection of changed files and read-only engine discovery against IRONCLAD-R32 (Duck 2.3.5, core 0.11.3, 254 operations). Live model sessions, multi-machine execution and SLC job execution were not tested in this release environment. The systemd user bus was inaccessible. Engine software and workstation data are excluded from distribution.

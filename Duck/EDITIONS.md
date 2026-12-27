@@ -13,17 +13,17 @@ Give several workers one question, compare their evidence and keep a readable re
 On Linux with Python 3.12 or later, download the portable file for your edition. From its folder run
 
 ```sh
-python3 Duck-Research-0.2.0.pyz demo
+python3 Duck-Research-0.3.0.pyz demo
 ```
 
-This runs two scripted peers offline for ten seconds. It needs no account. Native has the same offline exercise and uses no SLC resources for the demo. Use `python3 Duck-Native-0.2.0.pyz` for Native. Substitute the appropriate Python command for the installed commands below.
+This runs two scripted peers offline for ten seconds. It needs no account. Native has the same offline exercise and uses no SLC resources for the demo. Use `python3 Duck-Native-0.3.0.pyz` for Native. Substitute the appropriate Python command for the installed commands below.
 
 Alternatively install all three commands in a dedicated environment using the wheel.
 
 ```sh
 python3 -m venv .duck-env
 . .duck-env/bin/activate
-python3 -m pip install --no-index ./sam_duck-0.2.0-py3-none-any.whl
+python3 -m pip install --no-index ./sam_duck-0.3.0-py3-none-any.whl
 duck-research demo
 ```
 

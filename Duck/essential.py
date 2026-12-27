@@ -13,7 +13,7 @@ BASE = Path(__file__).resolve().parent
 RUNNER = BASE / "duck"
 EXAMPLE = BASE / "example" if (BASE / "example").is_dir() else BASE.parent / "examples/first-investigation"
 CALC = BASE / "calculator" if (BASE / "calculator").is_dir() else BASE.parent / "SAMcalc"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 
 def settings_file():
@@ -146,14 +146,39 @@ def investigate(args):
     for f in files:
         cmd.extend(["-r", str(f)])
     print("Investigation folder:", job, flush=True)
-    return subprocess.call(cmd, cwd=job)
+    code = subprocess.call(cmd, cwd=job)
+    if code == 0:
+        if __package__:
+            from . import exchange
+        else:
+            import exchange
+        try:
+            docs = exchange.collect(job)
+            index = job / "RESULTS_INDEX.md"
+            if not index.exists():
+                index.write_text(docs["RESULTS_INDEX.md"])
+            (job / "SUMMARY.md").write_text(
+                "# Investigation summary\n\n" + question + "\n\n" +
+                f"{peers} peers scheduled. [Read the results](RESULTS_INDEX.md)\n\n" +
+                docs["RESULTS_INDEX.md"][:1000])
+        except (ValueError, OSError) as exc:
+            print("Could not consolidate the study:", exc, file=sys.stderr)
+    return code
 
 
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
+    if argv and argv[0] in {"publish", "search", "import", "continue"}:
+        if __package__:
+            from . import exchange
+        else:
+            import exchange
+        return exchange.main(argv)
     parser = argparse.ArgumentParser(prog="duck", description="Duck Essential | Start with duck demo for a free offline investigation.")
     parser.add_argument("--version", action="version", version=f"Duck Essential {VERSION}")
     sub = parser.add_subparsers(dest="command")
+    for action in ("publish", "search", "import", "continue"):
+        sub.add_parser(action, help="Duck Research Exchange · " + action)
     init = sub.add_parser("setup", help="choose a workspace and optional live model")
     init.add_argument("--defaults", action="store_true", help="accept defaults without prompting")
     init.add_argument("--workspace")
