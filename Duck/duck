@@ -2056,8 +2056,8 @@ def window_prompt(cfg, run, peer):
             "control or failed; repeat --artifact for related files). Keep REPORT.md current too.",
         ]
     if cfg.get("essential"):
-        lines.append("- SAMcalc is available here. Run python3 samcalc_v3_0.py --calc 'sqrt(2)' "
-                     "or import samcalc_v3_0 in Python. Record the calculation and its inputs if used.")
+        lines.append("- SAMcalc is available here. Run python3 samcalc_v3_2.py --calc 'sqrt(2)' "
+                     "or import samcalc_v3_2 in Python. Legacy samcalc_v3_0 is also available. Record the calculation and its inputs if used.")
     if any(r["read_as"] == "volume" for r in cfg["reading"]):
         lines += [
             f"- Your reading notes on the volumes are in {NOTES_FILE}, and the reading files are still in "
@@ -2132,6 +2132,7 @@ def write_peer_tools(run, peer):
         base = Path(__file__).resolve().parent
         calc = base / "calculator" if (base / "calculator").is_dir() else base.parent / "SAMcalc"
         shutil.copyfile(calc / "samcalc_v3_0.py", peer.dir / "samcalc_v3_0.py")
+        shutil.copyfile(calc / "samcalc_v3_2.py", peer.dir / "samcalc_v3_2.py")
     clock = str(run.dir / "clock.json")
     tools = {
         "post": POST_SCRIPT.format(name=peer.name, outbox=str(peer.outbox)),

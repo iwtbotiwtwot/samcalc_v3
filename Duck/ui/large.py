@@ -34,7 +34,7 @@ def fastsqrt(v):
     exp(out,byref(size),1,1,1,0,y)
     return int.from_bytes(out.raw[:size.value],'big')
 
-import samcalc_v3_1 as sc
+from engine import sc
 import math, os, datetime, signal
 allocated=[]
 clear=fun('clear',P)

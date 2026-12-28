@@ -23,9 +23,9 @@ from fractions import Fraction
 from typing import Dict, List, Sequence, Tuple
 
 if __package__:
-    from . import samcalc_v3_0 as sc
+    from . import samcalc_v3_2 as sc
 else:
-    import samcalc_v3_0 as sc
+    import samcalc_v3_2 as sc
 
 
 class NativeGaussianKernel:

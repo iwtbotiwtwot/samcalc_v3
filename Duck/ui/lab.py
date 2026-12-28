@@ -1,9 +1,12 @@
 """Bounded, local research commands. Operands are literal data only."""
 import re
 from fractions import Fraction as F
-import samcalc_v3_1 as sc
+from engine import sc
 
 EXAMPLES = {
+    'historyof':'35/54', 'forecast':'UUDU', 'ambiguity':'0101010101',
+    'clockrates':'1/2 5/8 9/16', 'jumps':'8 1/4 1/2 3/4 1',
+    'sensors':'1 0 0 0 0 0 0 1', 'capacity':'49',
     'floorsum':'1000 7 3 -2', 'moment':'100 7 3 -2 1 2',
     'multiply':'1 -1 0 1 | 1 0 -1 1', 'poly':'1 -2 1 | 0 1/3 1 2',
     'recurrence':'0 1 ; 1 1 | 0 1',
@@ -17,7 +20,7 @@ EXAMPLES = {
 }
 
 def menu():
-    print('  SAMcalc 3.1   /   experiments     ·     guide lab for syntax and limits')
+    print('  SAMcalc 3.2   /   experiments     ·     guide lab for syntax and limits')
     items=[(k+' '+v).strip() for k,v in EXAMPLES.items()]
     for a,b in zip(items[::2],items[1::2]+['']):
         print(f'    {a:39} {b}')
@@ -71,6 +74,22 @@ def run(text,digits):
         return list(map(rational,xs))
     def heading(k):
         return ' '.join(str(x) for x in k)
+    if op=='forecast' and len(a)==1 and len(raw)<=128:
+        return {'reversal probability':sc.turn_probability(raw.upper())}
+    if op=='historyof' and len(a)==1:
+        return {'possible histories':sc.turn_history(rational(raw))}
+    if op=='ambiguity' and len(a)==1:
+        return {'maximum histories':sc.schedule_ambiguity(raw)}
+    if op=='clockrates' and len(a)<=31:
+        return sc.clock_rates(nums(a))
+    if op=='jumps' and a:
+        return sc.jump_correlations(integer(a[0],2,64),nums(a[1:]))
+    if op=='sensors' and 1<=len(a)<=64:
+        return {'capacity':sc.sensor_capacity([integer(v,0) for v in a])}
+    if op=='capacity' and len(a)==1:
+        return {'ordered one-lie capacity (table)':sc.one_lie_capacity(integer(raw,0,49))}
+    if op in {'forecast','historyof','ambiguity','clockrates','jumps','sensors','capacity'}:
+        raise ValueError('Check the input size in guide lab.')
     if op=='floorsum' or op=='moment':
         n,m,u,v=map(integer,a[:4])
         if op=='floorsum' and len(a)==4:

@@ -114,11 +114,11 @@ def replay(root, calculator):
         for line in log.read_text().splitlines():
             record = json.loads(line)
             cmd = record["command"]
-            if not (isinstance(cmd, list) and len(cmd) == 4 and cmd[0] == "samcalc_v3_0.py"
+            if not (isinstance(cmd, list) and len(cmd) == 4 and cmd[0] in ("samcalc_v3_0.py", "samcalc_v3_2.py")
                     and isinstance(cmd[1], str) and cmd[1].startswith("--calc=")
                     and cmd[2] == "--digits" and isinstance(cmd[3], str) and cmd[3].isdigit()):
                 raise ValueError("Unexpected calculator receipt in " + str(log))
-            result = subprocess.run([sys.executable, "-I", "-B", str(calculator), *cmd[1:]],
+            result = subprocess.run([sys.executable, "-I", "-B", str(calculator.with_name(cmd[0])), *cmd[1:]],
                                     capture_output=True, text=True, timeout=120)
             if (result.returncode, result.stdout, result.stderr) != (
                     record["exit_code"], record["output"], record["error"]):

@@ -25,7 +25,7 @@ class Exchange(unittest.TestCase):
                      "--id", self.study.name, "--out", str(self.study)]
 
     def cli(self, *args, edition="Essential", ok=True):
-        cmd = [sys.executable, str(ROOT / "dist" / f"Duck-{edition}-0.4.0.pyz")]
+        cmd = [sys.executable, str(ROOT / "dist" / f"Duck-{edition}-0.5.0.pyz")]
         result = subprocess.run(cmd + list(args), cwd=self.root, text=True, capture_output=True)
         self.assertEqual(result.returncode == 0, ok, result.stderr)
         return result.stdout + result.stderr

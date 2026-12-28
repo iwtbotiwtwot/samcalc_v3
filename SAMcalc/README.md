@@ -1,6 +1,25 @@
-# SAMcalc 3.0.0
+# SAMcalc 3.2.0
 
 SAMcalc computes bounds on numerical answers. It can also solve equations, work with matrices and recover signals from samples. The core uses the Python standard library. Tested on Python 3.12.3.
+
+## Observation and reconstruction
+
+DRX-000116 contributes seven operations to the standard-library engine. These examples run from this directory.
+
+```python
+import samcalc_v3_2 as sc
+assert str(sc.turn_probability('UUDU')) == '35/54'
+assert sc.turn_history('35/54') == ('UUDU', 'DDUD')
+assert sc.schedule_ambiguity('01'*5) == 2049
+assert sc.sensor_capacity([1]*14) == 54
+assert sc.one_lie_capacity(49) == 10755932877130
+print(sc.clock_rates(['1/2','5/8','9/16'], error='1/1000'))
+print(sc.jump_correlations(8,['1/4','1/2','3/4','1']))
+```
+
+Both dense rational inverses return component bounds and the maximum absolute row sum of the inverse on the measured coordinates. Supply a uniform absolute measurement error to propagate uncertainty. The clock normalization is exact. Dense elimination takes cubic arithmetic work. See the [lab guide](../Duck/ui/guides/Lab.md#observation-experiments-in-samcalc-32) for assumptions, input order and examples.
+
+The source results are ONE-339, TWO-11 and 142, THREE-114 and 177, and FOUR-01. The capacity table covers 0–49. The [independent proof tables](../Rényi–Ulam%20liar%20game/README.md) cover 0–30. Run `python3 -B tests/test_observation.py` for direct checks. The versioned 3.0 files remain available for historical workflows.
 
 ## Start here
 
@@ -16,7 +35,7 @@ python3 samcalc.py --gear 5
 python3 samcalc.py --repl
 ```
 
-Use `python3 samcalc_v3.0.py` for the versioned launcher or `python3 samcalc_v3_0.py` for the complete single-file engine. The interactive prompt accepts `calc sqrt(2)`, `help`, the previous arithmetic and receiver commands, and `quit`. Quote expressions at the shell. For an expression beginning with a minus sign use `--calc='-sqrt(2)'`.
+Use `python3 samcalc_v3_2.py` for the complete single-file engine. The interactive prompt accepts `calc sqrt(2)`, `help`, the previous arithmetic and receiver commands, and `quit`. Quote expressions at the shell. For an expression beginning with a minus sign use `--calc='-sqrt(2)'`.
 
 The expression language accepts exact integer and decimal inputs, scientific notation, pi, parentheses, +, -, *, /, ** with a literal integer exponent, abs, sqrt, exp, log, sin, cos, log1p, expm1 and cosm1. Angles are in radians. Use `**` for exponentiation. The parser does not execute Python expressions. Use trusted workloads since very large numbers can require significant memory or time.
 
@@ -24,11 +43,11 @@ The output gives lower and upper endpoints and a shared decimal exponent. By def
 
 ## Python examples
 
-Import `samcalc_v3_0` explicitly when working alongside older installations. The local alias `samcalc.py` and companion Gaussian kernel both use this engine.
+Import `samcalc_v3_2` explicitly when working alongside older installations. The local alias `samcalc.py` and companion Gaussian kernel both use this engine.
 
 ```python
 from fractions import Fraction as Q
-import samcalc_v3_0 as sc
+import samcalc_v3_2 as sc
 
 k, x = sc.evaluate("sqrt(1e-6000)", digits=28)
 print(k, x.scientific(28))
@@ -73,7 +92,7 @@ print(sc.exact_walk(27, steps)[0].to_fraction_bounds())
 Run these commands inside `SAMcalc/`. The first checks the calculator's built-in examples. The second runs the regression suite.
 
 ```sh
-python3 -I -B samcalc_v3_0.py --verify
+python3 -I -B samcalc_v3_2.py --verify
 python3 -B -m unittest discover -s tests -v
 ```
 

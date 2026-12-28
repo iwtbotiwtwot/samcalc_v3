@@ -1,4 +1,4 @@
-# Duck experiments | Duck Essentials 0.4.0 • SAMcalc 3.1
+# Duck experiments | Duck Essentials 0.5.0 • SAMcalc 3.2
 
 Use these commands at the Duck prompt. Each line is a separate experiment. Supply space-separated inputs, literal vertical bars between groups and semicolons between matrix rows or replies. Indices start at zero. No Python or shell commands. Use a single line under 700 characters. Paste one command at a time. Lab results have their own receipts and leave the last scalar available to ans. Long results display a preview. Ask me to run `export full` for the complete session data, including the full histograms. Large square-root files stay separate.
 
@@ -77,3 +77,24 @@ sample 1010 1 2 4
 - plan takes a round budget of 0–16 and up to 32 weights. It minimizes expected remaining list size under noiseless ordered decisions. Tree nodes [h,left,right] test index strictly below h. Leaves [i,j] denote indices i through j−1.
 - roundingplan takes rational nonnegative populations with integer total. Each block [a,b,allocation] applies for phases a through b−1. Weight each allocation by its duration to check the mean.
 - sample takes a circular binary word up to 256 digits and up to 32 sample sizes between one and the word length. It returns one-run count and mean-square and worst count errors over uniform systematic phases.
+
+## Observation experiments in SAMcalc 3.2
+
+Paste one line at a time into Duck. Use exact fractions for probabilities.
+
+```text
+forecast UUDU
+historyof 35/54
+clockrates 1/2 5/8 9/16
+jumps 8 1/4 1/2 3/4 1
+sensors 1 0 0 0 0 0 0 1
+ambiguity 0101010101
+capacity 49
+```
+
+- **forecast** takes up to 128 rise/fall signs from independent identically distributed continuous samples. It gives the conditional probability of changing direction next. **historyof** inverts the exact probability through 64 signs, returning both orientations. A rounded probability can change the answer.
+- **clockrates** takes N−1 half-turn agreement probabilities for 2–32 equal rate bins with constant density per bin and a fresh uniform phase each trial. Supply aligned lags 1 through floor((N−1)/2), then quarter-turn offsets at lags 1 through floor(N/2). The example recovers masses 1/16, 3/16, 5/16, 7/16. A negative mass signals inconsistent measurements.
+- **jumps** takes ring length q (2–64) and systematic count mean-square errors at sizes 1 through floor(q/2). It recovers circular first-difference correlations, which can agree for distinct rings.
+- **sensors** takes up to 64 nonnegative counts starting at radius zero. The example pairs one sharp and one radius-seven test. After this simultaneous batch, seven adaptive sharp comparisons distinguish 24 ranks, allowing one wrong bit anywhere. Each sensor can shift independently by up to its radius.
+- **ambiguity** uses 0 for input real/output imaginary and 1 for input imaginary/output real in the U345 carry model starting at zero. Compare the alternating schedule with 0000000000.
+- **capacity** looks up ordered one-lie capacities for 0–49 questions. The strategy game uses `guess` with 3–30 questions. Values 31–49 are computational results from the compact solver.

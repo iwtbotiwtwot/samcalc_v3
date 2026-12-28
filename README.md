@@ -10,19 +10,19 @@ Both tools grew out of the Substrate Accumulation Model (SAM), a research projec
 
 [Explore seven Duck runs and 64 manuscripts](examples/runs/README.md)
 
-## Duck Essentials 0.4.0
+## Duck Essentials 0.5.0
 
 **Can Duck guess your number if you lie once?** Pick a number from 0 to 32,207,207. Give Duck up to 30 yes-or-no answers. You can lie on any one of them. Try it first, then [read the worked game on page 6](R%C3%A9nyi%E2%80%93Ulam%20liar%20game/paper/Duck_Ordered_Search.pdf).
 
-[Download Duck Essentials](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/main/downloads/Duck-Essential-0.4.0.pyz) · [Installable wheel](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/main/downloads/sam_duck-0.4.0-py3-none-any.whl) · [Checksums](downloads/SHA256SUMS)
+[Download Duck Essentials](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/main/downloads/Duck-Essential-0.5.0.pyz) · [Installable wheel](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/main/downloads/sam_duck-0.5.0-py3-none-any.whl) · [Checksums](downloads/SHA256SUMS)
 
 On Linux with Python 3.12 or newer, open a terminal in the download folder and run
 
 ```sh
-python3 Duck-Essential-0.4.0.pyz
+python3 Duck-Essential-0.5.0.pyz
 ```
 
-Already installed the wheel? Type `duck`. From a source checkout, run `python3 Duck/essential.py`. All three open the same interactive interface. The game, calculator, 26 lab experiments and bundled research search work offline without an account.
+Already installed the wheel? Type `duck`. From a source checkout, run `python3 Duck/essential.py`. All three open the same interactive interface. The game, calculator, 33 lab experiments and bundled research search work offline without an account.
 
 ### Your first session
 
@@ -35,7 +35,7 @@ digits 40
 bounds
 ```
 
-Twelve pure fifths overshoot seven octaves by about **23.46 cents**. SAMcalc 3.1 reuses the previous expression through `ans`. Check that both bounds are positive.
+Twelve pure fifths overshoot seven octaves by about **23.46 cents**. SAMcalc 3.2 reuses the previous expression through `ans`. Check that both bounds are positive.
 
 | Type inside Duck | What happens |
 | --- | --- |
@@ -47,6 +47,17 @@ Twelve pure fifths overshoot seven octaves by about **23.46 cents**. SAMcalc 3.1
 | `quit` | Return to the shell |
 
 Duck saves history locally. Start with `duck --private` to skip history. Use `duck --help` for the multi-peer runner and `duck ui --help` for calculator options.
+
+### Can one probability tell you what happened?
+
+Try this pair in Duck Essentials 0.5.0. Imagine independent draws from the same continuous distribution. Each new draw goes up (U) or down (D) relative to the last one.
+
+```text
+forecast UUDU
+historyof 35/54
+```
+
+The chance of changing direction next is exactly **35/54**. Working backward, Duck finds **UUDU** and **DDUD**. The probability preserves the pattern but leaves its orientation ambiguous. Type `lab` for all 33 experiments or [read the seven new examples](Duck/ui/guides/Lab.md#observation-experiments-in-samcalc-32).
 
 ### Give your AI assistant the guide
 
@@ -134,4 +145,4 @@ In about ten seconds, **Duck** collects two reports. One worker shows the two jo
 | Understand how the two tools work together | [First investigation](examples/first-investigation/README.md) |
 | Check the code or improve an explanation | [Contributing](CONTRIBUTING.md) |
 
-Duck Essentials 0.4.0 uses SAMcalc 3.1 in the interface. The Duck 7.5.3 peer runner and standalone calculator retain SAMcalc 3.0.0. The research archive, model services and native compute engine are separate. [Source and release notes](docs/sources.md).
+Duck Essentials 0.5.0 uses SAMcalc 3.2 in the interface, standalone calculator and new peer sessions. Version 3.0 remains available for historical receipts. The research archive, model services and native compute engine are separate. [Source and release notes](docs/sources.md).

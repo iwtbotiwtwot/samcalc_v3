@@ -24,7 +24,8 @@
 \begin{document}\color{ink}
 {\sffamily\bfseries\fontsize{32}{36}\selectfont One lie, thirty questions\par}
 {\large\sffamily\color{sea}Duck's algorithm for exact ordered search with one false reply\par}
-Sean Brady\quad $\cdot$\quad December 27, 2026
+Sean Brady\quad $\cdot$\quad December 28, 2026\hfill
+{\small\sffamily\href{https://github.com/iwtbotiwtwot/samcalc_v3}{github.com/iwtbotiwtwot/samcalc\_v3}}
 
 \boxnote{\textbf{Theorem.} Thirty adaptive threshold questions distinguish exactly
 \textbf{32,207,208} ordered candidates in the worst case when at most one reply may be false. With 32,207,209 candidates every strategy can fail.}
@@ -54,6 +55,8 @@ The secret is \textbf{18}. The second reply was false. After question five all s
 Eight questions allow 256 answer strings. Each secret needs nine distinct strings, one for the truthful play and one for each possible lie position. This count permits as many as 28 secrets. It does not explain why a 23rd secret defeats every ordered strategy.
 
 The missing restriction is geometric. A threshold can separate a prefix from a suffix, but cannot freely group distant candidates. Keeping the order while compressing the reply history leads to a three-count state. Two complementary certificates then establish the precise boundary at each depth from zero through thirty.
+
+\boxnote{\textbf{Can you fool Duck?} Pick a secret and choose when to lie. Turn to page 6 to \href{https://github.com/iwtbotiwtwot/samcalc_v3}{play with Duck Essentials} or follow a full game with 32,207,208 possibilities.}
 
 \newpage
 \heading{1\quad What the answers leave behind}
@@ -190,14 +193,13 @@ The study began in Duck session \code{20261228T032906Z}, peer THREE, results 34,
 \end{itemize}
 
 \newpage
-\heading{5\quad One lie among thirty answers}
-The first game began with 22 possibilities. Here the same rule handles all
+\setlength\parskip{4pt}\heading{5\quad One lie among thirty answers}
+The same rule now handles
 \textbf{32,207,208}. Read the left half first, then the right. Each threshold $t$ asks
-whether $x\le t$. The final column of each half counts the candidates still possible
-after that reply, allowing one disagreement.
+whether $x\le t$. \emph{Left} counts the remaining candidates allowing one lie.
 
 \begin{center}
-\small\renewcommand{\arraystretch}{1.23}
+\small\renewcommand{\arraystretch}{1.10}
 \begin{tabular}{@{}rrcr@{\hspace{18pt}}rrcr@{}}
 \toprule
 Step & Threshold & Reply & Left & Step & Threshold & Reply & Left\\
@@ -222,11 +224,8 @@ Step & Threshold & Reply & Left & Step & Threshold & Reply & Left\\
 \end{center}
 
 \sub{When does the lie become visible?}
-At step 17 the player says yes to $x\le 28{,}547{,}274$. The true number is larger.
-The strategy keeps it in play because it agreed with all sixteen earlier answers.
-
-At step 22 the player says no to $x\le 28{,}547{,}463$. The two answers cannot
-both be true. Exactly one must be false. Only two groups survive:
+At step 17 the player says $x\le 28{,}547{,}274$. At step 22 the player says $x>28{,}547{,}463$.
+Exactly one reply must be false. Two groups survive.
 \[
 \underbrace{28{,}547{,}272\ \text{through}\ 28{,}547{,}274}_{3\ \text{numbers, lie at step 22}}
 \qquad
@@ -236,13 +235,19 @@ Step 23 eliminates the smaller group. The lie is now known, though 119 numbers
 remain. Seven truthful comparisons suffice because $119\le 2^7$.
 
 \boxnote{\textbf{The answer is 28,547,613. The lie was at step 17.}
-The final yes separates 28,547,613 from 28,547,614. To replay this game, run
-\code{python3 play.py 30} and enter the replies above. Puck numbers its candidates
-from zero, so the same answers there give 28,547,612.}
+The final yes separates 28,547,613 from 28,547,614.}
+
+\sub{Try it yourself}
+\href{https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/main/downloads/Duck-Essential-0.4.0.pyz}{\textbf{Download Duck Essentials 0.4.0}} from the
+\href{https://github.com/iwtbotiwtwot/samcalc_v3}{Duck and SAMcalc repository}.
+On Linux with Python 3.12 or newer, open a terminal in the download folder and run
+\code{python3 Duck-Essential-0.4.0.pyz}.
+
+At the Duck prompt, type \code{guess 30}. Pick a number from 0 to 32,207,207 and lie once if you like. To replay the table, enter its replies in order. Duck starts at zero, so it finds \textbf{28,547,612} and the same lie at step 17. For eight questions, type \code{guess}.
 
 \sub{Sources}
 {\small
 [1] M. Tikhomirov. \href{https://oeis.org/A325908}{OEIS A325908}, 8 September 2019. \href{https://oeis.org/A325908/b325908.txt}{Index and term data}.\par
 [2] A. Pelc. \href{https://doi.org/10.1016/S0304-3975(01)00303-6}{Searching games with errors---fifty years of coping with liars}. \emph{Theoretical Computer Science} 270 (2002), 71--109, especially \S 3.2.1 on comparison questions.\par
-[3] DRX-000116. \emph{An unreliable sensor can still read a long word} Research record, THREE-34--38. The companion directory includes the finite proof tables, generator and checkers.}
+[3] DRX-000116. \emph{An unreliable sensor can still read a long word}. Research record, THREE-34--38. The companion directory includes the finite proof tables, generator and checkers.}
 \end{document}

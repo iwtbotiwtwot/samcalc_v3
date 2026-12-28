@@ -1,7 +1,7 @@
 import ast, re, sys
 from decimal import Decimal, localcontext
 from fractions import Fraction
-import samcalc_v3_1 as sc
+from engine import sc
 sys.set_int_max_str_digits(100000)
 NUM=r'[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:e[+-]?[0-9]+)?'
 FUN='sqrt sin cos log exp abs log1p expm1 cosm1'.split()

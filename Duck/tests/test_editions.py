@@ -17,7 +17,7 @@ class Editions(unittest.TestCase):
         self.work = Path(tmp.name)
 
     def run_duck(self, *args, edition="Research", ok=True):
-        package = DIST / f"Duck-{edition}-0.4.0.pyz"
+        package = DIST / f"Duck-{edition}-0.5.0.pyz"
         p = subprocess.run([sys.executable, str(package), *args], cwd=self.work,
                            env=dict(HOME=str(self.work), PATH=os.environ["PATH"], DUCK_CODEX="/missing"),
                            text=True, capture_output=True, timeout=55, stdin=subprocess.DEVNULL)

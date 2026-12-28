@@ -9,7 +9,7 @@ from mathdesk import calculate,parse,validate,graph,normalize,NUM
 from di import MODEL,EXE
 import exchange, extras, lab
 os.umask(0o077)
-VERSION='Duck Essentials 0.4.0 · duck · SAMcalc 3.1'
+VERSION='Duck Essentials 0.5.0 · duck · SAMcalc 3.2'
 STATE=Path.home()/'.local/state/duck'
 LOG=STATE/'history.jsonl'
 HELP="""  WORK WITH YOUR LLM
@@ -21,11 +21,11 @@ HELP="""  WORK WITH YOUR LLM
     guess     guess 30     guess levels     guess explain
     Pick a secret number. Answer yes or no. You may lie once.
 
-  EXPLORE SAMcalc 3.1
+  EXPLORE SAMcalc 3.2
     lab                   spectrum 96           risk 80
     recover 4 1 1 | 30 999 -34 36               phase 0 3 6
     floorsum 10^100 2 1 0                       walk 9 15 3
-    Type lab to see all 26 experiments. Use | between input groups.
+    Type lab to see all 33 experiments. Use | between input groups.
 
   CALCULATE
     trits 1000                     identity 1 at scale 64
@@ -317,7 +317,7 @@ def main():
     single=' '.join(args.question)
     if not single:
         import readline
-        print('\n  Duck Essentials 0.4.0   /   duck\n  SAMcalc 3.1  ·  '+('Local DI available' if MODEL.exists() and EXE.exists() and not args.no_ai else 'Calculator mode')+'  ·  Offline\n')
+        print('\n  Duck Essentials 0.5.0   /   duck\n  SAMcalc 3.2  ·  '+('Local DI available' if MODEL.exists() and EXE.exists() and not args.no_ai else 'Calculator mode')+'  ·  Offline\n')
         print('  help  Calculator     lab  Experiments     guide save  ChatGPT kit     quit  Exit')
         print('  guess  Play One Lie     guess levels  Choose 3–30 questions')
         if not args.private:print('  History saved locally. Start with --private to skip saving.')

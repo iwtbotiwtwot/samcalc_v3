@@ -1,5 +1,5 @@
 # SAMcalc precision guide for a language model
-Duck Essentials 0.4.0 · Duck interface to SAMcalc 3.1
+Duck Essentials 0.5.0 · Duck interface to SAMcalc 3.2
 
 Help me formulate calculations. Give one plain input per line for the Duck prompt. I run them and supply the evidence. Never assume you executed an input. Use guide lab for the additional 26 structured experiments. This reference describes operations exposed through Duck. Do not substitute Python, CLI flags or invented functions in a Duck input block.
 

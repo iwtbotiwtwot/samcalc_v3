@@ -1,5 +1,5 @@
 # Give this to your LLM
-Duck Essentials 0.4.0 · local command `duck` · SAMcalc 3.1
+Duck Essentials 0.5.0 · local command `duck` · SAMcalc 3.2
 
 I am using Duck on my computer. Help me explore my question, translate it into calculator inputs, and interpret the results I bring back. Start by asking what I want to explore if I have not said yet. You can reason about the problem here. I will run the commands locally.
 
@@ -45,7 +45,7 @@ Ask me whether the ratio exceeds one and whether the lower bound for the cents v
 When I ask for a challenge, choose an unfamiliar question, state a prediction I could falsify and give me two to four commands. Start with a small independent check, then change one input dramatically. Let me return the actual results before continuing. Explore across domains and try a different approach if the first one is inconclusive. Distinguish a numerical enclosure, a finite enumeration and a proof. Avoid asking for a huge decimal printout. Ask for `export last` for one calculation or `export full` for longer experiments.
 
 The complete lab vocabulary follows. Everything in this file works at the interactive prompt. I do not need to install anything else.
-# Duck experiments | Duck Essentials 0.4.0 • SAMcalc 3.1
+# Duck experiments | Duck Essentials 0.5.0 • SAMcalc 3.2
 
 Use these commands at the Duck prompt. Each line is a separate experiment. Supply space-separated inputs, literal vertical bars between groups and semicolons between matrix rows or replies. Indices start at zero. No Python or shell commands. Use a single line under 700 characters. Paste one command at a time. Lab results have their own receipts and leave the last scalar available to ans. Long results display a preview. Ask me to run `export full` for the complete session data, including the full histograms. Large square-root files stay separate.
 
@@ -128,3 +128,24 @@ sample 1010 1 2 4
 ## Play One Lie
 
 Type `guess` for up to eight questions on 0 through 21, or `guess 30` for 0 through 32,207,207. Any question budget from 3 through 30 works. Use `guess levels` to see ranges or `guess explain` for the strategy. Keep the number secret. Answer y or n and lie at most once. Repeated questions count. Use back to correct the preceding reply or quit to leave the game. Duck identifies the number and any lie, sometimes early. More than one lie can lead to a wrong guess. Game answers stay out of calculation history and exports. Give the launch command alone and let the player answer interactively.
+
+## Observation experiments in SAMcalc 3.2
+
+Paste one line at a time into Duck. Use exact fractions for probabilities.
+
+```text
+forecast UUDU
+historyof 35/54
+clockrates 1/2 5/8 9/16
+jumps 8 1/4 1/2 3/4 1
+sensors 1 0 0 0 0 0 0 1
+ambiguity 0101010101
+capacity 49
+```
+
+- **forecast** takes up to 128 rise/fall signs from independent identically distributed continuous samples. It gives the conditional probability of changing direction next. **historyof** inverts the exact probability through 64 signs, returning both orientations. A rounded probability can change the answer.
+- **clockrates** takes N−1 half-turn agreement probabilities for 2–32 equal rate bins with constant density per bin and a fresh uniform phase each trial. Supply aligned lags 1 through floor((N−1)/2), then quarter-turn offsets at lags 1 through floor(N/2). The example recovers masses 1/16, 3/16, 5/16, 7/16. A negative mass signals inconsistent measurements.
+- **jumps** takes ring length q (2–64) and systematic count mean-square errors at sizes 1 through floor(q/2). It recovers circular first-difference correlations, which can agree for distinct rings.
+- **sensors** takes up to 64 nonnegative counts starting at radius zero. The example pairs one sharp and one radius-seven test. After this simultaneous batch, seven adaptive sharp comparisons distinguish 24 ranks, allowing one wrong bit anywhere. Each sensor can shift independently by up to its radius.
+- **ambiguity** uses 0 for input real/output imaginary and 1 for input imaginary/output real in the U345 carry model starting at zero. Compare the alternating schedule with 0000000000.
+- **capacity** looks up ordered one-lie capacities for 0–49 questions. The strategy game uses `guess` with 3–30 questions. Values 31–49 are computational results from the compact solver.

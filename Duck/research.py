@@ -13,7 +13,7 @@ import tempfile
 from . import archive, essential, native as slc
 
 NAMES = "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE".split()
-VERSION = "0.4.0"
+VERSION = "0.5.0"
 
 
 def file(name):
@@ -178,7 +178,7 @@ def main(argv=None, native=False):
     args = p.parse_args(argv)
     try:
         if args.action == "replay":
-            archive.replay(args.folder.expanduser().resolve(), essential.CALC / "samcalc_v3_0.py")
+            archive.replay(args.folder.expanduser().resolve(), essential.CALC / "samcalc_v3_2.py")
             return 0
         if args.action == "verify":
             archive.verify(args.folder.expanduser().resolve())
