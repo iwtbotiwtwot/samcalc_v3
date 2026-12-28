@@ -1,0 +1,34 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Mathematics",
+  "files": {
+    "RESULTS_INDEX.json": "faa7f997f2929fcbe33dd36c4eeba8089ca828c7f80a2beb3b85195b3fb7918d",
+    "RESULTS_INDEX.md": "1a62c2e947e3222ee1f3e4f59721f6e9273368bf28a84efed09775ad4585f50f",
+    "SUMMARY.md": "6a5da281573924e141c9d03df1200712080604610bc2b212cd60af4444412bf4",
+    "peers/FOUR/REPORT.md": "ea5ba9e06226f4b0395ed0ddc783e183ebebb32394bf4dd0acd095c8dc5cb7eb",
+    "peers/FOUR/RESULTS_INDEX.md": "af1324846a40a64dda64b21836f088d6c11eb7e9ce8ada41af9589d311f800b4",
+    "peers/ONE/REPORT.md": "76c3b58bfadacdd1764f781cb2c0e193aeb50e35cd6746c323e70e34fdb56be6",
+    "peers/ONE/RESULTS_INDEX.md": "3202f2c0a84f1e85e24ed64c6c0fbe3084a6d0ddf49c7bd4decb04dcb8f6ed38",
+    "peers/THREE/REPORT.md": "dde5cab9b8c5897770e5e6e18fd0094afe97dc3cc20c30ffd4af5e9039480885",
+    "peers/THREE/RESULTS_INDEX.md": "3ca794defe334145cc31cc1358bef6a861d4c720928fa49b582d3b30384554b9",
+    "peers/TWO/REPORT.md": "870810f50b39516950bcc80c18c1f7d4662e66b3cf74c95dc92bc4818a045145",
+    "peers/TWO/RESULTS_INDEX.md": "d93b8fc802e487a98d19c699e46ca54a5d290880db85c9eaf6614c51648521b4"
+  },
+  "format": 1,
+  "id": "DRX-000104",
+  "legacy": [
+    "peers/FOUR/REPORT.md",
+    "peers/FOUR/RESULTS_INDEX.md",
+    "peers/ONE/REPORT.md",
+    "peers/ONE/RESULTS_INDEX.md",
+    "peers/THREE/REPORT.md",
+    "peers/THREE/RESULTS_INDEX.md",
+    "peers/TWO/REPORT.md",
+    "peers/TWO/RESULTS_INDEX.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000103"
+  ],
+  "title": "Sampling, mixing and critical crossover"
+}

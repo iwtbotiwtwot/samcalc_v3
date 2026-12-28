@@ -1,0 +1,35 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Manuscripts",
+  "files": {
+    "RESULTS_INDEX.json": "f025295b895bdea0f9acbd37ba965eb028a3f199acee465969230bd7f0682f09",
+    "RESULTS_INDEX.md": "d0ad0eeff22d18242dc1cf2d77c7f082e1cc647654c22c712af80fb53f97a57b",
+    "SUMMARY.md": "77995f127b1127a1ab17d48b19b09af2550195783fb865a192cf270c2400aeeb",
+    "peers/FOUR/MANUSCRIPT_INDEX.md": "0c5ec0a0a28aa3eb94ae6348119b3dfd21f2f164c2e34bc23e58cdc89c85b31a",
+    "peers/FOUR/REPORT.md": "fe98ccdd9ea5ff31407049e209b7a6f868260a58cdd7f8b054dbccd1d42e0262",
+    "peers/ONE/MANUSCRIPT_INDEX.md": "d40916d7adf7056ad719a805a928a621ba071b7f0b2d689cd465f3988e3d09b9",
+    "peers/ONE/REPORT.md": "a9f33becb6f3e2f4e6d075994223da4f87b57c473b3618d01afe3c85a451d9c0",
+    "peers/THREE/MANUSCRIPT_INDEX.md": "604c721a0d5c7ccabe8491cf96a45c09eb423d8e01bd6d7c34384e27d732e2c2",
+    "peers/THREE/REPORT.md": "9af52b37c632c190ef0c7330df8554c91950e33053075ed288b9a20b8d460f5a",
+    "peers/TWO/MANUSCRIPT_INDEX.md": "a850acf9b56270e3f359fbdcd2998a4ffc70480c2ae17466edffbfd5f65fe167",
+    "peers/TWO/REPORT.md": "a850acf9b56270e3f359fbdcd2998a4ffc70480c2ae17466edffbfd5f65fe167"
+  },
+  "format": 1,
+  "id": "DRX-000106",
+  "legacy": [
+    "peers/FOUR/MANUSCRIPT_INDEX.md",
+    "peers/FOUR/REPORT.md",
+    "peers/ONE/MANUSCRIPT_INDEX.md",
+    "peers/ONE/REPORT.md",
+    "peers/THREE/MANUSCRIPT_INDEX.md",
+    "peers/THREE/REPORT.md",
+    "peers/TWO/MANUSCRIPT_INDEX.md",
+    "peers/TWO/REPORT.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000104",
+    "DRX-000105"
+  ],
+  "title": "24 mathematical manuscripts"
+}

@@ -13,7 +13,7 @@ BASE = Path(__file__).resolve().parent
 RUNNER = BASE / "duck"
 EXAMPLE = BASE / "example" if (BASE / "example").is_dir() else BASE.parent / "examples/first-investigation"
 CALC = BASE / "calculator" if (BASE / "calculator").is_dir() else BASE.parent / "SAMcalc"
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 
 
 def settings_file():
@@ -175,7 +175,7 @@ def main(argv=None):
             import exchange
         return exchange.main(argv)
     parser = argparse.ArgumentParser(prog="duck", description="Duck Essential | Start with duck demo for a free offline investigation.")
-    parser.add_argument("--version", action="version", version=f"Duck Essential {VERSION}")
+    parser.add_argument("--version", action="version", version=f"Duck Essentials {VERSION}")
     sub = parser.add_subparsers(dest="command")
     for action in ("publish", "search", "import", "continue"):
         sub.add_parser(action, help="Duck Research Exchange · " + action)
@@ -193,9 +193,10 @@ def main(argv=None):
     start.add_argument("--model", help="a model supported by your Codex account")
     start.add_argument("--read", action="append", default=[], metavar="FILE", help="share one file, repeat for more")
     start.add_argument("--plan", action="store_true", help="preview without running peers")
-    if not argv:
-        parser.print_help()
-        return 0
+    sub.add_parser("ui", help="open Duck Essentials (default), including guide, guess and ask")
+    if not argv or argv[0] in {"ui", "guess", "guide", "ask", "--private", "--no-ai"}:
+        return subprocess.call([sys.executable, "-IB", str(BASE / "ui/desk.py"),
+                                *(argv[1:] if argv[:1] == ["ui"] else argv)])
     if argv[0] == "--demo":
         argv[0] = "demo"
     if argv[0] == "calc":

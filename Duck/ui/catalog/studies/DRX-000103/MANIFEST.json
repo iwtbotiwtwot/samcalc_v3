@@ -1,0 +1,32 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Numerical methods",
+  "files": {
+    "RESULTS_INDEX.json": "3a9ce5f470a6939576c4f441d2d71b48b3d2b9c875b2b806fa285654ce7d7c8b",
+    "RESULTS_INDEX.md": "794b740683eb8641620af2f3b5f9345f409239f0279aca7c9829ecf122242d34",
+    "SUMMARY.md": "ece855d5f8c3e498a413fab35933c756455f11300d74f538b205886a7944a414",
+    "peers/FOUR/REPORT.md": "5fb527d817368c3aae0d040ac4607b38a8e2029b46fb40a2819a92010f2e217d",
+    "peers/FOUR/RESULTS_INDEX.md": "3874d3388824f08dc77131e75b4b8e87f42f6d7b3d9d0f718672d74086727d27",
+    "peers/ONE/REPORT.md": "62375f254a5c0efe2e9445636e57ec440c907cefa562066a17b812b5dd731dd2",
+    "peers/ONE/RESULTS_INDEX.md": "1c2eecd8318fd5306207e7dfc743788626d3bae8febeb566c1631c811e65228e",
+    "peers/THREE/REPORT.md": "c4957664adbe827143640c12e836b02609e6c30035c376292073b360b3711602",
+    "peers/THREE/RESULTS_INDEX.md": "523d171419c548016f408a0665b55c33a63f5b9c3086b9fac10a20626b928fc4",
+    "peers/TWO/REPORT.md": "9202e6a8a2ad2371978a43080bb706ed86037ee44745d1c845bb53e45adb373e",
+    "peers/TWO/RESULTS_INDEX.md": "d3fc16aa0adae8a39f80fbca3e2f7144b8cdd533acaf71a051fbd5cffd5384d8"
+  },
+  "format": 1,
+  "id": "DRX-000103",
+  "legacy": [
+    "peers/FOUR/REPORT.md",
+    "peers/FOUR/RESULTS_INDEX.md",
+    "peers/ONE/REPORT.md",
+    "peers/ONE/RESULTS_INDEX.md",
+    "peers/THREE/REPORT.md",
+    "peers/THREE/RESULTS_INDEX.md",
+    "peers/TWO/REPORT.md",
+    "peers/TWO/RESULTS_INDEX.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "What can SAMcalc discover?"
+}

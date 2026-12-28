@@ -1,0 +1,32 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Number theory",
+  "files": {
+    "RESULTS_INDEX.json": "49f9ab7da9317a360202b6838c513a996c7969a1d5b0da7d0d71060709bdf40d",
+    "RESULTS_INDEX.md": "82f1a09552d4c8e9c99696e837520a8bfcbe8c2b9ceb35d4c89c0bc6370a3f1a",
+    "SUMMARY.md": "89b946995e3e6c05ee70834572e152b65c6a2e062691aba6cbd12ad18056fb1f",
+    "peers/FOUR/REPORT.md": "74b01843109571f7643e68d2037834a200acb359ee72b651a5aada45448474a8",
+    "peers/FOUR/RESULTS_INDEX.md": "5121bb17d2fd6d1e392b1025457dde74035d258bd976a90e6cdfa680237d7a3d",
+    "peers/ONE/REPORT.md": "bae65b4db3f25c5b71dc84b3cb357e953c354fbacf8d9d2d0c0ab64a81f25d08",
+    "peers/ONE/RESULTS_INDEX.md": "4aca9153e8a9dbe82f8a949a1cfaa7d57195bd3258ab9e3a01bcd4368ebad9ba",
+    "peers/THREE/REPORT.md": "799351789c3773bf055bdaeda32c1cc14c389e90050c37e576a83e6adda04dc6",
+    "peers/THREE/RESULTS_INDEX.md": "959a4214aefeeececb5d2f411d100c4d1dee78bab16457b9ea15ac6c9ba10198",
+    "peers/TWO/REPORT.md": "934a276c3d4021eb90f8216dca55b947b73aa0d012e431ff0751ade619f5c087",
+    "peers/TWO/RESULTS_INDEX.md": "f08df4c2e180b5166bb412cb10caa238790dcb80153b8ee01f8121e89404dad2"
+  },
+  "format": 1,
+  "id": "DRX-000107",
+  "legacy": [
+    "peers/FOUR/REPORT.md",
+    "peers/FOUR/RESULTS_INDEX.md",
+    "peers/ONE/REPORT.md",
+    "peers/ONE/RESULTS_INDEX.md",
+    "peers/THREE/REPORT.md",
+    "peers/THREE/RESULTS_INDEX.md",
+    "peers/TWO/REPORT.md",
+    "peers/TWO/RESULTS_INDEX.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "Arithmetic approaches to the Riemann hypothesis"
+}

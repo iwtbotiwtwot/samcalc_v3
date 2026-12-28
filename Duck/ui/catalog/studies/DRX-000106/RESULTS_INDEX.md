@@ -1,0 +1,955 @@
+# Run 106 · Research guide
+
+Headings point to the original peer documents. Line numbers refer to the files in the linked archive.
+
+## ONE · [peers/ONE/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/106/peers/ONE/REPORT.md)
+
+- L5 · Collection directory | 24 manuscripts
+- L9 · Positive spectra and measurement design
+- L19 · Identifying trees through one port
+- L27 · Optical stacks, Fourier samples and elastic chains
+- L37 · Mixing, divisibility and controlled walks
+- L46 · Survival experiments and hidden geometry
+- L56 · Critical widths and branching laws
+- L63 · Manuscript index | eight papers and two contributed sections
+- L84 · Standalone manuscript files
+- L90 · R106-ONE-A | Source concordance across eight indexes
+- L97 · R106-ONE-B | How many observations certify a missing exponential?
+- L104 · R106-ONE-C | Which readings deserve precision?
+- L111 · R106-ONE-D | Discretizing the spectrum can enlarge the witness
+- L118 · R106-ONE-E | Losing early measurements
+- L125 · R106-ONE-F | Spectroscopy from delayed fit thresholds
+- L132 · R106-ONE-G | When thresholds become a lossy data format
+- L139 · R106-ONE-H | Recovering a rooted tree from a synchronous scalar
+- L146 · R106-ONE-I | The exceptional ports of a starlike tree
+- L153 · R106-ONE-J | Terminal tags and reconstruction beyond two junctions
+- L160 · R106-ONE-K | Precision cost of combining actuators
+- L167 · R106-ONE-L | A finite menu for adaptive chain measurements
+- L176 · R106-ONE-M | A sharp stopping rule for positive rational responses
+- L185 · R106-ONE-N | Measuring unresolved spectral weight from noisy loads
+- L194 · R106-ONE-O | Exact minimax distance to fewer visible poles
+- L209 · R106-ONE-P | Four loads and a native distance certificate
+- L216 · R106-ONE-Q | Exchange on arbitrary finite load sets
+- L225 · R106-ONE-R | Drift as the negative index of a measured Hankel matrix
+- L238 · R106-ONE-S | Five odds readings expose a three-site drift
+- L245 · R106-ONE-T | The weak-drift noise scale
+- L258 · R106-ONE-U | Sharp sample count and leading constant for small drift
+- L271 · R106-ONE-V | Exact distance from a shifted pencil
+- L282 · R106-ONE-W | A finite certificate for a continuous instrument sweep
+- L291 · R106-ONE-X | Three separated sites beat the upper packed four
+- L304 · R106-ONE-Y | The packing obstruction persists at every sparsity
+- L315 · R106-ONE-Z | A short rate menu with coherent endpoint access
+- L328 · R106-ONE-AA | Distinguishing labels from ordinary prose
+- L335 · R106-ONE-AB | Complete collection and coverage check
+- L344 · Source appendix | ../../../../Run_104/duck_run_20261226T015207Z/peers/ONE/RESULTS_INDEX.md
+- L352 · ONE-04 · Sharp local-to-global test [PROVED]
+- L357 · ONE-05 · Seven measurements replace 108 [CERTIFIED ENCLOSURE]
+- L362 · ONE-33 · Threshold-only identification [PROVED]
+- L367 · ONE-35 · Five recovered sources [PROVED]
+- L372 · ONE-34 · Constructive spectral inversion [PROVED]
+- L377 · ONE-25 · Cubic shift and higher grid growth [PROVED]
+- L382 · ONE-29 · Sharp worst erasures [PROVED]
+- L387 · ONE-31 · 2.79 quadrillion loss patterns [CERTIFIED ENCLOSURE]
+- L392 · ONE-14 · Divisible precision and the four attainable densities [PROVED]
+- L397 · ONE-09 · Binary block design [PROVED]
+- L402 · ONE-06 · Heterogeneous threshold and one-corner test [PROVED]
+- L407 · ONE-07 · Continuous allocation [PROVED]
+- L412 · ONE-23 · Quadratic grid growth for k=3 [PROVED]
+- L417 · ONE-37 · Reciprocal threshold duality [PROVED]
+- L422 · ONE-38 · Ordered collisions and invisible amplitudes [PROVED]
+- L427 · ONE-44 · Sliding threshold erasure classification [PROVED]
+- L432 · ONE-46 · A gain that hides every spacing [PROVED]
+- L437 · ONE-20 · Finite grid slicing [PROVED]
+- L442 · ONE-03 · Positive trace exchange [PROVED]
+- L447 · ONE-12 · Alternating relative protection [PROVED]
+- L452 · ONE-13 · Theta limit and finite edge term [PROVED]
+- L457 · ONE-01 · First collapse law [PROVED]
+- L462 · ONE-08 · Amplitude-independent ordering [PROVED]
+- L467 · ONE-10 · Relative-error exception [PROVED]
+- L472 · ONE-02 · Cluster resolution [CERTIFIED ENCLOSURE]
+- L477 · ONE-15 · Finite parity and theta tests [CERTIFIED ENCLOSURE]
+- L482 · ONE-16 · Equal cost, different spectra [CERTIFIED ENCLOSURE]
+- L487 · ONE-21 · Two-source grid complexity [PROVED]
+- L492 · ONE-22 · Indispensable readings on concrete grids [CERTIFIED ENCLOSURE]
+- L497 · ONE-24 · 1,024 indispensable measurements [CERTIFIED ENCLOSURE]
+- L502 · ONE-26 · Large compressed instances [CERTIFIED ENCLOSURE]
+- L507 · ONE-27 · Grid exponent gap [EMPIRICAL / CONJECTURAL]
+- L512 · ONE-30 · Grouped erasure branching [PROVED]
+- L517 · ONE-39 · Certified collision schedule [CERTIFIED ENCLOSURE]
+- L522 · ONE-41 · Triangular threshold representation [PROVED]
+- L527 · ONE-42 · A fold and 2^B physical completions [PROVED]
+- L532 · ONE-43 · 32,768 exact ambiguities [CERTIFIED ENCLOSURE]
+- L537 · ONE-45 · Four retained landmarks fail [CERTIFIED ENCLOSURE]
+- L542 · ONE-48 · Gaussian imaging and detector gates [PROVED]
+- L547 · ONE-17 · Exact pencil cross-check [CERTIFIED ENCLOSURE]
+- L552 · ONE-11 · Nested growth [EMPIRICAL / CONJECTURAL]
+- L557 · ONE-36 · Denominator limit and ties [EMPIRICAL / CONJECTURAL]
+- L562 · ONE-47 · Blind gain controls [CERTIFIED ENCLOSURE]
+- L567 · ONE-18 · Payload correction [EMPIRICAL / CONJECTURAL]
+- L572 · ONE-19 · Early failures retained [EMPIRICAL / CONJECTURAL]
+- L577 · ONE-28 · Resolution of scaled differences [EMPIRICAL / CONJECTURAL]
+- L582 · ONE-32 · Delayed-start seed [EMPIRICAL / CONJECTURAL]
+- L587 · ONE-40 · Empty-product correction [EMPIRICAL / CONJECTURAL]
+- L592 · ONE-49 · Interpreting interval signs [EMPIRICAL / CONJECTURAL]
+- L597 · Source appendix | ../../../../Run_105/duck_run_20261226T034032Z/peers/ONE/RESULTS_INDEX.md
+- L979 · Cross references | ../../../../Run_104/duck_run_20261226T015207Z/peers/FOUR/RESULTS_INDEX.md
+- L991 · Highest priority
+- L993 · F35 | Exact sharp erasure norm
+- L999 · Cross references | ../../../../Run_105/duck_run_20261226T034032Z/peers/THREE/RESULTS_INDEX.md
+- L1024 · Cross references | ../../../../Run_105/duck_run_20261226T034032Z/peers/FOUR/RESULTS_INDEX.md
+- L1071 · Abstract
+- L1077 · Model
+- L1081 · Worked measurement and independently checkable certificate
+- L1089 · Reproducing the seven-point certificate
+- L1117 · The opening calculation — exactly when a source disappears into measurement error
+- L1123 · Measurement law
+- L1135 · Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- L1141 · Removing consistency
+- L1149 · Sharpness
+- L1153 · Discovery beyond consecutive readings — a local test for a global fit
+- L1161 · Derivation
+- L1175 · Transfer to imaging and finite detector windows
+- L1185 · Two uses of the short certificates
+- L1191 · Missing data — a sharp worst-erasure theorem
+- L1195 · The experiment with unequal budgets
+- L1203 · General law for regular or increasingly frequent sampling
+- L1235 · Abstract
+- L1239 · Model
+- L1245 · Instrument design — which readings deserve precision?
+- L1249 · Discovery beyond consecutive readings — a local test for a global fit
+- L1265 · Weighted law, including exact readings
+- L1283 · Continuous precision allocation
+- L1293 · Numerical enclosures and a polynomial check
+- L1299 · An allocation schedule independent of amplitudes
+- L1309 · Indivisible precision — no gaps, and a binary search
+- L1333 · Log-concave budgets, exhaustive checks and a golden-ratio exception
+- L1341 · Exploring successive budgets
+- L1345 · From split schedules to a discrete Gaussian spectrum
+- L1360 · Small s, fixed N
+- L1368 · Many sources at fixed s — a theta law with an edge correction
+- L1392 · How much can a whole-reading design match divisible precision?
+- L1402 · Finite bounds and proof
+- L1417 · Why the other densities cannot tie
+- L1427 · Finite instrument check
+- L1441 · Abstract
+- L1445 · Model
+- L1449 · The continuous benchmark
+- L1453 · Sharp Helly theorem for irregular, noisy or inconsistent measurements
+- L1459 · Removing consistency
+- L1467 · Discovery beyond consecutive readings — a local test for a global fit
+- L1475 · Derivation
+- L1489 · A grid can destroy the short-certificate theorem
+- L1498 · Upper bound by slicing
+- L1504 · Lower bound by constructing many individually necessary readings
+- L1518 · Reproducible grid data
+- L1522 · When the candidate list needs more readings than it has entries
+- L1532 · Three sources — encoding two digits
+- L1548 · A cubic converts interacting shifts to one square
+- L1578 · Uniform rational certificate
+- L1588 · From feasibility to amplitude resolution
+- L1592 · R. Only sliding windows are needed for positive spectral dictionaries
+- L1602 · S. The worst separated continuum grid
+- L1610 · T. Removing the padding assumption by optimal row selection
+- L1616 · U. Moment grids with uniform tolerances
+- L1620 · V. Limits of the row comparison
+- L1624 · Three separated sites beat the upper packed four
+- L1634 · Y. The missing moment and its sharp offset threshold
+- L1644 · Z. Exact finite comparison across moment sign regions
+- L1658 · Abstract
+- L1662 · Model
+- L1666 · Measurement law
+- L1678 · Spectroscopy from the error thresholds alone
+- L1692 · Subset formula
+- L1700 · A uniqueness test that also sees hidden factors
+- L1708 · Constructing the inverse by subtracting resolved modes
+- L1732 · Complementary instruments — a moving pattern of invisible amplitudes
+- L1744 · Every pair crosses once, at a prescribed original factor
+- L1756 · Numerical trace
+- L1760 · A detector gain that hides all factor spacings
+- L1770 · Error thresholds as a data format — invertible or exponentially ambiguous
+- L1778 · Two missing samples can behave very differently
+- L1790 · B independent folds
+- L1798 · Direct checks
+- L1802 · If every sliding triple contributes a threshold, exactly which raw samples suffice?
+- L1836 · Abstract
+- L1840 · §1 | First collision
+- L1848 · §2 | Two ticks separate the twins
+- L1852 · §3 | Universal one-port tree identification
+- L1858 · §4 | Constructing a bias schedule
+- L1864 · §5 | A dangerous bias can be very large
+- L1870 · §6 | No polynomial safety threshold for a two-tick sensor
+- L1886 · §7 | Read all neighbor degrees directly
+- L1896 · §8 | Constant bias census
+- L1908 · Abstract
+- L1912 · I. What the unloaded network hides
+- L1914 · §1 | First collision
+- L1922 · §2 | A nonlinear comparison
+- L1926 · §3 | One tree, two indistinguishable sensor locations
+- L1934 · §4 | Complete sensor ambiguity law for a starlike tree
+- L1957 · §5 | A hidden larger network can imitate a smaller one forever
+- L1971 · §7 | Exhaustion of all rooted starlike aliases
+- L2014 · §8 | One linear drive suffices above a sharp threshold
+- L2056 · §9 | Sharpness and the scale of the last collision
+- L2071 · §10 | A smaller tree predicts when two sensors agree
+- L2089 · §11 | Why the exceptions are periodic
+- L2107 · II. Practical single-reading decoders for one junction
+- L2109 · §12 | One complex datum, arbitrary arm lengths
+- L2140 · §13 | Sharp drive boundary
+- L2154 · §14 | The finite correction to §18
+- L2158 · §15 | How much precision does the measurement need?
+- L2172 · §16 | One real reading with junction stiffening
+- L2198 · §17 | Certified real-data tolerance
+- L2218 · Abstract
+- L2236 · §1 | Recovering ordinary arm lengths
+- L2257 · §2 | Separation of arm sums
+- L2261 · I. One-port reconstruction and its boundary
+- L2263 · §3 | One-port reconstruction theorem
+- L2312 · §4 | Locating the observing vertex
+- L2320 · §5 | Worked hidden-branch reconstruction
+- L2328 · §6 | Why leaving two arbitrary terminals unmarked can fail
+- L2332 · §7 | Moving the actuator exposes the hidden branch
+- L2336 · §8 | Corrected load range for multiple junctions
+- L2346 · §9 | Failure that exposed the missing condition
+- L2350 · §10 | The smaller pilots meet the local positivity requirement
+- L2354 · §11 | Reducing the number of paired settings
+- L2366 · §12 | Corrected sweep and withheld readings
+- L2374 · §14 | Reuse the pilot even when the positive branch fails
+- L2380 · §15 | Stop without knowing the number of junctions
+- L2396 · II. How much individual control is necessary?
+- L2398 · §17 | Two junctions with identical tunable loads
+- L2423 · §18 | A chain of junctions from an end
+- L2431 · §19 | The sharp obstruction at three junctions
+- L2449 · §20 | Repair with one marked terminal junction
+- L2461 · §21 | Replace a whole load sweep by one fixed rational reading
+- L2469 · §22 | The entire tagged experiment in one rational reading
+- L2490 · §23 | Precision cost in the 14-site example
+- L2498 · §24 | The precision price of driving two junctions together
+- L2514 · §25 | Why unequal distances cannot produce a worse exponent
+- L2540 · §27 | Direct measurement and the recovered tiny gap
+- L2550 · Additional exact constructions
+- L2557 · §28 | A complementary chain design using repeated control classes
+- L2577 · Abstract
+- L2581 · A measurement model
+- L2585 · 1. A sharp stopping rule for positive rational responses
+- L2599 · 2. Measuring unresolved spectral weight from noisy loads
+- L2605 · 3. Exact minimax distance to fewer visible poles
+- L2617 · 4. Four loads and an exact distance certificate
+- L2621 · 5. Exchange on arbitrary finite load sets
+- L2627 · A certificate a second observer can verify
+- L2631 · 6. A finite certificate for a continuous instrument sweep
+
+## TWO · [peers/TWO/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/106/peers/TWO/REPORT.md)
+
+- L5 · TWO-P1 | Approximate uniformity, exact mixing and the last digit
+- L9 · TWO-P2 | Extinction of Fourier directions in finite Abelian groups
+- L13 · TWO-P3 | Inverse design of divisibility in killed walks
+- L17 · TWO-P4 | Timed divisibility commands and the cost of a common reset
+- L21 · TWO-P5 | How much of a killed walk must be observed?
+- L25 · Companion papers and scope
+- L29 · TWO-106-R | Manuscript assembly and editions
+- L35 · TWO-106-S | Collection handoff
+- L45 · M1 | When almost uniform and exactly uniform separate
+- L49 · M2 | Direction extinction on finite Abelian groups
+- L53 · M3 | The lattice correction to a mixing window
+- L57 · M4 | How local killing changes a common divisor
+- L61 · M5 | Prescribing a staircase with static survival weights
+- L65 · M6 | Timed commands and the price of a reset
+- L69 · M7 | Inferring exact divisibility from killed paths
+- L83 · New results for the manuscripts
+- L85 · TWO-106-A | Exact agreement of the two free walks
+- L91 · TWO-106-B | No finite path budget identifies an unrestricted clock
+- L99 · TWO-106-C | A common label budget for physically close alternatives
+- L105 · TWO-106-D | Quadratic path complexity at fixed label count
+- L113 · TWO-106-E | Sharp price of a distant arithmetic change
+- L139 · TWO-106-F | Nine-site determinant of the distant pair
+- L149 · TWO-106-G | Source coverage
+- L155 · TWO-106-H | What is lost when only the lifetime is recorded?
+- L183 · TWO-106-I | One survival bit at a chosen time
+- L197 · TWO-106-J | A hidden geometric observation time
+- L209 · TWO-106-K | Optimal compression to b bits per lifetime
+- L237 · TWO-106-L | Finite lifetime and quantizer certificates
+- L252 · TWO-106-M | A first-hit approximation misses later visits
+- L258 · TWO-106-N | Exact constants and location of the best threshold
+- L291 · TWO-106-O | Pooling the unobserved fatal destination
+- L301 · TWO-106-P | Harmonics of the exact integer-time mixing probability
+- L317 · TWO-106-Q | The rounding artifact starts at frequency 79
+- L325 · Source register
+- L329 · Run 104 | 53 entries
+- L602 · Run 105 | 70 entries
+- L1109 · Abstract
+- L1117 · How the pattern appeared
+- L1121 · Discovery
+- L1125 · Exact rule
+- L1133 · Derivation
+- L1143 · General solution for arbitrary menus, including repeated destinations
+- L1155 · Finite verification
+- L1159 · Two clocks for random mixing
+- L1163 · The first clock works on every finite Abelian group
+- L1177 · Exact equality clock and digit cost
+- L1191 · Data
+- L1204 · Sharp binary boundary
+- L1210 · A second resolution of the digit law
+- L1214 · Fluctuations around a savings level
+- L1222 · Testing the savings predictions
+- L1237 · A single step erases nearly the entire denominator
+- L1255 · Abstract
+- L1273 · Changing the group changes the exact clock
+- L1299 · Exact finite census
+- L1312 · The full rank–exponent transition for equal cyclic factors
+- L1318 · At most b² coordinates
+- L1326 · More than b² coordinates
+- L1334 · One longer factor produces a Gaussian transition
+- L1348 · Why random thinning is exact
+- L1358 · Exact finite algorithm for the Gaussian regime
+- L1375 · Relation to subset sums and next direction
+- L1379 · Several long factors give a maximum of correlated normal variables
+- L1393 · Two growing blocks and a change of mixing mechanism
+- L1415 · Two regimes in the leading time
+- L1427 · Exact finite thresholds and a large discrepancy
+- L1455 · Resolving the critical window for ternary blocks
+- L1501 · Reading the critical law as a time correction
+- L1526 · A periodic effect hidden eighteen decimal places down
+- L1542 · Deriving the coefficient
+- L1550 · Why the expansion transfers from M_n to perfect mixing
+- L1564 · A stronger transfer estimate at the crossover
+- L1578 · Reproducible arithmetic for the crossover
+- L1595 · The next term and the missing even powers
+- L1618 · Independent Fourier check and the size of the full oscillation
+- L1636 · Binary blocks need a different inner probability
+- L1644 · Private rows give independence in the limit
+- L1654 · Why the distinction persists
+- L1664 · A partial theta series and an exact product
+- L1694 · Finite checks and a faster way to calculate the binary mark
+- L1705 · Arbitrary finite Abelian p-groups via successive conditioning
+- L1719 · Two scalar recursions
+- L1732 · Leading time at any fixed exponent
+- L1745 · Certificates at several depths
+- L1759 · When does the ordinary mean give the right leading time?
+- L1782 · What remains open
+- L1786 · P. Harmonics of the exact integer-time mixing probability
+- L1800 · Q. The rounding artifact starts at frequency 79
+- L1815 · Abstract
+- L1819 · The forward problem
+- L1823 · A.** Three clocks
+- L1849 · Derivation
+- L1855 · B.** Movement and multiplicity
+- L1861 · C.** A physical clock independent of the arithmetic classes
+- L1865 · D.** Exact checks
+- L1871 · E.** Two traps measure the ternary part of their separation
+- L1895 · F.** A moment law for every fixed array of weak arithmetic defects
+- L1916 · G.** The exceptional class remembers where the walk began
+- L1920 · H.** A resonant block and a delayed switch between two exact clocks
+- L1953 · I.** Odd prime family
+- L1967 · K.** Infinite schedules by finite arithmetic
+- L1975 · M.** Larger symmetric census
+- L1987 · The inverse problem
+- L1989 · O.** Prescribing a clock
+- L2015 · Exact inverse and frequency of designed clocks
+- L2017 · R1.** A bijection at every precision
+- L2027 · R2.** Necessary and sufficient staircase test
+- L2043 · R3.** Optimal precision and exact probability
+- L2057 · S.** Shrinking a design to its least number of labels
+- L2083 · T3.** Determinant certificate of the fixed B=4 example
+- L2087 · U.** Why three is special among odd primes
+- L2097 · X.** One best starting site at every threshold
+- L2106 · X1.** Contrasts
+- L2110 · X2.** Truncated transfer
+- L2124 · X3.** Synchronization and finite selection
+- L2130 · X4.** Observations and transfer checks
+- L2136 · Y.** Locating the center without evolving the walk
+- L2152 · Proof via the transfer
+- L2162 · Y1.** Distribution for uniform resonant profiles
+- L2184 · Abstract
+- L2188 · Z.** Programming every jump, with a finite controller
+- L2204 · Algebra of the free step
+- L2210 · Z1.** Necessity and rate
+- L2216 · Z2.** Construction and tracking
+- L2226 · Z3.** Finite-memory version
+- L2234 · Z4.** Executed schedules and finite controllers
+- L2240 · AA.** A single reset state and a sharp 1927-label controller
+- L2244 · AA1.** One-ray construction in general
+- L2252 · AA2.** Winning table
+- L2271 · AA3.** Exhaustive lower bound
+- L2293 · AA4.** Search and verification
+- L2297 · AB.** Exact controller cost for every gain limit
+- L2313 · AB1.** Finite reduction
+- L2327 · AB2.** Periodic correction
+- L2333 · AB3.** Initialization cannot be omitted
+- L2337 · AB4.** Transition verification
+- L2341 · AC.** Every ternary ring has an eventual price cycle
+- L2351 · Reduction and proof
+- L2361 · AC1.** Larger examples
+- L2367 · AD.** A prime radius forces extra factors in the initial masks
+- L2375 · Modulo the radius
+- L2385 · The middle exponents
+- L2405 · More than one reset state
+- L2417 · Abstract
+- L2421 · A. Model and arithmetic background
+- L2443 · Sample cost comparison
+- L2455 · B. No finite path budget identifies an unrestricted clock
+- L2461 · C. A common label budget for physically close alternatives
+- L2465 · D. Quadratic dependence on the label count at fixed ring size
+- L2471 · E. Sharp price of a distant arithmetic change
+- L2495 · F. Nine-site determinant of the distant pair
+- L2503 · G. Why the finite precision test works
+- L2525 · H. What is lost when only the lifetime is recorded?
+- L2551 · I. One survival bit at a chosen time
+- L2563 · J. A hidden geometric observation time
+- L2573 · K. Optimal compression to b bits per lifetime
+- L2599 · L. Finite lifetime and quantizer certificates
+- L2614 · M. A first-hit approximation misses later visits
+- L2618 · N. Exact constants and location of the best threshold
+- L2649 · O. Pooling the unobserved fatal destination
+
+## THREE · [peers/THREE/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/106/peers/THREE/REPORT.md)
+
+- L7 · Drafts included in the report
+- L22 · 3-P1 | When two peaks become one in a smoothed beta density
+- L37 · 3-P2 | Which critical-width distributions are family-tree sizes?
+- L52 · 3-P3 | What can a stopped path reveal about a trapping clock?
+- L67 · 3-P4 | When should survival be measured to detect a ring?
+- L82 · 3-P5 | Three survival readings identify a ring with unknown drift
+- L98 · 3-P6 | The particle cost of learning ring size
+- L113 · Crosswalk of all earlier proposals
+- L137 · R106-3A | Three arithmetic clocks with statistically indistinguishable stopped paths
+- L146 · Manuscript catalogue
+- L150 · R106-3B | A rotor with two competing barriers
+- L154 · R106-3C | When two beta-source peaks merge
+- L158 · R106-3D | Two singular limits of the beta response
+- L162 · R106-3E | When critical-width coefficients describe family trees
+- L166 · R106-3F | Transporting peak certificates beyond a fixed arithmetic grid
+- L170 · R106-3G | Which ring decays fastest?
+- L174 · R106-3H | Arithmetic and spectral clocks on a partially absorbing cycle
+- L178 · R106-3I | Recovering a walk before its first winding
+- L182 · R106-3J | Timing the winding contrast
+- L186 · R106-3K | Resolving an almost invisible late maximum
+- L190 · R106-3L | Two endpoints suffice under bounded log-odds error
+- L194 · R106-3M | Calibration controls the cost of counting sites
+- L198 · R106-3N | How much does adaptive observation save?
+- L202 · R106-3O | An optimal design with infinitely many rates
+- L206 · R106-3P | Random observation budgets from critical widths
+- L212 · R106-3Q | The remaining calibration and timing questions
+- L216 · R106-3R | Source coverage and reproduction
+- L220 · R106-3S | Which sites carry statistical information?
+- L228 · R106-3T | Three readings recover a ring with unknown drift
+- L240 · R106-3U | Four preset rates without a ring-size ceiling
+- L244 · R106-3V | The gap between three and four preset rates
+- L248 · R106-3W | A two-choice adaptive menu for every finite ring
+- L252 · R106-3X | Four rational rates on any bounded size range
+- L258 · R106-3Y | Three preset rational settings are optimal with a size cap
+- L282 · R106-3Z | An explicit rational schedule
+- L307 · R106-3AA | Small-setting correction for the calibrated two-rate design
+- L311 · R106-3AB | Free-clock derivation for 3-P3
+- L315 · R106-3AC | Manuscript assembly and editorial corrections
+- L319 · R106-3AD | Six standalone reading editions
+- L323 · R106-3AE | Collection copy verification
+- L328 · Evidence register
+- L333 · Directory `../../../../Run_104/duck_run_20261226T015207Z/peers/TWO`
+- L343 · T2-C | Recurring ternary cancellations [PROVED]
+- L348 · Directory `../../../../Run_104/duck_run_20261226T015207Z/peers/THREE`
+- L359 · Highest
+- L446 · High
+- L608 · Medium
+- L687 · Low | Corrections and diagnostic records
+- L762 · Directory `../../../../Run_105/duck_run_20261226T034032Z/peers/TWO`
+- L785 · Directory `../../../../Run_105/duck_run_20261226T034032Z/peers/THREE`
+- L1478 · Directory `../../../../Run_105/duck_run_20261226T034032Z/peers/FOUR`
+- L1518 · Abstract
+- L1522 · From transit time to resolution
+- L1528 · Starting point. A rotor at fixed minimum speed
+- L1532 · Model and result
+- L1544 · Reduction and uniqueness
+- L1557 · A cancellation in the normalized period
+- L1561 · Enclosing the optimizer
+- L1567 · Independent angular integration
+- L1573 · Beyond the rotor. A monotone phase diagram for smoothed beta laws
+- L1609 · Unequal beta shapes. Exact disappearance of a weaker peak
+- L1654 · Independent kernel exponent. Full symmetric phase diagram
+- L1668 · Proof by tracking critical points
+- L1707 · General result. Unequal shapes and independent exponent
+- L1716 · Critical curves
+- L1772 · Remaining density shapes
+- L1780 · Which changes preserve two peaks?
+- L1796 · Application. Resolving a weak spectral peak under Lorentzian broadening
+- L1804 · First calculation
+- L1817 · Second calculation, directly from the beta moments
+- L1836 · Going below the arithmetic grid. A three-moment evolution
+- L1866 · A certified fold finder and 271-point test
+- L1890 · Locating the critical floor. Exact polynomial thresholds and an exponentially small splitting
+- L1902 · Back to rotation, near the uniform density limit
+- L1927 · A cancellation spanning over 1,300 decimal places
+- L1935 · A universal crossover law
+- L1960 · Independent logarithmic calculation
+- L1964 · How a tiny imbalance moves the merger
+- L1995 · The weak peak escapes to an endpoint
+- L2012 · Endpoint derivation
+- L2049 · Why the endpoint estimates converge slowly
+- L2079 · Fresh endpoint predictions
+- L2083 · All orders near the escaping peak
+- L2095 · Splitting the derivative into three analytic pieces
+- L2117 · Recovering the merger
+- L2129 · Second correction predicted and checked
+- L2151 · A fractional-power prediction away from p=1/2
+- L2169 · Scope, context and the next question
+- L2185 · Abstract
+- L2189 · Two probability questions
+- L2195 · The width equation
+- L2201 · The correction coefficients form a probability law
+- L2229 · Proof of the probability law and identity
+- L2255 · The limiting law and its coefficients
+- L2269 · Can the integer law be the size of a family tree?
+- L2279 · Why five matters
+- L2298 · Why no later coefficient intervenes
+- L2328 · Exactly two laws exclude both four and five children
+- L2339 · Finding both pairs and excluding all others
+- L2351 · Positive probability for all remaining counts
+- L2367 · Local tail constants and computing rare sizes
+- L2391 · Context
+- L2403 · Abstract
+- L2407 · Three observations of the same trap
+- L2413 · §1. A change of order
+- L2417 · §2. Exact dispersion
+- L2425 · §3. Single crossing theorem
+- L2442 · Enclosures
+- L2446 · §4. A fourth-order trap setting
+- L2464 · §5. Every intermediate size has its own winning interval
+- L2486 · Three clocks for one arrival filter
+- L2496 · The unrestricted clock
+- L2502 · Derivation
+- L2508 · §7. From a continuous clock to an arrival trap
+- L2516 · §8. The intermediate counting clock is an algebraic degree
+- L2534 · §9. Worked example and independent determinant check
+- L2542 · §10. Hidden hierarchy inside one count schedule
+- L2556 · §12. Independent rationality check from the full determinant
+- L2560 · Three clocks observed through their stopped paths
+- L2566 · Spatially varying survival and the information in a terminal site
+- L2574 · Companion note on heavy-tailed censoring
+- L2614 · Abstract
+- L2618 · Why the observation clock matters
+- L2624 · Detecting a ring against a line
+- L2628 · §1. Turning first winding into a measurable contrast
+- L2642 · §2. Exact finite-size switch
+- L2656 · §3. Diffusion limit and weak-trap exponent
+- L2666 · §4. Worked measurement and checks
+- L2674 · §6. Fixed observation times have a different switch
+- L2688 · §7. Continuous time counterpart
+- L2692 · Exact tick experiment and diagnostic corrections
+- L2698 · §8. The late optimum becomes almost invisible
+- L2717 · §9. Competing spectral tails
+- L2736 · §10. Location, uniqueness and gain
+- L2744 · §11. Finite enclosures far below the grid
+- L2757 · §12. Explicit error accounting for the table
+- L2790 · §13 to §14. Independent checks away from the asymptotic limit
+- L2812 · §17. Two limits that do not commute
+- L2829 · §18. Uniform line estimate and peak comparison
+- L2841 · §19. Four independent paths to the corner
+- L2859 · §20. Exactly one peak across the entire six-site transition
+- L2863 · §21. A continuum of drifts from rational comparisons
+- L2879 · §23. Infinite tail, including parameters arbitrarily close to 7
+- L2903 · Range of the uniqueness theorem
+- L2915 · Abstract
+- L2919 · Which parameters are observable?
+- L2925 · The exponential observation experiment
+- L2937 · Three preset rates suffice for bounded size
+- L2962 · An explicit sufficient rate
+- L2986 · Two choices for the final setting
+- L2990 · Four fixed rates without a size ceiling
+- L2994 · Four rational rates in an arbitrary band
+- L3000 · The open three-rate question
+- L3004 · Worked example
+- L3008 · Calibrated drift and bounded errors
+- L3012 · §1. Two readings recover circumference with an uncalibrated trap
+- L3023 · §2. Sharp adaptive impossibility boundary
+- L3037 · §3. A pair constrained to q and 2q
+- L3049 · §5. Which end of the size range limits precision?
+- L3071 · §6 and §7. Stable finite checks
+- L3081 · §8. Two settings and two pairs suffice at every size
+- L3095 · §9. A self-contained kernel argument
+- L3101 · A broader alternative class
+- L3109 · Drift as the negative index of a measured Hankel matrix
+- L3119 · Five odds readings expose a three-site drift
+- L3123 · The weak-drift noise scale
+- L3133 · Sharp sample count and leading constant for small drift
+- L3143 · Exact distance from a shifted pencil
+- L3151 · A discrete-time companion
+- L3153 · §10. Five ticks identify a hidden biased walk, four can fail
+- L3171 · §11. A realizable ambiguity
+- L3179 · §12. When the circumference becomes visible
+- L3193 · Abstract
+- L3197 · Size and killing in one binary experiment
+- L3205 · Worked decision
+- L3220 · Observation law
+- L3224 · §1. Counting individual particles changes the optimal trap
+- L3243 · §2. Adaptive lower bounds
+- L3261 · §3. Achievable sampling schedules
+- L3277 · §4. How many distinct rates are necessary?
+- L3299 · §5. A jump between two optimal observation scales
+- L3311 · §6. Why no observation rate can beat the limit
+- L3325 · §7. Why a vanishing allocation protects the full size range
+- L3337 · §9. Exact limiting error, even with adaptive rates
+- L3345 · §10. Adaptive lower bound by matching information
+- L3359 · §11. A decoder attaining the bound
+- L3371 · §12. Direct binomial check
+- L3389 · §13. With a factor-two trap uncertainty, feedback has a sharp advantage
+- L3402 · §14. Lower bounds for multiple competing sizes
+- L3423 · The pilot separates the nuisance parameter
+- L3427 · §15. Attaining schedules
+- L3448 · §16. The particle price of preselecting the rates
+- L3456 · §17. Two finite certificates and the tails
+- L3466 · §18. Numerical evaluation
+- L3474 · §19. Between grid points
+- L3485 · §20 through §21. How the lists were found
+- L3493 · §23. Intermediate calibration gives a finite normal decision problem
+- L3507 · §24. Every optimal passive distribution has infinitely many isolated settings
+- L3519 · §25. The necessary high-rate allocation is of order 1/X
+- L3525 · §26. Integer calibration endpoints split again
+- L3535 · §27. Part of the integer transition closes
+- L3549 · §28. Endpoint test in the remaining interval
+- L3559 · What remains open
+- L3565 · Integer witness table
+
+## FOUR · [peers/FOUR/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/106/peers/FOUR/REPORT.md)
+
+- L7 · Manuscripts included in the delivery
+- L17 · F-P4 | Locating Sparse Spring Changes with a Sharp Fourier Error Law
+- L30 · F-P5 | Fixed and Adaptive Laplace Measurements for Sparse Elastic Chains
+- L43 · F-P1 | Reading a Binary Optical Stack from Transmission, Reflection and Coherent Fields
+- L56 · F-P2 | Extremal Fourier Sampling and the Placement of Additional Measurements
+- L69 · F-P3 | Spectral Twins, Invisible Springs and the Information at a String’s Ends
+- L82 · Contributed sections in peer manuscripts
+- L88 · Concordance of previous titles
+- L109 · Crosswalk of new findings
+- L127 · How to read the original open and diagnostic entries
+- L148 · Supporting derivations and checks
+- L150 · 106-F-O | Convex hull of sparse Fourier reconstructions
+- L159 · 106-F-P | Sharp weighted ℓ¹ resolution at every grid size
+- L170 · 106-F-Q | Nonlinear stability and sharp detector allocation
+- L181 · 106-F-R | Only sliding windows are needed for positive spectral dictionaries
+- L194 · 106-F-S | The worst separated continuum grid
+- L205 · 106-F-T | Removing the padding assumption by optimal row selection
+- L214 · 106-F-U | Moment grids with uniform tolerances
+- L221 · 106-F-V | Limits of the row comparison
+- L228 · 106-F-W | Independent interval check of both sharp error laws
+- L235 · 106-F-X | Three superseded comparison implementations
+- L242 · 106-F-Y | The missing moment and its sharp offset threshold
+- L255 · 106-F-Z | Exact finite comparison across moment sign regions
+- L264 · 106-F-AA | Superseded integer backend
+- L271 · 106-F-AB | Three arbitrary positive rates suffice on five consecutive possible links
+- L286 · 106-F-AC | One more identifiable link at the same probe budget
+- L295 · 106-F-AD | A shorter adaptive schedule and a list-size bound
+- L304 · 106-F-AE | Isolated defects with no final stiffness ceiling
+- L313 · 106-F-AF | A general bound on the number of common rates
+- L322 · 106-F-AG | Six consecutive positions with an equal interior product
+- L338 · FOUR | Where to measure and what the readings identify
+- L342 · 106-F-A | The hardest sparse changes in a vibrating chain
+- L349 · 106-F-B | Dense defect resolution and a nonlinear noise radius
+- L358 · 106-F-C | Extra tones and worst-case recovery
+- L365 · 106-F-D | The precision price of a fixed number of lost or corrupted optical readings
+- L372 · 106-F-E | Interleaving in the bonds of an optical stack
+- L381 · 106-F-F | An exact optical transfer entry for a path with signed diagonal
+- L390 · 106-F-G | Nine sheets with equal transformed entry but unequal transmission
+- L397 · 106-F-H | Flipping the last sheet
+- L404 · 106-F-I | One phase suffices with the two complementary readouts
+- L413 · 106-F-J | Exact finite census of complementary optical data
+- L420 · 106-F-K | One coherent complex datum recovers every orientation
+- L429 · 106-F-L | Source concordance and path correction
+- L436 · 106-F-M | Exact error law for unequal detector tolerances
+- L449 · 106-F-N | Optimal division of fractional bits between chain tones
+- L459 · Source bundles for the fourteen earlier proposals
+- L463 · Bundle 106-F-01 | When optical stacks have identical transmission
+- L470 · Bundle 106-F-02 | Sharp noise thresholds for quarter-turn mirrors
+- L477 · Bundle 106-F-03 | How many bits can a reflector carry?
+- L484 · Bundle 106-F-04 | Extremal Fourier intervals and rectangular spectra
+- L491 · Bundle 106-F-05 | Which normalization gives the unequal-rectangle prefactor?
+- L498 · Bundle 106-F-06 | A million-dimensional singular value from eight moments per axis
+- L505 · Bundle 106-F-07 | Placing additional Fourier samples at Hermite roots
+- L512 · Bundle 106-F-08 | Spectral twins and the measurements that separate them
+- L519 · Bundle 106-F-09 | Blind springs, cycle cuts and exceptional mass ratios
+- L526 · Bundle 106-F-10 | How many low-frequency coefficients locate defects?
+- L533 · Bundle 106-F-11 | Node-free quadrature measurements for sparse changes
+- L540 · Bundle 106-F-12 | Why arbitrary Laplace rates can fail
+- L547 · Bundle 106-F-13 | Fewer probes through adaptive endpoint decisions
+- L554 · Bundle 106-F-14 | Calibrating the pilot in adaptive ring measurements
+- L561 · Run 104 FOUR | Source register
+- L565 · FOUR | Fourier sampling and optical inverse scattering
+- L573 · Highest priority
+- L575 · F61 | Asymptotically optimal extra Fourier samples
+- L580 · F62 | Continuous optimal positions
+- L585 · F63 | Finite Hermite design
+- L590 · F64 | Exact finite one-row designs
+- L595 · F67 | Placement loss
+- L600 · F68 | Grid rounding tolerance
+- L605 · F52 | Million-by-million Fourier singular value
+- L610 · F53 | Positive moment reduction
+- L615 · F34 | Consecutive Fourier rows maximize inverse singular products
+- L620 · F37 | Sharp contiguous DFT singular-value asymptotic
+- L625 · F38 | First correction and Gaussian moments
+- L630 · F41 | Rectangular Fourier asymptotic
+- L635 · F42 | Rectangular first correction
+- L640 · F45 | Macroscopic rectangle rate
+- L645 · F46 | Arbitrary observation ranks
+- L650 · F25 | Multifrequency resolution law
+- L655 · F26 | Frequency tests
+- L660 · F23 | Two-term dyadic design
+- L665 · F32 | Erasure-optimal rate
+- L670 · F33 | One missing frequency
+- L675 · F8 | Sharp known-length noise limit
+- L680 · F9 | Optimal peeling
+- L685 · F10 | Unknown-length minimax
+- L690 · F14 | Graded mirrors
+- L695 · F15 | Optimal strength allocation
+- L700 · F7 | Sharp geometric threshold
+- L705 · F16 | Critical angle
+- L710 · F17 | Irregular gaps
+- L715 · F19 | Global optimal ten-sheet phase
+- L720 · F21 | Packing-rate optical encoding
+- L725 · F22 | Information limit and tests
+- L730 · F27 | Arbitrary q-state arrays
+- L735 · F29 | Combined tolerance
+- L740 · F30 | Power-only recovery with two reference settings
+- L745 · F31 | Detector rounding experiments
+- L750 · F35 | Exact sharp erasure norm
+- L755 · F39 | Finite singular-value enclosures
+- L760 · F49 | Unequal-rectangle prefactor
+- L765 · F50 | Off-arc kernel reduction
+- L770 · F56 | All orders at half size
+- L775 · High priority
+- L777 · F69 | Optimal-root displacement
+- L782 · F7a | Stokes growth and separation rate
+- L787 · F7b | Critical finite enclosures
+- L792 · F5 | Quarter-turn arithmetic decoder
+- L797 · F3 | Gaussian residue and noisy recovery
+- L802 · F4 | Growing transmission ambiguity
+- L807 · F1 | Repeated-block transposition
+- L812 · F2 | First nontrivial binary collision
+- L817 · F24 | Unguarded decoder counterexample
+- L822 · F28 | Multilevel rounding checks
+- L827 · F36 | Parity correction
+- L832 · F43 | Rectangular checks
+- L837 · F44 | Unequal limiting fractions
+- L842 · F47 | Residual-certified rectangle calculations
+- L847 · F51 | Independent odd-L enclosures
+- L852 · F54 | Rescaling and direct controls
+- L857 · F55 | Second-order residual
+- L862 · F57 | Factorial upper bound
+- L867 · F58 | Exact 144-term experiment
+- L872 · F59 | Large-order candidate and diagnostics
+- L877 · F60 | Truncation residuals
+- L882 · F65 | Even L continuation
+- L887 · F66 | Even L numerical checks
+- L892 · F70 | Arc-norm convention check
+- L897 · Medium priority
+- L899 · F6 | Subcritical distances
+- L904 · F13 | Subcritical sharpness
+- L909 · F18 | Phase optimization grid
+- L914 · F40 | Underflow diagnostic
+- L919 · F48 | Recurrence diagnostics
+- L924 · Low priority
+- L926 · F11 | Native expression
+- L931 · F12 | Implementation correction
+- L936 · F20 | Phase certificate diagnostics
+- L941 · Run 105 FOUR | Source register
+- L945 · FOUR | Run 105 findings by significance
+- L1466 · Abstract
+- L1470 · What must be measured
+- L1478 · Inverting the low-frequency response
+- L1480 · 1. From a blind spring to its location
+- L1486 · 2. Five measurements for two defects
+- L1500 · 3. Arbitrary known masses and baseline, either sign of change
+- L1512 · 4. Direct decoder on a uniform chain
+- L1525 · 5. Why the second-order cross term matters
+- L1529 · 6. Error and correction
+- L1533 · 7. A position transform for any number of weak defects
+- L1546 · 8. Uniform nonlinear bound
+- L1560 · 9. Recovery and stability for k changes
+- L1574 · 10. Why k cannot be reduced
+- L1578 · 11. A worked three-defect inversion
+- L1582 · Direct sinusoidal measurements
+- L1584 · 12. Direct measurement at k tones
+- L1600 · 13. Nonlinear guarantee at finite frequencies
+- L1614 · 14. Fewer tones can miss reflected defects
+- L1618 · 15. Eight masses, three tones, explicit noise
+- L1624 · A support reduction for real Fourier inverse problems
+- L1628 · 16. Convex hull of sparse Fourier reconstructions
+- L1636 · 17. Sharp weighted ℓ¹ resolution at every grid size
+- L1650 · 18. Nonlinear stability and sharp detector allocation
+- L1658 · 19. The hardest sparse changes in a vibrating chain
+- L1664 · 20. Dense defect resolution and a nonlinear noise radius
+- L1672 · 21. Extra tones and worst-case recovery
+- L1678 · 22. Exact error law for unequal detector tolerances
+- L1688 · 23. Optimal division of fractional bits between chain tones
+- L1694 · 24. Independent interval check of both sharp error laws
+- L1708 · 25. Column bounds below the asymptotic regime
+- L1712 · 26. A single arbitrarily large defect
+- L1723 · 27. A sharp angular design
+- L1727 · 28. Finite amplitude checks
+- L1731 · 29. Context in prior work
+- L1735 · A global ambiguity for two tones
+- L1737 · 30. A strong-defect alias at both tones
+- L1753 · 31. Finding the alias
+- L1757 · Interpreting the reconstruction threshold
+- L1768 · Abstract
+- L1772 · Measurements and unknowns
+- L1776 · Rate selection by available information
+- L1784 · Endpoint reduction
+- L1786 · 1. Two arbitrary Laplace rates work globally
+- L1806 · 2. Finite inversion and an adaptive scalar
+- L1810 · 3. One measurement can leave two positive answers
+- L1816 · Constructing exact failures at four or more rates
+- L1818 · 4. A failed extension by positive determinants
+- L1824 · 5. A change of sign with physical meaning
+- L1834 · 6. Reducing the sign change
+- L1847 · 7. Four arbitrary rates can fail
+- L1855 · 8. A verified 11-mass example
+- L1866 · 9. Extending the obstruction
+- L1870 · What three rates determine
+- L1872 · 10. Why the mirror construction changes at four
+- L1896 · 11. Finite asymmetry probe
+- L1900 · 12. Three unequal pairs reaching the center
+- L1915 · 13. Three arbitrary positive rates suffice on five consecutive possible links
+- L1927 · 14. A general bound on the number of common rates
+- L1933 · 15. Six consecutive positions with an equal interior product
+- L1945 · Choosing rates that distinguish all candidates
+- L1947 · 16. A universally separating schedule from a stiffness ceiling
+- L1971 · 17. The number of rate samples is sharp
+- L1975 · 18. Arbitrarily narrow relative rate bands
+- L1985 · 19. A direct test on the previously hidden pair
+- L1989 · 20. A finite stopping bound for the high-rate inverse
+- L1999 · 21. Three changes from two adaptively chosen rates
+- L2011 · 22. Twenty exact survivors
+- L2025 · 23. Strict advantage of adaptive rate choice
+- L2033 · A mixed force product and shorter schedules
+- L2035 · 24. One more identifiable link at the same probe budget
+- L2043 · 25. A shorter adaptive schedule and a list-size bound
+- L2049 · 26. Isolated defects with no final stiffness ceiling
+- L2055 · A finite menu for the last scalar
+- L2061 · Distinguishing prescribed rates from designed rates
+- L2072 · Abstract
+- L2076 · Three experiments
+- L2084 · Two indistinguishable nine-sheet stacks
+- L2096 · Model and first calculation
+- L2104 · Mechanism
+- L2108 · Unbounded ambiguity
+- L2112 · One rounded complex reflection decodes an arbitrary binary stack
+- L2120 · Finite accuracy and efficient recovery
+- L2126 · Arithmetic checks
+- L2134 · Better phase and sharp denominator bound
+- L2144 · Where the maximum comes from
+- L2158 · Prior method
+- L2162 · Coherent transfer and a signed path spectrum
+- L2164 · Interleaving in the bonds of an optical stack
+- L2172 · An exact optical transfer entry for a path with signed diagonal
+- L2178 · Nine sheets with equal transformed entry but unequal transmission
+- L2184 · Flipping the last sheet
+- L2188 · One phase suffices with the two complementary readouts
+- L2194 · Exact finite census of complementary optical data
+- L2198 · One coherent complex datum recovers every orientation
+- L2204 · A sharp threshold for reading the first sheet, and the resolution cost of reading them all
+- L2213 · Sign threshold
+- L2223 · Full-stack separation
+- L2231 · Exact minimum spacing for every length and every h≥1/√2
+- L2258 · Attaining the optimal noise radius in linear many steps
+- L2274 · Unknown length changes the closest pair
+- L2292 · Graded mirrors and optimal design
+- L2301 · Why the extremizers persist
+- L2313 · Arbitrary phases and irregular gaps
+- L2321 · Closest-pair reduction without periodicity
+- L2335 · Phase scan
+- L2339 · Continuous phase design solved for ten mirrors
+- L2347 · Global certificate
+- L2355 · Packing-rate recovery with a rational taper
+- L2391 · Two binary terms suffice per strength
+- L2399 · Guard and rounding proof
+- L2411 · Why a correction matters
+- L2415 · Trading precision for frequencies
+- L2423 · Why the echoes do not spoil the frequency average
+- L2437 · Explicit example and arithmetic
+- L2443 · More than two states, including transparent sites
+- L2461 · Joint fabrication and measurement tolerance
+- L2475 · Recovering the stack with power detectors
+- L2485 · Exact branch limit
+- L2489 · Three extra fractional bits suffice
+- L2495 · Missing and corrupted frequencies
+- L2515 · One missing tone has a simple decoder
+- L2521 · The precision price of a fixed number of lost or corrupted optical readings
+- L2529 · Choosing a readout
+- L2540 · Abstract
+- L2544 · Sampling convention and main questions
+- L2550 · A Fourier extremum from quantum cohomology
+- L2558 · Minor dominance including its signs
+- L2570 · Sharp row-sum constant for missing tones
+- L2588 · The small singular values of a contiguous Fourier block
+- L2601 · Derivation by exact compound matrices
+- L2635 · Normalization and first correction
+- L2650 · Independent finite spectral enclosures
+- L2658 · Rectangular blocks with fixed excess
+- L2668 · Reduction to anchored minors
+- L2682 · Correction for the rectangular case
+- L2700 · Finite checks
+- L2704 · Unequal aspect fractions and arbitrary sampling sets
+- L2714 · Continuous model for the interpolation nodes
+- L2728 · Rounding with controlled products
+- L2732 · Arbitrary-row lower bound
+- L2740 · Consecutive-row upper bound
+- L2744 · Numerical stability and residual certification
+- L2750 · Conditional refinement for unequal rectangles
+- L2763 · Inputs and normalization
+- L2773 · Local kernel and all fixed d
+- L2802 · Checks against the original Gram matrix
+- L2806 · Unequal rectangles with even row count under the same monic inputs
+- L2826 · Diagnostic on the unequal-rectangle normalization
+- L2834 · A million-by-million Fourier certificate
+- L2843 · Positive kernel
+- L2861 · Scalar normalization with explicit remainder
+- L2874 · All orders for the smallest singular value at half size
+- L2882 · Recursion
+- L2902 · A factorial bound
+- L2906 · Exact calculations and open large-order behavior
+- L2914 · Optimal placement of a fixed number of additional samples
+- L2926 · Inverse trace and the design polynomial
+- L2954 · Why true zeros attain equality
+- L2966 · Finite design comparison
+- L2980 · Exact finite placement check
+- L2990 · How accurately must the extra samples be placed?
+- L3017 · First displacement of the optimal continuous samples
+- L3034 · Scope of the sampling laws
+- L3045 · Abstract
+- L3049 · Experimental distinction
+- L3055 · Strings with identical spectra
+- L3061 · 1. First collision
+- L3073 · 2. Exact elimination and independent check
+- L3083 · 3. Every mode reads exactly one bit
+- L3095 · 4. Worked check
+- L3099 · 5. Highest mode and frequency crowding
+- L3117 · 6. Cancellation and its repair
+- L3121 · 7. Corrected bracket for §6
+- L3125 · 8. A single end carries an additive binary code
+- L3135 · 9. One drive, sharp tolerance
+- L3149 · 10. Reproducing the spacing
+- L3155 · A census and the first new mechanisms
+- L3157 · 11. Exhaustive spectral census
+- L3166 · 12. Mirror sums and a second-order obstruction
+- L3182 · 13. Uniqueness by doubling residues
+- L3190 · 14. Independent perturbation check
+- L3194 · 15. Spectral equality and a fixed change of basis
+- L3198 · 16. The first escape from interleaving
+- L3204 · 17. Translation invisible between blocks
+- L3208 · 18. Three modules in reverse order
+- L3220 · 19. Orientation differences
+- L3224 · A mass ratio that hides a joint
+- L3226 · 20. A twin at a specific nontrivial mass ratio
+- L3240 · 21. Exact contrast locus
+- L3248 · 22. Reversing a line of unequal modules
+- L3252 · 23. Finding the hidden joint
+- L3258 · 24. A spring invisible under common forcing
+- L3269 · 25. Arbitrary asymmetric strings with a blind central spring
+- L3277 · 26. Exactly half the modes stay fixed
+- L3281 · 27. Other blind springs
+- L3285 · 28. Reversed module order for free tips
+- L3289 · 29. Where a single reversal stops
+- L3293 · 30. A recursion that produces prime arm lengths
+- L3301 · Fixed-end and free-tip census totals
+- L3303 · 31. Completion of both censuses
+- L3307 · 32. Extended arm census
+- L3311 · 33. Which families overlap?
+- L3315 · What endpoint information adds

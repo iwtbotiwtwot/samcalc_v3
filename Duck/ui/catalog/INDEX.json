@@ -1,0 +1,251 @@
+{
+  "format": 1,
+  "studies": [
+    {
+      "creator": "SAM Research Project",
+      "field": "Numerical methods",
+      "files": {
+        "RESULTS_INDEX.json": "3a9ce5f470a6939576c4f441d2d71b48b3d2b9c875b2b806fa285654ce7d7c8b",
+        "RESULTS_INDEX.md": "794b740683eb8641620af2f3b5f9345f409239f0279aca7c9829ecf122242d34",
+        "SUMMARY.md": "ece855d5f8c3e498a413fab35933c756455f11300d74f538b205886a7944a414",
+        "peers/FOUR/REPORT.md": "5fb527d817368c3aae0d040ac4607b38a8e2029b46fb40a2819a92010f2e217d",
+        "peers/FOUR/RESULTS_INDEX.md": "3874d3388824f08dc77131e75b4b8e87f42f6d7b3d9d0f718672d74086727d27",
+        "peers/ONE/REPORT.md": "62375f254a5c0efe2e9445636e57ec440c907cefa562066a17b812b5dd731dd2",
+        "peers/ONE/RESULTS_INDEX.md": "1c2eecd8318fd5306207e7dfc743788626d3bae8febeb566c1631c811e65228e",
+        "peers/THREE/REPORT.md": "c4957664adbe827143640c12e836b02609e6c30035c376292073b360b3711602",
+        "peers/THREE/RESULTS_INDEX.md": "523d171419c548016f408a0665b55c33a63f5b9c3086b9fac10a20626b928fc4",
+        "peers/TWO/REPORT.md": "9202e6a8a2ad2371978a43080bb706ed86037ee44745d1c845bb53e45adb373e",
+        "peers/TWO/RESULTS_INDEX.md": "d3fc16aa0adae8a39f80fbca3e2f7144b8cdd533acaf71a051fbd5cffd5384d8"
+      },
+      "format": 1,
+      "id": "DRX-000103",
+      "legacy": [
+        "peers/FOUR/REPORT.md",
+        "peers/FOUR/RESULTS_INDEX.md",
+        "peers/ONE/REPORT.md",
+        "peers/ONE/RESULTS_INDEX.md",
+        "peers/THREE/REPORT.md",
+        "peers/THREE/RESULTS_INDEX.md",
+        "peers/TWO/REPORT.md",
+        "peers/TWO/RESULTS_INDEX.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "What can SAMcalc discover?"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Mathematics",
+      "files": {
+        "RESULTS_INDEX.json": "faa7f997f2929fcbe33dd36c4eeba8089ca828c7f80a2beb3b85195b3fb7918d",
+        "RESULTS_INDEX.md": "1a62c2e947e3222ee1f3e4f59721f6e9273368bf28a84efed09775ad4585f50f",
+        "SUMMARY.md": "6a5da281573924e141c9d03df1200712080604610bc2b212cd60af4444412bf4",
+        "peers/FOUR/REPORT.md": "ea5ba9e06226f4b0395ed0ddc783e183ebebb32394bf4dd0acd095c8dc5cb7eb",
+        "peers/FOUR/RESULTS_INDEX.md": "af1324846a40a64dda64b21836f088d6c11eb7e9ce8ada41af9589d311f800b4",
+        "peers/ONE/REPORT.md": "76c3b58bfadacdd1764f781cb2c0e193aeb50e35cd6746c323e70e34fdb56be6",
+        "peers/ONE/RESULTS_INDEX.md": "3202f2c0a84f1e85e24ed64c6c0fbe3084a6d0ddf49c7bd4decb04dcb8f6ed38",
+        "peers/THREE/REPORT.md": "dde5cab9b8c5897770e5e6e18fd0094afe97dc3cc20c30ffd4af5e9039480885",
+        "peers/THREE/RESULTS_INDEX.md": "3ca794defe334145cc31cc1358bef6a861d4c720928fa49b582d3b30384554b9",
+        "peers/TWO/REPORT.md": "870810f50b39516950bcc80c18c1f7d4662e66b3cf74c95dc92bc4818a045145",
+        "peers/TWO/RESULTS_INDEX.md": "d93b8fc802e487a98d19c699e46ca54a5d290880db85c9eaf6614c51648521b4"
+      },
+      "format": 1,
+      "id": "DRX-000104",
+      "legacy": [
+        "peers/FOUR/REPORT.md",
+        "peers/FOUR/RESULTS_INDEX.md",
+        "peers/ONE/REPORT.md",
+        "peers/ONE/RESULTS_INDEX.md",
+        "peers/THREE/REPORT.md",
+        "peers/THREE/RESULTS_INDEX.md",
+        "peers/TWO/REPORT.md",
+        "peers/TWO/RESULTS_INDEX.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000103"
+      ],
+      "title": "Sampling, mixing and critical crossover"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Mathematics",
+      "files": {
+        "RESULTS_INDEX.json": "d907f01a0efd57a4e9b1a472a2f590cea855cf9b5d06e5164372ac0d8f75b991",
+        "RESULTS_INDEX.md": "4777d2fa3ab03db1c8134f5b8be1f170e577b1657b6577d2e43e22f3b2e56524",
+        "SUMMARY.md": "077f799031ae80794a1d0c55c105186876e91e6c6e77849c021a1688dc7df90c",
+        "peers/FOUR/REPORT.md": "594364aba10b9daa9922ec525209d70fbdfe68eff8cf1e490ac46d932a503bc6",
+        "peers/FOUR/RESULTS_INDEX.md": "d5b1694580de2b55245e462aea8450b32e76f32a4f32f27420c1dfd10f1c8896",
+        "peers/ONE/REPORT.md": "ab6e792c09291802652da5886b6e4b89cbd943a3728fe62fe183a4ab986a160c",
+        "peers/ONE/RESULTS_INDEX.md": "686ee026b8c4f69090d170fdc8cc326897bf5439dbe695cd1f71ab6615bdde6a",
+        "peers/THREE/REPORT.md": "918d958297301ce661197816e883d0043e193ebcebc4d4a8ba5d86d35b1d5838",
+        "peers/THREE/RESULTS_INDEX.md": "cde4271e4ed7ea016e856c30acffed38a94b189fe558a13069fd98e95ba81882",
+        "peers/TWO/REPORT.md": "b0dfb496235f71d4001d1904ff6e7c6580bde3b19156eb16ed2fe88e1a9bb5cf",
+        "peers/TWO/RESULTS_INDEX.md": "87123b459495af1ba45bbb0b74326a503d5d4cd3a327e818cec996caac3480fd"
+      },
+      "format": 1,
+      "id": "DRX-000105",
+      "legacy": [
+        "peers/FOUR/REPORT.md",
+        "peers/FOUR/RESULTS_INDEX.md",
+        "peers/ONE/REPORT.md",
+        "peers/ONE/RESULTS_INDEX.md",
+        "peers/THREE/REPORT.md",
+        "peers/THREE/RESULTS_INDEX.md",
+        "peers/TWO/REPORT.md",
+        "peers/TWO/RESULTS_INDEX.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000104"
+      ],
+      "title": "Discovery with SAMcalc 3.0"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Manuscripts",
+      "files": {
+        "RESULTS_INDEX.json": "f025295b895bdea0f9acbd37ba965eb028a3f199acee465969230bd7f0682f09",
+        "RESULTS_INDEX.md": "d0ad0eeff22d18242dc1cf2d77c7f082e1cc647654c22c712af80fb53f97a57b",
+        "SUMMARY.md": "77995f127b1127a1ab17d48b19b09af2550195783fb865a192cf270c2400aeeb",
+        "peers/FOUR/MANUSCRIPT_INDEX.md": "0c5ec0a0a28aa3eb94ae6348119b3dfd21f2f164c2e34bc23e58cdc89c85b31a",
+        "peers/FOUR/REPORT.md": "fe98ccdd9ea5ff31407049e209b7a6f868260a58cdd7f8b054dbccd1d42e0262",
+        "peers/ONE/MANUSCRIPT_INDEX.md": "d40916d7adf7056ad719a805a928a621ba071b7f0b2d689cd465f3988e3d09b9",
+        "peers/ONE/REPORT.md": "a9f33becb6f3e2f4e6d075994223da4f87b57c473b3618d01afe3c85a451d9c0",
+        "peers/THREE/MANUSCRIPT_INDEX.md": "604c721a0d5c7ccabe8491cf96a45c09eb423d8e01bd6d7c34384e27d732e2c2",
+        "peers/THREE/REPORT.md": "9af52b37c632c190ef0c7330df8554c91950e33053075ed288b9a20b8d460f5a",
+        "peers/TWO/MANUSCRIPT_INDEX.md": "a850acf9b56270e3f359fbdcd2998a4ffc70480c2ae17466edffbfd5f65fe167",
+        "peers/TWO/REPORT.md": "a850acf9b56270e3f359fbdcd2998a4ffc70480c2ae17466edffbfd5f65fe167"
+      },
+      "format": 1,
+      "id": "DRX-000106",
+      "legacy": [
+        "peers/FOUR/MANUSCRIPT_INDEX.md",
+        "peers/FOUR/REPORT.md",
+        "peers/ONE/MANUSCRIPT_INDEX.md",
+        "peers/ONE/REPORT.md",
+        "peers/THREE/MANUSCRIPT_INDEX.md",
+        "peers/THREE/REPORT.md",
+        "peers/TWO/MANUSCRIPT_INDEX.md",
+        "peers/TWO/REPORT.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000104",
+        "DRX-000105"
+      ],
+      "title": "24 mathematical manuscripts"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Number theory",
+      "files": {
+        "RESULTS_INDEX.json": "49f9ab7da9317a360202b6838c513a996c7969a1d5b0da7d0d71060709bdf40d",
+        "RESULTS_INDEX.md": "82f1a09552d4c8e9c99696e837520a8bfcbe8c2b9ceb35d4c89c0bc6370a3f1a",
+        "SUMMARY.md": "89b946995e3e6c05ee70834572e152b65c6a2e062691aba6cbd12ad18056fb1f",
+        "peers/FOUR/REPORT.md": "74b01843109571f7643e68d2037834a200acb359ee72b651a5aada45448474a8",
+        "peers/FOUR/RESULTS_INDEX.md": "5121bb17d2fd6d1e392b1025457dde74035d258bd976a90e6cdfa680237d7a3d",
+        "peers/ONE/REPORT.md": "bae65b4db3f25c5b71dc84b3cb357e953c354fbacf8d9d2d0c0ab64a81f25d08",
+        "peers/ONE/RESULTS_INDEX.md": "4aca9153e8a9dbe82f8a949a1cfaa7d57195bd3258ab9e3a01bcd4368ebad9ba",
+        "peers/THREE/REPORT.md": "799351789c3773bf055bdaeda32c1cc14c389e90050c37e576a83e6adda04dc6",
+        "peers/THREE/RESULTS_INDEX.md": "959a4214aefeeececb5d2f411d100c4d1dee78bab16457b9ea15ac6c9ba10198",
+        "peers/TWO/REPORT.md": "934a276c3d4021eb90f8216dca55b947b73aa0d012e431ff0751ade619f5c087",
+        "peers/TWO/RESULTS_INDEX.md": "f08df4c2e180b5166bb412cb10caa238790dcb80153b8ee01f8121e89404dad2"
+      },
+      "format": 1,
+      "id": "DRX-000107",
+      "legacy": [
+        "peers/FOUR/REPORT.md",
+        "peers/FOUR/RESULTS_INDEX.md",
+        "peers/ONE/REPORT.md",
+        "peers/ONE/RESULTS_INDEX.md",
+        "peers/THREE/REPORT.md",
+        "peers/THREE/RESULTS_INDEX.md",
+        "peers/TWO/REPORT.md",
+        "peers/TWO/RESULTS_INDEX.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "Arithmetic approaches to the Riemann hypothesis"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Number theory",
+      "files": {
+        "RESULTS_INDEX.json": "3a62fc288cf3250ed2d13a39aded14c64e4927b3f79cce78943eeee062740486",
+        "RESULTS_INDEX.md": "687f66a657bd51b7415f2bfbecc6e3c130dcd0a7ffe561ffbf90c3e6363d234f",
+        "SUMMARY.md": "0afb2f52e134213a7bce3faba34789a6e1dda00263a6156beef69e287fc5208a",
+        "peers/FOUR/REPORT.md": "44c2fa85f87fa1db2813f0b1641c33ab36e099b22ec579b83f68f94c4542b5b3",
+        "peers/ONE/REPORT.md": "c6b4c69098a1a88a3102697cf9594d45670247794cc4f677b1e49731afd6727f",
+        "peers/THREE/REPORT.md": "de10e2f8622bd3186bf245c829d7cf0421866d90c0a4798b038fc453a48c29ab",
+        "peers/THREE/RESULTS_INDEX.md": "2be48ed28ffe612b19bd623d7f8eb324f26b551e2efa907181feb78c2ba891ec",
+        "peers/TWO/REPORT.md": "964cbcbd6a991bd4cceba9689626e8629fbb41806f416c5c4512da6a404f1d6f"
+      },
+      "format": 1,
+      "id": "DRX-000108",
+      "legacy": [
+        "peers/FOUR/REPORT.md",
+        "peers/ONE/REPORT.md",
+        "peers/THREE/REPORT.md",
+        "peers/THREE/RESULTS_INDEX.md",
+        "peers/TWO/REPORT.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000107"
+      ],
+      "title": "Continuing the arithmetic investigation"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Manuscripts",
+      "files": {
+        "RESULTS_INDEX.json": "5d3ba47e2d2d9470ea4ee25ad26fad3c8c1baad21f47dabb64443d5056e5e2d8",
+        "RESULTS_INDEX.md": "519acef97b3096de73b48b7725e8ff53573a70b23cd142f87a3f4c0bf1fe06bf",
+        "SUMMARY.md": "e9485bbd33190ea56e072016175b26e1748ba338f7728a47e2a6e4d8bb57290c",
+        "peers/FOUR/MANUSCRIPT_INDEX.md": "b488582d50735462acd9dba0f136cb1aa3941929ae37cc2657f555ff58a63593",
+        "peers/FOUR/REPORT.md": "a352568cdfde7ce54532fc95f9bce6243f502dcd39969f17f45facdeebd3eca3",
+        "peers/ONE/MANUSCRIPT_INDEX.md": "0b016df8c51e63969ab7968a2b70566f850873c0c9fb894e9260ffb45783ee37",
+        "peers/ONE/REPORT.md": "2d5fef4559c9c369a474c29e9c78fe381cd241be40e494a3ed85adda0d6d3625",
+        "peers/THREE/MANUSCRIPT_INDEX.md": "b5c19d8235f4a154650412ac459967722a6ee01073db6e227585ad60d6fc769e",
+        "peers/THREE/REPORT.md": "b5c19d8235f4a154650412ac459967722a6ee01073db6e227585ad60d6fc769e",
+        "peers/TWO/MANUSCRIPT_INDEX.md": "d5af040d49849d37444fc4e778e56ec913596eb941eb0917c68b3ead743c7203",
+        "peers/TWO/REPORT.md": "4bfae76914345dd4e22ad4d902842355c4faa7efb906df83da5a55252fabedbf"
+      },
+      "format": 1,
+      "id": "DRX-000109",
+      "legacy": [
+        "peers/FOUR/MANUSCRIPT_INDEX.md",
+        "peers/FOUR/REPORT.md",
+        "peers/ONE/MANUSCRIPT_INDEX.md",
+        "peers/ONE/REPORT.md",
+        "peers/THREE/MANUSCRIPT_INDEX.md",
+        "peers/THREE/REPORT.md",
+        "peers/TWO/MANUSCRIPT_INDEX.md",
+        "peers/TWO/REPORT.md"
+      ],
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000104",
+        "DRX-000105",
+        "DRX-000107",
+        "DRX-000108"
+      ],
+      "title": "40 manuscripts from four investigations"
+    },
+    {
+      "creator": "SAM Research Project",
+      "field": "Computation",
+      "files": {
+        "RESULTS_INDEX.json": "bbb977f1300ef2d36ed4cfbf9b12b2422284d1866890c8fa0548cb490a6d0cf5",
+        "RESULTS_INDEX.md": "fc3054dc15472cb001eb904aeb233699c4e50d50653f3e3b8d58782210ae7d10",
+        "SUMMARY.md": "72008e665e6d0ad88c67e470ad2ec39371609870afef26c49a1485956c09052e"
+      },
+      "format": 1,
+      "id": "DRX-000110",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "What else can a computation do?"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Mathematics",
+  "files": {
+    "RESULTS_INDEX.json": "d907f01a0efd57a4e9b1a472a2f590cea855cf9b5d06e5164372ac0d8f75b991",
+    "RESULTS_INDEX.md": "4777d2fa3ab03db1c8134f5b8be1f170e577b1657b6577d2e43e22f3b2e56524",
+    "SUMMARY.md": "077f799031ae80794a1d0c55c105186876e91e6c6e77849c021a1688dc7df90c",
+    "peers/FOUR/REPORT.md": "594364aba10b9daa9922ec525209d70fbdfe68eff8cf1e490ac46d932a503bc6",
+    "peers/FOUR/RESULTS_INDEX.md": "d5b1694580de2b55245e462aea8450b32e76f32a4f32f27420c1dfd10f1c8896",
+    "peers/ONE/REPORT.md": "ab6e792c09291802652da5886b6e4b89cbd943a3728fe62fe183a4ab986a160c",
+    "peers/ONE/RESULTS_INDEX.md": "686ee026b8c4f69090d170fdc8cc326897bf5439dbe695cd1f71ab6615bdde6a",
+    "peers/THREE/REPORT.md": "918d958297301ce661197816e883d0043e193ebcebc4d4a8ba5d86d35b1d5838",
+    "peers/THREE/RESULTS_INDEX.md": "cde4271e4ed7ea016e856c30acffed38a94b189fe558a13069fd98e95ba81882",
+    "peers/TWO/REPORT.md": "b0dfb496235f71d4001d1904ff6e7c6580bde3b19156eb16ed2fe88e1a9bb5cf",
+    "peers/TWO/RESULTS_INDEX.md": "87123b459495af1ba45bbb0b74326a503d5d4cd3a327e818cec996caac3480fd"
+  },
+  "format": 1,
+  "id": "DRX-000105",
+  "legacy": [
+    "peers/FOUR/REPORT.md",
+    "peers/FOUR/RESULTS_INDEX.md",
+    "peers/ONE/REPORT.md",
+    "peers/ONE/RESULTS_INDEX.md",
+    "peers/THREE/REPORT.md",
+    "peers/THREE/RESULTS_INDEX.md",
+    "peers/TWO/REPORT.md",
+    "peers/TWO/RESULTS_INDEX.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000104"
+  ],
+  "title": "Discovery with SAMcalc 3.0"
+}

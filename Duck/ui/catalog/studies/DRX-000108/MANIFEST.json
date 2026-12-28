@@ -1,0 +1,28 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Number theory",
+  "files": {
+    "RESULTS_INDEX.json": "3a62fc288cf3250ed2d13a39aded14c64e4927b3f79cce78943eeee062740486",
+    "RESULTS_INDEX.md": "687f66a657bd51b7415f2bfbecc6e3c130dcd0a7ffe561ffbf90c3e6363d234f",
+    "SUMMARY.md": "0afb2f52e134213a7bce3faba34789a6e1dda00263a6156beef69e287fc5208a",
+    "peers/FOUR/REPORT.md": "44c2fa85f87fa1db2813f0b1641c33ab36e099b22ec579b83f68f94c4542b5b3",
+    "peers/ONE/REPORT.md": "c6b4c69098a1a88a3102697cf9594d45670247794cc4f677b1e49731afd6727f",
+    "peers/THREE/REPORT.md": "de10e2f8622bd3186bf245c829d7cf0421866d90c0a4798b038fc453a48c29ab",
+    "peers/THREE/RESULTS_INDEX.md": "2be48ed28ffe612b19bd623d7f8eb324f26b551e2efa907181feb78c2ba891ec",
+    "peers/TWO/REPORT.md": "964cbcbd6a991bd4cceba9689626e8629fbb41806f416c5c4512da6a404f1d6f"
+  },
+  "format": 1,
+  "id": "DRX-000108",
+  "legacy": [
+    "peers/FOUR/REPORT.md",
+    "peers/ONE/REPORT.md",
+    "peers/THREE/REPORT.md",
+    "peers/THREE/RESULTS_INDEX.md",
+    "peers/TWO/REPORT.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000107"
+  ],
+  "title": "Continuing the arithmetic investigation"
+}

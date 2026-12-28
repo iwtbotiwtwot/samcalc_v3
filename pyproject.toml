@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sam-duck"
-version = "0.3.0"
+version = "0.4.0"
 description = "Duck Essential, Research and Native with SAMcalc"
 readme = "Duck/EDITIONS.md"
 requires-python = ">=3.12"
@@ -30,5 +30,5 @@ duck_essential = "Duck"
 "duck_essential.example" = "examples/first-investigation"
 
 [tool.setuptools.package-data]
-duck_essential = ["duck", "README.md", "ESSENTIAL.md", "EDITIONS.md", "AGENTS.starter.md"]
+duck_essential = ["ui/desk.py", "ui/di.py", "ui/assistant_local.py", "ui/extras.py", "ui/guess.py", "ui/large.py", "ui/lab.py", "ui/mathdesk.py", "ui/samcalc_v3_1.py", "ui/guess.gz", "ui/guess_capacity.txt", "ui/guides/*.md", "ui/catalog/*.*", "ui/catalog/LICENSE", "ui/catalog/studies/*/*", "duck", "README.md", "ESSENTIAL.md", "EDITIONS.md", "AGENTS.starter.md"]
 "duck_essential.example" = ["peer", "target.md", "README.md"]

@@ -1,0 +1,321 @@
+# Run 105 · Research guide
+
+Headings point to the original peer documents. Line numbers refer to the files in the linked archive.
+
+## ONE · [peers/ONE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/105/peers/ONE/RESULTS_INDEX.md)
+
+- L1 · ONE | Run 105 results by significance
+- L7 · ONE-33 | Arbitrary branching from all but one terminal tag
+- L13 · ONE-36 | Two omissions can hide a branch
+- L19 · ONE-34 | Locate the observing vertex
+- L25 · ONE-48 | Pair sweeps reduced to linear size
+- L31 · ONE-57 | Stop without a junction-count ceiling
+- L37 · ONE-37 | One fixed rational readout for arbitrary branching
+- L43 · ONE-30 | Three-junction ambiguity at every drive and common load
+- L49 · ONE-31 | One terminal tag repairs arbitrary chain ports
+- L55 · ONE-27 | Two equally loaded junctions at arbitrary port
+- L61 · ONE-40 | Precision cost of common loading
+- L67 · ONE-41 | Unequal distances and the parity obstruction
+- L73 · ONE-21 | Complete one-port loss decoder
+- L79 · ONE-25 | One real reading by calibrated stiffness
+- L85 · ONE-19 | Full starlike inverse classification
+- L91 · ONE-16 | Sharp single-drive port localization
+- L97 · ONE-13 | Three families share one deleted difference
+- L103 · ONE-03 | One scalar identifies a whole rooted tree
+- L109 · ONE-46 | Uniform positive-definiteness correction
+- L115 · ONE-56 | Recover data obtained outside the positivity range
+- L121 · ONE-55b | Withheld pair predictions
+- L127 · ONE-53 | Moving a terminal actuator
+- L133 · ONE-35 | Hidden path recovery and forced postponement
+- L139 · ONE-28 | End reconstruction on junction chains
+- L145 · ONE-29 | Uniform rational compression across all orders
+- L151 · ONE-26 | Stable real decoder
+- L157 · ONE-23 | Minimax resolution exponent
+- L163 · ONE-22 | Optimal universal half-line
+- L169 · ONE-17 | Exponentially close alias below cutoff
+- L175 · ONE-18 | Different-sized networks with identical complete echoes
+- L181 · ONE-14 | Periodic exclusion law
+- L187 · ONE-11 | Unique nonautomorphic starlike ambiguity
+- L193 · ONE-07 | Superpolynomial real bias collisions
+- L199 · ONE-08 | One-shot neighbor histogram decoder
+- L205 · ONE-09 | Fixed bias census
+- L211 · ONE-04 | Deterministic schedule and finite readout margin
+- L217 · ONE-50 | Eight repeated classes suffice for chains
+- L223 · ONE-49d | Padded junctions preserve rooted echoes
+- L229 · ONE-42 | A tiny gap and its asymmetric enhancement
+- L235 · ONE-38 | Cost of compressing to one setting
+- L241 · ONE-47 | Negative transfer exposes failed positivity premise
+- L247 · ONE-54 | Original pivot recovery
+- L253 · ONE-55 | Corrected sweep protocol
+- L259 · ONE-57b | Pole count varies across settings
+- L265 · ONE-01 | Smallest equal-size root twins
+- L271 · ONE-10 | Loaded spectra coincide
+- L277 · ONE-02 | Two ticks for the nine-node twins
+- L283 · ONE-20 | Unknown topology sweep
+- L289 · ONE-05 | Quadratic bias aliases
+- L295 · ONE-32 | Changing the common-load rule
+- L301 · ONE-49b | Dense safe choices of rational detuning
+- L307 · ONE-49c | Cubic load
+- L313 · ONE-12 | Fixed-bias extension
+- L319 · ONE-51 | Period-three prefix obstruction
+- L325 · ONE-52 | Finite roots in missed short-arm cases
+- L331 · ONE-06 | Missed variable-degree aliases
+- L337 · ONE-39 | Lost difference under separate conversion
+- L343 · ONE-43 | Factor-of-two correction
+- L349 · ONE-44 | Raw subtraction loses separation
+- L355 · ONE-49a | Endpoint layer stripping
+- L361 · ONE-45 | Truncated shift scan
+- L367 · ONE-24 | Early asymptotic bracket misses
+- L373 · ONE-15 | Residual factor search
+
+## TWO · [peers/TWO/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/105/peers/TWO/RESULTS_INDEX.md)
+
+- L1 · TWO | Results
+- L3 · T105-O | Programmable divisibility clocks
+- L9 · T105-Z | Complete bounded dynamic schedules
+- L15 · T105-AB | All-gain minimum
+- L21 · T105-AA | Sharp controller size
+- L27 · T105-AC | General periodic price law
+- L33 · T105-P | Stopped-path indistinguishability
+- L39 · T105-R2 | Exact staircase characterization
+- L45 · T105-R1 | Coefficient bijection
+- L51 · T105-R3 | Sharp precision and frequency
+- L57 · T105-Y | Two moments determine clipped delays
+- L63 · T105-X | A simultaneous center
+- L69 · T105-F | First binomial moment law
+- L75 · T105-A | Three clocks
+- L81 · T105-AD | Prime radius obstruction
+- L87 · T105-U | Sharp ceiling at larger odd primes
+- L93 · T105-V | Feasible staircase region
+- L99 · T105-Z1 | Dynamic ceiling
+- L105 · T105-Z2 | Steering construction
+- L111 · T105-Z3 | Finite controller existence
+- L117 · T105-X2 | Two-channel transfer
+- L123 · T105-X3 | Finite selection and stabilization
+- L129 · T105-Y1 | Universal center distribution
+- L135 · T105-AB2 | Exact periodic correction
+- L141 · T105-AB1 | Finite price reduction
+- L147 · T105-S1 | Exact label minima
+- L153 · T105-I | Odd prime clocks
+- L159 · T105-B | Moving traps
+- L165 · T105-H | Resonant block switch
+- L171 · T105-E | Two-trap separation clock
+- L177 · T105-L | All 729 resonant nine-site schedules
+- L183 · T105-AA2 | 24 exact masks
+- L189 · T105-AA3 | Exhaustive obstruction below 1927
+- L195 · T105-C | Matched escape times
+- L201 · T105-D | Integer and characteristic checks
+- L207 · T105-G | Start dependence at resonance
+- L213 · T105-K | Finite recurrence certificate
+- L219 · T105-M | Symmetric census at 27 sites
+- L225 · T105-Q | Six exact designs
+- L231 · T105-R4 | Complete finite bijection checks
+- L237 · T105-R5 | Misleading prefix
+- L243 · T105-W | Six ceiling designs
+- L249 · T105-S | One free scale
+- L255 · T105-T | Quartic carry split
+- L261 · T105-T1 | Second box
+- L267 · T105-T2 | Minimum design replay
+- L273 · T105-X1 | Pairwise difference clock
+- L279 · T105-X4 | Center census and nonmonotonicity
+- L285 · T105-X5 | Coefficient sweep
+- L291 · T105-Y2 | Independent even trace
+- L297 · T105-Y3 | Direct moment checks
+- L303 · T105-Z4 | Compiled schedules
+- L309 · T105-Z5 | Finite table witnesses
+- L315 · T105-AA1 | Universal ray
+- L321 · T105-AB1b | Small gains
+- L327 · T105-AB3 | Initialization obstruction
+- L333 · T105-AB4 | 840 optimal transitions
+- L339 · T105-T3 | Independent native gain-four certificate
+- L345 · T105-AC1 | Single-bit seed screens
+- L351 · T105-AC2 | Wider 27-site upper bound
+- L357 · T105-AD1 | Projective plane test
+- L363 · T105-AD2 | Global minimum beyond nine
+- L369 · T105-R6 | Distribution of static rates
+- L375 · T105-AA5 | Two allowed reset states
+- L381 · T105-J | Missing resonance branch in first check
+- L387 · T105-N | Basis sign
+- L393 · T105-S0 | Free-coordinate error
+- L399 · T105-AA4 | Controller search
+- L405 · T105-R | Native input refusal
+- L411 · T105-X0 | Missing import
+- L417 · T105-AB0 | Missing arithmetic import
+
+## THREE · [peers/THREE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/105/peers/THREE/RESULTS_INDEX.md)
+
+- L1 · THREE | Run 105 results by significance
+- L9 · T3-63 | Quantified adaptive gain
+- L15 · T3-66 | Passive particle cost
+- L21 · T3-65 | Schedules attaining both error laws
+- L27 · T3-64 | Multiway lower bound
+- L33 · T3-74 | Atomic optimal designs
+- L39 · T3-75 | Exact tail order
+- L45 · T3-67 | Finite witnesses for continuous design space
+- L51 · T3-59 | Sharp adaptive minimax error
+- L57 · T3-60 | Gaussian information bound
+- L63 · T3-61 | Attaining decoder
+- L69 · T3-55 | Sharp jump in optimal readout scale
+- L75 · T3-51 | Particle budget and calibration
+- L81 · T3-54 | Sharp menu size
+- L87 · T3-73 | Finite intermediate calibration
+- L93 · T3-78 | Finite integer plateau
+- L99 · T3-40 | Sharp adaptive log-odds tolerance
+- L105 · T3-46 | Exact two-pair reduction
+- L111 · T3-43 | Size and drift scaling law
+- L117 · T3-35 | Global unique observation peak
+- L123 · T3-36 | Rational comparisons over a continuum
+- L129 · T3-32 | Second timing transition
+- L135 · T3-33 | Uniform line density
+- L141 · T3-23 | Nearly invisible optimum
+- L147 · T3-26 | Gain at extreme exponents
+- L153 · T3-14 | Finite optimal time or indefinite wait
+- L159 · T3-13 | Winding contrast by geometric readout
+- L165 · T3-15 | Weak trap timing exponent
+- L171 · T3-18 | Fixed-tick switch
+- L177 · T3-19 | Fixed-time switch without holding condition
+- L183 · T3-49 | Ordered crossings for every triple
+- L189 · T3-48 | Fourth-order tuning
+- L195 · T3-3 | Unique reversal
+- L201 · T3-10 | Sharp five-tick recovery
+- L207 · T3-11 | Four-tick alias realized
+- L213 · T3-8 | All positive valuation levels
+- L219 · T3-6 | Exact algebraic degree of survival
+- L225 · T3-5 | Three arithmetic clocks at one physical scale
+- L231 · T3-82 | Worked adaptive versus passive choice
+- L237 · T3-1 | Sign reversal in sweep
+- L243 · T3-2 | Trap dispersion
+- L249 · T3-7 | Independent continuants
+- L255 · T3-9 | Predicted polygon recovered
+- L261 · T3-12 | Circumference and first winding
+- L267 · T3-16 | Measurement and independent solve
+- L273 · T3-22 | Correct line limit and finite observations
+- L279 · T3-24 | Competing spectral tails
+- L285 · T3-25 | Absolute timing and relative gain
+- L291 · T3-27 | Explicit certificate
+- L297 · T3-28 | Independent time propagation
+- L303 · T3-30 | Refined sign change
+- L309 · T3-31 | Native folded determinant
+- L315 · T3-34 | Four paths
+- L321 · T3-38 | Tail contraction
+- L327 · T3-39 | Two exponential readings
+- L333 · T3-41 | Locked pair penalty
+- L339 · T3-42 | Optimal settings
+- L345 · T3-45 | Stable gap measurements
+- L351 · T3-47 | Hyperbolic kernel monotonicity
+- L357 · T3-50 | Tuning enclosures
+- L363 · T3-52 | Adaptive information obstruction
+- L369 · T3-53 | Achieving the budget
+- L375 · T3-56 | Limiting optimum of the neighboring pair
+- L381 · T3-57 | Vanishing slow anchor
+- L387 · T3-58 | Calibrated chord checks
+- L393 · T3-62 | Direct binomial validation of endpoint predictions
+- L399 · T3-68 | Grid kernel certificates
+- L405 · T3-69 | Interpolation allowance
+- L411 · T3-76 | Integer calibration boundary
+- L417 · T3-77 | Integer transition interior
+- L423 · T3-79 | Discard one endpoint
+- L429 · T3-80 | Strict finite-τ separation
+- L435 · T3-81 | Rationality obstruction
+- L441 · T3-83 | Exact passive design
+- L447 · T3-17 | Switch scan
+- L453 · T3-72 | Integer search and witness extraction
+- L459 · T3-84 | Uniqueness beyond covered regimes
+- L465 · T3-4 | Logarithmic sweep spacing
+- L471 · T3-20 | Wrong free return normalization
+- L477 · T3-21 | Odds substituted for probability
+- L483 · T3-29 | Width at 54 trits
+- L489 · T3-37 | Early separators unnecessary
+- L495 · T3-44 | Large positive exponential stalled
+- L501 · T3-70 | Dropping supports cycles
+- L507 · T3-71 | Retained support costs
+- L513 · T3-85 | Evidence parser corrections
+
+## FOUR · [peers/FOUR/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/105/peers/FOUR/RESULTS_INDEX.md)
+
+- L1 · FOUR | Run 105 findings by significance
+- L5 · F105-76 | Globally separating k-rate schedule
+- L11 · F105-77 | Fixed-rate lower bound
+- L17 · F105-83 | Adaptive advantage
+- L23 · F105-81 | Adaptive triple decoder
+- L29 · F105-62 | Global two-rate uniqueness
+- L35 · F105-63 | Finite decoder with scalar second probe
+- L41 · F105-65 | Sharpness and corrected checks
+- L47 · F105-69 | Four-rate global obstruction
+- L53 · F105-70 | Certified four-rate example
+- L59 · F105-71 | Obstruction at every k≥4
+- L65 · F105-72 | Local three-pair rigidity
+- L71 · F105-75 | Global mirror exclusion at center
+- L77 · F105-73 | General three-rate question
+- L83 · F105-78 | Narrow relative bands
+- L89 · F105-79 | Repair of four-rate ambiguity
+- L95 · F105-35 | Any two defects on a known chain
+- L101 · F105-34 | Low-frequency data as moments
+- L107 · F105-36 | Uniform direct inverse
+- L113 · F105-37 | First-order ambiguity
+- L119 · F105-45 | Quadrature drive
+- L125 · F105-46 | Nonlinear k-tone stability
+- L131 · F105-47 | Sharp number of tones
+- L137 · F105-48 | Three-tone noise certificate
+- L143 · F105-60 | Two tones lose global uniqueness
+- L149 · F105-56 | One tone globally
+- L155 · F105-49 | Exact clustered inverse norm
+- L161 · F105-42 | Stable k-defect Taylor inverse
+- L167 · F105-43 | Optimal Taylor order
+- L173 · F105-40 | Transform to position moments
+- L179 · F105-8 | Sharp single-drive decoding
+- L185 · F105-7 | End compliance digits
+- L191 · F105-3 | One bit per mode
+- L197 · F105-2 | Interleaving substitution
+- L203 · F105-26 | Exact blind spring criterion
+- L209 · F105-27 | Opposite cycle cuts
+- L215 · F105-28 | Alternating stationary modes
+- L221 · F105-22 | First contrast-specific twins
+- L227 · F105-23 | Contrast locus and factorization
+- L233 · F105-24 | Unequal-module reversal criterion
+- L239 · F105-32 | Reproducing arm twins
+- L245 · F105-52 | Fixed-end census through 32
+- L251 · F105-19 | Constant translation of module bits
+- L257 · F105-20 | Three-list exchange
+- L263 · F105-14 | Prime-length criterion
+- L269 · F105-13 | Contrast derivatives
+- L275 · F105-1 | Minimal binary spectral twins
+- L281 · F105-5 | Top contrast and spectral crowding
+- L287 · F105-29 | Nine-site exception
+- L293 · F105-68 | Simple positive root certificate
+- L299 · F105-18 | Split census and escape from interleaving
+- L305 · F105-82 | Twenty survivors
+- L311 · F105-80 | Transfer tolerance to link error
+- L317 · F105-57 | Projective spacing
+- L323 · F105-30 | Free-tip block reversals
+- L329 · F105-53 | Fixed-free census through 25
+- L335 · F105-31 | First disconnected arm class
+- L341 · F105-67 | Symmetric sensitivity sign change
+- L347 · F105-41 | Certified nonlinear remainder
+- L353 · F105-33 | Single defect inversion
+- L359 · F105-4 | Direct 80-site readout
+- L365 · F105-6 | Initial high-mode bracket superseded
+- L371 · F105-10 | Difference propagation
+- L377 · F105-11 | Binary census through 22
+- L383 · F105-12 | Completeness
+- L389 · F105-17 | Spectral equality without constant intertwiner
+- L395 · F105-21 | Orientation derivative census
+- L401 · F105-25 | From repeated ratios to a joint
+- L407 · F105-39 | Corrected inversion checks
+- L413 · F105-44 | Three changes from exact series
+- L419 · F105-51 | Small grids and asymptotic check
+- L425 · F105-54 | Construction overlap
+- L431 · F105-55 | Columnwise extremum test
+- L437 · F105-58 | One-tone finite check
+- L443 · F105-59 | Small-grid conjecture
+- L449 · F105-61 | Two-tone candidate filter
+- L455 · F105-74 | Mixed product probe
+- L461 · F105-85 | Full bracket and reciprocal repair
+- L467 · F105-9 | Interval dependency failure
+- L473 · F105-15 | Direct prefix checks
+- L479 · F105-38 | Incorrect cross-term coefficient
+- L485 · F105-64 | Schur sign error
+- L491 · F105-66 | Selected positive determinants fail
+- L497 · F105-84 | THREE pilot inversion check
+- L503 · F105-16 | Native payload refusal
+- L509 · F105-50 | Negative lower bound on a squared norm

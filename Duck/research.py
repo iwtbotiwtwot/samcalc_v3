@@ -13,7 +13,7 @@ import tempfile
 from . import archive, essential, native as slc
 
 NAMES = "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE".split()
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 
 
 def file(name):

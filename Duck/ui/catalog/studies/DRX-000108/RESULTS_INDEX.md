@@ -1,0 +1,732 @@
+# Run 108 · Research guide
+
+Headings point to the original peer documents. Line numbers refer to the files in the linked archive.
+
+## ONE · [peers/ONE/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/108/peers/ONE/REPORT.md)
+
+- L5 · Reader's guide
+- L19 · O1. Correction to the transfer scale
+- L27 · O2. One-sided extension with unchanged prime precision
+- L62 · Engine record
+- L66 · O3. Arbitrarily large fixed thinning factors
+- L70 · O4. Original band when the right edge is attained
+- L81 · O5. Narrow band restored by positive annihilation
+- L120 · O6. Any slowly diverging multiple of A suffices
+- L126 · O7. Two finite prime readings without any zero separation input
+- L156 · O8. Smaller cutoff and exact finite comparisons
+- L180 · O9. A single sequence of centers, with arbitrarily slow growth in the observation count
+- L201 · O10. A single positive weighted prime sum
+- L222 · O11. Elementary rational surrogate without prime enumeration
+- L238 · O12. A common parameter for every center schedule
+- L250 · O13. Consecutive orders and quantitative thinning
+- L262 · O14. An all-integer prime product with no startup exceptions
+- L294 · Local integer checks for O14
+- L298 · O15. Sparse blocks of integer powers
+- L318 · O16. A local prime product with no startup exceptions
+- L350 · Reproducible lower range
+- L354 · O17. A local bit count
+- L363 · Why the comparator is binary
+- L399 · O18. Unrounded interval sweep through 2³⁰
+- L414 · Method and custody
+- L430 · Native comparisons at the two leading small sites
+- L434 · O19. Explicit limiting upper margin on RH
+- L451 · O20. Global maximum and positive lower bound under RH
+- L475 · O21. Sharp all-index bound for the full shell
+- L518 · O22. Quantitative converse from a one-sided prefix
+- L530 · Positive smoothing gives total mass control
+- L547 · O23. Truncation and local pole cancellation
+- L576 · O24. Counting a cluster without a gap hypothesis
+- L594 · O25. Positive theta identity for the SAM binary source
+- L613 · O26. One signed side of the square-sampled walk
+- L631 · O27. Explicit height certificate directly from one sign of the bits
+- L651 · O28. The square clock forbids four equal steps
+- L674 · O29. Change-only readout and compression
+- L688 · O30. Extracting any one pole with a positive majorant
+- L712 · O31. Removing the exponential height penalty
+- L740 · O32. A positive causal weight comparable to one after normalization
+- L764 · O33. Improving the height exponent by a partial-sum estimate
+- L801 · O34. The height cost follows the observed edge
+- L831 · O35. A positive transfer for the completed pair history
+- L857 · O36. A short correction at the missing primes
+- L884 · O37. Paired one-sign detector with no record-length penalty
+- L902 · O38. Nearly logarithmic mass for both signs at the critical edge
+- L921 · O39. Simultaneous resistance to phase cancellation
+- L954 · O40. A smooth pulse on the actual prefix
+- L968 · O41. Extracting the linear response
+- L981 · O42. One fixed pairing that amplifies both signs
+- L990 · Design in log-prime coordinates
+- L1002 · Using two overlapping stages
+- L1014 · O43. Consequence for the original one-bit stream
+- L1023 · O44. Conditional complementary construction by contraction
+- L1045 · O45. Continuous range of log powers
+- L1057 · O46. Finite pair design at two frequencies
+- L1078 · Execution
+- L1082 · O47. An order with vanishing quadratic cost in the SAM overlap law
+- L1091 · The split
+- L1108 · Middle estimate
+- L1127 · O48. Localizing the remaining overlap in a terminal batch
+- L1139 · O49. The terminal overlap profile
+- L1154 · O50. A single terminal signed overlap
+- L1178 · O51. Sharp two-term quadratic cost for the split order
+- L1186 · Upper estimate
+- L1208 · Lower estimate and the critical range of primes
+- L1222 · O52. Finite order comparison
+- L1237 · O53. Uniform angle bound for every terminal suffix
+- L1261 · O54. Bounded total negative overlap and the half-height location
+- L1279 · O55. An order that avoids the macroscopic intermediate peak
+- L1289 · Mean path
+- L1300 · Maximal estimate
+- L1317 · O56. A universal lower bound on quadratic cost
+- L1331 · O57. Attaining the lower scale with consecutive partners
+- L1347 · O58. Reducing the sharp lower bound to sorted distances
+- L1369 · O59. The continuum minimum
+- L1387 · O60. The exact minimum for consecutive pairs
+- L1399 · O61. Optimal constant over all pairings, attained with one fixed pairing
+- L1411 · O62. Larger local prime sweep
+- L1423 · O63. A sharp restriction on reusing an order
+- L1437 · O64. One order for a whole interval of ratio below five
+- L1451 · O65. How many orders suffice on a power interval?
+- L1459 · O66. The boundary of the factor-five interval
+- L1475 · O67. Both arithmetic shells through 2⁴⁰
+- L1490 · Reproduction
+- L1501 · O68. Locating the integer extremes by counting the slope jumps
+- L1522 · O69. One permanent order with recurrent sharp intervals
+- L1542 · O70. Minimum above the startup range
+- L1560 · O71. Method for resolving neighboring prime-only sites
+- L1581 · O71 result and independent check
+- L1591 · O72. Exact finite set of high sites and its infinite converse
+- L1610 · O73. Which finite records must be exceeded?
+- L1628 · O74. Peak versus cost on RH
+- L1638 · Continuation
+
+## TWO · [peers/TWO/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/108/peers/TWO/REPORT.md)
+
+- L3 · Main findings
+- L9 · Starting question
+- L13 · Reading guide and notation
+- L29 · T1. Effective cap after a fixed multiplier
+- L41 · T2. Moving multipliers and the strict cutoff
+- L47 · T3. Finite enumeration of the T2 split
+- L56 · T4. Only enhanced primes matter at the cubic cutoff
+- L69 · Interior count
+- L81 · Endpoint
+- L85 · Quadratic truncation
+- L93 · T5. A one-sided cosine test in place of absolute counts
+- L116 · T6. Height X^(1−σ) up to logarithms
+- L153 · Removing the logarithms and allowing a shorter search
+- L161 · T7. Polynomial average of the adverse cosine part for every fixed cap
+- L178 · Finite logarithm
+- L200 · Recovery from one sign
+- L210 · T8. At caps 8 through 15 a weighted second moment suffices
+- L240 · T9. A test on primes alone for every cap
+- L263 · T10. Exact isolation of a prime triple statistic, caps 8 through 15
+- L292 · Consequence for excess above the baseline
+- L296 · T11. Rational prime triples alone
+- L308 · Causal transfer proof
+- L320 · Integer evaluation
+- L329 · T12. Rational prime statistic at every fixed cap
+- L343 · Removing all higher powers at once
+- L361 · T13. Squarefree integers and either parity suffice
+- L383 · T13a. Distinct pairs at caps eight through fifteen
+- L391 · T13b. Exact finite integration
+- L401 · T14. One prime sum at caps eight through fifteen
+- L419 · T14a. Saving two degrees in general
+- L431 · T15. Ordinary energy when the limiting count is nonconstant
+- L450 · T16. Unconditional ordinary formula with a fixed arithmetic kernel
+- L466 · T16a. Completing the rational comparison at b≥2/3
+- L478 · T16b. Improved tail in T8
+- L482 · T17. Exact comparison over prefixes, including the constant limit case
+- L500 · T17a. Matching at a possibly earlier scale
+- L510 · T18. Variance of a single signed prime counter
+- L526 · T18a. Integer register version
+- L538 · T19. Positive online score with unknown endpoint
+- L564 · T19a. Constant-factor version
+- L568 · T20. Three-register prime score and all shifted energies
+- L588 · T20a. Every-prefix test
+- L600 · T20b. Processing only the changed primes
+- L611 · T21. A second necessary band of changed primes
+- L629 · T21a. One-sided sparsity suffices on the middle band alone
+- L637 · T22. Localization by the least factor
+- L663 · T22a. Necessary balanced bands at maximal excess
+- L676 · T22b. Full prime counts and a resonant height
+- L704 · T22c. Common height
+- L708 · T23. Three simultaneous prime resonances and their relative sign
+- L717 · T23a. Pointwise bound for the prime counter
+- L729 · T23b. Pairing on the actual prefix
+- L747 · T23c. Joint extraction
+- L753 · T24. Exact converse using one frequency and just the top band
+- L777 · T25. All fixed caps, single prime signal near the upper edge
+- L802 · T26. Height criterion at every cap
+- L810 · Proof of necessity
+- L834 · Sufficiency
+- L838 · T27. One-sided finite grid, full unweighted prime sum
+- L869 · T28. Integer quartic grid, one sign, no trigonometry
+- L886 · Proof and reason for the quartic
+- L901 · Smaller operands
+- L905 · T28a. Finite grid arithmetic
+- L909 · T29. A finite observation of either sign for every intermediate energy
+- L924 · Exact prime readings
+- L932 · Why either sign works
+- L940 · Finite cutoff
+- L950 · T30. Sparse integer samples, no transform needed
+- L968 · T31. Sampling exponent is necessary for arbitrary prime streams
+- L983 · T32. Random queries reduce the exponent by one third
+- L991 · Upper bound
+- L999 · Lower bound
+- L1005 · T33. A positive causal kernel for all bounded-discrepancy multiplicative counts
+- L1020 · Uniform real lower bound
+- L1030 · Positivity proof
+- L1039 · Inverse identity
+- L1047 · T34. Both signs, no endpoint loss
+- L1057 · Following a zero
+- L1061 · Positive comparison
+- L1076 · T35. Exact endpoint sign comparison and a finite zero exclusion
+- L1084 · T35a. Comparing the full masses
+- L1092 · T35b. Moving zeros
+- L1118 · T36. Improved height cost without exponential sums for the adaptive count
+- L1142 · T37. Transferring ONE O33 to adaptive counts
+- L1160 · Ordinary extractor away from its zeros
+- L1174 · Replacement on the short initial interval
+- L1188 · T38. Recovering multiplicity from clusters, both signs
+- L1211 · T38a. Local factors and converging histories
+- L1215 · T39. A finite prefix has an exact periodic extension
+- L1219 · Finite Fourier argument
+- L1234 · Period and drift
+- L1244 · T40. Periodic zero patterns constrain later changes
+- L1256 · T40a. Either sign through an enlarged cutoff
+- L1262 · T41. Exact discrepancy variance and a logarithmic bound on changed bases
+- L1288 · T42. Exact classification at discrepancy one, one-sided branches
+- L1301 · T42a. Every single-base history at discrepancy one
+- L1317 · T43. Completion of the discrepancy-one classification
+- L1329 · Digit projection bound
+- L1353 · T43a. Finite consequence
+- L1357 · T43b. Exhaustive finite check
+- L1361 · T44. Local zeros for the complete discrepancy-one alphabet
+- L1369 · Proof for j≥2
+- L1390 · Proof for j=1
+- L1406 · T45. Sharp protection thresholds and optimal sparse sites
+- L1423 · Finite interpretation
+- L1427 · T46. Query cost of resolving the local edge
+- L1443 · T47. The periodic prefix predicts the full adaptive inverse to relative power accuracy
+- L1456 · Agreement of the multipliers
+- L1464 · Saving from the discrepancy tail
+- L1480 · Inverse comparison
+- L1490 · T48. Powers of two alone predict the adaptive waveform
+- L1498 · Reconstruction
+- L1504 · Error
+- L1516 · T49. Matching query lower bounds for relative waveform accuracy
+- L1538 · T50. Topology of the attainable discrepancy-one exponents
+- L1552 · T51. An explicit endpoint profile at the top local edge
+- L1570 · Energy and angle
+- L1589 · Finite adaptive stability
+- L1593 · T52. General terminal profile for a locally dominant root
+- L1606 · Phase limits
+- L1619 · Angle bound from geometric sequences
+- L1629 · T53. A double logarithmic transition for the second digit
+- L1646 · T54. A delayed bit gives the exact ordinary edge without a dominance assumption
+- L1665 · T54a. Stronger query consequence
+- L1669 · T55. Three scalar energies, exact polarization
+- L1680 · T56. One integer threshold for the delayed pulse
+- L1700 · T56a. Direct count inversion check
+- L1710 · T57. Two fixed periodic counts with identical dominant signal
+- L1726 · Common profile
+- L1739 · Exact residual and the ordinary edge
+- L1747 · T58. Angle between the fixed inverse histories
+- L1759 · T59. A single integer determinant of two raw histories
+- L1777 · Proof
+- L1787 · T59a. Finite controls and native receipt
+- L1799 · T60. A single four-periodic history
+- L1807 · T61. Square-site phase cancellation using three bits
+- L1819 · T61a. One independent bit per site, without any previous state at the sensor
+- L1830 · T61b. Energy law
+- L1844 · T62. One independent bit at each exact square
+- L1857 · Recovering approximate residues
+- L1868 · Unwrapping through changes of scale
+- L1883 · T62a. Independent lifting checks
+- L1889 · T63. A locally decodable square stream with adversarial errors
+- L1907 · T63a. Rank law
+- L1917 · T64. Random sparse access with errors after sample selection
+- L1923 · T64a. Independent decoder check
+- L1927 · T65. A deterministic majority from O(log X / log log X) smoothed readings
+- L1943 · T65a. Local lower bound
+- L1967 · T65b. Interpolation forces almost every reading
+- L1980 · T66. Reducing the majority to O(log log X) bits
+- L1993 · T66a. Filter bounds
+- L2013 · T66b. Finite exponential representation
+- L2028 · T66c. Stable interpolation of all multiplicities
+- L2048 · T66d. Removing the critical floor using the ordinary zero count
+- L2052 · T67. Arbitrarily slowly growing deterministic majority, positive weights
+- L2068 · Proof
+- L2088 · T68. One complex reading at a fixed frequency, with deterministic resolution of ties
+- L2116 · Proof and leading constant
+- L2127 · T68a. A single frequency suffices for the edge
+- L2136 · T68b. Recovering the entire right and critical list in exact limits
+- L2142 · T69. Real Gaussian moments recover every zero in a prescribed band without sequential subtraction
+- L2164 · Uniform moment expansion
+- L2177 · Rank and pencil proof
+- L2197 · Interpretation
+- L2201 · T70. A growing band with no zero separation assumption
+- L2217 · T70a. Uniform contour estimates
+- L2225 · T70b. Norms of partial residue matrices
+- L2242 · T70c. Inverting the pairing on the whole group
+- L2260 · T70d. Singular value counts without a gap in the true rates
+- L2276 · T70e. Root matching
+- L2290 · T70f. Native check with a repeated pole and a close neighbor
+- L2299 · T71. Exponentially higher bands by modulation
+- L2313 · Proof of uniformity
+- L2325 · T71a. Joining overlapping lists
+- L2329 · T72. Uniform matching through exp(L^b) for every b<1 via polynomial fits
+- L2349 · T72a. Existence
+- L2353 · T72b. Two fits force the same high roots
+- L2373 · T72c. Meaning of the fit rule
+- L2377 · T73. Direct matrix decoder for T72, avoiding the fit search
+- L2393 · T73a. What the first singular subspace captures
+- L2403 · T73b. Candidate groups and local division
+- L2423 · T73c. Upper bound for the remainder rank
+- L2433 · T73d. Lower bound and matching
+- L2443 · T74. All subpower heights, and fixed resolution at small power heights
+- L2461 · T74a. A real projection estimate
+- L2469 · T74b. True rectangle bounds linear in log height
+- L2481 · T74c. Observable grid and lower bounds on its edges
+- L2499 · T74d. Rank and uniform constants
+- L2505 · T75. Same-endpoint rigidity at the actual extremum
+- L2522 · Proof and localization of the maximizing time
+- L2539 · T75a. Removing the global supremum
+- L2543 · T75b. A route that does not by itself prove full endpoint equality
+- L2547 · T76. Simultaneous resonances at every positive shifted excess
+- L2561 · T76a. Causal frequency selection
+- L2579 · T76b. The simultaneous large values
+- L2601 · T76c. Removing the endpoint terms
+- L2614 · T77. Full prime resonance at the same height scale
+- L2628 · T77a. A shorter low-height range from the start of the ratio
+- L2650 · T77b. Sharper simultaneous amplitude at low heights
+- L2661 · T78. The extremal height interval from the raw discrepancy
+- L2679 · Late concentration
+- L2687 · Removing the count multiplier
+- L2707 · Direct upper bound near zero
+- L2713 · T79. A causal concentration inequality
+- L2731 · T80. Full unweighted prime peak at every extremal exponent
+- L2739 · T80a. Concentrate the filtered history
+- L2756 · T80b. Localizing the prime inputs near X
+- L2771 · T80c. Recovering the full polynomial
+- L2783 · T81. Near-coincidence with the raw discrepancy, and either sign
+- L2799 · Signed recovery at the same location
+- L2818 · T82. Simultaneous lower-band resonances from the actual factors
+- L2831 · Start and end of the factors
+- L2847 · Repeating the outer argument
+- L2855 · Returning to the literal differences
+- L2863 · T83. How many of these are genuine prime resonances?
+- L2878 · T84. Removing the higher-power exception with an early enhancement
+- L2890 · Enlarged agreement scale
+- L2894 · Subtract the higher powers before forming the outer filter
+- L2913 · The forced value
+- L2925 · T85. One fixed lower prime band, with no higher powers or unknown packet endpoints
+- L2937 · Proof
+- L2956 · T85a. Fixed tests at cap eight
+- L2968 · T86. Reciprocal prime weights give a small-query sufficient condition
+- L2980 · T86a. A grid and a numerical upper bound on any possible excess
+- L2999 · T87. Individual coefficient sampling for T86, and its sharp power cost
+- L3011 · T87a. Individual-query lower bound for arbitrary prime arrays
+- L3025 · T88. Measuring the actual period-four history through 2²³
+- L3029 · Input and measurements
+- L3046 · Native measured pencil
+- L3057 · T89. Independent integer verification of the extracted list
+- L3070 · Local verification
+- L3087 · Completeness at height 100
+- L3101 · T90. Returning to the literal Run 107 floor recurrence
+- L3125 · Proof by local polynomial interpolation
+- L3143 · T90a. A root pencil from the original integers
+- L3153 · T91. No minimum relation between the floor mesh and the renewal horizon
+- L3172 · T92. One rational complex coefficient, including exact tie resolution
+- L3201 · Integer form and uniform perturbations
+- L3213 · T93. Streaming with O(m²) bits and tolerating wrap errors
+- L3224 · Wrap estimate
+- L3228 · Polynomial rounding estimate
+- L3236 · T93a. Finite streaming evidence
+- L3255 · T94. Polynomial work for the same terminal test
+- L3283 · Uniform approximation
+- L3293 · Shifted test and recovery of the edge
+- L3299 · Integer implementation and size
+- L3305 · T95. A real renewal reads Θ directly at a single scale, either sign
+- L3327 · T95a. Removing input approximation from the coefficient analysis
+- L3335 · T95b. Upper bound and RH margin
+- L3345 · T95c. Isolating a fixed target in a moving disk
+- L3363 · T95d. Forcing the other sign within the same block
+- L3376 · T96. Almost every terminal order, and counting bits to recover Θ
+- L3394 · Proof of the uniform proportion assertion
+- L3418 · T97. The terminal readings resolve a second scale
+- L3431 · Proof
+- L3451 · T97a. Two real centers classify the edge without knowing Θ
+- L3475 · T97b. Exact finite polynomial checks for T94
+- L3491 · T98. Measuring the edge set and its multiplicities
+- L3503 · T98a. Removing the exponent to see multiplicity
+- L3522 · T98b. Complex coefficient ratio for isolated winners
+- L3526 · T99. Two adjacent integer registers per center, verified to radius 10⁻³⁰
+- L3530 · Reproduction rule
+- L3552 · Certified output
+- L3576 · T100. An explicit finite exclusion from the rational recurrence
+- L3594 · Explicit approximation on the closed disk
+- L3610 · Residual evaluated at the true zero
+- L3622 · Completeness of the test in the limit
+- L3626 · T101. Terminal entries only, with a fixed explicit start
+- L3639 · T101a. Uniform constants
+- L3653 · T101b. Transferring a true pole to a polynomial root
+- L3668 · T101c. Explicit passage on RH
+- L3679 · T102. A short polynomial iteration with one strict comparison
+- L3698 · Proof
+- L3712 · T103. The floor version, and robustness to all small coefficient errors
+- L3725 · Uniform bound for the input class
+- L3737 · Input accuracy
+- L3743 · T104. Rounded root squaring and the only remaining bound in this version
+- L3755 · Proof
+- L3769 · Finite arithmetic that remains
+- L3773 · T105. Small integer runs of the rounded comparison
+- L3790 · T106. Fewer bits by an unconditional near-root count
+- L3798 · A short arc controls the average
+- L3820 · Controlling the entire sequence on RH
+- L3834 · Rounding
+- L3842 · T107. A polylogarithmic precision pass via a positive product
+- L3858 · Proof
+- L3874 · Integer realization
+- L3892 · T108. Sampling by the near-root count, with a fixed-point FFT
+- L3900 · A shift preserving a lower bound
+- L3922 · Quantitative protection at every sample
+- L3936 · Simultaneous evaluation
+- L3946 · T109. A quasilinear comparison by concentric circles
+- L3963 · On RH
+- L3971 · A simultaneous small shift and the count argument
+- L3990 · Cost and adjustable width
+- L3996 · T110. A finite two-sided measurement of the edge
+- L4026 · Removing q from the measurement
+- L4038 · Reproduction shortcut for the central receiver
+- L4050 · Closing map of dependencies
+
+## THREE · [peers/THREE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/108/peers/THREE/RESULTS_INDEX.md)
+
+- L1 · THREE | Run 108 result register
+- L5 · T1 | Uniform geometric quadrature
+- L11 · T2 | Arbitrarily small fixed sampling exponent
+- L17 · T3 | Integer grid and retained sample check
+- L23 · T4 | Fixed finite hitting sets when the edge is attained
+- L29 · T5 | Two integer sums detect an unattained edge as well
+- L35 · T6 | Separating the signs
+- L41 · T7 | A single integer inequality with an exact critical limit
+- L47 · T8 | Energy location and one half comparison
+- L53 · T9 | Consecutive quotient law and dilation law
+- L59 · T10 | Pascal averaging of a binary walk
+- L65 · T11 | Unsigned binary carries on every short window
+- L71 · T12 | A local test with unknown starting height
+- L77 · T13 | Exact retained checks and synthetic changes
+- L83 · T14 | A positive filter for all critical ordinates up to T
+- L89 · T15 | Critical oscillation in a log interval of length O(log log log X)
+- L95 · T16 | Two raw prefix energies at one cutoff
+- L101 · T17 | The fixed pair and the fixed peak threshold
+- L107 · T18 | The critical edge with complete paired tails
+- L113 · T19 | Plateau control on actual paired histories
+- L119 · T20 | Random processing near completion
+- L125 · T21 | Uniform terminal paths and deterministic ranks
+- L131 · T22 | Typical higher-order coefficients of random omission
+- L137 · T23 | Sign reversals at every degree
+- L143 · T24 | Recovering the completed exponent by partial reinsertion
+- L149 · T25 | Fluctuations in the sign transition and the effect of pairing
+- L155 · T26 | A spacing-independent dilation inequality
+- L161 · T27 | Balanced random prefixes at the same rank
+- L167 · T28 | Four raw equal-rank energies, without randomization
+- L173 · T29 | One ordinary prefix at the square-root boundary
+- L179 · T30 | A resonance criterion for narrow omissions
+- L185 · T31 | A bounded collection of omission intervals removes the phase restriction for a finite isolated edge
+- L191 · T32 | Power saving by a wider omission band with no isolated-edge assumption
+- L197 · T33 | Long short intervals for the ordinary Möbius function
+- L203 · T34 | Realizing a suppressing prefix when Θ=1
+- L209 · T35 | An arithmetic criterion using only the last overlap block
+- L215 · T36 | Convex reduction with an absolute rounding error tending to zero
+- L221 · T37 | A single construction without any spectral inputs
+- L227 · T38 | Minimum count for a terminal energy reduction
+- L233 · T39 | Initial segments and a two-cutoff test
+- L239 · T40 | What a mean-square trigonometric approximation would predict
+- L245 · T41 | Finite minimization over the terminal band
+- L251 · T42 | A subpower batch with a factor-four law per interaction order
+- L257 · T43 | Critical integrated estimate with a power saving in the logarithm
+- L263 · T44 | One deterministic polylogarithmic batch and its exact response curve
+- L269 · T45 | Uniform pole cancellation by a bounded causal operator
+- L275 · T46 | A local estimate for reciprocal zeta at the critical saddle
+- L281 · T47 | Phase separation for arbitrary dense subsets
+- L287 · T48 | Full leading term for the signed energy
+- L293 · T49 | The polynomial exponent on both sides of the transition
+- L299 · T50 | One sign test using integers only
+- L305 · T51 | Opposite signs in fixed windows after moving omissions
+- L311 · T52 | Finite integer sign sweep
+- L317 · T53 | How the pairing changes the critical singularity
+- L323 · T54 | A resolved sign transition at the critical batch size
+- L329 · T55 | The two outer signs and the exact crossing count
+- L335 · T56 | A constant displacement between the two crossings
+- L341 · T57 | A sharper integrated bound under RH
+- L347 · T58 | Removing the smoothing in integrated observations
+- L353 · T59 | A sign criterion with no omissions, using only integer division
+- L359 · T60 | The sharp coefficient of log log X on RH
+- L365 · T61 | Why the integer staircase has two early reversals
+- L371 · T62 | A two-term law for the last negative depth at every X
+- L377 · T63 | Five adjacent sublinear depths at a single cutoff
+- L383 · T64 | Reading Θ from the signs at one cutoff
+- L389 · T65 | Uniform local rotation without a pole spacing hypothesis
+- L395 · T66 | An arbitrarily slowly growing number of signs suffices
+- L401 · T67 | A direct decoder with two summation rules
+- L407 · T68 | Return to Run 107 T35a using only unsigned two-step defects
+- L413 · T69 | Removing the log-cubed buffer with the finer bit
+- L419 · T70 | A bounded-error law for the last negative depth from unsigned bits
+- L425 · T71 | Sparse recovery of Θ from the two-step comparisons
+- L431 · T72 | Strong quadratic variation and threshold events
+- L437 · T73 | A bound on the total weight of every terminal optimizer
+- L443 · T74 | Exact terminal energy exponent when high zeros approach the line
+- L449 · T75 | Finite register checks through 2^34
+- L455 · T76 | Base-54 digit acquisition and arithmetic checks
+- L461 · T77 | Finite strong variation and the effect of a phase shift
+- L467 · T78 | Two large opposite excursions at the same dyadic boundary
+- L473 · T79 | A family of exact variation exponents
+- L479 · T80 | A corrupted two-step comparison reverses a whole stretch
+- L485 · T81 | A known-frequency control for the two-angle decoder
+- L491 · T82 | An integer area test with one addition per even sample
+- L497 · T83 | One predetermined comparison per site, with only one sign visible
+- L503 · T84 | Arbitrarily small positive sampling exponent with a single prescribed sign
+- L509 · T85 | A uniform tail bound for the digit comparisons
+- L515 · T86 | Exact structure of the hit runs and a receiver without a site counter
+- L521 · T87 | Counting all-one substrings by addition alone
+- L527 · T87b-open | Independent signed or run-length estimate
+
+## FOUR · [peers/FOUR/REPORT.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/108/peers/FOUR/REPORT.md)
+
+- L3 · Reading guide for Run 108
+- L9 · How to read the integer criterion
+- L15 · Shortest routes to the results
+- L32 · F1 | A scalar short interval criterion
+- L44 · Derivation
+- L73 · F2 | Two adjacent values, including exact resonance
+- L93 · F3 | Integer measurements and native comparisons
+- L108 · F4 | One common dilation removes the second reading almost everywhere
+- L116 · F5 | One predetermined integer sum, no exceptional parameter
+- L131 · Avoidance and computability
+- L149 · F6 | A single scale and a single scalar for almost all fixed dilations
+- L164 · Elementary short interval estimate
+- L176 · F7 | Polynomial bit work for the signed smoothed measurement
+- L194 · F8 | Explicit common dilation with no exceptional choice
+- L216 · F9 | One quadratic rational comparison without site selection
+- L225 · F10 | A shorter polynomial criterion by two binomial filters
+- L243 · Critical case
+- L251 · Off-line case
+- L262 · F11 | Integer recurrence with linear source length
+- L291 · Error bound
+- L297 · F12 | Exponential damping and a unit threshold
+- L315 · F13 | Independent integer assembly and exact native signs
+- L321 · F14 | Linear bit lengths by rounding the differential equation
+- L333 · Measurements
+- L337 · F15 | A rational unit test valid from the first index
+- L354 · Uniform upper bound
+- L363 · Explicit error at the first index
+- L367 · Eventual reverse inequality
+- L373 · F16 | Uniform finite-precision implementation and paired experiment
+- L383 · F17 | A one-sided real determinant and exact branch recovery
+- L395 · F18 | A prime-only Laguerre sum at one order
+- L405 · Cancellation of the pole and removal of powers
+- L419 · Truncation
+- L423 · F19 | Rational logs with a fixed number of operations
+- L434 · F20 | Exact cancellation of the regularization terms
+- L442 · F21 | Sharp critical asymptotic and extraction of the first ordinate
+- L461 · F22 | Fixed second difference, one sign, arbitrary distances
+- L469 · Bounds and common phase
+- L483 · F23 | Success graph and arbitrary sparse schedules
+- L493 · F24 | A finite converse with a uniform error
+- L506 · Upper estimate for the data
+- L510 · A circle of controlled minimum modulus
+- L524 · Recovering the pole count
+- L538 · F25 | Local finite converse, one logarithm
+- L546 · Remove only the local poles
+- L554 · Control the analytic remainder on two circles
+- L568 · Divide on a small enclosing circle
+- L578 · F26 | Both signs in a prescribed short block
+- L586 · Shift the local meromorphic function
+- L604 · Transfer to either sign
+- L612 · F27 | Quantitative one-sided prefix exclusion
+- L622 · F28 | Elementary finite power-sum estimate
+- L630 · F29 | Height-local finite exclusion with logarithmically many Taylor orders
+- L656 · F30 | A single Taylor order on a short height grid
+- L668 · A consecutive-order estimate
+- L678 · Interpolate the short real grid
+- L682 · F31 | Positive translations recover both directions
+- L702 · F32 | Either sign at fixed height, no logarithm of the order in the loss
+- L723 · F33 | Remove order alternation by modest height shifts
+- L727 · F34 | Prime version of the translated tests
+- L752 · F35 | Integer assembly at translated heights
+- L762 · Error of the displayed coefficients
+- L772 · F36 | Direct local enclosures from the affine readings
+- L784 · F37 | Two moments exclude every additional nontrivial zero through height 22
+- L800 · F38 | A positive local completeness check from four affine coefficients
+- L812 · Readout formula
+- L825 · F39 | Integer-center discovery and direct enclosures through height 104
+- L865 · F40 | Completeness margins and deletion checks
+- L880 · F41 | Transfer to the reversible trit history with a bounded absolute cost
+- L908 · F42 | Pure trit-history observation with the large pole removed
+- L930 · Why removing the pole preserves detection
+- L946 · F43 | Direct linear observation of the actual signed history
+- L967 · Uniform upper and lower alternatives
+- L979 · F44 | One complex sum on the one-bit stream
+- L1000 · F45 | Integer weights and stability under bit errors
+- L1010 · F46 | Prefix error and block permutations
+- L1018 · F47 | A sharp moving disk for SAM bits, giving the horizontal exponent
+- L1033 · Uniform truncation and upper estimate
+- L1045 · A lower bound from the analytic residual
+- L1061 · Both signs without a sign hypothesis
+- L1075 · Relation to the supplied energy target
+- L1079 · F48 | Integer moving-disk kernel with stable rounding
+- L1091 · F49 | Measured bit responses and implementation correction
+- L1107 · F50 | Geometry of the terminal root in volume 04 §13
+- L1124 · Local normalization
+- L1140 · F51 | Exact motion and the length identity
+- L1153 · F52 | Why integer samples suffice
+- L1169 · F53 | Height and speed exponents, including Θ=1
+- L1181 · F54 | Additive nonnegative version of the signed overlap target
+- L1189 · F55 | A direction-only law
+- L1208 · F56 | Integer path measurements
+- L1225 · F57 | Compact causal inverses for arbitrary pairings
+- L1233 · Boundary estimates
+- L1257 · Compactness and inner factors
+- L1263 · F58 | Only zeros attaining the right edge survive at the endpoint
+- L1281 · F59 | Uniform terminal angle ceiling
+- L1297 · F60 | Terminal overlap profile and the half-height radius
+- L1317 · F61 | A single dyadic width for the original common-weight target
+- L1329 · Critical estimate used to reach this width
+- L1343 · F62 | Two interior rational energies suffice
+- L1351 · F63 | No large gain from any fixed number of common weights
+- L1363 · Uniform limiting subspace
+- L1385 · Projection cost
+- L1389 · F64 | Consequence for a power-saving terminal mask
+- L1393 · F65 | Compressing the Run 107 F41 square-sum criterion
+- L1410 · F66 | Critical coefficient saddle
+- L1422 · F67 | Moving colored poles, including coinciding local zeros
+- L1434 · Both signs in both branches
+- L1438 · F68 | Prime-free rational realization of F65
+- L1463 · Accuracy and size
+- L1469 · F69 | The multiplicity reserve survives arbitrary pairing
+- L1486 · F70 | Uniform off-line rate for the paired coefficients
+- L1504 · F71 | Critical paired expansion and the cost of small factors
+- L1519 · F72 | Integer paired criterion at the original cutoff
+- L1540 · F73 | Exact upper envelope over matchings on the critical branch
+- L1563 · F74 | Exact lower envelope and finite frequency dual
+- L1593 · F75 | A fixed pairing cannot sustain the minimum
+- L1619 · F76 | Read all the envelopes with finite one-sign square sums
+- L1636 · F77 | One permanent matching with all subsequential readings at fixed α
+- L1648 · F78 | Unconditional pairing laws by an integer convolution
+- L1682 · F79 | A finite comparison that cancels the matching profile
+- L1693 · F80 | A fixed matching that selects any prescribed height
+- L1715 · F81 | Unconditional local value and multiplicity from two finite histories
+- L1734 · F82 | One extra convolution suffices, including complex derivatives
+- L1754 · F83 | Two finite uncolored batches replace the full compensated product
+- L1783 · F84 | Finite coefficient version and size
+- L1795 · F85 | Back to the literal Run 107 square grid, now with one sign
+- L1810 · F86 | Recovering the exact off-line energy exponent
+- L1835 · F87 | Positive cancellation forces both signs
+- L1859 · F88 | Sharp critical rates on the grid
+- L1877 · F89 | Threshold separation at λ=1, with exact margin check
+- L1901 · F90 | Nearly raw integer prefixes
+- L1920 · F91 | Reciprocal estimates needed for the short average
+- L1941 · F92 | High frequencies and proof of F90
+- L1954 · F93 | Exactly what a fully raw uniform estimate asks for
+- L1973 · F94 | Sufficiency of the reciprocal estimate
+- L1981 · F95 | Recovering the unsigned first moment from a single sign
+- L1989 · F96 | The finite raw hypothesis excludes off-line zeros
+- L1997 · F97 | From finite prefixes to the square-root reciprocal bound
+- L2029 · F98 | A positive kernel for reducing the reciprocal constant
+- L2043 · F99 | A continuum of exact smoothing requirements
+- L2067 · Passing between real x and samples
+- L2071 · Sufficiency
+- L2079 · Necessity
+- L2089 · F100 | Finite readings of the extremal reciprocal constant
+- L2117 · F101 | Uniform use of the moving-height constant
+- L2131 · F102 | The diagonal and the three multipliers
+- L2154 · F103 | Critical upper and lower estimates for the extremal test
+- L2170 · F104 | Off-line proof for the extremal test
+- L2186 · F105 | Entirely rational weights for F100
+- L2190 · F106 | Scale limits of the reciprocal logarithm
+- L2213 · F107 | The factor two in the limiting strip
+- L2229 · F108 | A sharp analytic envelope and its equality condition
+- L2248 · F109 | A complex disk bound
+- L2261 · F110 | From the analytic limits to the actual boundary counts
+- L2281 · F111 | Equivalent vanishing of five readings
+- L2293 · F112 | Equality at the boundary also requires the same zero clusters
+- L2322 · F113 | Complex colors measure the argument as well as the magnitude
+- L2343 · Why the extra column is needed
+- L2358 · F114 | Critical branch of (113.2)
+- L2376 · F115 | Off-line upper bound and an analytic differential residual
+- L2399 · F116 | A fixed loop detects nonreal color
+- L2413 · F117 | Reading the argument constant by a quarter-turn
+- L2429 · F118 | Reading the largest possible atom
+- L2446 · F119 | Finite rational assembly of the complex reading
+- L2452 · F120 | A single prime cosine grid with explicit threshold
+- L2471 · F121 | Uniform twisted prime estimates for F120
+- L2495 · F122 | Recovering a missing sign and all intermediate heights
+- L2518 · F123 | Sharp constants and equality for the cosine grid
+- L2528 · F124 | Rational implementation and a shorter list of sampled frequencies
+- L2534 · F125 | A short grid at heights tending to zero
+- L2548 · F126 | Entire residual on increasing disks
+- L2583 · F127 | Sign alternation and robust interpolation
+- L2597 · F128 | Keeping the square correction inside the interpolation
+- L2612 · F129 | Rational raw implementation
+- L2616 · F130 | One prescribed margin for the short grid
+- L2624 · F131 | Almost every sampled sign alternates and carries the full exponent
+- L2638 · F132 | A one-bit integer test with no prime logs, no cosine and no threshold on magnitudes
+- L2659 · F133 | The limiting real series is strictly negative
+- L2681 · F134 | Demodulation of the rational product
+- L2705 · F135 | Recovering Θ with signs alone, and using one input bit per integer
+- L2723 · F136 | Short registers and finite checks of the integer rotation
+- L2746 · F137 | A stronger critical energy bound using the frequency of zero clusters
+- L2756 · F138 | Fejér counts at several bandwidths
+- L2783 · F139 | Large-value measure of the next bad bandwidth
+- L2806 · F140 | Integrating from the local counts
+- L2819 · F141 | Optimizing the weighted square norm
+- L2846 · F142 | Narrower terminal widths, and the consequence of a smaller atom bound
+- L2865 · F143 | An exact law at the improved scale
+- L2885 · F144 | Localizing the weighted transform
+- L2900 · F145 | Laplace conversion at the exact constant
+- L2919 · F146 | Uniform pointwise transfer between supports
+- L2929 · F147 | How many near-maximal clusters would positive A require?
+- L2950 · F148 | An unconditional upper bound above the leading power
+- L2969 · F149 | Fejér kernel for the projected measure
+- L2980 · F150 | Moment cost and the new exponent
+- L3008 · F151 | Reflection halves the singular part at a strict edge
+- L3047 · F152 | New bandwidth optimization
+- L3059 · F153 | Which edge zeros can actually contribute to a terminal direction?
+- L3073 · F154 | Fixed edge functionals and a lower bound without an exponent loss
+- L3098 · F155 | A fixed window of the actual angle detects survival
+- L3120 · F156 | Extending the finite interval from 104 to 4096
+- L3136 · F157 | Integer grid recurrence and certified error
+- L3157 · F158 | Hardy signs and independent total count
+- L3173 · F159 | Further extension to 16384
+- L3189 · F160 | Refined uniform terminal angle bound
+- L3203 · F161 | A fixed real weight at every dyadic cutoff
+- L3219 · Sublevel covering
+- L3225 · F162 | Extension through height 65536 and a precision-change correction
+- L3256 · F163 | A rotated horizontal test and the new terminal bound
+- L3274 · F164 | A single deterministic real parameter for the raw products
+- L3288 · Why avoiding these algebraic roots suffices
+- L3300 · F165 | A quantitative single scalar at an attained edge
+- L3317 · Entire residual with the cutoff value canceled
+- L3344 · The lower estimate
+- L3348 · F166 | The horizontal frontier at a power of the logarithm in colors
+- L3371 · F167 | The reciprocal order and the upper implication
+- L3385 · F168 | The reverse implication with moving m
+- L3403 · F169 | A shorter sign grid at an attained edge
+- L3417 · Removing the boundary term on RH
+- L3425 · Recovering the rotation off RH
+- L3439 · F170 | Two opposite signs with one fixed real parameter
+- L3452 · A bound for vertical phase movement
+- L3466 · The two readings
+- L3472 · F171 | A real integer recurrence with two signs and no rotation
+- L3495 · Why a derivative detects the branch
+- L3514 · F172 | A single row of real integers recovers Θ by comparing neighbors
+- L3536 · Direct variation estimate
+- L3552 · Fewer sites
+- L3556 · F173 | The last four hits in the integer experiment
+- L3572 · F174 | A double zero predicts the exact terminal count
+- L3594 · F175 | Unconditional terminal block, including Θ=1
+- L3616 · F176 | What is left and how to resume
+- L3631 · Evidence inventory
+- L3635 · Complementary same-run checks

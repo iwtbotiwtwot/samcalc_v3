@@ -1,0 +1,257 @@
+# Run 104 · Research guide
+
+Headings point to the original peer documents. Line numbers refer to the files in the linked archive.
+
+## ONE · [peers/ONE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/104/peers/ONE/RESULTS_INDEX.md)
+
+- L1 · ONE | Results by significance
+- L5 · ONE-04 · Sharp local-to-global test [PROVED]
+- L10 · ONE-05 · Seven measurements replace 108 [CERTIFIED ENCLOSURE]
+- L15 · ONE-33 · Threshold-only identification [PROVED]
+- L20 · ONE-35 · Five recovered sources [PROVED]
+- L25 · ONE-34 · Constructive spectral inversion [PROVED]
+- L30 · ONE-25 · Cubic shift and higher grid growth [PROVED]
+- L35 · ONE-29 · Sharp worst erasures [PROVED]
+- L40 · ONE-31 · 2.79 quadrillion loss patterns [CERTIFIED ENCLOSURE]
+- L45 · ONE-14 · Divisible precision and the four attainable densities [PROVED]
+- L50 · ONE-09 · Binary block design [PROVED]
+- L55 · ONE-06 · Heterogeneous threshold and one-corner test [PROVED]
+- L60 · ONE-07 · Continuous allocation [PROVED]
+- L65 · ONE-23 · Quadratic grid growth for k=3 [PROVED]
+- L70 · ONE-37 · Reciprocal threshold duality [PROVED]
+- L75 · ONE-38 · Ordered collisions and invisible amplitudes [PROVED]
+- L80 · ONE-44 · Sliding threshold erasure classification [PROVED]
+- L85 · ONE-46 · A gain that hides every spacing [PROVED]
+- L90 · ONE-20 · Finite grid slicing [PROVED]
+- L95 · ONE-03 · Positive trace exchange [PROVED]
+- L100 · ONE-12 · Alternating relative protection [PROVED]
+- L105 · ONE-13 · Theta limit and finite edge term [PROVED]
+- L110 · ONE-01 · First collapse law [PROVED]
+- L115 · ONE-08 · Amplitude-independent ordering [PROVED]
+- L120 · ONE-10 · Relative-error exception [PROVED]
+- L125 · ONE-02 · Cluster resolution [CERTIFIED ENCLOSURE]
+- L130 · ONE-15 · Finite parity and theta tests [CERTIFIED ENCLOSURE]
+- L135 · ONE-16 · Equal cost, different spectra [CERTIFIED ENCLOSURE]
+- L140 · ONE-21 · Two-source grid complexity [PROVED]
+- L145 · ONE-22 · Indispensable readings on concrete grids [CERTIFIED ENCLOSURE]
+- L150 · ONE-24 · 1,024 indispensable measurements [CERTIFIED ENCLOSURE]
+- L155 · ONE-26 · Large compressed instances [CERTIFIED ENCLOSURE]
+- L160 · ONE-27 · Grid exponent gap [EMPIRICAL / CONJECTURAL]
+- L165 · ONE-30 · Grouped erasure branching [PROVED]
+- L170 · ONE-39 · Certified collision schedule [CERTIFIED ENCLOSURE]
+- L175 · ONE-41 · Triangular threshold representation [PROVED]
+- L180 · ONE-42 · A fold and 2^B physical completions [PROVED]
+- L185 · ONE-43 · 32,768 exact ambiguities [CERTIFIED ENCLOSURE]
+- L190 · ONE-45 · Four retained landmarks fail [CERTIFIED ENCLOSURE]
+- L195 · ONE-48 · Gaussian imaging and detector gates [PROVED]
+- L200 · ONE-17 · Exact pencil cross-check [CERTIFIED ENCLOSURE]
+- L205 · ONE-11 · Nested growth [EMPIRICAL / CONJECTURAL]
+- L210 · ONE-36 · Denominator limit and ties [EMPIRICAL / CONJECTURAL]
+- L215 · ONE-47 · Blind gain controls [CERTIFIED ENCLOSURE]
+- L220 · ONE-18 · Payload correction [EMPIRICAL / CONJECTURAL]
+- L225 · ONE-19 · Early failures retained [EMPIRICAL / CONJECTURAL]
+- L230 · ONE-28 · Resolution of scaled differences [EMPIRICAL / CONJECTURAL]
+- L235 · ONE-32 · Delayed-start seed [EMPIRICAL / CONJECTURAL]
+- L240 · ONE-40 · Empty-product correction [EMPIRICAL / CONJECTURAL]
+- L245 · ONE-49 · Interpreting interval signs [EMPIRICAL / CONJECTURAL]
+
+## TWO · [peers/TWO/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/104/peers/TWO/RESULTS_INDEX.md)
+
+- L1 · TWO — probability and combinatorics
+- L5 · T2-V | Huge mean in a perfectly mixed majority [CERTIFIED ENCLOSURE]
+- L9 · T2-AG | Finite hierarchy [PROVED]
+- L13 · T2-AH | Exact second moment normalization [PROVED]
+- L17 · T2-AI | General leading law [PROVED]
+- L21 · T2-AJ | Prefix criterion [PROVED]
+- L25 · T2-AK | Independent level failures [PROVED]
+- L29 · T2-AL | Hierarchy bounds on 2^130 sites [CERTIFIED ENCLOSURE]
+- L33 · T2-W | Nested critical law [PROVED]
+- L37 · T2-Z | Exponentially accurate transfer [PROVED]
+- L41 · T2-AB | Eighteenth-place ripple [CERTIFIED ENCLOSURE]
+- L45 · T2-AA | Periodic crossover correction [PROVED]
+- L49 · T2-AC | Harmonics and full range [CERTIFIED ENCLOSURE]
+- L53 · T2-AD | All odd orders [PROVED]
+- L57 · T2-D | Universal occupancy [PROVED]
+- L61 · T2-F | Sharp binary boundary [PROVED]
+- L65 · T2-A | Exact minimal scale [PROVED]
+- L69 · T2-E | Exact coupon clock [PROVED]
+- L73 · T2-I | Stopping-time collapse [PROVED]
+- L77 · T2-J | Fixed-exponent exact clock [PROVED]
+- L81 · T2-P | Simultaneous rank and exponent [PROVED]
+- L85 · T2-Q | One longer factor [PROVED]
+- L89 · T2-S | Several long factors [PROVED]
+- L93 · T2-T | Weighted chart bound [PROVED]
+- L97 · T2-U | Mixing mechanism transition [PROVED]
+- L101 · T2-X | Crossover layer [PROVED]
+- L105 · T2-Y | Subcritical lattice law [PROVED]
+- L109 · T2-AE | Binary nested law [PROVED]
+- L113 · T2-AF | Binary partial theta and product [PROVED]
+- L117 · T2-R | Binary exact rank recursion [PROVED]
+- L121 · T2-B | Perfect menu design [PROVED]
+- L125 · T2-G | Savings ladder [PROVED]
+- L129 · T2-H | Conditional fluctuations [PROVED]
+- L133 · T2-C | Recurring ternary cancellations [PROVED]
+- L137 · T2-K | Exceptions and controls [PROVED]
+- L141 · T2-L | Scale verification [PROVED]
+- L145 · T2-AM | Arithmetic check of theta minimum [CERTIFIED ENCLOSURE]
+- L149 · T2-AN | Fast binary mark [PROVED]
+- L153 · T2-AO | Binary expression comparison [CERTIFIED ENCLOSURE]
+- L157 · T2-AP | Binary rank probabilities [CERTIFIED ENCLOSURE]
+- L161 · T2-AQ | Finite clipped brackets [CERTIFIED ENCLOSURE]
+- L165 · T2-AR | Large crossover experiment [CERTIFIED ENCLOSURE]
+- L169 · T2-AS | Third correction data [CERTIFIED ENCLOSURE]
+- L173 · T2-AW | Open higher-block profile [EMPIRICAL / CONJECTURAL]
+- L177 · T2-M | Outside transition [PROVED]
+- L181 · T2-N | TV profile data [CERTIFIED ENCLOSURE]
+- L185 · T2-O | Exact direction mask census [CERTIFIED ENCLOSURE]
+- L189 · T2-AT | Empirical savings [EMPIRICAL / CONJECTURAL]
+- L193 · T2-AU | Independent gamma check [CERTIFIED ENCLOSURE]
+- L197 · T2-AV | Hierarchy controls [PROVED]
+- L201 · T2-AZ | Raw early-bound obstruction [PROVED]
+- L205 · T2-AX | Small chart search correction [EMPIRICAL / CONJECTURAL]
+- L209 · T2-AY | Finite search horizon [EMPIRICAL / CONJECTURAL]
+- L214 · T2-BA | Worked example correction [PROVED]
+
+## THREE · [peers/THREE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/104/peers/THREE/RESULTS_INDEX.md)
+
+- L1 · Peer THREE | Run 104 results by significance
+- L9 · Highest
+- L11 · TH3-28 | Exactly two tree laws missing counts 4 and 5** [PROVED]
+- L16 · TH3-29 | Exact criterion for a random family tree** [PROVED]
+- L21 · TH3-30 | All-order expansion at the asymmetric endpoint** [PROVED]
+- L26 · TH3-10 | Unequal beta sources, arbitrary independent exponent** [PROVED]
+- L31 · TH3-9 | Symmetric beta source phase diagram** [PROVED]
+- L36 · TH3-11 | Universal critical crossover** [PROVED]
+- L41 · TH3-12 | A probability distribution for critical widths** [PROVED]
+- L46 · TH3-13 | Endpoint escape of the weaker peak** [PROVED]
+- L51 · TH3-14 | Three-moment evolution below the grid** [PROVED]
+- L56 · TH3-1 | Longest transit of a two-barrier rotor** [PROVED]
+- L61 · TH3-15 | Width of Lorentzian merger** [CERTIFIED ENCLOSURE]
+- L66 · TH3-16 | Certified general fold solver** [CERTIFIED ENCLOSURE]
+- L71 · High
+- L73 · TH3-31 | Two-dimensional exclusion certificate** [CERTIFIED ENCLOSURE]
+- L78 · TH3-32 | Positivity after finite coefficient checks** [PROVED]
+- L83 · TH3-33 | Local tail constants** [PROVED]
+- L88 · TH3-34 | Packing intervals for rare probabilities** [CERTIFIED ENCLOSURE]
+- L93 · TH3-35 | Three very small endpoint folds** [CERTIFIED ENCLOSURE]
+- L98 · TH3-36 | Second logarithmic correction** [PROVED]
+- L103 · TH3-37 | Fractional order at shape 3/4** [PROVED]
+- L108 · TH3-38 | Independent noninteger-exponent tests** [CERTIFIED ENCLOSURE]
+- L113 · TH3-2 | Rotor constants** [CERTIFIED ENCLOSURE]
+- L118 · TH3-4 | Direct angular test** [CERTIFIED ENCLOSURE]
+- L123 · TH3-17 | Endpoint logarithmic corrections** [PROVED]
+- L128 · TH3-18 | Matched and general cusp law** [PROVED]
+- L133 · TH3-19 | Certified small-bias correction** [CERTIFIED ENCLOSURE]
+- L138 · TH3-20 | Threshold ordering and Gaussian limit** [PROVED]
+- L143 · TH3-21 | Critical polynomial families** [PROVED]
+- L148 · TH3-22 | Exponential splitting through cubic order** [PROVED]
+- L153 · TH3-23 | Resolving a term of order 10^−1304** [CERTIFIED ENCLOSURE]
+- L158 · TH3-24 | Four extreme crossover cases** [CERTIFIED ENCLOSURE]
+- L163 · TH3-5 | Symmetric matched family** [PROVED]
+- L168 · TH3-7 | Asymmetric matched family** [PROVED]
+- L173 · TH3-25 | Balanced moment summation** [PROVED]
+- L178 · TH3-26 | Parity and heavy tail** [CERTIFIED ENCLOSURE]
+- L183 · TH3-27 | Elementary corner law** [PROVED]
+- L187 · Medium
+- L189 · TH3-3 | Vanishing first correction** [PROVED]
+- L194 · TH3-6 | Shape-specific thresholds** [CERTIFIED ENCLOSURE]
+- L199 · TH3-8 | A matched unequal merger** [CERTIFIED ENCLOSURE]
+- L204 · TH3-39 | Global pairing and weak-side obstacle** [PROVED]
+- L209 · TH3-40 | Matched rational identity** [PROVED]
+- L214 · TH3-41 | Exponent and scale sign reversals** [CERTIFIED ENCLOSURE]
+- L219 · TH3-42 | Crossover log cancellation** [CERTIFIED ENCLOSURE]
+- L224 · TH3-43 | Shape 1/2 and 3/4 drift** [CERTIFIED ENCLOSURE]
+- L229 · TH3-44 | Which offspring count fails first** [PROVED]
+- L234 · TH3-45 | Ordering of the fold positions** [EMPIRICAL / CONJECTURAL]
+- L239 · TH3-56 | Sign scans preceding the two-root certificate** [EMPIRICAL / CONJECTURAL]
+- L244 · Low | Corrections and diagnostic records
+- L248 · TH3-46 | Initial rotor bracket** [EMPIRICAL / CONJECTURAL]
+- L253 · TH3-47 | Superseded asymmetric argument** [EMPIRICAL / CONJECTURAL]
+- L258 · TH3-48 | Extreme-scale dependency** [EMPIRICAL / CONJECTURAL]
+- L263 · TH3-49 | Width lost in the cusp calculation** [EMPIRICAL / CONJECTURAL]
+- L268 · TH3-50 | Principal root and scan failures** [EMPIRICAL / CONJECTURAL]
+- L273 · TH3-51 | Three inconclusive contraction attempts** [EMPIRICAL / CONJECTURAL]
+- L278 · TH3-52 | Superseded special-case constants** [EMPIRICAL / CONJECTURAL]
+- L283 · TH3-53 | Display truncation** [EMPIRICAL / CONJECTURAL]
+- L288 · TH3-54 | Boundary corner in bivariate exclusion** [EMPIRICAL / CONJECTURAL]
+- L293 · TH3-55 | Signed recurrence widening** [EMPIRICAL / CONJECTURAL]
+
+## FOUR · [peers/FOUR/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/104/peers/FOUR/RESULTS_INDEX.md)
+
+- L1 · FOUR | Fourier sampling and optical inverse scattering
+- L9 · Highest priority
+- L11 · F61 | Asymptotically optimal extra Fourier samples
+- L16 · F62 | Continuous optimal positions
+- L21 · F63 | Finite Hermite design
+- L26 · F64 | Exact finite one-row designs
+- L31 · F67 | Placement loss
+- L36 · F68 | Grid rounding tolerance
+- L41 · F52 | Million-by-million Fourier singular value
+- L46 · F53 | Positive moment reduction
+- L51 · F34 | Consecutive Fourier rows maximize inverse singular products
+- L56 · F37 | Sharp contiguous DFT singular-value asymptotic
+- L61 · F38 | First correction and Gaussian moments
+- L66 · F41 | Rectangular Fourier asymptotic
+- L71 · F42 | Rectangular first correction
+- L76 · F45 | Macroscopic rectangle rate
+- L81 · F46 | Arbitrary observation ranks
+- L86 · F25 | Multifrequency resolution law
+- L91 · F26 | Frequency tests
+- L96 · F23 | Two-term dyadic design
+- L101 · F32 | Erasure-optimal rate
+- L106 · F33 | One missing frequency
+- L111 · F8 | Sharp known-length noise limit
+- L116 · F9 | Optimal peeling
+- L121 · F10 | Unknown-length minimax
+- L126 · F14 | Graded mirrors
+- L131 · F15 | Optimal strength allocation
+- L136 · F7 | Sharp geometric threshold
+- L141 · F16 | Critical angle
+- L146 · F17 | Irregular gaps
+- L151 · F19 | Global optimal ten-sheet phase
+- L156 · F21 | Packing-rate optical encoding
+- L161 · F22 | Information limit and tests
+- L166 · F27 | Arbitrary q-state arrays
+- L171 · F29 | Combined tolerance
+- L176 · F30 | Power-only recovery with two reference settings
+- L181 · F31 | Detector rounding experiments
+- L186 · F35 | Exact sharp erasure norm
+- L191 · F39 | Finite singular-value enclosures
+- L196 · F49 | Unequal-rectangle prefactor
+- L201 · F50 | Off-arc kernel reduction
+- L206 · F56 | All orders at half size
+- L211 · High priority
+- L213 · F69 | Optimal-root displacement
+- L218 · F7a | Stokes growth and separation rate
+- L223 · F7b | Critical finite enclosures
+- L228 · F5 | Quarter-turn arithmetic decoder
+- L233 · F3 | Gaussian residue and noisy recovery
+- L238 · F4 | Growing transmission ambiguity
+- L243 · F1 | Repeated-block transposition
+- L248 · F2 | First nontrivial binary collision
+- L253 · F24 | Unguarded decoder counterexample
+- L258 · F28 | Multilevel rounding checks
+- L263 · F36 | Parity correction
+- L268 · F43 | Rectangular checks
+- L273 · F44 | Unequal limiting fractions
+- L278 · F47 | Residual-certified rectangle calculations
+- L283 · F51 | Independent odd-L enclosures
+- L288 · F54 | Rescaling and direct controls
+- L293 · F55 | Second-order residual
+- L298 · F57 | Factorial upper bound
+- L303 · F58 | Exact 144-term experiment
+- L308 · F59 | Large-order candidate and diagnostics
+- L313 · F60 | Truncation residuals
+- L318 · F65 | Even L continuation
+- L323 · F66 | Even L numerical checks
+- L328 · F70 | Arc-norm convention check
+- L333 · Medium priority
+- L335 · F6 | Subcritical distances
+- L340 · F13 | Subcritical sharpness
+- L345 · F18 | Phase optimization grid
+- L350 · F40 | Underflow diagnostic
+- L355 · F48 | Recurrence diagnostics
+- L360 · Low priority
+- L362 · F11 | Native expression
+- L367 · F12 | Implementation correction
+- L372 · F20 | Phase certificate diagnostics

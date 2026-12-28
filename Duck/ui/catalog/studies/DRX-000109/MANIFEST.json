@@ -1,0 +1,37 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Manuscripts",
+  "files": {
+    "RESULTS_INDEX.json": "5d3ba47e2d2d9470ea4ee25ad26fad3c8c1baad21f47dabb64443d5056e5e2d8",
+    "RESULTS_INDEX.md": "519acef97b3096de73b48b7725e8ff53573a70b23cd142f87a3f4c0bf1fe06bf",
+    "SUMMARY.md": "e9485bbd33190ea56e072016175b26e1748ba338f7728a47e2a6e4d8bb57290c",
+    "peers/FOUR/MANUSCRIPT_INDEX.md": "b488582d50735462acd9dba0f136cb1aa3941929ae37cc2657f555ff58a63593",
+    "peers/FOUR/REPORT.md": "a352568cdfde7ce54532fc95f9bce6243f502dcd39969f17f45facdeebd3eca3",
+    "peers/ONE/MANUSCRIPT_INDEX.md": "0b016df8c51e63969ab7968a2b70566f850873c0c9fb894e9260ffb45783ee37",
+    "peers/ONE/REPORT.md": "2d5fef4559c9c369a474c29e9c78fe381cd241be40e494a3ed85adda0d6d3625",
+    "peers/THREE/MANUSCRIPT_INDEX.md": "b5c19d8235f4a154650412ac459967722a6ee01073db6e227585ad60d6fc769e",
+    "peers/THREE/REPORT.md": "b5c19d8235f4a154650412ac459967722a6ee01073db6e227585ad60d6fc769e",
+    "peers/TWO/MANUSCRIPT_INDEX.md": "d5af040d49849d37444fc4e778e56ec913596eb941eb0917c68b3ead743c7203",
+    "peers/TWO/REPORT.md": "4bfae76914345dd4e22ad4d902842355c4faa7efb906df83da5a55252fabedbf"
+  },
+  "format": 1,
+  "id": "DRX-000109",
+  "legacy": [
+    "peers/FOUR/MANUSCRIPT_INDEX.md",
+    "peers/FOUR/REPORT.md",
+    "peers/ONE/MANUSCRIPT_INDEX.md",
+    "peers/ONE/REPORT.md",
+    "peers/THREE/MANUSCRIPT_INDEX.md",
+    "peers/THREE/REPORT.md",
+    "peers/TWO/MANUSCRIPT_INDEX.md",
+    "peers/TWO/REPORT.md"
+  ],
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000104",
+    "DRX-000105",
+    "DRX-000107",
+    "DRX-000108"
+  ],
+  "title": "40 manuscripts from four investigations"
+}

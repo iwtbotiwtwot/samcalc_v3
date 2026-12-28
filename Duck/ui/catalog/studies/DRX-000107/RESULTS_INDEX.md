@@ -1,0 +1,323 @@
+# Run 107 · Research guide
+
+Headings point to the original peer documents. Line numbers refer to the files in the linked archive.
+
+## ONE · [peers/ONE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/107/peers/ONE/RESULTS_INDEX.md)
+
+- L1 · O1 | Sparse Taylor readout
+- L7 · O2 | Finite shell statistic
+- L13 · O3a | Jump transform
+- L19 · O3b | Six truncated readings
+- L25 · O3c | Critical normalization
+- L31 · O3d | Return display limit
+- L37 · O4 | Remaining estimate
+- L43 · O5 | Linear site compression
+- L49 · O6 | Gaussian integer cancellation
+- L55 · O7 | One sign on sparse shells
+- L61 · O8 | Confluent spectral census
+- L67 · O9 | Fixed polynomial envelope
+- L73 · O10a | Uniform contact cancellation
+- L79 · O10b | Integer one-bit implementation
+- L85 · O10p | Unfiltered fixed-frequency test
+- L91 · O11 | Proportional differences of marked rows
+- L97 · O12 | Executed inverse jets
+- L103 · O13 | Executed marked differences
+- L109 · O14 | Sharp average one-bit bound
+- L115 · O14p | Preliminary constant superseded
+- L121 · O15 | Typical frequency law
+- L127 · O16 | Local Gaussian process
+- L133 · O17 | Simultaneous interval test
+- L139 · O18 | Sharp one-bit failure law
+- L145 · O19a | Joint moment control
+- L151 · O19b | Continuum maximum law
+- L157 · O20 | Finite moving-height envelope
+- L163 · O21a | Power-of-two bin fault
+- L169 · O21b | Sixty diagonal rows
+- L175 · O22a | Square source expansions
+- L181 · O22b | Ten-term variance bias
+- L187 · O23 | Fixed prime-power layers
+- L193 · O24 | Positive variance criterion
+- L199 · O25 | Quadratic onset implication
+- L205 · O26 | Narrow band transfer
+- L211 · O27 | Sharp transition implication
+- L217 · O28a | Forty-eight ξ coefficients
+- L223 · O28b | Initial interval precision fault
+- L229 · O28c | Positive node implication
+- L235 · O28d | Phase proposal
+- L241 · O28e | Transition enclosures
+- L247 · O29 | Every late band and residue
+- L253 · O30 | Finite prime-only integer criterion
+- L259 · O31a | Prime computations
+- L265 · O31b | All-integer control
+- L271 · O32a | Floor loss rate
+- L277 · O32b | Moving cutoff
+- L283 · O33a | Exact finite discrepancy exponent
+- L289 · O33b | Single quadratic comparison
+- L295 · O34a | Accelerated implementation fault
+- L301 · O34b | Exact acceleration and extended comparison
+- L307 · O34c | Quadratic finite controls
+- L313 · O35a | Cutoff extension
+- L319 · O35b | Extended threshold equivalence
+
+## TWO · [peers/TWO/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/107/peers/TWO/RESULTS_INDEX.md)
+
+- L1 · TWO | Run 107
+- L3 · T1 | Maximal prime perturbation bound
+- L9 · T2 | Exact Walsh inflation
+- L15 · T3 | Exact enumeration and logarithm
+- L21 · T4 | Median criterion
+- L27 · T5 | Entropy transfer and rare-event criterion
+- L33 · T6 | Arbitrary small-prime prescriptions
+- L39 · T7 | Upper quantile law
+- L45 · T8 | Product cluster
+- L51 · T9 | Uniform forcing by a prime band
+- L57 · T10 | Lower quantile rigidity
+- L63 · T11 | Sparse entropy criterion and quantile limits
+- L69 · T12 | Growing moment spectrum
+- L75 · T13 | Compact analytic stability
+- L81 · T14 | One-sided perturbed gamma moments
+- L87 · T15 | Full-strip stability
+- L93 · T16 | Fixed multiplicative intervals
+- L99 · T17 | Logarithmic derivative rigidity
+- L105 · T18 | Subpower support and exponential rarity
+- L111 · T19 | Moving-frequency rigidity
+- L117 · T20 | Invisible resonant weights
+- L123 · T21 | Logarithmically improved elementary zero-free strip
+- L129 · T22 | Uniform zero density
+- L135 · T23 | Small-prime deletion exponent
+- L141 · T24 | Arbitrary attenuation exponent
+- L147 · T25 | Local logarithmic propagation lemma
+- L153 · T26 | Mixed-weight rigidity at full power
+- L159 · T27 | Lower quantiles and attainable interval
+- L165 · T28 | Sharp resonance cost
+- L171 · T29 | One deterministic Cayley observation
+- L177 · T30 | Eta compression
+- L183 · T31 | Two finite Cayley readings
+- L189 · T32 | Rational floor renewal
+- L195 · T33 | Integer block comparison and exact rate
+- L201 · T34 | Sharp shifted-floor control
+- L207 · T35 | Infinite shifted-floor counterexample
+- L213 · T36 | Local control of zeros
+- L219 · T37 | Multiplicative integer counterexample and classification
+- L225 · T38 | Structural theorem for bounded discrepancy
+- L231 · T39 | Finite cutoff protecting right-hand zeros
+- L237 · T40 | Inverse energy exponent after bounded corrections
+- L243 · T41a | Finite adaptive lower bound
+- L249 · T41b | Weighted sparsity through √X
+- L255 · T41c–d | Exact continuation and upper bound
+- L261 · T42 | All adaptive exponents
+- L267 · T43 | Positive Mellin localization
+- L273 · T44 | Subpower omitted support
+- L279 · T45 | Arbitrary fixed discrepancy
+- L285 · T46 | Protected-prefix exponent interval
+- L291 · T47 | Tunable adjacent-pair construction
+- L297 · T48 | Fair pair probability law
+- L303 · T49a | Adaptive sparsity at cap C
+- L309 · T49b | Adaptive rigidity through cap seven
+- L315 · T50 | Moving-weight comparison, corrected scope
+- L321 · T51 | Shifted cosine Euler factors
+- L327 · T52a | Superseded critical mesh
+- L333 · T52b | Adaptive cutoff limitation
+
+## THREE · [peers/THREE/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/107/peers/THREE/RESULTS_INDEX.md)
+
+- L1 · THREE | Run 107 result register
+- L7 · T1 | Ascending energy law
+- L13 · T2 | Signed product localization
+- L19 · T3 | Macroscopic negative overlap
+- L25 · T3a | Late recovery
+- L31 · T4 | Peak coincides with endpoint
+- L37 · T5 | Moving prefix energy
+- L43 · T5a | Stationary frequency
+- L49 · T5b | Peak separation
+- L55 · T5c | Compact complex filter
+- L61 · T6 | Last-prime step decomposition
+- L67 · T6a | Cubic endpoint envelope
+- L73 · T6b | Overlap onset
+- L79 · T6c | Positive final recovery
+- L85 · T7 | One-sided single pair shell
+- L91 · T7a | Pole preservation
+- L97 · T7b | One-sided moment comparison
+- L103 · T7c | Pair availability
+- L109 · T7d | Missing one-sided estimate
+- L115 · T8 | Fixed-width one-sided criterion
+- L121 · T8a | Summable inverse ordinates
+- L127 · T8b | Contour and smoothing
+- L133 · T8c | Compact positive annihilator
+- L139 · T8d | Shrinking-window absolute test
+- L145 · T8e | Width versus edge
+- L151 · T9 | Both signs on many sites
+- L157 · T9a | One-prime deletion and exceptional sites
+- L163 · T10 | Adaptive tail invariance
+- L169 · T10a | Adaptive bracketing criterion
+- L175 · T10b | Open partner selection
+- L181 · T11 | Entire ascending profile
+- L187 · T11a | Strip bounds for the renewal argument
+- L193 · T11b | Boundary term in the positive inverse
+- L199 · T11c | Uniform pointwise profile
+- L205 · T12 | Unique peak constant
+- L211 · T12a | Global floor estimate
+- L217 · T12b | Finite profile scan
+- L223 · T12c | Native symbolic and sign results
+- L229 · T13 | Universal maximizing stage
+- L235 · T13a | Matching envelopes
+- L241 · T14 | Four energies at the peak
+- L247 · T14a | Mixed contrast criterion
+- L253 · T14b | Missing contrast estimate
+- L259 · T15 | Centered response at the maximizing ratio
+- L265 · T15a | Exact transform
+- L271 · T15b | Every right-side zero detected
+- L277 · T15c | Open one-sided response
+- L283 · T16 | Two uncorrected energies
+- L289 · T16a | Stieltjes delay
+- L295 · T16b | Critical contraction
+- L301 · T16c | Sparse-shell forgetting
+- L307 · T16d | Critical-line pole survives
+- L313 · T16e | Integer and rational sampling
+- L319 · T17 | Independent optimizations
+- L325 · T17a | All logarithmic orders of localization
+- L331 · T17b | Absorbing optimizer motion
+- L337 · T18 | Spread over all pairings
+- L343 · T18a | Open peak stability estimate
+- L349 · T19 | Pointwise spread exponent
+- L355 · T19a | Universal floor
+- L361 · T19b | Positive gain from a single pair
+- L367 · T19c | Power mesh for prime sampling
+- L373 · T20 | Partner response spectrum
+- L379 · T20a | Cross and quadratic envelope
+- L385 · T20b | Critical moment transfer
+- L391 · T20c | Many partners and rational criterion
+- L397 · T20d | Bilinear estimate
+- L403 · T21 | Partner sweep including asymmetric extremes
+- L409 · T21a | Direct endpoint checks
+- L415 · T22 | Integer peak inequality
+- L421 · T22a | Explicit critical margin
+- L427 · T22b | Consecutive violations
+- L433 · T22c | Open exact comparison
+- L439 · T23 | Small integer coverage
+- L445 · T24 | Aggregate lcm product and bit tests
+- L451 · T25 | Base-54 triangular inequality
+- L457 · T25a | Rounding and critical upper bound
+- L463 · T25b | Off-line lower clusters
+- L469 · T25c | Critical coefficient survival
+- L475 · T25d | Open base-54 estimate
+- L481 · T26 | Exact base-54 sweep
+- L487 · T27 | One bit per square-indexed sample
+- L493 · T27a | No decoding ambiguity
+- L499 · T27b | Critical sampling precision
+- L505 · T28 | Binary walk energy
+- L511 · T28a | Two-sided exponent transfer
+- L517 · T28b | Explicit weighted mean-square implication
+- L523 · T28c | Disjoint square sampling
+- L529 · T29 | First 1024 bits
+- L535 · T30 | The observed minimum must end
+- L541 · T30a | Recurrent excursions on the line
+- L547 · T30b | Excursions beyond the line
+- L553 · T31 | Fair-bit linear control
+- L559 · T31a | Fair-bit integrated control
+- L565 · T32 | Periodic binary condition
+- L571 · T32a | Upper digit implication
+- L577 · T32b | Many signed departures
+- L583 · T33 | Slope control
+- L589 · T34 | Short word windows
+- L595 · T35 | Two-step signed span
+- L601 · T35a | Missing arithmetic bound
+- L607 · T36 | Phase readout at 1024 sites
+- L613 · T36a | Integer phase sensitivity
+
+## FOUR · [peers/FOUR/RESULTS_INDEX.md](https://raw.githubusercontent.com/iwtbotiwtwot/samcalc_v3/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs/107/peers/FOUR/RESULTS_INDEX.md)
+
+- L1 · FOUR | Run 107
+- L5 · F1 | Interior branch obstruction
+- L11 · F2 | Full gamma moment law
+- L17 · F3 | Projection invariance
+- L23 · F4 | Moving weight
+- L29 · F5 | Terminal recovery
+- L35 · F6 | Pointwise recovery
+- L41 · F7 | Energy polynomial roots
+- L47 · F8 | Counting measure diagnostic
+- L53 · F9 | Independent closure
+- L59 · F10 | Slit expansion
+- L65 · F11 | Both root pairs
+- L71 · F12 | Ordinary root disks
+- L77 · F13 | Initial bracket failure
+- L83 · F14 | Paired root disks
+- L89 · F15 | Real selector
+- L95 · F16 | Shell displacement
+- L101 · F17 | Euler scaling
+- L107 · F18 | Convolution cone
+- L113 · F19 | Boundary transfer
+- L119 · F20 | Both signs at the critical boundary
+- L125 · F21 | Both signs in middle case
+- L131 · F22 | Density near 1
+- L137 · F23 | Coarse increment theorem
+- L143 · F24 | One-sided stationary law
+- L149 · F25 | Coarse absorption
+- L155 · F26 | Actual midpoint
+- L161 · F27 | Arithmetic counts
+- L167 · F28 | Satellite pair
+- L173 · F29 | Integer copies
+- L179 · F30 | Moving Euler saddle
+- L185 · F31 | Saddle measurement
+- L191 · F32 | Growing weight rigidity
+- L197 · F33 | Envelope characterization
+- L203 · F34 | Individual lower exponent
+- L209 · F35 | Every-sequence limsup
+- L215 · F36 | Growing prime distinction
+- L221 · F37 | Smooth moving exponent
+- L227 · F38 | Prime satellite transfer
+- L233 · F39 | Tuned double scale
+- L239 · F40 | Critical crossover
+- L245 · F41 | Exact integer threshold
+- L251 · F42 | Seven direct grids and sign control
+- L257 · F43 | Powerful support and quotient inversion
+- L263 · F44 | Larger quotient grids
+- L269 · F45 | Positive localization
+- L275 · F46 | Sparse integer nodes
+- L281 · F47 | Arbitrarily slow site growth
+- L287 · F48 | One cutoff, two integer sums
+- L293 · F49 | Sharp unsigned transition
+- L299 · F50 | Ten exact one-cutoff evaluations
+- L305 · F51 | Short prime mesh
+- L311 · F52 | Earlier two-sided compression
+- L317 · F52a | Discarded prefix shortcut
+- L323 · F52b | Alternate stretched powers
+- L329 · F40a | Maximizing phase
+- L335 · F40b | Vertical estimate
+- L341 · F40c | Tilt localization
+- L347 · Retained individual measurements and local controls
+- L349 · F8.1 | Gram n=256, t=1/2
+- L355 · F8.2 | Gram n=4096, t=1/2
+- L361 · F8.3 | Gram n=65536, t=1/2
+- L367 · F8.4 | Gram n=262144, t=1/2
+- L373 · F8.5 | Gram n=256, t=1
+- L379 · F8.6 | Gram n=4096, t=1
+- L385 · F8.7 | Gram n=65536, t=1
+- L391 · F8.8 | Gram n=262144, t=1
+- L397 · F14.1 | Root brackets X=256
+- L403 · F14.2 | Root brackets X=4096
+- L409 · F14.3 | Root brackets X=65536
+- L415 · F14.4 | Root brackets X=262144
+- L421 · F14.5 | Root brackets X=1048576
+- L427 · F42.1 | Colored m=2, X=16
+- L433 · F42.2 | Colored m=2, X=256
+- L439 · F42.3 | Colored m=2, X=65536
+- L445 · F42.4 | Colored m=3, X=19683
+- L451 · F42.5 | Colored m=4, X=65536
+- L457 · F42.6 | Colored m=5, X=390625
+- L463 · F42.7 | Colored m=6, X=46656
+- L469 · F44.1 | Quotient m=2, X=16777216
+- L475 · F44.2 | Quotient m=3, X=4782969
+- L481 · F44.3 | Quotient m=2, X=1073741824
+- L487 · F44.4 | Quotient m=3, X=387420489
+- L493 · F44.5 | Quotient m=4, X=16777216
+- L499 · F50.1 | Twin w=2, R=2
+- L505 · F50.2 | Twin w=2, R=4
+- L511 · F50.3 | Twin w=2, R=8
+- L517 · F50.4 | Twin w=3, R=3
+- L523 · F50.5 | Twin w=3, R=6
+- L529 · F50.6 | Twin w=6, R=3
+- L535 · F50.7 | Twin w=8, R=2
+- L541 · F50.8 | Twin w=9, R=2
+- L547 · F50.9 | Twin w=16, R=1
+- L553 · F50.10 | Twin w=10, R=2

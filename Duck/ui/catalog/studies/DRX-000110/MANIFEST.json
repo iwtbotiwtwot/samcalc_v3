@@ -1,0 +1,14 @@
+{
+  "creator": "SAM Research Project",
+  "field": "Computation",
+  "files": {
+    "RESULTS_INDEX.json": "bbb977f1300ef2d36ed4cfbf9b12b2422284d1866890c8fa0548cb490a6d0cf5",
+    "RESULTS_INDEX.md": "fc3054dc15472cb001eb904aeb233699c4e50d50653f3e3b8d58782210ae7d10",
+    "SUMMARY.md": "72008e665e6d0ad88c67e470ad2ec39371609870afef26c49a1485956c09052e"
+  },
+  "format": 1,
+  "id": "DRX-000110",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "What else can a computation do?"
+}

@@ -1,0 +1,248 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.91in,top=0.92in,bottom=0.88in,headheight=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,newpxtext,newpxmath}
+\usepackage{microtype,booktabs,xcolor,fancyhdr,tikz,hyperref}
+\definecolor{ink}{HTML}{112E43}
+\definecolor{sea}{HTML}{006C67}
+\definecolor{gold}{HTML}{A5441F}
+\definecolor{mist}{HTML}{EAF4F2}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={One lie, thirty questions},pdfauthor={Sean Brady}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{sea}\bfseries DUCK\quad /\quad DISCRETE MATHEMATICS}
+\rhead{\sffamily\small\color{ink}Ordered comparison search}
+\lfoot{\small\sffamily\color{ink}R\'enyi--Ulam games\quad /\quad A325908}
+\rfoot{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength\parindent{0pt}\setlength\parskip{6.5pt}
+\setlength\abovedisplayskip{6pt}\setlength\belowdisplayskip{6pt}
+\newcommand{\heading}[1]{{\sffamily\bfseries\color{ink}\LARGE #1\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{sea}\large #1\par}\nobreak}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength\fboxsep{10pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-20pt}{\color{ink}#1}}\par\endgroup}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\N}{N}
+\begin{document}\color{ink}
+{\sffamily\bfseries\fontsize{32}{36}\selectfont One lie, thirty questions\par}
+{\large\sffamily\color{sea}Duck's algorithm for exact ordered search with one false reply\par}
+Sean Brady\quad $\cdot$\quad December 27, 2026
+
+\boxnote{\textbf{Theorem.} Thirty adaptive threshold questions distinguish exactly
+\textbf{32,207,208} ordered candidates in the worst case when at most one reply may be false. With 32,207,209 candidates every strategy can fail.}
+
+\sub{A game you can play in eight questions}
+Choose an integer from 1 through 22. Each question compares the secret with a threshold. You may lie once, at any time, or answer every question truthfully. Here is one complete play. The two right columns count candidates still consistent with the record.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{r l c r r}
+\toprule
+Step & Question & Reply & No mismatch & One mismatch\\\midrule
+1 & Is $x\le 11$? & No & 11 & 11\\
+2 & Is $x\le 16$? & \textcolor{gold}{\textbf{Yes}} & 5 & 17\\
+3 & Is $x\le 13$? & No & 3 & 8\\
+4 & Is $x\le 15$? & No & 1 & 8\\
+5 & Is $x\le 17$? & No & 0 & 6\\
+6 & Is $x\le 20$? & Yes & 0 & 4\\
+7 & Is $x\le 18$? & Yes & 0 & 2\\
+8 & Is $x\le 16$? & No & 0 & 1\\\bottomrule
+\end{tabular}
+\end{center}
+
+The secret is \textbf{18}. The second reply was false. After question five all six remaining numbers have already spent their lie. They are $16,18,19,20,21,22$. The last three comparisons are ordinary binary search on this ordered list. A gap at 17 costs nothing.
+
+\sub{Why twenty-two?}
+Eight questions allow 256 answer strings. Each secret needs nine distinct strings, one for the truthful play and one for each possible lie position. This count permits as many as 28 secrets. It does not explain why a 23rd secret defeats every ordered strategy.
+
+The missing restriction is geometric. A threshold can separate a prefix from a suffix, but cannot freely group distant candidates. Keeping the order while compressing the reply history leads to a three-count state. Two complementary certificates then establish the precise boundary at each depth from zero through thirty.
+
+\newpage
+\heading{1\quad What the answers leave behind}
+Let $N_r$ denote the largest number of candidates identifiable by a deterministic strategy using at most $r$ adaptive questions of the form $x\le t$. On integers this is $x<t+1$, the convention of OEIS A325908 [1]. Only identification of the integer is required. Comparing that integer with the questions actually asked also locates any false reply.
+
+\sub{Three counts suffice}
+Remove candidates with two or more disagreements. Call a surviving candidate \emph{fresh} if it has no disagreement and \emph{spent} if it has one. All truthful comparisons together define an interval. Thus the fresh candidates are consecutive in the surviving order. Every cut between consecutive survivors is realized by an integer threshold. Write the state as $(a,n,c)$, with $n$ fresh candidates between two spent blocks of lengths $a$ and $c$.
+
+\begin{center}
+\begin{tikzpicture}[x=.52cm,y=.62cm,font=\sffamily\small]
+\foreach \i in {0,...,20}{
+\ifnum\i<5 \def\col{gold}\else\ifnum\i<16 \def\col{sea}\else\def\col{gold}\fi\fi
+\fill[\col!85] (\i,0) rectangle +(0.88,.72);}
+\node at (2.4,1.35) {spent $a$};
+\node at (10.5,1.35) {fresh $n$};
+\node at (18.5,1.35) {spent $c$};
+\draw[ink,very thick] (10.94,-.45)--(10.94,1);
+\node[below] at (10.94,-.48) {cut after $t$ survivors};
+\end{tikzpicture}
+\end{center}
+
+Let $M=a+n+c$. For a prefix of length $t$, set $k=\min(n,\max(0,t-a))$. The state after a yes is
+\[
+Y_t(a,n,c)=\bigl(\min(t,a),\ k,\ n-k+\max(0,t-a-n)\bigr).
+\]
+The $k$ fresh items inside the prefix remain fresh. The $n-k$ outside it spend their lie. Only spent items in the prefix survive. With $R(a,n,c)=(c,n,a)$ the no state is
+\[
+D_t(a,n,c)=R\,Y_{M-t}(c,n,a).
+\]
+When $n=0$ the separation between spent blocks is immaterial. Reversing the order preserves the decision problem since the replies can be complemented.
+
+\sub{The leaf budget}
+Pad a strategy that stops early with arbitrary comparisons until depth $r$. For one fresh secret the $r+1$ allowed lie schedules produce distinct strings. Two schedules first differing at a given question face the same threshold there and give different replies. Strings belonging to different secrets must also be disjoint. Consequently every winning state satisfies
+\[
+                      a+(r+1)n+c\le 2^r. \tag{1}
+\]
+At most one candidate always wins. If $n=0$, ordinary binary search makes (1) sufficient. These facts settle the terminal cases of both certificates, including $r=0$.
+
+\sub{A familiar scale}
+The literature on comparison questions [2, \S 3.2.1] gives 25 questions for one million candidates with one lie. The exact capacities explain where that example falls. At depth 24 the limit is 613,678, and at depth 25 it is 1,184,048.
+\newpage
+\heading{2\quad How two cuts rule out every strategy}
+\sub{Lemma 1. Monotonicity of the branches}
+Deleting candidates or removing the unused lie allowance of a fresh candidate preserves a winning strategy. Restrict each threshold to the surviving order and run the original strategy. Every transcript still allowed was already covered.
+
+As the cut advances one place, the yes branch gains a spent candidate or promotes a spent candidate to fresh. The previous yes problem is a restriction of the new one. Hence yes can only become harder. By reversal, no can only become easier.
+
+\sub{Lemma 2. A local proof of loss}
+Suppose the no branch at cut $t$ loses and the yes branch at cut $t+1$ loses, each with $r-1$ questions left. Every first cut fails. Indeed, no defeats every cut through $t$, and yes defeats every cut starting at $t+1$. This covers constant questions as well.
+
+\begin{center}
+\begin{tikzpicture}[x=.49cm,y=.6cm,font=\sffamily\small]
+\draw[gold,line width=3pt] (0,0)--(11,0);
+\draw[sea,line width=3pt] (12,0)--(23,0);
+\foreach \i in {0,...,23} {\draw[ink] (\i,-.12)--(\i,.12);}
+\foreach \i in {0,11,12,23} {\node[below] at (\i,-.15) {\i};}
+\node[gold] at (5.5,.65) {No forces a loss};
+\node[sea] at (17.5,.65) {Yes forces a loss};
+\end{tikzpicture}
+\end{center}
+For 23 fresh candidates in eight questions the boundary is $t=11$. At that cut no leaves $(11,12,0)$. At cut 12 yes leaves $(0,12,11)$. These are reversals. The proof table checks the latter at depth seven. Its weight is $107\le128$, so a count of strings alone would miss this obstruction.
+
+\sub{The two certificates}
+Each proof row contains five integers $r,a,n,c,t$. Winning rows give a cut whose two children win. Losing rows give the adjacent-cut obstruction above. The losing table stores the no child in reversed order. Identical subproblems share a single row. Every edge reduces the remaining depth by one.
+
+\boxnote{\textbf{Proof of the finite theorem.} Start with the terminal rules on page 2. In increasing depth, accept a winning row only after both its children win. Accept a losing row only after the two children in Lemma 2 lose. Induction proves every accepted row. At each depth $r$, the supplied checks certify $(0,N_r,0)$ winning and $(0,N_r+1,0)$ losing. Restriction to fewer candidates proves maximality. The numerical checks and their reproduction are given on page 5.}
+
+\sub{Reading a certificate by hand}
+The losing row \code{8 0 23 0 11} directs both checks to the same state after reflection. Its row, \code{7 0 12 11 6}, directs the next checks to $(0,7,5)$ and $(11,6,6)$ at depth six. Each descent removes a question, so the proof cannot depend circularly on itself.
+\newpage
+\heading{3\quad Finding the thresholds}
+The certificates can be checked without reproducing the search. To generate them efficiently, fix $r,a,n$ and vary the trailing spent count $c$. By restriction, feasible counts form an initial segment. Write $G_r(a,n)$ for $2^r$ minus its largest element, using any value above $2^r$ if the core cannot fit. Thus
+\[
+ (a,n,c)\text{ wins}\quad\Longleftrightarrow\quad G_r(a,n)+c\le2^r .
+\]
+Use $G_0(a,n)=a+n$ and $G_r(a,0)=a$. Prune when (1) fails, or $n>N_r$ at a level with known capacity. Put $H=2^{r-1}$ and take the largest cut the yes branch can accommodate. Lemma 1 makes this the easiest possible no branch.
+
+\sub{Case I. The first block absorbs the cut}
+If $a+n\ge H$, cut after $H-n$ leading spent items. Yes has $H$ spent items, including all $n$ fresh items that could disagree. A larger cut exceeds its budget, except for a harmless singleton tie at $r=1$. No retains the remaining leading block. Hence
+\[
+G_r(a,n)=H+G_{r-1}(a+n-H,n).
+\]
+
+\sub{Case II. All the fresh items fit on the left}
+For $a+n<H$, let $w=G_{r-1}(a,n)$. If $w\le H$, yes can take the entire core and $H-w$ trailing spent items. No can take $H-n$ additional spent items since it receives the $n$ fresh items as spent. The maximum tail is their sum. Thus $G_r(a,n)=w+n$.
+
+\sub{Case III. The cut splits the fresh block}
+Otherwise choose the largest $i<n$ satisfying
+\[
+                 G_{r-1}(a,i)+n-i\le H.
+\]
+Zero works and Lemma 1 gives a monotone test. No retains $i$ newly spent items, $n-i$ fresh items and the original tail. Thus $G_r(a,n)=H+G_{r-1}(i,n-i)$.
+
+\sub{The outer search}
+For an all-fresh list of size $m$, reflection interchanges the branches. The harder branch is smallest at a middle cut. Therefore $m$ fits exactly when
+\[
+ G_{r-1}(0,\lceil m/2\rceil)+\lfloor m/2\rfloor\le H.
+\]
+The implementation starts near $2^r/(r+1+2.339)$, expands a bracket by doubling and bisects with integer comparisons. The constant is an empirical search hint from the finite curve. Neither correctness nor the certificates require a limiting law.
+
+\newpage
+\heading{4\quad The exact capacities}
+The calculation agrees with indices 0 through 19 in the retrieved OEIS record [1]. The eleven subsequent values are proposed extensions. The last column measures the unused leaf budget $2^r-(r+1)N_r$. It counts answer strings, not additional candidates.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.11}
+\begin{tabular}{rrrr}
+\toprule
+Questions & Maximum $N_r$ & First impossible & Unused strings\\\midrule
+20 & 44,928 & 44,929 & 105,088\\
+21 & 86,158 & 86,159 & 201,676\\
+22 & 165,518 & 165,519 & 387,390\\
+23 & 318,492 & 318,493 & 744,800\\
+24 & 613,678 & 613,679 & 1,435,266\\
+25 & 1,184,048 & 1,184,049 & 2,769,184\\
+26 & 2,287,378 & 2,287,379 & 5,349,658\\
+27 & 4,423,992 & 4,423,993 & 10,345,952\\
+28 & 8,565,632 & 8,565,633 & 20,032,128\\
+29 & 16,601,550 & 16,601,551 & 38,824,412\\
+30 & 32,207,208 & 32,207,209 & 75,318,376\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At 30 questions, cut after 16,103,604 of the 32,207,208 candidates. The more demanding child consumes 536,870,895 of its 536,870,912 leaves in the endpoint calculation. Adding one candidate raises the required prefix cost to 536,870,952, forty beyond the budget. The losing certificate checks this boundary without using those endpoint costs.
+
+\sub{Reproduction}
+The study began in Duck session \code{20261228T032906Z}, peer THREE, results 34, 35 and 38. The original C++ calculation reached depth 28. The accompanying implementation regenerates the full range through 30. Python and C++ use the same recurrence. The following checks use the branch rules directly.
+
+\begin{itemize}\setlength\itemsep{1pt}
+\item \code{python3 verify.py} checks the roots recursively and rejects unused proof rows. It accepts 126,323 winning rows and 67,808 losing rows.
+\item \code{python3 audit.py} reconstructs the transitions by splitting runs of allowances, checks the tables bottom up and independently searches all nonconstant cuts as needed through depth nine.
+\item \code{bash reproduce.sh} rebuilds the terms and proof tables in a temporary directory and compares the resulting bytes. Use \code{python3 play.py 8} to play page 1.
+\end{itemize}
+
+\newpage
+\heading{5\quad One lie among thirty answers}
+The first game began with 22 possibilities. Here the same rule handles all
+\textbf{32,207,208}. Read the left half first, then the right. Each threshold $t$ asks
+whether $x\le t$. The final column of each half counts the candidates still possible
+after that reply, allowing one disagreement.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}rrcr@{\hspace{18pt}}rrcr@{}}
+\toprule
+Step & Threshold & Reply & Left & Step & Threshold & Reply & Left\\
+\cmidrule(r){1-4}\cmidrule(l){5-8}
+1 & 16,103,604 & No & 32,207,208 & 16 & 28,547,707 & Yes & 3,027\\
+2 & 23,890,015 & No & 16,103,604 & \textcolor{gold}{\textbf{17}} & \textcolor{gold}{\textbf{28,547,274}} & \textcolor{gold}{\textbf{Yes}} & \textcolor{gold}{\textbf{2,285}}\\
+3 & 27,915,918 & No & 8,317,193 & 18 & 28,547,044 & No & 818\\
+4 & 29,990,532 & Yes & 8,317,193 & 19 & 28,547,170 & No & 663\\
+5 & 28,920,137 & Yes & 6,100,517 & 20 & 28,547,235 & No & 537\\
+6 & 28,361,924 & No & 2,074,614 & 21 & 28,547,271 & No & 472\\
+7 & 28,653,355 & Yes & 1,004,219 & 22 & 28,547,463 & No & 247\\
+8 & 28,503,962 & No & 558,213 & 23 & 28,547,588 & No & 119\\
+9 & 28,581,334 & Yes & 291,431 & 24 & 28,547,652 & Yes & 64\\
+10 & 28,541,081 & No & 149,393 & 25 & 28,547,620 & Yes & 32\\
+11 & 28,562,024 & Yes & 77,372 & 26 & 28,547,604 & No & 16\\
+12 & 28,551,117 & Yes & 58,062 & 27 & 28,547,612 & No & 8\\
+13 & 28,545,422 & No & 20,943 & 28 & 28,547,616 & Yes & 4\\
+14 & 28,548,449 & Yes & 10,036 & 29 & 28,547,614 & Yes & 2\\
+15 & 28,546,889 & No & 5,695 & 30 & 28,547,613 & Yes & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{When does the lie become visible?}
+At step 17 the player says yes to $x\le 28{,}547{,}274$. The true number is larger.
+The strategy keeps it in play because it agreed with all sixteen earlier answers.
+
+At step 22 the player says no to $x\le 28{,}547{,}463$. The two answers cannot
+both be true. Exactly one must be false. Only two groups survive:
+\[
+\underbrace{28{,}547{,}272\ \text{through}\ 28{,}547{,}274}_{3\ \text{numbers, lie at step 22}}
+\qquad
+\underbrace{28{,}547{,}464\ \text{through}\ 28{,}547{,}707}_{244\ \text{numbers, lie at step 17}}.
+\]
+Step 23 eliminates the smaller group. The lie is now known, though 119 numbers
+remain. Seven truthful comparisons suffice because $119\le 2^7$.
+
+\boxnote{\textbf{The answer is 28,547,613. The lie was at step 17.}
+The final yes separates 28,547,613 from 28,547,614. To replay this game, run
+\code{python3 play.py 30} and enter the replies above. Puck numbers its candidates
+from zero, so the same answers there give 28,547,612.}
+
+\sub{Sources}
+{\small
+[1] M. Tikhomirov. \href{https://oeis.org/A325908}{OEIS A325908}, 8 September 2019. \href{https://oeis.org/A325908/b325908.txt}{Index and term data}.\par
+[2] A. Pelc. \href{https://doi.org/10.1016/S0304-3975(01)00303-6}{Searching games with errors---fifty years of coping with liars}. \emph{Theoretical Computer Science} 270 (2002), 71--109, especially \S 3.2.1 on comparison questions.\par
+[3] DRX-000116. \emph{An unreliable sensor can still read a long word} Research record, THREE-34--38. The companion directory includes the finite proof tables, generator and checkers.}
+\end{document}

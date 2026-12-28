@@ -1,0 +1,1090 @@
+{
+  "entries": [
+    {
+      "heading": "# Run 110 · Volume III computation",
+      "line": 1
+    },
+    {
+      "heading": "## FOUR",
+      "line": 5
+    },
+    {
+      "heading": "**F110-47 | Eleven probes with three weights**  ",
+      "line": 7
+    },
+    {
+      "heading": "**F110-48 | Native three-value recovery**  ",
+      "line": 12
+    },
+    {
+      "heading": "**F110-46 | Local positive products at optimal length**  ",
+      "line": 17
+    },
+    {
+      "heading": "**F110-49 | Two weights cost more**  ",
+      "line": 22
+    },
+    {
+      "heading": "**F110-54 | Fifteen binary readings suffice**  ",
+      "line": 27
+    },
+    {
+      "heading": "**F110-55 | Thirteen binary readings impossible**  ",
+      "line": 32
+    },
+    {
+      "heading": "**F110-39 | 323-sign damaged gateway record**  ",
+      "line": 37
+    },
+    {
+      "heading": "**F110-37 | Rolling search without product enumeration**  ",
+      "line": 42
+    },
+    {
+      "heading": "**F110-31 | Adaptive supplement reduces to translated parity search**  ",
+      "line": 47
+    },
+    {
+      "heading": "**F110-44 | Positive full recovery at the dimension bound**  ",
+      "line": 52
+    },
+    {
+      "heading": "**F110-45 | Full native repair including invisible modular errors**  ",
+      "line": 57
+    },
+    {
+      "heading": "**F110-40 | Two integer diagnostics without the long syndrome**  ",
+      "line": 62
+    },
+    {
+      "heading": "**F110-33 | Counting bound plus one**  ",
+      "line": 67
+    },
+    {
+      "heading": "**F110-36 | Linear-work parity selection**  ",
+      "line": 72
+    },
+    {
+      "heading": "**F110-34 | A shifted reference saves one trial**  ",
+      "line": 77
+    },
+    {
+      "heading": "**F110-30 | Exact arbitrary-length single-error supplement**  ",
+      "line": 82
+    },
+    {
+      "heading": "**F110-42 | Positive weighted protection of the cache**  ",
+      "line": 87
+    },
+    {
+      "heading": "**F110-27 | Exact joint single-error criterion**  ",
+      "line": 92
+    },
+    {
+      "heading": "**F110-28 | Sharp reversal frontier and searches**  ",
+      "line": 97
+    },
+    {
+      "heading": "**F110-32 | Least usable adaptive radius**  ",
+      "line": 102
+    },
+    {
+      "heading": "**F110-26 | Both lists vulnerable**  ",
+      "line": 107
+    },
+    {
+      "heading": "**F110-21 | Sharp distance at every reversal radius**  ",
+      "line": 112
+    },
+    {
+      "heading": "**F110-23 | Minimum fault-preserving schedule**  ",
+      "line": 117
+    },
+    {
+      "heading": "**F110-24 | Disjoint votes**  ",
+      "line": 122
+    },
+    {
+      "heading": "**F110-17 | Pointwise additive schedule compiler**  ",
+      "line": 127
+    },
+    {
+      "heading": "**F110-19 | Native schedule polynomial on 161 vertices**  ",
+      "line": 132
+    },
+    {
+      "heading": "**F110-20 | Cartesian distance composition**  ",
+      "line": 137
+    },
+    {
+      "heading": "**F110-11 | Joint optimum on arbitrary graphs**  ",
+      "line": 142
+    },
+    {
+      "heading": "**F110-15 | Clique radius and optimal schedule**  ",
+      "line": 147
+    },
+    {
+      "heading": "**F110-12 | Cactus radius**  ",
+      "line": 152
+    },
+    {
+      "heading": "**F110-13 | Saturated pair correction and full distance**  ",
+      "line": 157
+    },
+    {
+      "heading": "**F110-9 | Sharp fault tolerance for irregular probes**  ",
+      "line": 162
+    },
+    {
+      "heading": "**F110-7 | Sharp radius and read count**  ",
+      "line": 167
+    },
+    {
+      "heading": "**F110-5 | Exact repair after graph change**  ",
+      "line": 172
+    },
+    {
+      "heading": "**F110-1 | Shortest distinguishing continuation**  ",
+      "line": 177
+    },
+    {
+      "heading": "**F110-4 | Streaming gateway update**  ",
+      "line": 182
+    },
+    {
+      "heading": "**F110-51 | Sign subspace compiler**  ",
+      "line": 187
+    },
+    {
+      "heading": "**F110-54a | Fourteen remains undecided**  ",
+      "line": 192
+    },
+    {
+      "heading": "**F110-50 | Twelve-probe obstruction**  ",
+      "line": 197
+    },
+    {
+      "heading": "**F110-52 | Ordinary grid obstruction**  ",
+      "line": 202
+    },
+    {
+      "heading": "**F110-53c | Sixteen binary probes**  ",
+      "line": 207
+    },
+    {
+      "heading": "**F110-33a | Remaining depth gap**  ",
+      "line": 212
+    },
+    {
+      "heading": "**F110-41 | Compact diagnostic trials**  ",
+      "line": 217
+    },
+    {
+      "heading": "**F110-43 | Native two-total repair**  ",
+      "line": 222
+    },
+    {
+      "heading": "**F110-38 | Rolling trial and precision of split budget**  ",
+      "line": 227
+    },
+    {
+      "heading": "**F110-35 | Complete adaptive handoff**  ",
+      "line": 232
+    },
+    {
+      "heading": "**F110-29 | Joint syndrome exercise**  ",
+      "line": 237
+    },
+    {
+      "heading": "**F110-25 | Seven signs and 800 damaged records**  ",
+      "line": 242
+    },
+    {
+      "heading": "**F110-22 | Radius prefixes on actual counts**  ",
+      "line": 247
+    },
+    {
+      "heading": "**F110-18 | Mixed pivot checks**  ",
+      "line": 252
+    },
+    {
+      "heading": "**F110-16 | Reference reduction and scale correction**  ",
+      "line": 257
+    },
+    {
+      "heading": "**F110-14 | Cactus elimination check**  ",
+      "line": 262
+    },
+    {
+      "heading": "**F110-10 | Repair at the last guaranteed step**  ",
+      "line": 267
+    },
+    {
+      "heading": "**F110-8 | Complete recovery on two sizes**  ",
+      "line": 272
+    },
+    {
+      "heading": "**F110-6 | Pin after equality**  ",
+      "line": 277
+    },
+    {
+      "heading": "**F110-2 | A hidden triple**  ",
+      "line": 282
+    },
+    {
+      "heading": "**F110-53a | Restricted construction misses**  ",
+      "line": 287
+    },
+    {
+      "heading": "**F110-53b | Intermediate binary passes and failed pruning**  ",
+      "line": 292
+    },
+    {
+      "heading": "**F110-55a | Complementary-pair order corrected**  ",
+      "line": 297
+    },
+    {
+      "heading": "**F110-3 | Interface corrections**  ",
+      "line": 302
+    },
+    {
+      "heading": "**F110-53d | Extra thirteenth row**  ",
+      "line": 307
+    },
+    {
+      "heading": "**F110-53e | Changing only K4 signs**  ",
+      "line": 312
+    },
+    {
+      "heading": "**F110-53f | Filtered direction trials**  ",
+      "line": 317
+    },
+    {
+      "heading": "**F110-53g | Axis orientation trials**  ",
+      "line": 322
+    },
+    {
+      "heading": "**F110-53h | First mixed-weight pass**  ",
+      "line": 327
+    },
+    {
+      "heading": "**F110-53i | Column collision diagnostic**  ",
+      "line": 332
+    },
+    {
+      "heading": "**F110-53j | Triangle-grid modifications**  ",
+      "line": 337
+    },
+    {
+      "heading": "**F110-53k | Deletion with one modifier change**  ",
+      "line": 342
+    },
+    {
+      "heading": "**F110-53l | Two-coordinate projection heuristic**  ",
+      "line": 347
+    },
+    {
+      "heading": "**F110-54b | Random modifier triples**  ",
+      "line": 352
+    },
+    {
+      "heading": "**F110-54c | First sign-subspace filters**  ",
+      "line": 357
+    },
+    {
+      "heading": "**F110-54d | Larger fourteen-row searches**  ",
+      "line": 362
+    },
+    {
+      "heading": "## ONE",
+      "line": 367
+    },
+    {
+      "heading": "**ONE-28 | Optimal Fibonacci register**  ",
+      "line": 369
+    },
+    {
+      "heading": "**ONE-27 | Exact sign compatibility**  ",
+      "line": 374
+    },
+    {
+      "heading": "**ONE-26 | Factor the hidden diagonal**  ",
+      "line": 379
+    },
+    {
+      "heading": "**ONE-71 | Read JOINT observations directly**  ",
+      "line": 384
+    },
+    {
+      "heading": "**ONE-42 | Barrier ambiguity has a turning point**  ",
+      "line": 389
+    },
+    {
+      "heading": "**ONE-46 | One decay rate**  ",
+      "line": 394
+    },
+    {
+      "heading": "**ONE-48 | Two products bridge missing samples**  ",
+      "line": 399
+    },
+    {
+      "heading": "**ONE-49 | Exact memory reset**  ",
+      "line": 404
+    },
+    {
+      "heading": "**ONE-54 | One terminal count recovers length and direction totals**  ",
+      "line": 409
+    },
+    {
+      "heading": "**ONE-56 | Compile the direction register into coordinate populations**  ",
+      "line": 414
+    },
+    {
+      "heading": "**ONE-40 | Linear compression impossible**  ",
+      "line": 419
+    },
+    {
+      "heading": "**ONE-41 | Optimal noisy direction channel**  ",
+      "line": 424
+    },
+    {
+      "heading": "**ONE-17 | Earliest reliable decision**  ",
+      "line": 429
+    },
+    {
+      "heading": "**ONE-18 | Simultaneous denominator and slot lower bounds**  ",
+      "line": 434
+    },
+    {
+      "heading": "**ONE-19 | Fastest coefficient classification**  ",
+      "line": 439
+    },
+    {
+      "heading": "**ONE-22 | Sharp signed Write recorder**  ",
+      "line": 444
+    },
+    {
+      "heading": "**ONE-23 | Read, repair, execute**  ",
+      "line": 449
+    },
+    {
+      "heading": "**ONE-37 | Exact barrier message compiler**  ",
+      "line": 454
+    },
+    {
+      "heading": "**ONE-34 | Maximum plus one flag**  ",
+      "line": 459
+    },
+    {
+      "heading": "**ONE-52 | Sharp phase saturation**  ",
+      "line": 464
+    },
+    {
+      "heading": "**ONE-45 | All-length exact recurrences**  ",
+      "line": 469
+    },
+    {
+      "heading": "**ONE-43 | Locking mechanism**  ",
+      "line": 474
+    },
+    {
+      "heading": "**ONE-31 | Cost law for missing signs**  ",
+      "line": 479
+    },
+    {
+      "heading": "**ONE-29 | Greedy recovery**  ",
+      "line": 484
+    },
+    {
+      "heading": "**ONE-30 | Eight programs to one native barrier**  ",
+      "line": 489
+    },
+    {
+      "heading": "**ONE-57 | Three answers in one native execution**  ",
+      "line": 494
+    },
+    {
+      "heading": "**ONE-51 | Two saturation lengths and sharp contrast rate**  ",
+      "line": 499
+    },
+    {
+      "heading": "**ONE-03 | Closed marker implements polynomial encoding**  ",
+      "line": 504
+    },
+    {
+      "heading": "**ONE-04 | Sharp five-slot single-error capacity**  ",
+      "line": 509
+    },
+    {
+      "heading": "**ONE-07 | Slot-optimal arbitrary-length protection**  ",
+      "line": 514
+    },
+    {
+      "heading": "**ONE-08 | Linear repair from missing moments**  ",
+      "line": 519
+    },
+    {
+      "heading": "**ONE-11 | First-return distance**  ",
+      "line": 524
+    },
+    {
+      "heading": "**ONE-12 | Optimal calibration denominator**  ",
+      "line": 529
+    },
+    {
+      "heading": "**ONE-13 | Four readings for continuing repair**  ",
+      "line": 534
+    },
+    {
+      "heading": "**ONE-14 | Sharp delay versus energy**  ",
+      "line": 539
+    },
+    {
+      "heading": "**ONE-20 | Seven native gains recover five writes**  ",
+      "line": 544
+    },
+    {
+      "heading": "**ONE-02 | Closed ternary marker**  ",
+      "line": 549
+    },
+    {
+      "heading": "**ONE-05 | Two exact protected examples**  ",
+      "line": 554
+    },
+    {
+      "heading": "**ONE-39 | Integer cover certificates**  ",
+      "line": 559
+    },
+    {
+      "heading": "**ONE-65 | Four-position population improvement**  ",
+      "line": 564
+    },
+    {
+      "heading": "**ONE-58 | Nonmonotone population gain**  ",
+      "line": 569
+    },
+    {
+      "heading": "**ONE-44 | Reduced state counts**  ",
+      "line": 574
+    },
+    {
+      "heading": "**ONE-55 | Unequal grouped choices**  ",
+      "line": 579
+    },
+    {
+      "heading": "**ONE-53 | Reverse one JOINT cell**  ",
+      "line": 584
+    },
+    {
+      "heading": "**ONE-50 | Balanced gap native replay**  ",
+      "line": 589
+    },
+    {
+      "heading": "**ONE-47 | Cross-peer phase calibration**  ",
+      "line": 594
+    },
+    {
+      "heading": "**ONE-32 | Full census and graph checks**  ",
+      "line": 599
+    },
+    {
+      "heading": "**ONE-35 | Three-barrier native example**  ",
+      "line": 604
+    },
+    {
+      "heading": "**ONE-59 | Small schedule optima**  ",
+      "line": 609
+    },
+    {
+      "heading": "**ONE-66 | Eight-Write integer certificates**  ",
+      "line": 614
+    },
+    {
+      "heading": "**ONE-21 | 343 altered readings repaired**  ",
+      "line": 619
+    },
+    {
+      "heading": "**ONE-24 | Two streams**  ",
+      "line": 624
+    },
+    {
+      "heading": "**ONE-09 | Long exact handoff**  ",
+      "line": 629
+    },
+    {
+      "heading": "**ONE-15 | 257 alterations repaired**  ",
+      "line": 634
+    },
+    {
+      "heading": "**ONE-67 | Eight-Write gap**  ",
+      "line": 639
+    },
+    {
+      "heading": "**ONE-73 | Direction-only continuation encoding**  ",
+      "line": 644
+    },
+    {
+      "heading": "**ONE-36 | Short recurrence fails**  ",
+      "line": 649
+    },
+    {
+      "heading": "**ONE-01 | Delay ambiguity**  ",
+      "line": 654
+    },
+    {
+      "heading": "**ONE-64 | Further population optimization**  ",
+      "line": 659
+    },
+    {
+      "heading": "**ONE-62 | New schedule fails for hidden start**  ",
+      "line": 664
+    },
+    {
+      "heading": "**ONE-25 | Sum before tagging loses labels**  ",
+      "line": 669
+    },
+    {
+      "heading": "**ONE-60 | Equal grouped choices collide**  ",
+      "line": 674
+    },
+    {
+      "heading": "**ONE-61 | Length collisions**  ",
+      "line": 679
+    },
+    {
+      "heading": "**ONE-16 | Larger denominator can lose distance**  ",
+      "line": 684
+    },
+    {
+      "heading": "**ONE-69 | Projected cover lift fails**  ",
+      "line": 689
+    },
+    {
+      "heading": "**ONE-68 | Complement pairing search**  ",
+      "line": 694
+    },
+    {
+      "heading": "**ONE-70 | Direct feasibility cutoffs**  ",
+      "line": 699
+    },
+    {
+      "heading": "**ONE-38 | Search cutoffs and recovery**  ",
+      "line": 704
+    },
+    {
+      "heading": "**ONE-63 | Pruning error superseded**  ",
+      "line": 709
+    },
+    {
+      "heading": "**ONE-06 | Column overflow bug**  ",
+      "line": 714
+    },
+    {
+      "heading": "**ONE-10 | Display truncation**  ",
+      "line": 719
+    },
+    {
+      "heading": "**ONE-33 | Unavailable graph import**  ",
+      "line": 724
+    },
+    {
+      "heading": "**ONE-72 | Capability launcher and run receipts**  ",
+      "line": 729
+    },
+    {
+      "heading": "## THREE",
+      "line": 734
+    },
+    {
+      "heading": "**THREE-40 | Recovery without reset**  ",
+      "line": 736
+    },
+    {
+      "heading": "**THREE-41 | Sharp stopping times**  ",
+      "line": 741
+    },
+    {
+      "heading": "**THREE-42 | Optimal single-bit repair**  ",
+      "line": 746
+    },
+    {
+      "heading": "**THREE-45 | One bit through twelve opposite pairs**  ",
+      "line": 751
+    },
+    {
+      "heading": "**THREE-46 | Eleven-step obstruction**  ",
+      "line": 756
+    },
+    {
+      "heading": "**THREE-19 | Optimal bounded scalar coefficients**  ",
+      "line": 761
+    },
+    {
+      "heading": "**THREE-35 | Sharp repair with unequal sweep weights**  ",
+      "line": 766
+    },
+    {
+      "heading": "**THREE-36 | Moment-assisted native prefix recovery**  ",
+      "line": 771
+    },
+    {
+      "heading": "**THREE-28 | Native kernel extension**  ",
+      "line": 776
+    },
+    {
+      "heading": "**THREE-26 | Exact capacity by polynomial divisibility**  ",
+      "line": 781
+    },
+    {
+      "heading": "**THREE-27 | Sparse inverse by directed prefix sums**  ",
+      "line": 786
+    },
+    {
+      "heading": "**THREE-30 | Graph-based choice of bins**  ",
+      "line": 791
+    },
+    {
+      "heading": "**THREE-31 | Optimal credit for stored moments**  ",
+      "line": 796
+    },
+    {
+      "heading": "**THREE-39 | Exact precision loss from powers**  ",
+      "line": 801
+    },
+    {
+      "heading": "**THREE-24 | An error anywhere in the record**  ",
+      "line": 806
+    },
+    {
+      "heading": "**THREE-22 | Direct repair**  ",
+      "line": 811
+    },
+    {
+      "heading": "**THREE-34 | Two erroneous histograms among eight**  ",
+      "line": 816
+    },
+    {
+      "heading": "**THREE-4 | Exact decay along multiples of three**  ",
+      "line": 821
+    },
+    {
+      "heading": "**THREE-5 | Universal period and surviving overlap**  ",
+      "line": 826
+    },
+    {
+      "heading": "**THREE-7 | Three possible decay rates**  ",
+      "line": 831
+    },
+    {
+      "heading": "**THREE-48 | Remaining one-bit interval**  ",
+      "line": 836
+    },
+    {
+      "heading": "**THREE-3 | Cubic decision rule**  ",
+      "line": 841
+    },
+    {
+      "heading": "**THREE-2 | Batch resonance**  ",
+      "line": 846
+    },
+    {
+      "heading": "**THREE-1 | Blind pair readout**  ",
+      "line": 851
+    },
+    {
+      "heading": "**THREE-13 | Adaptive scalar receiver**  ",
+      "line": 856
+    },
+    {
+      "heading": "**THREE-14 | Decode summed histogram**  ",
+      "line": 861
+    },
+    {
+      "heading": "**THREE-18 | Sharp collision threshold for intact decks**  ",
+      "line": 866
+    },
+    {
+      "heading": "**THREE-17 | Three-erasure threshold**  ",
+      "line": 871
+    },
+    {
+      "heading": "**THREE-20 | Exact first three-card loss**  ",
+      "line": 876
+    },
+    {
+      "heading": "**THREE-23 | Removing the baseline**  ",
+      "line": 881
+    },
+    {
+      "heading": "**THREE-25 | Optimum for four or more axes**  ",
+      "line": 886
+    },
+    {
+      "heading": "**THREE-29 | Minimum bin budget under unequal costs**  ",
+      "line": 891
+    },
+    {
+      "heading": "**THREE-33 | Equal sweep error locator**  ",
+      "line": 896
+    },
+    {
+      "heading": "**THREE-38 | Binomial moments preserve trits**  ",
+      "line": 901
+    },
+    {
+      "heading": "**THREE-8 | Attainment and crossover**  ",
+      "line": 906
+    },
+    {
+      "heading": "**THREE-6 | Index census**  ",
+      "line": 911
+    },
+    {
+      "heading": "**THREE-9 | Separate gains without synchronization**  ",
+      "line": 916
+    },
+    {
+      "heading": "**THREE-10 | Fixed rational gain collision**  ",
+      "line": 921
+    },
+    {
+      "heading": "**THREE-12 | Real gain certificate**  ",
+      "line": 926
+    },
+    {
+      "heading": "**THREE-15 | 35,013 exact round trips**  ",
+      "line": 931
+    },
+    {
+      "heading": "**THREE-16 | Self-repairing sweeps**  ",
+      "line": 936
+    },
+    {
+      "heading": "**THREE-21 | Sharp repair extremes**  ",
+      "line": 941
+    },
+    {
+      "heading": "**THREE-36a | Unique candidate rejected**  ",
+      "line": 946
+    },
+    {
+      "heading": "**THREE-34a | Coefficient redundancy**  ",
+      "line": 951
+    },
+    {
+      "heading": "**THREE-37 | Precision of the sweep inverse**  ",
+      "line": 956
+    },
+    {
+      "heading": "**THREE-43 | Higher-dimensional fault tags**  ",
+      "line": 961
+    },
+    {
+      "heading": "**THREE-44 | Finite tag check**  ",
+      "line": 966
+    },
+    {
+      "heading": "**THREE-11 | Failed lower ratio bound**  ",
+      "line": 971
+    },
+    {
+      "heading": "**THREE-32a | Projected-moment omission**  ",
+      "line": 976
+    },
+    {
+      "heading": "**THREE-32b | Last-step interpolation fault**  ",
+      "line": 981
+    },
+    {
+      "heading": "**THREE-40a | Residual count fault**  ",
+      "line": 986
+    },
+    {
+      "heading": "**THREE-47a | Additive tag diagnostics**  ",
+      "line": 991
+    },
+    {
+      "heading": "**THREE-47c | Signed relations**  ",
+      "line": 996
+    },
+    {
+      "heading": "**THREE-0 | Finite domain correction**  ",
+      "line": 1001
+    },
+    {
+      "heading": "**THREE-44a | Off-by-one indicator**  ",
+      "line": 1006
+    },
+    {
+      "heading": "**THREE-44b | Incorrect target in check**  ",
+      "line": 1011
+    },
+    {
+      "heading": "**THREE-47b | Sign lift correction**  ",
+      "line": 1016
+    },
+    {
+      "heading": "**THREE-0b | Menu path**  ",
+      "line": 1021
+    },
+    {
+      "heading": "**THREE-0c | Native JSON footer**  ",
+      "line": 1026
+    },
+    {
+      "heading": "**THREE-47d | Finite level windows**  ",
+      "line": 1031
+    },
+    {
+      "heading": "**THREE-47e | Four-label dependence diagnostic**  ",
+      "line": 1036
+    },
+    {
+      "heading": "## TWO",
+      "line": 1041
+    },
+    {
+      "heading": "**TWO-46 | Exact adaptive law without samples**  ",
+      "line": 1043
+    },
+    {
+      "heading": "**TWO-38 | Bounded ambiguity for unbounded signed words**  ",
+      "line": 1048
+    },
+    {
+      "heading": "**TWO-43 | Adaptive repair attaining both bounds**  ",
+      "line": 1053
+    },
+    {
+      "heading": "**TWO-52 | Streaming the original receiver**  ",
+      "line": 1058
+    },
+    {
+      "heading": "**TWO-3 | Exact continuation equivalence**  ",
+      "line": 1063
+    },
+    {
+      "heading": "**TWO-11 | Exact robust readout cost**  ",
+      "line": 1068
+    },
+    {
+      "heading": "**TWO-22 | Universal parity walks**  ",
+      "line": 1073
+    },
+    {
+      "heading": "**TWO-30 | Exact large-error law**  ",
+      "line": 1078
+    },
+    {
+      "heading": "**TWO-53 | Adaptive costs within one trial**  ",
+      "line": 1083
+    },
+    {
+      "heading": "**TWO-41 | Optimal fixed supplemental repair**  ",
+      "line": 1088
+    },
+    {
+      "heading": "**TWO-42 | Adaptive adversary**  ",
+      "line": 1093
+    },
+    {
+      "heading": "**TWO-47 | The two-error prefix bound**  ",
+      "line": 1098
+    },
+    {
+      "heading": "**TWO-48 | Feedback construction**  ",
+      "line": 1103
+    },
+    {
+      "heading": "**TWO-1 | Reflection inverse**  ",
+      "line": 1108
+    },
+    {
+      "heading": "**TWO-4 | Minimal register and query counts**  ",
+      "line": 1113
+    },
+    {
+      "heading": "**TWO-8 | Optimal adaptive readout**  ",
+      "line": 1118
+    },
+    {
+      "heading": "**TWO-9 | Optimal fixed readout**  ",
+      "line": 1123
+    },
+    {
+      "heading": "**TWO-17 | One error, exactly 34 adaptive trials**  ",
+      "line": 1128
+    },
+    {
+      "heading": "**TWO-18 | Dimension law**  ",
+      "line": 1133
+    },
+    {
+      "heading": "**TWO-24 | Nonlinear optimum and strict linear cost**  ",
+      "line": 1138
+    },
+    {
+      "heading": "**TWO-29 | Nonlinear layer compiler**  ",
+      "line": 1143
+    },
+    {
+      "heading": "**TWO-39 | Clean supplemental trials**  ",
+      "line": 1148
+    },
+    {
+      "heading": "**TWO-40 | Native full-frame calibration**  ",
+      "line": 1153
+    },
+    {
+      "heading": "**TWO-51 | End-to-end physical replay**  ",
+      "line": 1158
+    },
+    {
+      "heading": "**TWO-15 | Protected hidden-site native read**  ",
+      "line": 1163
+    },
+    {
+      "heading": "**TWO-20 | Physically realizable shortened Hamming checks**  ",
+      "line": 1168
+    },
+    {
+      "heading": "**TWO-12 | All 15 parity checks in seven Writes**  ",
+      "line": 1173
+    },
+    {
+      "heading": "**TWO-25 | Physical quadratic code**  ",
+      "line": 1178
+    },
+    {
+      "heading": "**TWO-31 | Six-leaf protected native prefix**  ",
+      "line": 1183
+    },
+    {
+      "heading": "**TWO-6 | Fixed minimum start**  ",
+      "line": 1188
+    },
+    {
+      "heading": "**TWO-2 | Reversed barrier ranking**  ",
+      "line": 1193
+    },
+    {
+      "heading": "**TWO-5 | Suffix census**  ",
+      "line": 1198
+    },
+    {
+      "heading": "**TWO-13 | Nineteen-column replacement**  ",
+      "line": 1203
+    },
+    {
+      "heading": "**TWO-19 | Adaptive split by reference motion**  ",
+      "line": 1208
+    },
+    {
+      "heading": "**TWO-23 | Complete small parity census**  ",
+      "line": 1213
+    },
+    {
+      "heading": "**TWO-32 | Direct 4096-word census**  ",
+      "line": 1218
+    },
+    {
+      "heading": "**TWO-35 | Nine Writes per layer**  ",
+      "line": 1223
+    },
+    {
+      "heading": "**TWO-36 | Eight-step exclusion**  ",
+      "line": 1228
+    },
+    {
+      "heading": "**TWO-49 | Three-error cost bug corrected**  ",
+      "line": 1233
+    },
+    {
+      "heading": "**TWO-50 | Sampled feedback branches**  ",
+      "line": 1238
+    },
+    {
+      "heading": "**TWO-54 | Wider-star boundary cases**  ",
+      "line": 1243
+    },
+    {
+      "heading": "**TWO-55 | Sampled receiver replay**  ",
+      "line": 1248
+    },
+    {
+      "heading": "**TWO-60 | Three classes among 2^512 words**  ",
+      "line": 1253
+    },
+    {
+      "heading": "**TWO-56 | Independent frame and register comparison**  ",
+      "line": 1258
+    },
+    {
+      "heading": "**TWO-7 | Prior peak partitions**  ",
+      "line": 1263
+    },
+    {
+      "heading": "**TWO-10 | Ordinary binary strips fail**  ",
+      "line": 1268
+    },
+    {
+      "heading": "**TWO-14 | Gray path diagnostic**  ",
+      "line": 1273
+    },
+    {
+      "heading": "**TWO-27 | Triple repair**  ",
+      "line": 1278
+    },
+    {
+      "heading": "**TWO-28 | Directed test insufficient for the stronger loop condition**  ",
+      "line": 1283
+    },
+    {
+      "heading": "**TWO-34 | Six-bit layer option**  ",
+      "line": 1288
+    },
+    {
+      "heading": "**TWO-37 | Seven-step obstruction**  ",
+      "line": 1293
+    },
+    {
+      "heading": "**TWO-44 | Layer search attempts**  ",
+      "line": 1298
+    },
+    {
+      "heading": "**TWO-45 | Adaptive finite diagnostics**  ",
+      "line": 1303
+    },
+    {
+      "heading": "**TWO-16 | Large return pointer**  ",
+      "line": 1308
+    },
+    {
+      "heading": "**TWO-21 | Limitation of the first labeling for independent blocks**  ",
+      "line": 1313
+    },
+    {
+      "heading": "**TWO-26 | Unit-only search**  ",
+      "line": 1318
+    },
+    {
+      "heading": "**TWO-33 | Dot product input correction**  ",
+      "line": 1323
+    },
+    {
+      "heading": "**TWO-59 | Unrestricted suffix length**  ",
+      "line": 1328
+    },
+    {
+      "heading": "**TWO-57 | Execution route and provenance**  ",
+      "line": 1333
+    },
+    {
+      "heading": "**TWO-58 | Inventory check corrected**  ",
+      "line": 1338
+    }
+  ],
+  "id": "DRX-000110",
+  "source": "RESULTS_INDEX.md"
+}

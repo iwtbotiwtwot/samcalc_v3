@@ -1,0 +1,79 @@
+# Duck experiments | Duck Essentials 0.4.0 • SAMcalc 3.1
+
+Use these commands at the Duck prompt. Each line is a separate experiment. Supply space-separated inputs, literal vertical bars between groups and semicolons between matrix rows or replies. Indices start at zero. No Python or shell commands. Use a single line under 700 characters. Paste one command at a time. Lab results have their own receipts and leave the last scalar available to ans. Long results display a preview. Ask me to run `export full` for the complete session data, including the full histograms. Large square-root files stay separate.
+
+The lab uses exact integers or fractions where possible. For displayed interval experiments, digits sets display precision up to 100 places in the lab. Ordinary scalar expressions retain their own higher limits. Use up to 64 weights or list entries unless a smaller limit is stated. Use fractions such as 1/3 or finite decimals for rational inputs. Integer fields accept literals or simple powers such as 10^100 with base magnitude at most 100 and exponents 0–1000. Avoid expressions in lab fields.
+
+## Summation, polynomials and recurrences
+
+```text
+floorsum 1000 7 3 -2
+moment 100 7 3 -2 1 2
+multiply 1 -1 0 1 | 1 0 -1 1
+poly 1 -2 1 | 0 1/3 1 2
+recurrence 0 1 ; 1 1 | 0 1
+```
+
+- floorsum n m a b sums floor((a*x+b)/m) for integer x from 0 through n−1, m positive. For moment append i j to sum x^i times that floor raised to j, with nonnegative i+j at most six.
+- multiply takes two ascending integer coefficient lists, up to 128 per side. poly takes ascending rational coefficients and evaluation points, up to 64 per side. Check a product at x=1 using the two coefficient sums.
+- recurrence accepts a square rational matrix A up to 12 rows and a matching starting vector v. The weights express A^d v in terms of v through A^(d−1)v, oldest first. Verify by multiplying the last vector independently.
+
+## Measurements
+
+```text
+readings +0-+
+recover 4 1 1 | 30 999 -34 36
+recover 4 1 1 | 30 999 -34 ?
+spectrum 8
+bands 8 1/12 1/3 -1/9 1/9
+spectrum 96
+```
+
+- readings uses a highest-first balanced ternary word. In channel i, start at trit i, cycle through all positions, and negate trits originally to its right. Read the result as a balanced ternary integer. recover takes width (1–16), per-reading absolute tolerance and maximum number of misses, followed by readings in channel order. Use ? for an erasure. Start with one reading per trit. A witness is a best fit. Only a feasible count of one gives unique recovery. Histogram entry k counts words missing k non-erased bands.
+- spectrum n counts every word by misses for a fixed alternating pair of bands. Even n from 4 to 1024. bands n l1 h1 l2 h2 accepts a custom pair or just the first interval. Endpoints are fractions of 3^n rounded down and included. Start with the first band. Use n from 1 to 96, endpoints in [−1,1] with common denominator at most 36. Compare the two eight-place commands. The histogram must sum to 3^n.
+
+## Repeated walks and rare events
+
+```text
+walk 9 15 3
+walk 27 1000 4 0 1 2
+period 9 2
+risk 80
+probability 1/2 120
+poisson 2 0 1 3
+```
+
+- walk m count k repeats an equiprobable triple from site zero around a cyclic ring. Default jumps are 0 0 1. Append three integers to change them. Use powers of three up to 729 sites, count 1 through 10^100, and 1–64 low trits. The output gives reduced numerator residues modulo 3^k and a denominator 3^scale. Repeat the block the indicated number of times. Residues alone are not probabilities. period m k gives onset and period of those digits for the default triple.
+- probability p steps takes an initial probability and a string of up to 512 digits. Each digit combines three independent copies. 0 means all succeed, 1 means majority, 2 means any succeed. risk b starts at 1/2 and applies one majority, b any stages and b all stages, 0≤b≤256. Read each interval with its own exponent. Rounding may extend slightly past 1. The tiny positive complement can still be resolved.
+- poisson mean cuts returns strict probabilities P(X>k) for a Poisson count. Use a nonnegative rational mean up to 5000 and up to 32 integer thresholds from −1 to 5000. A lower endpoint of zero can mean insufficient precision.
+
+## Direction and representation
+
+```text
+phase 0 3 6
+angle 1 -1
+carry 1 0
+states
+trits 7 width 4
+decode 0+-+
+```
+
+- phase sums ninth roots exp(2πij/9) for each supplied integer j. Six exact basis coefficients decide zero. Change one index to disturb a cancellation. angle y x returns the principal angle in radians. The origin has no direction.
+- carry x y runs one low-first balanced digit pair through the built-in 3–4–5 rotation from zero carry. states counts reachable carries for that rotation.
+- trits N width W preserves leading zeros, W up to 4096. decode reads up to 128 balanced trits highest first. A word over +, 0, - is data only in commands that explicitly take a word.
+
+## Decisions and sampling
+
+```text
+split 1 2 3 4
+plan 2 | 1 2 3 4 5
+update 0 yes 1/5 | 1 1
+faults 3 0 | 0 no ; 1 yes
+roundingplan 1/3 3/2 7/6
+sample 1010 1 2 4
+```
+
+- split takes nonnegative candidate weights with a positive total. It suggests a nearly balanced cut. Yes means index less than or equal to cut. update takes a cut, yes/no and an independent flip probability, followed by prior weights. faults takes a candidate count up to 1000 and a maximum number of false replies, followed by cut-answer pairs. Compare the feasible set with the probabilistic model.
+- plan takes a round budget of 0–16 and up to 32 weights. It minimizes expected remaining list size under noiseless ordered decisions. Tree nodes [h,left,right] test index strictly below h. Leaves [i,j] denote indices i through j−1.
+- roundingplan takes rational nonnegative populations with integer total. Each block [a,b,allocation] applies for phases a through b−1. Weight each allocation by its duration to check the mean.
+- sample takes a circular binary word up to 256 digits and up to 32 sample sizes between one and the word length. It returns one-run count and mean-square and worst count errors over uniform systematic phases.
