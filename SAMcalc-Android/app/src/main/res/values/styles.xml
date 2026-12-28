@@ -1,4 +1,5 @@
 <resources>
+ <color name="lagoon">#006461</color>
  <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
   <item name="android:fontFamily">sans</item>
   <item name="android:colorAccent">#006C67</item>

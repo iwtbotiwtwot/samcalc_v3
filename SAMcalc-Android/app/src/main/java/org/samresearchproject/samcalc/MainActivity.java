@@ -58,7 +58,7 @@ public class MainActivity extends Activity {
         });
     }
     void share(String text){
-        clipboard.setPrimaryClip(ClipData.newPlainText("SAMcalc",text));
+        clipboard.setPrimaryClip(ClipData.newPlainText("Duck",text));
         if(android.os.Build.VERSION.SDK_INT<33)Toast.makeText(this,"Copied. Paste into your AI chat.",Toast.LENGTH_SHORT).show();
     }
     void guide(String kind){call("guide",this::share,kind);}
@@ -127,8 +127,10 @@ public class MainActivity extends Activity {
             v.setPadding(w.getSystemWindowInsetLeft(),w.getSystemWindowInsetTop(),w.getSystemWindowInsetRight(),w.getSystemWindowInsetBottom());return w;});
         page=new LinearLayout(this); page.setOrientation(LinearLayout.VERTICAL);
         page.setPadding(dp(15),dp(12),dp(15),dp(26)); scroll.addView(page);
-        label("SAMcalc",32).setTypeface(Typeface.DEFAULT_BOLD);
-        label("3.3   /   OFFLINE     •     Scientific & research",13).setTextColor(teal);
+        TextView title=label("Duck",32);title.setTypeface(Typeface.DEFAULT_BOLD);
+        android.graphics.drawable.Drawable icon=getDrawable(R.mipmap.duck);
+        icon.setBounds(0,0,dp(48),dp(48));title.setCompoundDrawables(icon,null,null,null);title.setCompoundDrawablePadding(dp(12));
+        label("SAMcalc 3.3   /   OFFLINE",13).setTextColor(teal);
         button(row(),"Guess my number",true,this::chooseGame);
         button(row(),"Copy complete guide for AI",true,()->guide("Complete"));
         LinearLayout guides=row();

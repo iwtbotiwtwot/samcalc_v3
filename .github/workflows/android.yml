@@ -1,4 +1,4 @@
-name: SAMcalc Android preview
+name: Duck Android preview
 on:
   push:
     branches: [android-preview]
@@ -30,6 +30,6 @@ jobs:
           gradle --no-daemon :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: SAMcalc-Android-preview
+          name: Duck-Android-preview
           path: SAMcalc-Android/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error

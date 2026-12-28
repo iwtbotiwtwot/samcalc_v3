@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
- <application android:allowBackup="false" android:label="SAMcalc" android:theme="@style/AppTheme"
+ <application android:allowBackup="false" android:label="Duck" android:icon="@mipmap/duck" android:roundIcon="@mipmap/duck" android:theme="@style/AppTheme"
      android:name="com.chaquo.python.android.PyApplication" android:usesCleartextTraffic="false">
   <activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden" android:windowSoftInputMode="adjustResize">
    <intent-filter>

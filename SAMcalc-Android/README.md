@@ -1,4 +1,4 @@
-# SAMcalc for Android · preview
+# Duck for Android · preview
 
 Open the calculator, type sqrt(2) and tap Calculate. Use Examples to try research commands. The included SAMcalc 3.3.0 engine runs locally. No account, model or network permission is needed.
 

@@ -7,7 +7,7 @@ import mathdesk
 import samcalc_v3_3 as sc
 
 PRECISIONS = (16, 32, 64, 128, 256)
-HEADER = f"""I use SAMcalc {sc.__version__} on Android. Help me investigate my question.
+HEADER = f"""I use Duck with SAMcalc {sc.__version__} on Android. Help me investigate my question.
 Ask what I want to explore if I haven't said. Give one small experiment and an independent check.
 Put 1 to 6 commands in one plain code block, one per line (200 characters maximum each).
 No prompts, comments, Python, links or shell commands. Explain assumptions outside the block.
@@ -115,7 +115,7 @@ def batch(text):
 def evaluate(text,digits):
     if digits not in PRECISIONS:raise ValueError('Unknown precision.')
     lines=batch(text).splitlines()
-    output=[f'SAMcalc {sc.__version__} · Android · local calculation']
+    output=[f'Duck · SAMcalc {sc.__version__} · Android · local calculation']
     for line in lines:
         key,args=prepare(line)
         output.append('\n'+line)
