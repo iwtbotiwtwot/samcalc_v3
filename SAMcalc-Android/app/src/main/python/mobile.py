@@ -143,3 +143,13 @@ def evaluate(text,digits):
     if len(receipt.encode())>65000:
         raise ValueError('Result too large to share. Use smaller inputs.')
     return receipt
+
+def game_intro(limit):
+    from one_lie import CAPACITY
+    return (f'Think of a whole number from 0 to {CAPACITY[limit]-1:,}. Keep it secret.\n\n'
+            f'I have up to {limit} questions. You may lie once or tell the truth throughout. '
+            'A repeated question can help detect a lie. Use Undo to fix a tap.')
+
+def game_screen(limit,answers):
+    from one_lie import screen
+    return screen(limit,answers)

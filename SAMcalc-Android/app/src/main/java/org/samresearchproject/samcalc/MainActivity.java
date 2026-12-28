@@ -62,7 +62,50 @@ public class MainActivity extends Activity {
         if(android.os.Build.VERSION.SDK_INT<33)Toast.makeText(this,"Copied. Paste into your AI chat.",Toast.LENGTH_SHORT).show();
     }
     void guide(String kind){call("guide",this::share,kind);}
+    void chooseGame(){
+        String[] levels=new String[28];
+        for(int i=0;i<28;i++)levels[i]=(i+3)+" questions";
+        new AlertDialog.Builder(this).setTitle("Guess my number")
+            .setSingleChoiceItems(levels,5,(dialog,i)->{dialog.dismiss();startGame(i+3);})
+            .setPositiveButton("Play 8",(d,i)->startGame(8)).setNegativeButton("Cancel",null).show();
+    }
+    void startGame(int limit){
+        call("game_intro",s->new AlertDialog.Builder(this).setTitle("Guess my number")
+            .setMessage(s).setPositiveButton("Ready",(d,i)->game(limit,""))
+            .setNeutralButton("Change level",(d,i)->chooseGame())
+            .setNegativeButton("Cancel",null).show(),limit);
+    }
+    void game(int limit,String answers){
+        call("game_screen",s->{
+            LinearLayout panel=new LinearLayout(this);
+            panel.setOrientation(LinearLayout.VERTICAL);
+            panel.setPadding(dp(16),dp(12),dp(16),dp(16));
+            TextView prompt=new TextView(this);
+            prompt.setText(s);prompt.setTextColor(ink);prompt.setTextSize(20);
+            prompt.setPadding(dp(5),dp(4),dp(5),dp(20));panel.addView(prompt);
+            LinearLayout choices=new LinearLayout(this);panel.addView(choices);
+            LinearLayout controls=new LinearLayout(this);panel.addView(controls);
+            ScrollView view=new ScrollView(this);view.addView(panel);
+            AlertDialog dialog=new AlertDialog.Builder(this).setTitle("Guess my number").setView(view).create();
+            if(s.startsWith("Your number")){
+                button(choices,"Play again",true,()->{dialog.dismiss();startGame(limit);});
+                button(choices,"Levels",false,()->{dialog.dismiss();chooseGame();});
+            }else{
+                for(String reply:new String[]{"Yes","No"}){
+                    Button b=button(choices,reply,true,()->{dialog.dismiss();game(limit,answers+reply.charAt(0));});
+                    b.setTextSize(22);b.setMinimumHeight(dp(68));
+                }
+            }
+            if(!answers.isEmpty())button(controls,"Undo",false,()->{dialog.dismiss();game(limit,answers.substring(0,answers.length()-1));});
+            button(controls,"Close",false,dialog::dismiss);
+            dialog.setCanceledOnTouchOutside(false);dialog.show();
+        },limit,answers);
+    }
     void runCalc(){
+        String command=entry.getText().toString().trim();
+        if(command.matches("(?i)guess( +([3-9]|[12][0-9]|30))?")){
+            startGame(command.length()==5?8:Integer.parseInt(command.substring(5).trim()));return;
+        }
         reset(); output.setText("Calculating locally…");
         call("evaluate",s->{output.setText(s);copy.setEnabled(true);copy.setAlpha(1f);},entry.getText().toString(),digits);
     }
@@ -86,6 +129,7 @@ public class MainActivity extends Activity {
         page.setPadding(dp(15),dp(12),dp(15),dp(26)); scroll.addView(page);
         label("SAMcalc",32).setTypeface(Typeface.DEFAULT_BOLD);
         label("3.3   /   OFFLINE     •     Scientific & research",13).setTextColor(teal);
+        button(row(),"Guess my number",true,this::chooseGame);
         button(row(),"Copy complete guide for AI",true,()->guide("Complete"));
         LinearLayout guides=row();
         for(String k:new String[]{"Scientific","Research"})button(guides,k+" guide",false,()->guide(k));
