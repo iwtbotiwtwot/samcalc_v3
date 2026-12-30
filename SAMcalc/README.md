@@ -1,4 +1,39 @@
-# SAMcalc 3.2.0
+# SAMcalc 3.5.0 · Computing information
+
+Run `python3 -B demo_information.py` to see the same one-error strategy solve three different problems. Python 3.12 and the standard library suffice. Import `samcalc_v3_5` from this directory. The earlier calculator CLI remains available via `python3 -B samcalc.py --help`. The new research operations use the Python API. [Operation directory](API.md).
+
+## Ask only what you need to learn
+
+Suppose two hidden symbols x and y belong to an alphabet of size q. We can read x at cost one or y at cost two. We want their sum modulo q. One reply may be wrong. Column 2 holds the property we want and is unavailable as a probe.
+
+```python
+from itertools import product
+import samcalc_v3_5 as s
+q = 5
+reader = s.ProjectionRank([(x,y,(x+y)%q) for x,y in product(range(q), repeat=2)], q)
+r = reader.solve(probes=[0,1], targets=[2], costs=[1,2], expand=True)
+print(r['cost'], r['strategy'].replay([]))
+assert s.Strategy.loads(r['strategy'].dumps()).verify()
+```
+
+The answer costs seven in the worst case. Read y twice. If the replies disagree, a third y settles it and x needs one reading. If they agree, x can still require three readings. Try q = 2 or 3. The same abstract policy works for 4, 9 and 25 worlds.
+
+## Operations and boundaries
+
+- **ProjectionRank** checks every subset's projection count is a power of q within its dimension. Profile positions are column bit masks. DRX-000119 FOUR-042–045 supplies the planner and adapter. LM-06 proves transfer of attainable budgets. Costs are positive integers and probes repeat. The solver reports an impossible target with cost None. The default subset limit is 65,536. Cost minimization and expansion can both be exponential. Expansion makes a verified 3.4-compatible Strategy whose columns follow the supplied probe order. Verification checks attainability. The state count includes explored alternatives.
+- **ProjectionRank.graph(edges)** uses forest rank for edge ratios of unrestricted vertex labels in a common nontrivial finite group. Columns follow edge order. The graph oracle avoids explicit row enumeration. It returns an abstract one-error policy only.
+- **CompletionPrice.validate(rows).cost(faults)** checks width m ≥ 6, common alphabet size q ≥ 2 and unique extension on every m−3 columns, then counts distance-two neighbors. Unit-cost repeated probes and full row recovery only. The default enumeration limit is two million neighbor events. Direct CompletionPrice(m,J) assumes externally established inputs. This is the FOUR-073 analytic cost, with no multi-error policy expansion.
+- **quarter_schedule(n)** gives aligned and quarter-turn settings in turns. **quarter_matrix(n)** adds a normalization row. **quarter_recover(readings, scale=160)** takes exact rationals or ternary intervals in schedule order, returning solution balls for bin heights, gain and a nonnegativity diagnostic. Divide by n for bin masses. Include measurement uncertainty in the inputs. Grid.sufficient and Quarter.necessary concern exact probabilities. Dense reconstruction is cubic, while listing settings is linear. See DRX-000116 ONE-339.
+- **carry_observations()** extends carry_table with both sensor labels and the common-reading graph from 119 TWO. A move (x,y,p,q,mask) gives two trit-pair indices, successor states and shared sensors (1 first, 2 second, 3 both). An immediate match can lead to an incompatible successor.
+- **cactus_price(edges)** checks a connected simple cactus and prices five substitutions for independent cycle products, recovering all relative labels. THREE-015 gives the job formula. **CyclePhase.start(lengths,faults).plan()** searches abstract signed states after spanning reads, counting a bridge as length two. Add sum(length−1) to the remaining cost. The returned policy chooses a block and branches on ordinary, tie or debit. Use phase.replay([(block,event),...]) to update. Start again for a fresh trial. This layer assumes classified outcomes and valid independent blocks. It does not decode raw group labels. The general fault setting prices the specified signed game. Large instances can exhaust the state or recursion budget.
+- **event_partition(events, initial=(), scale=64)** sweeps (rational location, toggle label) events on the uniform unit interval, combining simultaneous changes by parity. It returns exact masses and an entropy enclosure in bits. Increase scale if a positive mass cannot be separated from zero. **jump_convolution(jumps,limit)** accumulates Möbius-weighted rational jumps exactly. Large common denominators can be expensive. Both derive from 119 ONE.
+- **lean_catalog(*terms)** searches the adjacent digest-checked snapshot of 273 declarations. Results include exact statements, axiom logs and source references. Check the formal hypotheses before use. The catalog does not certify Python implementations. Use the Lean Machine for new proofs.
+
+## Run checks
+
+From this directory run `python3 -B tests/test_v35.py`, `python3 -B tests/replay_rank.py` and `python3 -B samcalc.py --verify`. The comparison covers 636 cases with 515 transferable strategies. The catalog is a snapshot of the Lean Machine declarations through LM-RH-04. Duck Essentials retains its versioned UI engine.
+
+## Earlier release · SAMcalc 3.2.0
 
 SAMcalc computes bounds on numerical answers. It can also solve equations, work with matrices and recover signals from samples. The core uses the Python standard library. Tested on Python 3.12.3.
 
@@ -43,7 +78,7 @@ The output gives lower and upper endpoints and a shared decimal exponent. By def
 
 ## Python examples
 
-Import `samcalc_v3_2` explicitly when working alongside older installations. The local alias `samcalc.py` and companion Gaussian kernel both use this engine.
+Import `samcalc_v3_2` explicitly when working alongside older installations. Use the versioned 3.2 module to replay these examples.
 
 ```python
 from fractions import Fraction as Q

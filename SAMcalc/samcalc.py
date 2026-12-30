@@ -1,10 +1,10 @@
 """Short import and command name for the independent version 3 calculator."""
 if __package__:
-    from .samcalc_v3_2 import *
-    from .samcalc_v3_2 import __version__
+    from .samcalc_v3_5 import *
+    from .samcalc_v3_5 import __version__
 else:
-    from samcalc_v3_2 import *
-    from samcalc_v3_2 import __version__
+    from samcalc_v3_5 import *
+    from samcalc_v3_5 import __version__
 
 if __name__ == "__main__":
     raise SystemExit(main())

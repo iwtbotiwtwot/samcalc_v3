@@ -1,0 +1,147 @@
+# SAMcalc 3.5 · Python operations
+
+Source lines link to the standalone engine. The README gives domains and examples for the new operations.
+
+- [pow3](samcalc_v3_5.py#L43) · Cached exact power 3**k for k >= 0.
+- [floor_div](samcalc_v3_5.py#L54) · Exact floor(a / b) for b != 0.
+- [ceil_div](samcalc_v3_5.py#L63) · Exact ceil(a / b) for b != 0.
+- [isqrt_floor](samcalc_v3_5.py#L72) · See source.
+- [isqrt_ceil](samcalc_v3_5.py#L78) · See source.
+- [icbrt_floor](samcalc_v3_5.py#L87) · Exact integer floor(n**(1/3)) via Newton's method (zero floats).
+- [int_to_trits](samcalc_v3_5.py#L105) · Convert integer n to least-significant-first balanced trits in {-1, 0, 1}.
+- [trits_to_int](samcalc_v3_5.py#L122) · Convert least-significant-first balanced trits in {-1, 0, 1} to int.
+- [format_trits](samcalc_v3_5.py#L134) · Human-readable most-significant-first balanced ternary string using +, 0, -.
+- [parse_trits](samcalc_v3_5.py#L145) · Parse most-significant-first balanced ternary string (+, 0, -, or T for -1).
+- [TernaryBall](samcalc_v3_5.py#L160) · Certified outward-rounded interval [lo * 3^{-scale}, hi * 3^{-scale}].
+- [native_pi](samcalc_v3_5.py#L469) · Certified pi = 16*atan(1/5) - 4*atan(1/239) purely in integer arithmetic.
+- [native_ln2](samcalc_v3_5.py#L480) · Certified ln(2) = 2 * sum_{k>=0} 1/((2k+1) * 3^{2k+1}) purely in integer arithmetic.
+- [native_exp](samcalc_v3_5.py#L562) · Certified exp(x) for arbitrary TernaryBall x via monotonicity + fast reduction.
+- [native_log](samcalc_v3_5.py#L615) · Certified ln(x) for strictly positive TernaryBall x.
+- [native_sin_cos](samcalc_v3_5.py#L668) · Certified (sin(x), cos(x)) via quadrant reduction + 1-Lipschitz enclosure.
+- [native_sin](samcalc_v3_5.py#L707) · See source.
+- [native_cos](samcalc_v3_5.py#L711) · See source.
+- [GaussianInt](samcalc_v3_5.py#L716) · Exact Gaussian integer a + b*i in Z[i].
+- [bal3](samcalc_v3_5.py#L784) · Exact balanced ternary residue modulo 3 in {-1, 0, +1}.
+- [is_pure_3_5](samcalc_v3_5.py#L790) · Return True iff positive integer |n| = 3^a * 5^b (pure Z[i][1/3, 1/5] denominator).
+- [GaussianRational](samcalc_v3_5.py#L803) · Exact Gaussian rational a + b*i in Q(i) (Arithmetic V wave ring Z[i][1/3, 1/5]).
+- [w9_octave_gate](samcalc_v3_5.py#L911) · Exact Arithmetic V W9 opening gate (zero divisions, zero pi, zero floats):
+- [GaussianBall](samcalc_v3_5.py#L923) · Certified complex ball re + i*im over TernaryBall (zero floats).
+- [QuaternionBall](samcalc_v3_5.py#L988) · Certified quaternion q = w + x*i + y*j + z*k over TernaryBall (zero floats).
+- [balanced_product](samcalc_v3_5.py#L1032) · Order-preserving balanced binary-tree reduction for associative operations.
+- [native_simpson](samcalc_v3_5.py#L1049) · Pure-TernaryBall composite Simpson's rule over [a, b] (panels must be even).
+- [native_simpson_zones](samcalc_v3_5.py#L1068) · Multi-zone composite Simpson quadrature over contiguous rational intervals.
+- [LinearRecurrence](samcalc_v3_5.py#L1080) · Exact integer linear recurrence a_{k+r} = sum_{j=0}^{r-1} coeff[j] * a_{k+r-1-j}.
+- [F3i](samcalc_v3_5.py#L1115) · Strictly typed 9-element finite field F_3[i] (distinct from Base-54 wheel).
+- [Base54Wheel](samcalc_v3_5.py#L1163) · Exact cyclic group (Z/54Z)^x = <5> with 0..17 exponent indexing.
+- [OctahedronTile](samcalc_v3_5.py#L1251) · 8-bit settled face tile (W8) with exact octahedral rotations, invariants,
+- [WorkRegister](samcalc_v3_5.py#L1374) · Exact Eq. (4) integer work record, Eq. (7) lossless trit-word encoder/decoder,
+- [Ring3kRegister](samcalc_v3_5.py#L1457) · Arithmetic V 3-adic CRT Register Tower (Gear k >= 2):
+- [Ring3kBond](samcalc_v3_5.py#L1580) · Exact 2-tile (W9_L + W9_R = Theta_18) bidirectional bond stepper across the
+- [HeisenbergGate](samcalc_v3_5.py#L1700) · Exact mod-4 Heisenberg gate H(a, b, c) = K^c R^a D^b acting on C (+) C^8.
+- [ConjugateAccount](samcalc_v3_5.py#L1760) · Exact QP093A conjugate partition account (p, g) from Sections 4I, 4K, 4N.
+- [ReceiverState](samcalc_v3_5.py#L1835) · Complete discrete mechanical receiver state (Section 4J / 4O).
+- [ReciprocalClock](samcalc_v3_5.py#L1861) · Pure-native reciprocal receiver algebra (C4)-(C8) and certified TernaryBall
+- [sieve_primes](samcalc_v3_5.py#L1985) · Exact sieve of Eratosthenes returning all primes <= limit.
+- [sieve_mobius_omega](samcalc_v3_5.py#L1997) · Return (mu, omega) lists indexed 0..limit.
+- [build_block_pairing](samcalc_v3_5.py#L2019) · Build a prime pairing from 1-based block positions, e.g. [(1,2)] or [(1,3),(2,4)].
+- [PairedPrimeEngine](samcalc_v3_5.py#L2036) · Exact native prime-pairing engine (Sections 5-14):
+- [FactoredGaussianKernel](samcalc_v3_5.py#L2419) · Certified pure-integer TernaryBall evaluator for the normalized Rev. 6
+- [BallMatrix](samcalc_v3_5.py#L2481) · General dense linear algebra over certified TernaryBall (zero floats).
+- [find_root](samcalc_v3_5.py#L2708) · Bracket a zero of a continuous real function with an interval extension.
+- [recover_decays](samcalc_v3_5.py#L2771) · Recover a positive exponential mixture on a supplied exact rational grid.
+- [with_adaptive_scale](samcalc_v3_5.py#L2801) · Run a certified TernaryBall computation with automatic precision escalation.
+- [native_rk4_integrate](samcalc_v3_5.py#L2822) · Pure-native RK4 ODE integrator over TernaryBall (zero floats).
+- [hankel_scattering_hs_norm_sq](samcalc_v3_5.py#L2852) · Run 100 Section 5.2 (FOUR F15) certified Hankel Hilbert-Schmidt norm squared:
+- [ArithVBrickWall](samcalc_v3_5.py#L2886) · Pure-Algebraic Arithmetic V Wave-to-Ring Brick-Wall Engine over Z[i][1/3, 1/5]
+- [ReceiptLog](samcalc_v3_5.py#L3147) · Deterministic JSON receipt builder with SHA-256 checksums and zero-float attestation.
+- [ScaledTernaryBall](samcalc_v3_5.py#L3223) · An outward interval m * 3**e. The exponent is an independent integer.
+- [LogTernaryBall](samcalc_v3_5.py#L3350) · Signed nonzero quantity stored by sign and an interval for ln(abs(x)).
+- [scaled_exp](samcalc_v3_5.py#L3387) · See source.
+- [adaptive](samcalc_v3_5.py#L3391) · Rebuild inputs at each scale. Return (scale, result) only on success.
+- [native_expm1](samcalc_v3_5.py#L3422) · See source.
+- [native_log1p](samcalc_v3_5.py#L3426) · See source.
+- [native_cosm1](samcalc_v3_5.py#L3430) · See source.
+- [sqrt_difference](samcalc_v3_5.py#L3434) · sqrt(x)-sqrt(y), rationalized away from the double zero.
+- [compact_scale](samcalc_v3_5.py#L3454) · Remove the common power of three from all endpoints, with no rounding.
+- [balanced_sum](samcalc_v3_5.py#L3466) · See source.
+- [balanced_matrix_product](samcalc_v3_5.py#L3470) · See source.
+- [balanced_dot_product](samcalc_v3_5.py#L3481) · Accumulate endpoint products as integers, then round out once.
+- [convolve](samcalc_v3_5.py#L3533) · Ordinary polynomial product, coefficients in increasing degree order.
+- [polynomial_square](samcalc_v3_5.py#L3568) · See source.
+- [toeplitz_matvec](samcalc_v3_5.py#L3572) · First column and first row specify a rectangular Toeplitz matrix.
+- [hankel_matvec](samcalc_v3_5.py#L3580) · H[i,j] = moments[i+j]. No dense matrix is formed.
+- [circulant_matvec](samcalc_v3_5.py#L3588) · See source.
+- [walk_scale](samcalc_v3_5.py#L3608) · Minimum final ternary scale on a cyclic 3-power group with uniform triples.
+- [exact_walk](samcalc_v3_5.py#L3631) · Exact distribution from site zero. Verify the forecast on integer counts.
+- [ScaledGaussianBall](samcalc_v3_5.py#L3645) · Rectangular complex enclosure with independent component exponents.
+- [ScaledQuaternionBall](samcalc_v3_5.py#L3675) · Hamilton product with independent ternary component exponents.
+- [solve_system](samcalc_v3_5.py#L3698) · Interval contraction for a continuously differentiable square system.
+- [integrate](samcalc_v3_5.py#L3740) · Composite Simpson with supplied uniform bound on |f''''| over [a,b].
+- [balanced_series](samcalc_v3_5.py#L3753) · Enclose a sum with a supplied absolute bound on the omitted tail.
+- [balanced_polynomial](samcalc_v3_5.py#L3762) · Divide-and-conquer evaluation of coefficients in ascending order.
+- [evaluate](samcalc_v3_5.py#L3774) · Calculate a real expression with exact decimal parsing, without eval.
+- [run_verification](samcalc_v3_5.py#L3954) · See source.
+- [run_repl](samcalc_v3_5.py#L4301) · See source.
+- [main](samcalc_v3_5.py#L4423) · See source.
+- [compatible_words](samcalc_v3_5.py#L4481) · Signed cyclic channels in high-first order. None erases one channel.
+- [BandPlan](samcalc_v3_5.py#L4491) · Compile reusable paired scans for rational endpoints scaled by 3**n and floored.
+- [walk_digits](samcalc_v3_5.py#L4511) · THREE-64–66. Normalized numerator residues, in a repeated block.
+- [probability_pair](samcalc_v3_5.py#L4520) · Positive majority (1), all (0), any (2) recurrences for independent triples.
+- [floor_moments](samcalc_v3_5.py#L4538) · Sum x**i floor((ax+b)/m)**j over 0 <= x < n for i+j <= degree.
+- [floor_sum](samcalc_v3_5.py#L4585) · See source.
+- [PackedPolynomial](samcalc_v3_5.py#L4590) · See source.
+- [pack_polynomial](samcalc_v3_5.py#L4618) · See source.
+- [packed_product](samcalc_v3_5.py#L4630) · See source.
+- [recurrence_stream](samcalc_v3_5.py#L4640) · rule(n) gives (oldest-first integer weights, divisor) for output index n.
+- [polynomial_batch](samcalc_v3_5.py#L4660) · Ascending coefficients. Independent adaptive Horner enclosures per point.
+- [walk_summary](samcalc_v3_5.py#L4674) · THREE-02 per-level continuation invariant. None denotes a covered level.
+- [continuation_scale](samcalc_v3_5.py#L4689) · See source.
+- [carry_step](samcalc_v3_5.py#L4703) · One low-first Gaussian digit. Return next exact carry and emitted digit.
+- [carry_table](samcalc_v3_5.py#L4716) · Breadth-first states and transition indices in lexicographic trit-pair order.
+- [Phase9](samcalc_v3_5.py#L4736) · Q[z]/(z^6+z^3+1) in ascending powers of exp(2 pi i/9).
+- [native_atan2](samcalc_v3_5.py#L4803) · Enclose the principal angle for a rectangle excluding origin and branch cut.
+- [posterior_query](samcalc_v3_5.py#L4838) · Exact weighted median threshold over ordered hypotheses, ties to lower cut.
+- [decision_tree](samcalc_v3_5.py#L4853) · Minimum expected remaining list length under ordered, noiseless binary cuts.
+- [transfer_recurrence](samcalc_v3_5.py#L4875) · First exact Krylov dependence, with vectors proving the relation for all shifts.
+- [signed_readings](samcalc_v3_5.py#L4902) · High first. With more channels than trits, repeat and add auxiliary views.
+- [recover_word](samcalc_v3_5.py#L4923) · See source.
+- [poisson_tails](samcalc_v3_5.py#L4936) · P(X>k), sorted-cut reuse. Enclose at both endpoints by monotonicity.
+- [precision_report](samcalc_v3_5.py#L4959) · See source.
+- [export_record](samcalc_v3_5.py#L4967) · Lossless tagged JSON, hexadecimal integers avoid large decimal conversion limits.
+- [rounding_schedule](samcalc_v3_5.py#L4991) · Unbiased exact integer allocations via a shared rational offset.
+- [sampling_error](samcalc_v3_5.py#L5008) · All q phases, count ones on a systematic sample of m among q positions.
+- [update_threshold](samcalc_v3_5.py#L5025) · Independent symmetric response errors. Yes means index <= cut.
+- [bounded_replies](samcalc_v3_5.py#L5038) · Return all ordered indices compatible with at most budget false answers.
+- [alternating_counts](samcalc_v3_5.py#L5337) · See source.
+- [pulse_period](samcalc_v3_5.py#L5355) · See source.
+- [clock_rates](samcalc_v3_5.py#L5407) · ONE-339. Equal full-turn bins, fresh uniform phase. Output bin masses.
+- [jump_correlations](samcalc_v3_5.py#L5428) · FOUR-01. Recover circular first-difference correlations at lags 1..q//2.
+- [turn_probability](samcalc_v3_5.py#L5441) · TWO-142. Exact next reversal probability for iid continuous observations.
+- [turn_history](samcalc_v3_5.py#L5454) · Invert an exact probability up to global reversal. Limit counts comparisons.
+- [sensor_capacity](samcalc_v3_5.py#L5471) · THREE-177. Counts by integer drift radius. Seven sharp follow-ups, one lie.
+- [schedule_ambiguity](samcalc_v3_5.py#L5488) · TWO-11. Maximum compatible histories for the binary orientation schedule.
+- [one_lie_capacity](samcalc_v3_5.py#L5504) · THREE-114. Table lookup from compact.log, with depth 0 included.
+- [SearchLimit](samcalc_v3_5.py#L5519) · The work budget ran out. This makes no assertion about feasibility.
+- [ObservationPlan](samcalc_v3_5.py#L5523) · Finite deterministic sensor table, with a property per source.
+- [Strategy](samcalc_v3_5.py#L5895) · A checked, transferable decision DAG. Verification proves attainability.
+- [PersistenceBlock](samcalc_v3_5.py#L6079) · Fixed-cap binary persistence summary. Exact concatenation in original order.
+- [base54_differences](samcalc_v3_5.py#L6138) · Exact D_{2i} for i=1..count by prime-power events. Sieve through 8 count².
+- [persistence_bits](samcalc_v3_5.py#L6170) · Theorem 3 receiver. Supply consecutive exact D_{2i}, starting at i=start.
+- [w8_records](samcalc_v3_5.py#L6179) · Uniform orbit and all rotations of each observation mask, TWO-2.
+- [cyclic_records](samcalc_v3_5.py#L6190) · FOUR: phase classes for every translated window by subgroup generation.
+- [bivariate](samcalc_v3_5.py#L6212) · Single coefficient of two sparse polynomials. No flattening or stride aliasing.
+- [seven_price](samcalc_v3_5.py#L6239) · See source.
+- [SevenObserver](samcalc_v3_5.py#L6259) · One vs four lit sites. read() returns live weights and a zero-based site.
+- [weight_price](samcalc_v3_5.py#L6287) · DRX-000117 THREE-49..52. Exact guarded unit price for weight 1 vs k.
+- [ProjectionRank](samcalc_v3_5.py#L6510) · Projection counts q**r(S). One substituted response, repeated probes allowed.
+- [CompletionPrice](samcalc_v3_5.py#L6572) · FOUR-073. Direct construction assumes certified (width, max distance-two count).
+- [quarter_schedule](samcalc_v3_5.py#L6621) · N-1 (lag, offset in turns) pairs for N equal bins. Grid.sufficient.
+- [quarter_matrix](samcalc_v3_5.py#L6627) · Exact height-to-agreement matrix. Normalization first. DRX-000116 ONE-339.
+- [quarter_recover](samcalc_v3_5.py#L6641) · Readings in schedule order. Return verified heights, gain and domain diagnostics.
+- [carry_observations](samcalc_v3_5.py#L6661) · Two directional sensor labels per transition, compatible pairs and joint moves.
+- [cactus_blocks](samcalc_v3_5.py#L6685) · Check a connected simple cactus by its fundamental cycles. A bridge counts twice.
+- [CyclePhase](samcalc_v3_5.py#L6727) · Signed cycle work state, after initial spanning reads. Abstract outcomes only.
+- [cactus_price](samcalc_v3_5.py#L6796) · Five substitutions, independent cycle products, full relative recovery. THREE-015.
+- [event_partition](samcalc_v3_5.py#L6810) · Exact joint mask law for a uniform draw in [0,1]. Each (position,label) toggles a bit.
+- [jump_convolution](samcalc_v3_5.py#L6835) · Exact cumulative sum of jump[j] * mu[d]/d at j*d, jumps indexed from one.
+- [lean_catalog](samcalc_v3_5.py#L6853) · Offline search of checked declaration types and dependencies. Does not invoke Lean.

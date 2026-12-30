@@ -17,7 +17,7 @@ duck = "duck_essential.essential:main"
 duck-research = "duck_essential.research:main"
 duck-native = "duck_essential.native:main"
 sam-duck = "duck_essential.essential:main"
-samcalc = "duck_essential.calculator.samcalc_v3_2:main"
+samcalc = "duck_essential.calculator.samcalc_v3_5:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -32,3 +32,4 @@ duck_essential = "Duck"
 [tool.setuptools.package-data]
 duck_essential = ["ui/desk.py", "ui/di.py", "ui/assistant_local.py", "ui/extras.py", "ui/guess.py", "ui/large.py", "ui/lab.py", "ui/mathdesk.py", "ui/engine.py", "ui/guess.gz", "ui/guess_capacity.txt", "ui/guides/*.md", "ui/catalog/*.*", "ui/catalog/LICENSE", "ui/catalog/studies/*/*", "duck", "README.md", "ESSENTIAL.md", "EDITIONS.md", "AGENTS.starter.md"]
 "duck_essential.example" = ["peer", "target.md", "README.md"]
+"duck_essential.calculator" = ["lean_catalog.json"]
