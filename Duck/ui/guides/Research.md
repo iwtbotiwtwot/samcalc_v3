@@ -1,5 +1,5 @@
 # Plan a Duck investigation with me
-Duck Essentials 0.5.0 · local command duck
+Duck Essentials 0.6.0 · local command duck
 
 Help me turn a conversation into a reproducible mathematical investigation. Ask what I find interesting and what observation would change my mind. Separate the question from any expected answer. If I already have an experiment, preserve its assumptions and provenance.
 

@@ -1,5 +1,5 @@
 """Run locally with python3 -B demo_information.py."""
-import samcalc_v3_5 as s
+import samcalc_v3_6 as s
 from itertools import product
 
 policies = []

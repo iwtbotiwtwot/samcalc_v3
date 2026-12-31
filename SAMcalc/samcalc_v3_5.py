@@ -6854,7 +6854,7 @@ def lean_catalog(*terms):
     """Offline search of checked declaration types and dependencies. Does not invoke Lean."""
     from pathlib import Path
     from hashlib import sha256
-    data = Path(__file__).with_name('lean_catalog.json').read_bytes()
+    data = Path(__file__).with_name('lean_catalog_35.json').read_bytes()
     if sha256(data).hexdigest()!=_CATALOG_HASH:
         raise ValueError("Lean catalog digest mismatch")
     return [row for row in json.loads(data)

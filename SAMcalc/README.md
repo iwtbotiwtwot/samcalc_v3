@@ -1,6 +1,45 @@
-# SAMcalc 3.5.0 · Computing information
+# SAMcalc 3.6.0 · Proving the price of a decision
 
-Run `python3 -B demo_information.py` to see the same one-error strategy solve three different problems. Python 3.12 and the standard library suffice. Import `samcalc_v3_5` from this directory. The earlier calculator CLI remains available via `python3 -B samcalc.py --help`. The new research operations use the Python API. [Operation directory](API.md).
+What does it cost to learn the answer when some replies can be wrong? SAMcalc can now return a strategy that achieves a price and a counterstrategy showing why less money cannot suffice.
+
+## Try it
+
+```python
+import samcalc_v3_6 as s
+t = s.ObservationPlan([(0,0),(1,0),(0,1),(1,1)], targets=[0,1,1,0], costs=[1,2])
+proof = t.certify(faults=1)
+print(proof.cost)                         # 7
+print(proof.strategy.replay())            # first action
+print(s.PriceCertificate.loads(proof.dumps()).verify())  # True
+```
+
+The hidden property is parity. One reading costs one unit, the other costs two. Either can be repeated. One answer can be substituted. The receipt contains a winning decision graph and a graph of lower bounds. For every query cheaper than a claimed lower bound v, a recorded answer leaves a child with lower bound at least v minus the price paid. Positive prices ensure that a cheaper play runs out of money. This argument also covers an answer that leaves the same state. A resolved target costs zero.
+
+Use `certify(faults, history, max_states)` for the remaining price after prior readings. Inseparable live targets raise ValueError. Use `adaptive` for an explicit impossibility witness. The optimizer can take exponential time and is subject to state and recursion limits. Verification walks the supplied graphs without optimizing. Portable labels include integers, strings, fractions and tuples. Check that the receipt's table, costs, targets and prior history are the intended problem.
+
+## One controller for all error budgets
+
+Run `python3 -B demo_optimal.py`. Four possible identities have six available sensors. Each sensor merges a different pair and distinguishes the other two. Every reading costs one. For any first sensor, answering as its merged pair leaves both identities possible with their entire error budgets. Distinguishing that pair costs at least another 2b+1 readings.
+
+SAMcalc found a ten-state query controller attaining **2b+2**. Its transition rule is independent of b. The decoder keeps mismatch counts and stops when only one target survives. The [exported Lean proof](Four36.lean) checks the actual state table and proves the exact minimum for every natural b. The proof permits a fourth unused answer per sensor. Such an answer charges every row a mismatch, so a transition for an existing answer works. The lower bound uses only replies present in the sensor alphabet. The ordinary Python replay accepts the sensor's own alphabet.
+
+```python
+from demo_optimal import four
+controller = four().safety_policy(cap=1)
+print(controller.price_bounds(1000000))
+print(controller.replay(2, []))
+```
+
+- `safety_policy(cap, max_states=10000)` searches a finite grid of pair surpluses clipped to the specified cap, then removes states without a safe move. None excludes that grid only. SearchLimit means the search was interrupted. Start with small tables and small caps. Storage can grow exponentially in the number of opposite pairs.
+- `SafetyPolicy.loads(text)` checks all transitions against the supplied table. For minimum informative price c and initial maximum surplus k, the budget is c(2b+1)+k. The first-query lower bound and this upper bound have equal slope. Equal intercepts certify optimality at every b. A gap leaves optimality open.
+- `cube_labels(labels)` labels each same-target edge component of a full Boolean cube by its smallest vertex index. Supply targets in binary index order. This implements the component calculation associated with LM09.unavoidable.
+- `resonant_rounds(c,b,slack=0)` computes the ONE-021/022 recurrence and round count for two independent nontrivial sensors priced c and 2c, full reconstruction, integer slack ≥0 and b≥1. Lean checks the recurrence at resonance. The conversion to physical rounds uses the parent derivation.
+Run `python3 demo_optimal.py --save` to generate the controller and two-error certificate locally.
+
+## Existing operations
+
+
+Run `python3 -B demo_information.py` to see the same one-error strategy solve three different problems. Python 3.12 and the standard library suffice. Import `samcalc_v3_6` from this directory. The earlier calculator CLI remains available via `python3 -B samcalc.py --help`. The new research operations use the Python API. [Operation directory](API.md).
 
 ## Ask only what you need to learn
 
@@ -8,7 +47,7 @@ Suppose two hidden symbols x and y belong to an alphabet of size q. We can read 
 
 ```python
 from itertools import product
-import samcalc_v3_5 as s
+import samcalc_v3_6 as s
 q = 5
 reader = s.ProjectionRank([(x,y,(x+y)%q) for x,y in product(range(q), repeat=2)], q)
 r = reader.solve(probes=[0,1], targets=[2], costs=[1,2], expand=True)
@@ -27,11 +66,10 @@ The answer costs seven in the worst case. Read y twice. If the replies disagree,
 - **carry_observations()** extends carry_table with both sensor labels and the common-reading graph from 119 TWO. A move (x,y,p,q,mask) gives two trit-pair indices, successor states and shared sensors (1 first, 2 second, 3 both). An immediate match can lead to an incompatible successor.
 - **cactus_price(edges)** checks a connected simple cactus and prices five substitutions for independent cycle products, recovering all relative labels. THREE-015 gives the job formula. **CyclePhase.start(lengths,faults).plan()** searches abstract signed states after spanning reads, counting a bridge as length two. Add sum(length−1) to the remaining cost. The returned policy chooses a block and branches on ordinary, tie or debit. Use phase.replay([(block,event),...]) to update. Start again for a fresh trial. This layer assumes classified outcomes and valid independent blocks. It does not decode raw group labels. The general fault setting prices the specified signed game. Large instances can exhaust the state or recursion budget.
 - **event_partition(events, initial=(), scale=64)** sweeps (rational location, toggle label) events on the uniform unit interval, combining simultaneous changes by parity. It returns exact masses and an entropy enclosure in bits. Increase scale if a positive mass cannot be separated from zero. **jump_convolution(jumps,limit)** accumulates Möbius-weighted rational jumps exactly. Large common denominators can be expensive. Both derive from 119 ONE.
-- **lean_catalog(*terms)** searches the adjacent digest-checked snapshot of 273 declarations. Results include exact statements, axiom logs and source references. Check the formal hypotheses before use. The catalog does not certify Python implementations. Use the Lean Machine for new proofs.
+- **lean_catalog(*terms)** searches the adjacent digest-checked snapshot of 334 declarations. Results include exact statements, axiom logs and source references. Check the formal hypotheses before use. The catalog does not certify Python implementations. Use the Lean Machine for new proofs.
 
-## Run checks
-
-From this directory run `python3 -B tests/test_v35.py`, `python3 -B tests/replay_rank.py` and `python3 -B samcalc.py --verify`. The comparison covers 636 cases with 515 transferable strategies. The catalog is a snapshot of the Lean Machine declarations through LM-RH-04. Duck Essentials retains its versioned UI engine.
+## Reproduce
+Run `PYTHONPATH=. python3 -m unittest discover -s tests -p "test_v3[56].py"` in this directory to check both catalog versions and the certificate examples.
 
 ## Earlier release · SAMcalc 3.2.0
 

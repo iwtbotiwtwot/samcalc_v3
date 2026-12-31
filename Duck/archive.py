@@ -114,7 +114,7 @@ def replay(root, calculator):
         for line in log.read_text().splitlines():
             record = json.loads(line)
             cmd = record["command"]
-            if not (isinstance(cmd, list) and len(cmd) == 4 and cmd[0] in ("samcalc_v3_0.py", "samcalc_v3_2.py")
+            if not (isinstance(cmd, list) and len(cmd) == 4 and cmd[0] in ("samcalc_v3_0.py", "samcalc_v3_2.py", "samcalc_v3_6.py")
                     and isinstance(cmd[1], str) and cmd[1].startswith("--calc=")
                     and cmd[2] == "--digits" and isinstance(cmd[3], str) and cmd[3].isdigit()):
                 raise ValueError("Unexpected calculator receipt in " + str(log))

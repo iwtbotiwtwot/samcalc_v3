@@ -13,7 +13,7 @@ BASE = Path(__file__).resolve().parent
 RUNNER = BASE / "duck"
 EXAMPLE = BASE / "example" if (BASE / "example").is_dir() else BASE.parent / "examples/first-investigation"
 CALC = BASE / "calculator" if (BASE / "calculator").is_dir() else BASE.parent / "SAMcalc"
-VERSION = "0.5.0"
+VERSION = "0.6.0"
 
 
 def settings_file():
@@ -59,7 +59,7 @@ def doctor():
         print("This release targets Linux.")
         return 1
     sys.stdout.flush()
-    for tool in (RUNNER, CALC / "samcalc_v3_2.py"):
+    for tool in (RUNNER, CALC / "samcalc_v3_6.py"):
         subprocess.run([sys.executable, str(tool), "--version"], check=True)
     if not all((EXAMPLE / f).is_file() for f in ("demo.py", "measure.py", "target.md", "peer")):
         raise ValueError("Demo files missing. Reinstall the wheel.")
@@ -203,7 +203,7 @@ def main(argv=None):
         rest = argv[1:]
         if rest and not rest[0].startswith("--"):
             rest[0] = "--calc=" + rest[0]
-        return subprocess.call([sys.executable, str(CALC / "samcalc_v3_2.py"), *(rest or ["--help"])])
+        return subprocess.call([sys.executable, str(CALC / "samcalc_v3_6.py"), *(rest or ["--help"])])
     if argv[0] not in sub.choices and not argv[0].startswith("-"):
         argv.insert(0, "start")
     args = parser.parse_args(argv)

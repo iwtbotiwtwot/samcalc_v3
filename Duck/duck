@@ -30,7 +30,7 @@ import threading
 import time
 from pathlib import Path
 
-VERSION = "7.5.3"
+VERSION = "7.6.0"
 
 NAMES = ["ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVEN", "EIGHT",
          "NINE", "TEN", "ELEVEN", "TWELVE"]
@@ -1569,6 +1569,7 @@ class Run:
         self.grace_ends = None
         self.abort = False
         self.phase = "reading"
+        self.end_reason = "deadline"
         self.peers = []
         self.log_lock = threading.Lock()
 
@@ -1613,6 +1614,12 @@ class Peer:
         self.reading_why = ""
         self.last_message = ""
         self.closing_completed = False
+        self.finish_reason = None
+        self.meter_path = None
+        self.meter_offset = 0
+        self.meter_since = None
+        self.meter_usage = {}
+        self.budget_stop = None
         self.done = False
         self.usage = {"input_tokens": 0, "cached_input_tokens": 0, "output_tokens": 0,
                       "reasoning_output_tokens": 0}
@@ -1728,6 +1735,57 @@ class Peer:
         self.usage_by_turn.append({"turn": self.turns, "kind": kind, **total})
         self.last_turn_uncounted = False
 
+    def sample_budget(self, started):
+        """Read only usage counters for this local peer. Never sum cumulative samples."""
+        limit = self.run.cfg.get("peer_output_limit")
+        if not limit or self.budget_stop:
+            return
+        if self.meter_since is None:
+            self.meter_since = started
+        if self.usage.get("output_tokens", 0) >= limit:
+            self.budget_stop = "output_limit"
+        elif self.thread_id and re.fullmatch(r"[0-9a-fA-F-]{36}", self.thread_id):
+            try:
+                if self.meter_path is None:
+                    sessions = MODELS_CACHE.parent / "sessions"
+                    # Include both local and UTC date at session launch, across midnight.
+                    for day in {dt.date.fromtimestamp(t) for t in (started-86400, started, started+86400)}:
+                        self.meter_path = next((sessions / day.strftime("%Y/%m/%d")).glob(
+                            f"rollout-*-{self.thread_id}.jsonl"), None)
+                        if self.meter_path:
+                            break
+                if self.meter_path:
+                    with self.meter_path.open("rb") as stream:
+                        stream.seek(self.meter_offset)
+                        for line in stream:
+                            if not line.endswith(b"\n"):
+                                break
+                            self.meter_offset += len(line)
+                            if b'"token_count"' not in line:
+                                continue
+                            try:
+                                event = json.loads(line)
+                                payload = event["payload"]
+                                if event["type"] != "event_msg" or payload["type"] != "token_count":
+                                    continue
+                                usage = payload["info"]["total_token_usage"]
+                                if type(usage["output_tokens"]) is not int:
+                                    continue
+                                if usage["output_tokens"] >= self.meter_usage.get("output_tokens", 0):
+                                    self.meter_usage = {k: usage[k] for k in self.usage if type(usage.get(k)) is int}
+                            except (KeyError, TypeError, ValueError):
+                                continue
+            except OSError:
+                self.budget_stop = "meter_unavailable"
+            if self.meter_usage.get("output_tokens", 0) >= limit:
+                self.budget_stop = "output_limit"
+        if not self.meter_usage and time.time() - self.meter_since >= 60 and not self.budget_stop:
+            self.budget_stop = "meter_unavailable"
+        if self.budget_stop:
+            self.finish_reason = self.budget_stop
+            self.run.log(event=self.budget_stop, peer=self.name, limit=limit, observed=self.meter_usage)
+            say(f"  {self.name}: {self.budget_stop}; preserving the current report, no further calls.")
+
     # ---- one Codex turn
 
     def turn(self, prompt, kind, stop_at):
@@ -1818,9 +1876,10 @@ class Peer:
                         elif item.get("type") == "command_execution":
                             self.commands += 1
                             self.shown_bytes += len(str(item.get("aggregated_output") or "").encode("utf-8", "replace"))
+                self.sample_budget(started)
                 if rc is not None:
                     break
-                if self.run.abort or time.time() >= stop_at():
+                if self.run.abort or self.budget_stop or time.time() >= stop_at():
                     killed = True
                     self.end_turn(proc)
                     continue
@@ -1861,6 +1920,12 @@ class Peer:
             if not self.ready:
                 return
             stopped = self._window()
+            if self.budget_stop or (cfg["mode"] == "review" and not stopped):
+                if self.report_size():
+                    shutil.copyfile(self.report_path(), self.tdir / "REPORT.at_close.md")
+                if not self.finish_reason:
+                    self.finish_reason = "incomplete"
+                return
             while time.time() < run.closes and not run.abort:
                 time.sleep(0.2)
             snap = self.tdir / "REPORT.at_close.md"
@@ -1870,7 +1935,9 @@ class Peer:
                 return
             self.state = "closing"
             res = self.turn(closing_prompt(cfg, stopped), "closing", lambda: run.grace_ends)
-            self.closing_completed = res["ok"]
+            self.closing_completed = res["ok"] and (cfg["mode"] != "review" or bool(read_text(self.report_path()).strip()))
+            if not self.finish_reason:
+                self.finish_reason = "closing" if self.closing_completed else "incomplete"
         except Exception as e:  # a peer must never take the run down
             run.log(peer=self.name, event="peer_error", error=repr(e))
             say(f"  {self.name}: internal error ({e!r}); its report so far is kept")
@@ -1886,6 +1953,9 @@ class Peer:
         prompt = reading_prompt(cfg, self)
         for attempt in (1, 2):
             res = self.turn(prompt, "reading", lambda: limit)
+            if self.budget_stop:
+                self.reading_why = self.budget_stop
+                break
             if res["ok"]:
                 self.ready = True
                 break
@@ -1914,14 +1984,25 @@ class Peer:
         while not run.abort and (first or run.remaining() > MIN_TURN):   # the first turn carries the target
             self.state = "working"
             res = self.turn(prompt, "window", lambda: run.closes)
+            if self.budget_stop:
+                return True
             if res["killed"]:
                 return True
+            if cfg["mode"] == "review" and res["ok"]:
+                # One natural return ends the assignment. Never turn an early
+                # finish into another paid round of research or polishing.
+                self.closing_completed = bool(read_text(self.report_path()).strip())
+                self.finish_reason = "review_returned" if self.closing_completed else "missing_report"
+                run.log(event=self.finish_reason, peer=self.name, remaining=round(run.remaining(), 1))
+                say(f"  {self.name}: {self.finish_reason}, {mmss(run.remaining())} left")
+                return False
             if not res["ok"]:
                 fails += 1
                 if fails == 1:
                     say(f"  {self.name}: a turn failed ({res['why']}); trying again")
                 if fails >= MAX_FAILS:
-                    say(f"  {self.name}: {fails} failed turns in a row; left alone until the window closes")
+                    self.finish_reason = "failed_turns"
+                    say(f"  {self.name}: {fails} failed turns in a row; no further research turns")
                     self.state = "down"
                     return False
                 self.state = "retrying"
@@ -1938,7 +2019,11 @@ class Peer:
                 idle = 0
             if run.remaining() <= MIN_TURN:
                 break
-            prompt = continue_prompt(run, self.unread(advance=True))
+            if cfg["mode"] == "review":
+                prompt = ("Your review turn failed. Resume only the unfinished assignment. "
+                          "Finalize the required files now if already complete.\n" + window_prompt(cfg, run, self))
+            else:
+                prompt = continue_prompt(run, self.unread(advance=True))
         self.state = "waiting"
         return False
 
@@ -2030,6 +2115,12 @@ def reading_prompt(cfg, peer):
                 "When you are done, reply with READY on the first line if you got through every file; "
                 "otherwise PROBLEM on the first line, then which files and why. "
                 "Then one line per file saying what it is."]
+    if cfg.get("peer_output_limit"):
+        out.append(f"Reported output limit for all phases combined: {cfg['peer_output_limit']} tokens. "
+                   "Keep reading notes compact and leave room for your report.")
+    if cfg["mode"] == "review":
+        out.append("Review mode: finish as soon as the assigned review and its closeout are complete. "
+                   "Treat any directions to use spare time for more research as optional handoffs.")
     return "\n".join(out) + "\n"
 
 
@@ -2056,8 +2147,8 @@ def window_prompt(cfg, run, peer):
             "control or failed; repeat --artifact for related files). Keep REPORT.md current too.",
         ]
     if cfg.get("essential"):
-        lines.append("- SAMcalc is available here. Run python3 samcalc_v3_2.py --calc 'sqrt(2)' "
-                     "or import samcalc_v3_2 in Python. Legacy samcalc_v3_0 is also available. Record the calculation and its inputs if used.")
+        lines.append("- SAMcalc is available here. Run python3 samcalc_v3_6.py --calc 'sqrt(2)' "
+                     "or import samcalc_v3_6 in Python. Legacy samcalc_v3_0 is also available. Record the calculation and its inputs if used.")
     if any(r["read_as"] == "volume" for r in cfg["reading"]):
         lines += [
             f"- Your reading notes on the volumes are in {NOTES_FILE}, and the reading files are still in "
@@ -2082,6 +2173,20 @@ def window_prompt(cfg, run, peer):
             "- The native engine is live for this window and stops admitting tasks when it closes. "
             "./native submit TASK.json sends it a task; ./native returns and ./native show KEY read results. "
             "The engine note and the capability menu in your reading have the details."]
+    if cfg.get("peer_output_limit"):
+        lines.append(f"- Stop threshold: {cfg['peer_output_limit']} reported output tokens for your entire session. "
+                     "Write results incrementally. At the threshold no closing turn is available.")
+    if cfg["mode"] == "review":
+        lines += [
+            "- REVIEW: the clock is a maximum. Complete your assigned checks, evidence, index and report, "
+            "then end this turn immediately. Do not wait for the deadline, peers or scheduled closeout.",
+            "- Retain useful discoveries in the review. Hand off optional follow-ups rather than starting "
+            "extra research to fill time. Batch local work, limit output and reuse evidence.",
+            "- Before returning, reconcile the required files now, check outstanding requests and note any "
+            "unresolved items explicitly. Run the supplied final checker if available. A normal return is final. "
+            "Only a deadline interruption gets a closing turn.",
+        ]
+        return "\n".join(lines) + "\n"
     lines += [
         "- Use the whole window. If your turn ends while time remains you will be asked to continue.",
         "- When the window closes your turn is stopped where it stands, and you get a short closing turn "
@@ -2132,7 +2237,8 @@ def write_peer_tools(run, peer):
         base = Path(__file__).resolve().parent
         calc = base / "calculator" if (base / "calculator").is_dir() else base.parent / "SAMcalc"
         shutil.copyfile(calc / "samcalc_v3_0.py", peer.dir / "samcalc_v3_0.py")
-        shutil.copyfile(calc / "samcalc_v3_2.py", peer.dir / "samcalc_v3_2.py")
+        shutil.copyfile(calc / "samcalc_v3_6.py", peer.dir / "samcalc_v3_6.py")
+        shutil.copyfile(calc / "lean_catalog.json", peer.dir / "lean_catalog.json")
     clock = str(run.dir / "clock.json")
     tools = {
         "post": POST_SCRIPT.format(name=peer.name, outbox=str(peer.outbox)),
@@ -2323,6 +2429,10 @@ def parse_args(argv):
               "            [-r PATH ...] [-b BRIEFING] [-M METHOD] [--menu full|FILE|none] [-R RESOURCES]",
         description=HELP_TOP, epilog=HELP_BOTTOM.format(readme=readme))
     g = ap.add_argument_group("the run")
+    g.add_argument("--mode", choices=("auto", "review", "discovery"), default="auto",
+                   help="review ends on completion; auto detects Run_117R and DRX-000117R style folders")
+    g.add_argument("--peer-output-limit", type=int, metavar="TOKENS",
+                   help="optional per-peer stop threshold on reported output tokens, including reading (local peers)")
     g.add_argument("-s", "--seconds", type=int, default=ENGINE_CLI_MAX, metavar="SECONDS",
                    help=f"length of the window in seconds (default {ENGINE_CLI_MAX})")
     g.add_argument("-m", "--model", nargs="+", default=["6.1"], metavar="MODEL",
@@ -2369,6 +2479,17 @@ def parse_args(argv):
     return ap.parse_args(argv)
 
 
+def select_mode(mode, target, out):
+    if mode != "auto":
+        return mode
+    folders = [Path(out)]
+    if target:
+        folders.append(Path(target).resolve().parent)
+    if any(re.fullmatch(r"(?:Run_|DRX-)\d+R", p.name) for p in folders):
+        return "review"
+    return "discovery"
+
+
 def build_config(args):
     models = load_models()
     model_tokens = list(args.model)
@@ -2382,6 +2503,8 @@ def build_config(args):
     check_effort(effort, model, models)
     if not 1 <= args.peers <= len(NAMES):
         die(f"-p must be between 1 and {len(NAMES)}")
+    if args.peer_output_limit is not None and args.peer_output_limit <= 0:
+        die("--peer-output-limit must be positive")
     if args.seconds < 10:
         die("-s is the window in seconds; it must be at least 10")
     if shutil.which(CODEX) is None:
@@ -2453,9 +2576,13 @@ def build_config(args):
             die(f"resources file not found: {args.resources}")
         resources = load_resources(args.resources, NAMES[:args.peers])
         say("Checking the peers' machines ...")
+        if args.peer_output_limit and any(not m.here for m in resources["machines"].values()):
+            die("--peer-output-limit needs local Codex session telemetry; use local peers")
         check_resources(resources, out_dir, stamp, engine, add_dirs)
     return {
         "resources": resources,
+        "mode": select_mode(args.mode, args.target, out_dir),
+        "peer_output_limit": args.peer_output_limit,
         "study": json.loads(read_text(args.study)) if args.study else None,
         "essential": args.essential, "model": model, "effort": effort, "peers": args.peers, "seconds": args.seconds,
         "grace": args.grace, "read_timeout": args.read_timeout,
@@ -2481,6 +2608,10 @@ def preflight(cfg):
                                   + (", with changes not yet committed" if r["changed_since_commit"] else "") + ")"
                                   if r["git_commit"] else "  (not under version control)"))
     say(f"  peers     {cfg['peers']} x {cfg['model']} at {cfg['effort']}")
+    say("  mode      " + ("review (finish as soon as the assigned work is done)" if cfg["mode"] == "review"
+                              else "discovery (full window)"))
+    if cfg["peer_output_limit"]:
+        say(f"  budget    {cfg['peer_output_limit']:,} reported output tokens per peer, sampled, including reading")
     say(f"  window    {cfg['seconds']} s ({mmss(cfg['seconds'])}), then up to {cfg['grace']} s to close")
     say(f"  target    {cfg['target'] or '(typed)'}")
     say(f"  briefing  {cfg['briefing'] or '(none)'}")
@@ -2666,6 +2797,11 @@ def write_record(run, started, finished):
     record = {
         "duck": VERSION, "runner": cfg["runner"], "run_id": cfg["run_id"], "command": sys.argv,
         "model": cfg["model"], "effort": cfg["effort"], "seconds": cfg["seconds"], "grace": cfg["grace"],
+        "mode": cfg["mode"], "peer_output_limit": cfg["peer_output_limit"],
+        "end_reason": run.end_reason if run.opens else "before_window",
+        "output_tokens_observed": sum(max(p.usage.get("output_tokens",0),p.meter_usage.get("output_tokens",0))
+                                      for p in run.peers),
+        "window_seconds_used": round(max(0,run.closes-run.opens), 2) if run.opens else 0,
         "started": iso(started), "window_opened": iso(run.opens), "window_closed": iso(run.closes),
         "finished": iso(finished), "report": str(cfg["report"]),
         "inputs_sha256": cfg["hashes"], "reading": cfg["reading"], "menu": cfg["menu"],
@@ -2693,6 +2829,7 @@ def write_record(run, started, finished):
             "settings_of_this_run_only": engine.changes, "outcome": engine.outcome},
         "peers": {p.name: {"thread_id": p.thread_id, "controller": p.controller if engine else None,
                            "ready": p.ready, "turns": p.turns,
+                           "finish_reason": p.finish_reason, "meter_latest": p.meter_usage,
                            "reading_seconds": round(p.reading_secs or 0, 1),
                            "reading_notes_bytes": p.reading_notes_size(),
                            "notes_posted": p.notes_posted(), "report_bytes": p.report_size(),
@@ -2804,6 +2941,7 @@ def main(argv=None):
             run.abort = True
         elif run.phase == "window" and presses["n"] == 1:
             say("\n  Ctrl-C: closing the window now (press again to stop at once)")
+            run.end_reason = "operator"
             run.closes = now
             run.grace_ends = now + cfg["grace"]
             run.write_clock()
@@ -2900,6 +3038,14 @@ def main(argv=None):
     last_status = time.time()
     while time.time() < run.closes and not run.abort:
         board.show_new()
+        if all(p.done for p in run.peers):
+            run.end_reason = ("all_reviews_returned" if all(p.finish_reason == "review_returned" for p in run.peers)
+                              else "peers_stopped")
+            run.closes = time.time()
+            run.grace_ends = run.closes
+            run.write_clock()
+            say(f"  All peers stopped. Closing {max(0,cfg['seconds']-(run.closes-run.opens)):.0f} s early.")
+            break
         if engine and not engine.early_end_noted and not engine.alive() and run.remaining() > 5:
             engine.early_end_noted = True
             say(f"  [{mmss(run.remaining())} left] The engine has stopped ({engine.why()}). "
@@ -2915,8 +3061,8 @@ def main(argv=None):
 
     # ---- closing
     run.phase = "closing"
-    run.log(event="window_closed")
-    if not run.abort:
+    run.log(event="window_closed", reason=run.end_reason)
+    if not run.abort and not all(p.done for p in run.peers):
         say(f"\nWindow closed. Each peer has up to {cfg['grace']} s to put its report in order.")
     said = set()
 
@@ -2924,7 +3070,7 @@ def main(argv=None):
         for p in run.peers:
             if p.done and p.ready and p.name not in said:
                 said.add(p.name)
-                how = "done" if p.closing_completed else "closing turn did not finish"
+                how = p.finish_reason or ("done" if p.closing_completed else "closing turn did not finish")
                 say(f"  {p.name} {how} (report {kb(p.report_size())})")
     while not all(p.done for p in run.peers) and time.time() < run.grace_ends + 20:
         announce()
@@ -2959,7 +3105,13 @@ def main(argv=None):
     cut = [p.name for p in run.peers if p.last_turn_uncounted]
     say(f"\nTokens: {tin:,} in (of which {tcache:,} cached), {tout:,} out"
         + (f"; the last turn of {', '.join(cut)} was stopped before it ended and is not in this count" if cut else ""))
+    if cfg["peer_output_limit"]:
+        observed = sum(max(p.usage.get("output_tokens",0),p.meter_usage.get("output_tokens",0)) for p in run.peers)
+        say(f"Output observed including live samples: {observed:,} tokens")
     say(f"Report: {out}")
+    if any(p.budget_stop or (cfg["mode"] == "review" and not p.closing_completed) for p in run.peers):
+        say("  Incomplete run: inspect individual peer statuses and saved reports.")
+        return 4
     return 0
 
 

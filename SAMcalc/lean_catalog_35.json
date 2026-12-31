@@ -1,0 +1,2186 @@
+[
+ {
+  "name": "DuckPilot.digit_cost",
+  "group": "Digit",
+  "source": "115R/R-TWO-192",
+  "scope": "Product identity for lists of ternary digits. Interpreting the products as optimal costs requires the parent storage and query theorems.",
+  "statement": "DuckPilot.digit_cost (xs : List (Fin 3)) :\n  DuckPilot.distance xs * DuckPilot.queries xs * 3 ^ List.count 1 xs = 3 ^ xs.length * 4 ^ List.count 1 xs",
+  "audit": "'DuckPilot.digit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "DuckPilot.erasure_gain",
+  "group": "Digit",
+  "source": "115R/R-TWO-192",
+  "scope": "Strict ordering of the two explicit visibility polynomials on (0,1). The model-to-polynomial derivation is separate.",
+  "statement": "DuckPilot.erasure_gain (p : ℝ) (hp : 0 < p) (hq : p < 1) : 3 * p ^ 6 - 2 * p ^ 9 < (3 * p ^ 2 - 2 * p ^ 3) ^ 3",
+  "audit": "'DuckPilot.erasure_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "curvature_small",
+  "group": "Clock",
+  "source": "118R/R-THREE-220",
+  "scope": "Arithmetic corollary only. Classifies p/gcd(p,2) <= 3 for positive naturals. The signal reconstruction theorem is outside this proof.",
+  "statement": "curvature_small (p : ℕ) (h : 0 < p) : p / p.gcd 2 ≤ 3 ↔ p = 1 ∨ p = 2 ∨ p = 3 ∨ p = 4 ∨ p = 6",
+  "audit": "'curvature_small' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.centered",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Integer congruence implies equality in a short interval.",
+  "statement": "LMProbe.centered {B m x y : ℤ} (hm : 2 * B < m) (hx : -B ≤ x ∧ x ≤ B) (hy : -B ≤ y ∧ y ≤ B) (h : x ≡ y [ZMOD m]) : x = y",
+  "audit": "'LMProbe.centered' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.interval",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Sharp injectivity threshold on the centered integer interval.",
+  "statement": "LMProbe.interval (B m : ℤ) (pos : 0 < m) :\n  (∀ (x y : ℤ), -B ≤ x ∧ x ≤ B → -B ≤ y ∧ y ≤ B → x ≡ y [ZMOD m] → x = y) ↔ 2 * B + 1 ≤ m",
+  "audit": "'LMProbe.interval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.axis",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Every horizontal lattice point through radius a+b-1 belongs to the open difference region.",
+  "statement": "LMProbe.axis (a b t : ℤ) (ha : 0 < a) (hb : 0 < b) (ht : -(a + b - 1) ≤ t ∧ t ≤ a + b - 1) : LMProbe.inside a b (t, 0)",
+  "audit": "'LMProbe.axis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.box",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "All integer points in the region satisfy both coordinate bounds.",
+  "statement": "LMProbe.box (a b : ℤ) (ha : 0 < a) (hb : 0 < b) (w : LMProbe.Point) (h : LMProbe.inside a b w) :\n  (-(a + b - 1) ≤ w.1 ∧ w.1 ≤ a + b - 1) ∧ -(a + b - 1) ≤ w.2 ∧ w.2 ≤ a + b - 1",
+  "audit": "'LMProbe.box' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.digit",
+  "group": "Probe",
+  "source": "115/TWO-01",
+  "scope": "A common input contribution and matching residues force identical balanced output digits.",
+  "statement": "LMProbe.digit {a b : ℤ} (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) {w v x y z u t : LMProbe.Point} (h : LMProbe.step a b w x y u)\n  (g : LMProbe.step a b v x z t) (eq : LMProbe.same 3 w v) : y = z",
+  "audit": "'LMProbe.digit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.advance",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Same reply reduces the modulus by a factor of three.",
+  "statement": "LMProbe.advance {m a b : ℤ} {w v x y u t : LMProbe.Point} (h : LMProbe.step a b w x y u)\n  (g : LMProbe.step a b v x y t) : LMProbe.same (3 * m) w v ↔ LMProbe.same m u t",
+  "audit": "'LMProbe.advance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.transcript",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Equal length-k transcripts iff both coordinates coincide modulo 3^k for any output-dependent policy.",
+  "statement": "LMProbe.transcript {a b : ℤ} (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (F : LMProbe.Machine)\n  (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2) (P : LMProbe.Policy) (k : ℕ)\n  (hist : List LMProbe.Point) (w v : LMProbe.Point) :\n  LMProbe.trace F P k hist w = LMProbe.trace F P k hist v ↔ LMProbe.same (3 ^ k) w v",
+  "audit": "'LMProbe.transcript' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.sharp",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Sharp injectivity threshold for all integer points in the open difference region. Reachability from zero is a separate parent premise.",
+  "statement": "LMProbe.sharp (a b : ℤ) (ha : 0 < a) (hb : 0 < b) (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (F : LMProbe.Machine)\n  (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2) (P : LMProbe.Policy) (k : ℕ) :\n  Set.InjOn (LMProbe.trace F P k []) {w | LMProbe.inside a b w} ↔ 2 * (a + b) - 1 ≤ 3 ^ k",
+  "audit": "'LMProbe.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.bal_spec",
+  "group": "Probe",
+  "source": "115/TWO-01",
+  "scope": "Balanced representative interval and congruence.",
+  "statement": "LMProbe.bal_spec (z : ℤ) : (-1 ≤ LMProbe.bal z ∧ LMProbe.bal z ≤ 1) ∧ LMProbe.bal z ≡ z [ZMOD 3]",
+  "audit": "'LMProbe.bal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.exists_machine",
+  "group": "Probe",
+  "source": "115/TWO-01",
+  "scope": "Existence of a total legal digit machine when the norm is invertible modulo three.",
+  "statement": "LMProbe.exists_machine (a b : ℤ) (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) :\n  ∃ F, ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2",
+  "audit": "'LMProbe.exists_machine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.reverse_step",
+  "group": "Probe",
+  "source": "115/TWO-01",
+  "scope": "Inverse update with conjugated coefficients.",
+  "statement": "LMProbe.reverse_step {a b : ℤ} {w y u : LMProbe.Point} {x : LMProbe.PairDigit}\n  (h : LMProbe.step a b w (LMProbe.input a b x) y u) :\n  LMProbe.step a (-b) (-w) (a * y.1 - b * y.2, b * y.1 + a * y.2) (↑x) (-u)",
+  "audit": "'LMProbe.reverse_step' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.perm",
+  "group": "Probe",
+  "source": "115/TWO-01",
+  "scope": "The digit map is bijective for every carry under the unit condition.",
+  "statement": "LMProbe.perm {a b : ℤ} (F : LMProbe.Machine) (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2)\n  (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (w : LMProbe.Point) : Function.Bijective (LMProbe.emit F legal w)",
+  "audit": "'LMProbe.perm' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.uniform",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "Input and output words are in bijection at any length for each fixed initial state. Uniform counting interpretation.",
+  "statement": "LMProbe.uniform {a b : ℤ} (F : LMProbe.Machine)\n  (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2) (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (n : ℕ)\n  (w : LMProbe.Point) : Function.Bijective (LMProbe.output F legal n w)",
+  "audit": "'LMProbe.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.norm_unit",
+  "group": "Probe",
+  "source": "115/TWO-01",
+  "scope": "Coprimality implies the required norm condition modulo three.",
+  "statement": "LMProbe.norm_unit (a b : ℤ) (cop : a.gcd b = 1) : ↑a ^ 2 + ↑b ^ 2 ≠ 0",
+  "audit": "'LMProbe.norm_unit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMProbe.examples",
+  "group": "Probe",
+  "source": "115/TWO-07",
+  "scope": "The (4,1) and (4,3) two-probe distinction and three-probe sufficiency for (4,3).",
+  "statement": "LMProbe.examples (F G : LMProbe.Machine) (hF : ∀ (w x : LMProbe.Point), LMProbe.step 4 1 w x (F w x).1 (F w x).2)\n  (hG : ∀ (w x : LMProbe.Point), LMProbe.step 4 3 w x (G w x).1 (G w x).2) (P : LMProbe.Policy) :\n  Set.InjOn (LMProbe.trace F P 2 []) {w | LMProbe.inside 4 1 w} ∧\n    ¬Set.InjOn (LMProbe.trace G P 2 []) {w | LMProbe.inside 4 3 w} ∧\n      Set.InjOn (LMProbe.trace G P 3 []) {w | LMProbe.inside 4 3 w}",
+  "audit": "'LMProbe.examples' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.noise",
+  "group": "Scan",
+  "source": "116/FOUR-240",
+  "scope": "Exact bounds on delta for every natural q at least two.",
+  "statement": "LMScan.noise (q : ℕ) (hq : 2 ≤ q) : 16 * LMScan.delta q < 942 / 1000 ∧ (30 * LMScan.delta q) ^ 2 / 2 < 156 / 100",
+  "audit": "'LMScan.noise' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.cost",
+  "group": "Scan",
+  "source": "116/FOUR-240",
+  "scope": "Uniform squared costs on a subset give a cardinality inequality.",
+  "statement": "LMScan.cost.{u_1} {ι : Type u_1} (s t : Finset ι) (e : ι → ℚ) (c : ℚ) (sub : t ⊆ s) (pay : ∀ i ∈ t, c ≤ e i ^ 2) :\n  ↑t.card * c ≤ ∑ i ∈ s, e i ^ 2",
+  "audit": "'LMScan.cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.counts",
+  "group": "Scan",
+  "source": "116/FOUR-240",
+  "scope": "Six changes and 463 eligible sites from cost lower bounds and a strict energy budget.",
+  "statement": "LMScan.counts.{u_1} {ι : Type u_1} (s changed eligible : Finset ι) (e : ι → ℚ) (hc : changed ⊆ s) (he : eligible ⊆ s)\n  (miss : ∀ i ∈ changed, 1 / 2 ≤ |e i|) (near : ∀ i ∈ eligible, 58 / 1000 ≤ |e i|)\n  (budget : ∑ i ∈ s, e i ^ 2 < 156 / 100) : changed.card ≤ 6 ∧ eligible.card ≤ 463",
+  "audit": "'LMScan.counts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.other_neighbor",
+  "group": "Scan",
+  "source": "116/FOUR-240",
+  "scope": "A changed integer is adjacent and its nearest distance exceeds 0.058.",
+  "statement": "LMScan.other_neighbor (z r : ℤ) (x : ℚ) (diff : z ≠ r) (close : |x - ↑z| < 942 / 1000) (nearest : |x - ↑r| ≤ |x - ↑z|) :\n  |z - r| = 1 ∧ 1 / 2 ≤ |x - ↑z| ∧ 58 / 1000 < |x - ↑r|",
+  "audit": "'LMScan.other_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.scan",
+  "group": "Scan",
+  "source": "116/FOUR-240",
+  "scope": "Conditional finite-set bounds from pointwise and unweighted squared errors for rational estimates.",
+  "statement": "LMScan.scan.{u_1} {ι : Type u_1} (q : ℕ) (hq : 2 ≤ q) (s : Finset ι) (z r : ι → ℤ) (x : ι → ℚ)\n  (point : ∀ i ∈ s, |x i - ↑(z i)| ≤ 16 * LMScan.delta q)\n  (energy : ∑ i ∈ s, (x i - ↑(z i)) ^ 2 ≤ (30 * LMScan.delta q) ^ 2 / 2)\n  (nearest : ∀ i ∈ s, |x i - ↑(r i)| ≤ |x i - ↑(z i)|) :\n  {i ∈ s | z i ≠ r i}.card ≤ 6 ∧\n    {i ∈ s | 58 / 1000 < |x i - ↑(r i)|}.card ≤ 463 ∧ ∀ i ∈ s, z i ≠ r i → |z i - r i| = 1 ∧ 58 / 1000 < |x i - ↑(r i)|",
+  "audit": "'LMScan.scan' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.fixed",
+  "group": "Scan",
+  "source": "116/FOUR-240",
+  "scope": "A fixed site with the half-size error estimate cannot change.",
+  "statement": "LMScan.fixed (q : ℕ) (hq : 2 ≤ q) (z r : ℤ) (x : ℚ) (bound : |x - ↑z| ≤ 8 * LMScan.delta q)\n  (nearest : |x - ↑r| ≤ |x - ↑z|) : z = r",
+  "audit": "'LMScan.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.separate",
+  "group": "Scan",
+  "source": "116/FOUR-243",
+  "scope": "Strict radius separates a pair at distance at least 2/17.",
+  "statement": "LMScan.separate (x y obs : ℚ) (gap : 2 / 17 ≤ |x - y|) (hx : |x - obs| < 1 / 17) : 1 / 17 ≤ |y - obs|",
+  "audit": "'LMScan.separate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.midpoint",
+  "group": "Scan",
+  "source": "116/FOUR-243",
+  "scope": "At inclusive radius a midpoint is compatible with both scalar predictions.",
+  "statement": "LMScan.midpoint : 2 / 17 ≤ |0 - 2 / 17| ∧ |0 - 1 / 17| ≤ 1 / 17 ∧ |2 / 17 - 1 / 17| ≤ 1 / 17",
+  "audit": "'LMScan.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.tournament",
+  "group": "Scan",
+  "source": "116/FOUR-243",
+  "scope": "Pairwise selection preserves the true candidate through the whole list given separating readings and strict input accuracy.",
+  "statement": "LMScan.tournament.{u_1} {ι : Type u_1} {α : Type} (predict : α → ι → ℚ) (obs : ι → ℚ) (pick : α → α → ι)\n  (gap : ∀ (a b : α), a ≠ b → 2 / 17 ≤ |predict a (pick a b) - predict b (pick a b)|) (target : α)\n  (ok : ∀ (i : ι), |predict target i - obs i| < 1 / 17) (xs : List α) (a : α) (mem : target ∈ a :: xs) :\n  List.foldl (LMScan.duel predict obs pick) a xs = target",
+  "audit": "'LMScan.tournament' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.debits",
+  "group": "Scan",
+  "source": "116/FOUR-241",
+  "scope": "Both integer bucket charges lower-bound their real costs for rational distances. A flip costs at least 2500.",
+  "statement": "LMScan.debits (j : ℕ) (hj : 58 ≤ j) (hi : j ≤ 499) (t : ℚ) (l : ↑j / 1000 ≤ t) (u : t ≤ (↑j + 1) / 1000) :\n  ↑(LMScan.keep j) ≤ 10000 * t ^ 2 ∧ ↑(LMScan.flip j) ≤ 10000 * (1 - t) ^ 2 ∧ 2500 ≤ LMScan.flip j",
+  "audit": "'LMScan.debits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LMScan.envelope",
+  "group": "Scan",
+  "source": "116/FOUR-241",
+  "scope": "For sorted buckets and signed demand, a table satisfying the stated inequalities bounds the feasible leaves. Numerical table verification separate.",
+  "statement": "LMScan.envelope (B : ℕ → ℤ → ℤ → ℕ) (stop : ∀ (m : ℕ) (s : ℤ), 0 ≤ s → 1 ≤ B m s 0)\n  (branch :\n    ∀ (m j : ℕ),\n      58 ≤ j →\n        j ≤ m →\n          ∀ (s d : ℤ),\n            B j (s - LMScan.keep j) d + max (B j (s - LMScan.flip j) (d + 1)) (B j (s - LMScan.flip j) (d - 1)) ≤\n              B m s d)\n  {m : ℕ} {xs : List (ℕ × ℤ)} (h : LMScan.Ordered m xs) (s d : ℤ) : LMScan.ways xs s d ≤ B m s d",
+  "audit": "'LMScan.envelope' depends on axioms: [propext]"
+ },
+ {
+  "name": "LM119.relative_frame",
+  "group": "Observation",
+  "source": "117R/TWO",
+  "scope": "Relative coordinates characterize common left translation in groups.",
+  "statement": "LM119.relative_frame.{u_1, u_2} {I : Type u_1} {G : Type u_2} [Group G] (x y : I → G) (r : I) :\n  (∀ (i : I), (x r)⁻¹ * x i = (y r)⁻¹ * y i) ↔ ∃ g, ∀ (i : I), y i = g * x i",
+  "audit": "'LM119.relative_frame' depends on axioms: [propext]"
+ },
+ {
+  "name": "LM119.factor",
+  "group": "Observation",
+  "source": "derived",
+  "scope": "Fiber constancy iff factorization with nonempty target.",
+  "statement": "LM119.factor.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [Nonempty Z] (f : X → Y) (g : X → Z) :\n  (∀ (x y : X), f x = f y → g x = g y) ↔ ∃ h, ∀ (x : X), h (f x) = g x",
+  "audit": "'LM119.factor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.first_diff",
+  "group": "Observation",
+  "source": "118/TWO-24",
+  "scope": "Discrete integral first difference.",
+  "statement": "LM119.first_diff (q : ℕ → ℤ) (n : ℕ) : LM119.area q (n + 1) - LM119.area q n = ∑ i ∈ Finset.range (n + 1), q i",
+  "audit": "'LM119.first_diff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.second_diff",
+  "group": "Observation",
+  "source": "118/TWO-24",
+  "scope": "Second difference returns the input with shifted indexing.",
+  "statement": "LM119.second_diff (q : ℕ → ℤ) (n : ℕ) : LM119.area q (n + 2) - 2 * LM119.area q (n + 1) + LM119.area q n = q (n + 1)",
+  "audit": "'LM119.second_diff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.recover",
+  "group": "Observation",
+  "source": "118/TWO-24",
+  "scope": "Injectivity of area on integer sequences.",
+  "statement": "LM119.recover (q r : ℕ → ℤ) (h : LM119.area q = LM119.area r) : q = r",
+  "audit": "'LM119.recover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.period",
+  "group": "Observation",
+  "source": "118R/R-THREE-220",
+  "scope": "Divisibility for reduced second differences.",
+  "statement": "LM119.period (a p k : ℕ) (hp : 0 < p) (ha : p.Coprime a) : p ∣ 2 * a * k ↔ p / p.gcd 2 ∣ k",
+  "audit": "'LM119.period' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.short_period",
+  "group": "Observation",
+  "source": "118R/R-THREE-220",
+  "scope": "Classification of short periods.",
+  "statement": "LM119.short_period (a p : ℕ) (hp : 0 < p) (ha : p.Coprime a) :\n  (∃ k, 0 < k ∧ k ≤ 3 ∧ p ∣ 2 * a * k) ↔ p = 1 ∨ p = 2 ∨ p = 3 ∨ p = 4 ∨ p = 6",
+  "audit": "'LM119.short_period' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.cyclic_sum",
+  "group": "Observation",
+  "source": "116S/S-THREE-001",
+  "scope": "Signed mode sum over a primitive root.",
+  "statement": "LM119.cyclic_sum {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (k : ℤ) :\n  ∑ j ∈ Finset.range N, (z ^ k) ^ j = if ↑N ∣ k then ↑N else 0",
+  "audit": "'LM119.cyclic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "LM119.short_block",
+  "group": "Observation",
+  "source": "116S/S-THREE-001",
+  "scope": "Short signed Fourier support isolates the constant term.",
+  "statement": "LM119.short_block {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (phase : ℂ) : ∑ j ∈ Finset.range N, ∑ k ∈ s, c k * phase ^ k * (z ^ k) ^ j = if 0 ∈ s then c 0 * ↑N else 0",
+  "audit": "'LM119.short_block' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.tail_unique",
+  "group": "ClockRate",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Bounded null sequences vanish under the stated harmonic tail condition.",
+  "statement": "Catchup.tail_unique (d : ℕ → ℝ) (B : ℝ) (hb : ∀ (k : ℕ), |d k| ≤ B)\n  (tail : ∀ (b : ℝ), (∀ (k : ℕ), |d k| ≤ b) → ∀ (k : ℕ), |d k| ≤ b / 2) (k : ℕ) : d k = 0",
+  "audit": "'Catchup.tail_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.harmonic_unique",
+  "group": "ClockRate",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Bounded null sequences vanish under the stated harmonic tail condition.",
+  "statement": "Catchup.harmonic_unique (d w : ℕ → ℝ) (B : ℝ) (hb : ∀ (k : ℕ), |d k| ≤ B) (hw : Summable fun j => |w j|)\n  (small : ∑' (j : ℕ), |w j| ≤ 1 / 2) (zero : ∀ (k : ℕ), HasSum (fun j => w j * d (k * (2 * j + 3))) (-d k)) (k : ℕ) :\n  d k = 0",
+  "audit": "'Catchup.harmonic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.odd_bound",
+  "group": "ClockRate",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Derived stability of bounded coefficient differences under odd inverse-square domination. Scaled residual bound ε implies 4ε/3. Fourier model derivation separate.",
+  "statement": "Catchup.odd_bound (w : ℕ → ℝ) (hw : ∀ (j : ℕ), |w j| ≤ 1 / (2 * ↑j + 3) ^ 2) :\n  (Summable fun j => |w j|) ∧ ∑' (j : ℕ), |w j| ≤ 1 / 4",
+  "audit": "'Catchup.odd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.stable",
+  "group": "ClockRate",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Derived stability of bounded coefficient differences under odd inverse-square domination. Scaled residual bound ε implies 4ε/3. Fourier model derivation separate.",
+  "statement": "Catchup.stable (d w : ℕ → ℝ) (B ε : ℝ) (hb : ∀ (k : ℕ), |d k| ≤ B) (hw : ∀ (j : ℕ), |w j| ≤ 1 / (2 * ↑j + 3) ^ 2)\n  (err : ∀ (k : ℕ), |d k + ∑' (j : ℕ), w j * d (k * (2 * j + 3))| ≤ ε) (k : ℕ) : |d k| ≤ 4 * ε / 3",
+  "audit": "'Catchup.stable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.worst_noise",
+  "group": "Arithmetic",
+  "source": "116R/R-ONE-314",
+  "scope": "Worst scan noise at q=2 and rational error bounds only.",
+  "statement": "Catchup.worst_noise (q : ℕ) (hq : 2 ≤ q) : LMScan.delta q ≤ LMScan.delta 2",
+  "audit": "'Catchup.worst_noise' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.error_budget",
+  "group": "Arithmetic",
+  "source": "116R/R-ONE-314",
+  "scope": "Worst scan noise at q=2 and rational error bounds only.",
+  "statement": "Catchup.error_budget (q : ℕ) (hq : 2 ≤ q) : 16 * LMScan.delta q < 942 / 1000 ∧ 450 * LMScan.delta q ^ 2 < 156 / 100",
+  "audit": "'Catchup.error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.undo",
+  "group": "Arithmetic",
+  "source": "119/ONE-046",
+  "scope": "Parity-adjusted adjacent XOR is invertible on each prefix. Prime realization separate.",
+  "statement": "Catchup.undo (x y z : Bool) : (x ^^ y ^^ z ^^ y ^^ z) = x",
+  "audit": "'Catchup.undo' does not depend on any axioms"
+ },
+ {
+  "name": "Catchup.decode_gray",
+  "group": "Arithmetic",
+  "source": "119/ONE-046",
+  "scope": "Parity-adjusted adjacent XOR is invertible on each prefix. Prime realization separate.",
+  "statement": "Catchup.decode_gray (b : ℕ → Bool) : Catchup.unpack (Catchup.gray b) = b",
+  "audit": "'Catchup.decode_gray' depends on axioms: [Quot.sound]"
+ },
+ {
+  "name": "Catchup.encode_gray",
+  "group": "Arithmetic",
+  "source": "119/ONE-046",
+  "scope": "Parity-adjusted adjacent XOR is invertible on each prefix. Prime realization separate.",
+  "statement": "Catchup.encode_gray (y : ℕ → Bool) : Catchup.gray (Catchup.unpack y) = y",
+  "audit": "'Catchup.encode_gray' depends on axioms: [propext, Quot.sound]"
+ },
+ {
+  "name": "Catchup.gray_prefix",
+  "group": "Arithmetic",
+  "source": "119/ONE-046",
+  "scope": "Parity-adjusted adjacent XOR is invertible on each prefix. Prime realization separate.",
+  "statement": "Catchup.gray_prefix (x y : ℕ → Bool) (n : ℕ) : (∀ i < n, Catchup.gray x i = Catchup.gray y i) ↔ ∀ i < n, x i = y i",
+  "audit": "'Catchup.gray_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.floorcarry",
+  "group": "Arithmetic",
+  "source": "119/ONE-043",
+  "scope": "One floor difference equals a residue carry at any positive base.",
+  "statement": "Catchup.floorcarry (x y p : ℕ) (hp : 0 < p) : (x + y) / p = x / p + y / p + if p ≤ x % p + y % p then 1 else 0",
+  "audit": "'Catchup.floorcarry' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.walk",
+  "group": "Carry",
+  "source": "119/TWO-034",
+  "scope": "Normalized nonoverflow transitions exactly characterize adjacent restrictions.",
+  "statement": "Catchup.walk (a b : ℤ) (ha : Catchup.trit a) :\n  (∃ x, Catchup.trit x ∧ Catchup.trit (2 * a + x) ∧ b = a + x) ↔ Catchup.trit b ∧ (a = 0 ∨ b = 0)",
+  "audit": "'Catchup.walk' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.pair",
+  "group": "Carry",
+  "source": "119/TWO-034",
+  "scope": "Normalized nonoverflow transitions exactly characterize adjacent restrictions.",
+  "statement": "Catchup.pair (a b c d : ℤ) (ha : Catchup.trit a) (hb : Catchup.trit b) :\n  (∃ x y,\n      Catchup.trit x ∧ Catchup.trit y ∧ Catchup.trit (2 * a + x) ∧ Catchup.trit (2 * b + y) ∧ c = b + y ∧ d = -a - x) ↔\n    (Catchup.trit c ∧ (b = 0 ∨ c = 0)) ∧ Catchup.trit d ∧ (a = 0 ∨ d = 0)",
+  "audit": "'Catchup.pair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.step",
+  "group": "Carry",
+  "source": "119/TWO-034",
+  "scope": "Recursive signed words, count and cardinal lower bound assuming injective encoding of words times three. Full sensor embedding and finite colorings separate.",
+  "statement": "Catchup.step (n : ℕ) : Catchup.M (n + 2) = Catchup.M (n + 1) + 2 * Catchup.M n",
+  "audit": "'Catchup.step' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.closed",
+  "group": "Carry",
+  "source": "119/TWO-034",
+  "scope": "Recursive signed words, count and cardinal lower bound assuming injective encoding of words times three. Full sensor embedding and finite colorings separate.",
+  "statement": "Catchup.closed (n : ℕ) : 3 * Catchup.M n = 2 ^ (n + 2) - (-1) ^ n",
+  "audit": "'Catchup.closed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.adjacent",
+  "group": "Carry",
+  "source": "119/TWO-034",
+  "scope": "Recursive signed words, count and cardinal lower bound assuming injective encoding of words times three. Full sensor embedding and finite colorings separate.",
+  "statement": "Catchup.adjacent (n : ℕ) : Catchup.M (n + 1) + Catchup.M n = 2 ^ (n + 2)",
+  "audit": "'Catchup.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.messages",
+  "group": "Carry",
+  "source": "119/TWO-034",
+  "scope": "Recursive signed words, count and cardinal lower bound assuming injective encoding of words times three. Full sensor embedding and finite colorings separate.",
+  "statement": "Catchup.messages {n : ℕ} {A : Type} [Fintype A] (f : Catchup.Word n × Fin 3 → A) (h : Function.Injective f) :\n  2 ^ (n + 2) - (-1) ^ n ≤ ↑(Fintype.card A)",
+  "audit": "'Catchup.messages' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.translate",
+  "group": "Projection",
+  "source": "117/ONE-24 117R/R-TWO-008",
+  "scope": "Equality of edge ratios propagates along paths in arbitrary groups. Minimax cost separate.",
+  "statement": "Catchup.translate {I G : Type} [Group G] (x y : I → G) (i j : I) :\n  (x i)⁻¹ * x j = (y i)⁻¹ * y j ↔ y i * (x i)⁻¹ = y j * (x j)⁻¹",
+  "audit": "'Catchup.translate' depends on axioms: [propext]"
+ },
+ {
+  "name": "Catchup.connected",
+  "group": "Projection",
+  "source": "117/ONE-24 117R/R-TWO-008",
+  "scope": "Equality of edge ratios propagates along paths in arbitrary groups. Minimax cost separate.",
+  "statement": "Catchup.connected {I G : Type} [Group G] (x y : I → G) (E : I → I → Prop)\n  (h : ∀ (i j : I), E i j → (x i)⁻¹ * x j = (y i)⁻¹ * y j) (i j : I) (p : Relation.ReflTransGen E i j) :\n  (x i)⁻¹ * x j = (y i)⁻¹ * y j",
+  "audit": "'Catchup.connected' depends on axioms: [propext]"
+ },
+ {
+  "name": "Catchup.same_size",
+  "group": "Projection",
+  "source": "119/FOUR-025",
+  "scope": "Equal rank forces a response, one rank jump gives unique extensions under injectivity. Strategy theorem separate.",
+  "statement": "Catchup.same_size {A B : Type} [Fintype A] [Fintype B] (f : A → B) (hs : Function.Surjective f)\n  (h : Fintype.card A = Fintype.card B) : Function.Injective f",
+  "audit": "'Catchup.same_size' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.forced",
+  "group": "Projection",
+  "source": "119/FOUR-025",
+  "scope": "Equal rank forces a response, one rank jump gives unique extensions under injectivity. Strategy theorem separate.",
+  "statement": "Catchup.forced {A B Q : Type} [Fintype A] [Fintype B] [Nonempty Q] (drop : A → B) (read : A → Q)\n  (hs : Function.Surjective drop) (q r : ℕ) (ha : Fintype.card A = q ^ r) (hb : Fintype.card B = q ^ r) :\n  ∃ g, ∀ (a : A), g (drop a) = read a",
+  "audit": "'Catchup.forced' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.free",
+  "group": "Projection",
+  "source": "119/FOUR-025",
+  "scope": "Equal rank forces a response, one rank jump gives unique extensions under injectivity. Strategy theorem separate.",
+  "statement": "Catchup.free {A B Q : Type} [Fintype A] [Fintype B] [Fintype Q] (drop : A → B) (read : A → Q)\n  (hi : Function.Injective fun a => (drop a, read a)) (r : ℕ) (ha : Fintype.card A = Fintype.card Q ^ (r + 1))\n  (hb : Fintype.card B = Fintype.card Q ^ r) (b : B) (q : Q) : ∃! a, (drop a, read a) = (b, q)",
+  "audit": "'Catchup.free' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.split",
+  "group": "Projection",
+  "source": "119/FOUR-025",
+  "scope": "Equal rank forces a response, one rank jump gives unique extensions under injectivity. Strategy theorem separate.",
+  "statement": "Catchup.split {A B Q : Type} (drop : A → B) (read : A → Q) (hi : Function.Injective fun a => (drop a, read a)) {a b : A}\n  (h : drop a = drop b) (hne : a ≠ b) : read a ≠ read b",
+  "audit": "'Catchup.split' does not depend on any axioms"
+ },
+ {
+  "name": "Catchup.blind",
+  "group": "Observation119",
+  "source": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+  "scope": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+  "statement": "Catchup.blind {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (u v : ℂ) : Catchup.observe N z s c u = Catchup.observe N z s c v",
+  "audit": "'Catchup.blind' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.half_turn",
+  "group": "Observation119",
+  "source": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+  "scope": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+  "statement": "Catchup.half_turn {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (u b : ℂ) (hu : u ^ N = -1) :\n  Catchup.edge N z 1 b - Catchup.edge N z u b = 4 * ↑N * b",
+  "audit": "'Catchup.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.onset",
+  "group": "Observation119",
+  "source": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+  "scope": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+  "statement": "Catchup.onset {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (u b : ℂ) (hu : u ^ N = -1) :\n  Catchup.observe N z s c 1 + Catchup.edge N z 1 b - (Catchup.observe N z s c u + Catchup.edge N z u b) = 4 * ↑N * b",
+  "audit": "'Catchup.onset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.pivot",
+  "group": "Observation119",
+  "source": "116/TWO-76 116/TWO-77",
+  "scope": "Unique four-rational pivot solution and exact two probability coefficients given the linear model.",
+  "statement": "Catchup.pivot (a b c d : ℚ) :\n  4 * a + 11 * b + 4 * c = 2 ∧ a + 4 * b + 4 * d = 0 ∧ 2 * a + 2 * c + 11 * d = -6 / 7 ∧ 2 * b + c + 2 * d = 4 / 7 ↔\n    a = -64 / 175 ∧ b = 334 / 1925 ∧ c = 68 / 175 ∧ d = -158 / 1925",
+  "audit": "'Catchup.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.probability",
+  "group": "Observation119",
+  "source": "116/TWO-76 116/TWO-77",
+  "scope": "Unique four-rational pivot solution and exact two probability coefficients given the linear model.",
+  "statement": "Catchup.probability (a b c d : ℚ)\n  (h :\n    4 * a + 11 * b + 4 * c = 2 ∧ a + 4 * b + 4 * d = 0 ∧ 2 * a + 2 * c + 11 * d = -6 / 7 ∧ 2 * b + c + 2 * d = 4 / 7) :\n  a + 2 * c = 72 / 175 ∧ b + 2 * d = 18 / 1925",
+  "audit": "'Catchup.probability' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Catchup.no_atom",
+  "group": "Observation119",
+  "source": "116/TWO-69",
+  "scope": "Nonnegative mass satisfying the two-step inequality vanishes. Derivation of inequality separate.",
+  "statement": "Catchup.no_atom (m : ℝ) (hm : 0 ≤ m) (h : m ≤ 28 / (2 + √11) ^ 2 * m) : m = 0",
+  "audit": "'Catchup.no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.length_alt",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Explicit zero-transcript family and universal message lower bound for positive lengths.",
+  "statement": "Fiber.length_alt (n : ℕ) (b : Bool) : (Fiber.alt n b).length = n",
+  "audit": "'Fiber.length_alt' depends on axioms: [propext]"
+ },
+ {
+  "name": "Fiber.path_inj",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Explicit zero-transcript family and universal message lower bound for positive lengths.",
+  "statement": "Fiber.path_inj (n : ℕ) (b : Bool) (u v : Catchup.Word n) (z t : Fin 3) :\n  Fiber.path n b u z = Fiber.path n b v t → u = v ∧ z = t",
+  "audit": "'Fiber.path_inj' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.legal",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Explicit zero-transcript family and universal message lower bound for positive lengths.",
+  "statement": "Fiber.legal (n : ℕ) (b : Bool) (u : Catchup.Word n) (z : Fin 3) :\n  (Fiber.path n b u z).length = n + 1 ∧ ∀ a ∈ Fiber.path n b u z, Fiber.valid a",
+  "audit": "'Fiber.legal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.reset",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Explicit zero-transcript family and universal message lower bound for positive lengths.",
+  "statement": "Fiber.reset (b : Bool) (i : Fin 2) :\n  Fiber.nextC (Fiber.nextC (0, 0) (Fiber.hide b (Fiber.sign i))) (Fiber.hide (!b) (Fiber.back b (Fiber.sign i))) =\n      (0, 0) ∧\n    Fiber.reading b (0, 0) (Fiber.hide b (Fiber.sign i)) = (0, 0) ∧\n      Fiber.reading (!b) (Fiber.nextC (0, 0) (Fiber.hide b (Fiber.sign i)))\n          (Fiber.hide (!b) (Fiber.back b (Fiber.sign i))) =\n        (0, 0)",
+  "audit": "'Fiber.reset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.silent",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Explicit zero-transcript family and universal message lower bound for positive lengths.",
+  "statement": "Fiber.silent (n : ℕ) (b : Bool) (u : Catchup.Word n) (z : Fin 3) :\n  Fiber.trace (0, 0) (Fiber.alt (n + 1) b) (Fiber.path n b u z) = List.replicate (n + 1) (0, 0)",
+  "audit": "'Fiber.silent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.lower",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Explicit zero-transcript family and universal message lower bound for positive lengths.",
+  "statement": "Fiber.lower {A : Type} [Fintype A] (n : ℕ) (enc : List Fiber.D → A) (dec : List Bool → List Fiber.D → A → List Fiber.D)\n  (ok : Fiber.correct (n + 1) enc dec) : 2 ^ (n + 2) - (-1) ^ n ≤ ↑(Fintype.card A)",
+  "audit": "'Fiber.lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.step_iff",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Balanced residues uniquely satisfy the transformed carry law.",
+  "statement": "Fiber.step_iff (s u v t : Fiber.D) : Fiber.stepLaw s u v t ↔ v = Fiber.output s u ∧ t = Fiber.nextC s u",
+  "audit": "'Fiber.step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.row0",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row0 :\n  (Fiber.nextC (0, 0) (-1, -1) = (-2, 2) ∧\n      Fiber.code (Fiber.reading true (0, 0) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (0, 0) (-1, -1)) = 2) ∧\n    (Fiber.nextC (0, 0) (-1, 0) = (0, 2) ∧\n        Fiber.code (Fiber.reading true (0, 0) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (0, 0) (-1, 0)) = 4) ∧\n      (Fiber.nextC (0, 0) (-1, 1) = (2, 2) ∧\n          Fiber.code (Fiber.reading true (0, 0) (-1, 1)) = 0 ∧ Fiber.code (Fiber.reading false (0, 0) (-1, 1)) = 6) ∧\n        (Fiber.nextC (0, 0) (0, -1) = (-2, 0) ∧\n            Fiber.code (Fiber.reading true (0, 0) (0, -1)) = 4 ∧ Fiber.code (Fiber.reading false (0, 0) (0, -1)) = 2) ∧\n          (Fiber.nextC (0, 0) (0, 0) = (0, 0) ∧\n              Fiber.code (Fiber.reading true (0, 0) (0, 0)) = 4 ∧ Fiber.code (Fiber.reading false (0, 0) (0, 0)) = 4) ∧\n            (Fiber.nextC (0, 0) (0, 1) = (2, 0) ∧\n                Fiber.code (Fiber.reading true (0, 0) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (0, 0) (0, 1)) = 6) ∧\n              (Fiber.nextC (0, 0) (1, -1) = (-2, -2) ∧\n                  Fiber.code (Fiber.reading true (0, 0) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (0, 0) (1, -1)) = 2) ∧\n                (Fiber.nextC (0, 0) (1, 0) = (0, -2) ∧\n                    Fiber.code (Fiber.reading true (0, 0) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (0, 0) (1, 0)) = 4) ∧\n                  Fiber.nextC (0, 0) (1, 1) = (2, -2) ∧\n                    Fiber.code (Fiber.reading true (0, 0) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (0, 0) (1, 1)) = 6",
+  "audit": "'Fiber.row0' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row1",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row1 :\n  (Fiber.nextC (-2, 2) (-1, -1) = (-1, 1) ∧\n      Fiber.code (Fiber.reading true (-2, 2) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (-2, 2) (-1, -1)) = 0) ∧\n    (Fiber.nextC (-2, 2) (-1, 0) = (-2, 2) ∧\n        Fiber.code (Fiber.reading true (-2, 2) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (-2, 2) (-1, 0)) = 5) ∧\n      (Fiber.nextC (-2, 2) (-1, 1) = (0, 2) ∧\n          Fiber.code (Fiber.reading true (-2, 2) (-1, 1)) = 1 ∧ Fiber.code (Fiber.reading false (-2, 2) (-1, 1)) = 7) ∧\n        (Fiber.nextC (-2, 2) (0, -1) = (-1, -1) ∧\n            Fiber.code (Fiber.reading true (-2, 2) (0, -1)) = 5 ∧\n              Fiber.code (Fiber.reading false (-2, 2) (0, -1)) = 0) ∧\n          (Fiber.nextC (-2, 2) (0, 0) = (-2, 0) ∧\n              Fiber.code (Fiber.reading true (-2, 2) (0, 0)) = 5 ∧\n                Fiber.code (Fiber.reading false (-2, 2) (0, 0)) = 5) ∧\n            (Fiber.nextC (-2, 2) (0, 1) = (0, 0) ∧\n                Fiber.code (Fiber.reading true (-2, 2) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (-2, 2) (0, 1)) = 7) ∧\n              (Fiber.nextC (-2, 2) (1, -1) = (0, 0) ∧\n                  Fiber.code (Fiber.reading true (-2, 2) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (-2, 2) (1, -1)) = 0) ∧\n                (Fiber.nextC (-2, 2) (1, 0) = (-1, 1) ∧\n                    Fiber.code (Fiber.reading true (-2, 2) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (-2, 2) (1, 0)) = 5) ∧\n                  Fiber.nextC (-2, 2) (1, 1) = (1, 1) ∧\n                    Fiber.code (Fiber.reading true (-2, 2) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (-2, 2) (1, 1)) = 7",
+  "audit": "'Fiber.row1' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row2",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row2 :\n  (Fiber.nextC (0, 2) (-1, -1) = (0, 2) ∧\n      Fiber.code (Fiber.reading true (0, 2) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (0, 2) (-1, -1)) = 0) ∧\n    (Fiber.nextC (0, 2) (-1, 0) = (-1, 3) ∧\n        Fiber.code (Fiber.reading true (0, 2) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (0, 2) (-1, 0)) = 5) ∧\n      (Fiber.nextC (0, 2) (-1, 1) = (1, 3) ∧\n          Fiber.code (Fiber.reading true (0, 2) (-1, 1)) = 0 ∧ Fiber.code (Fiber.reading false (0, 2) (-1, 1)) = 7) ∧\n        (Fiber.nextC (0, 2) (0, -1) = (0, 0) ∧\n            Fiber.code (Fiber.reading true (0, 2) (0, -1)) = 4 ∧ Fiber.code (Fiber.reading false (0, 2) (0, -1)) = 0) ∧\n          (Fiber.nextC (0, 2) (0, 0) = (-1, 1) ∧\n              Fiber.code (Fiber.reading true (0, 2) (0, 0)) = 4 ∧ Fiber.code (Fiber.reading false (0, 2) (0, 0)) = 5) ∧\n            (Fiber.nextC (0, 2) (0, 1) = (1, 1) ∧\n                Fiber.code (Fiber.reading true (0, 2) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (0, 2) (0, 1)) = 7) ∧\n              (Fiber.nextC (0, 2) (1, -1) = (0, -2) ∧\n                  Fiber.code (Fiber.reading true (0, 2) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (0, 2) (1, -1)) = 0) ∧\n                (Fiber.nextC (0, 2) (1, 0) = (-1, -1) ∧\n                    Fiber.code (Fiber.reading true (0, 2) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (0, 2) (1, 0)) = 5) ∧\n                  Fiber.nextC (0, 2) (1, 1) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (0, 2) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (0, 2) (1, 1)) = 7",
+  "audit": "'Fiber.row2' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row3",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row3 :\n  (Fiber.nextC (2, 2) (-1, -1) = (0, 0) ∧\n      Fiber.code (Fiber.reading true (2, 2) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (2, 2) (-1, -1)) = 0) ∧\n    (Fiber.nextC (2, 2) (-1, 0) = (-1, 1) ∧\n        Fiber.code (Fiber.reading true (2, 2) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (2, 2) (-1, 0)) = 5) ∧\n      (Fiber.nextC (2, 2) (-1, 1) = (1, 1) ∧\n          Fiber.code (Fiber.reading true (2, 2) (-1, 1)) = 2 ∧ Fiber.code (Fiber.reading false (2, 2) (-1, 1)) = 7) ∧\n        (Fiber.nextC (2, 2) (0, -1) = (1, 1) ∧\n            Fiber.code (Fiber.reading true (2, 2) (0, -1)) = 3 ∧ Fiber.code (Fiber.reading false (2, 2) (0, -1)) = 0) ∧\n          (Fiber.nextC (2, 2) (0, 0) = (0, 2) ∧\n              Fiber.code (Fiber.reading true (2, 2) (0, 0)) = 3 ∧ Fiber.code (Fiber.reading false (2, 2) (0, 0)) = 5) ∧\n            (Fiber.nextC (2, 2) (0, 1) = (2, 2) ∧\n                Fiber.code (Fiber.reading true (2, 2) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (2, 2) (0, 1)) = 7) ∧\n              (Fiber.nextC (2, 2) (1, -1) = (1, -1) ∧\n                  Fiber.code (Fiber.reading true (2, 2) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (2, 2) (1, -1)) = 0) ∧\n                (Fiber.nextC (2, 2) (1, 0) = (0, 0) ∧\n                    Fiber.code (Fiber.reading true (2, 2) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (2, 2) (1, 0)) = 5) ∧\n                  Fiber.nextC (2, 2) (1, 1) = (2, 0) ∧\n                    Fiber.code (Fiber.reading true (2, 2) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (2, 2) (1, 1)) = 7",
+  "audit": "'Fiber.row3' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row4",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row4 :\n  (Fiber.nextC (-2, 0) (-1, -1) = (-3, 1) ∧\n      Fiber.code (Fiber.reading true (-2, 0) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (-2, 0) (-1, -1)) = 2) ∧\n    (Fiber.nextC (-2, 0) (-1, 0) = (-1, 1) ∧\n        Fiber.code (Fiber.reading true (-2, 0) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (-2, 0) (-1, 0)) = 4) ∧\n      (Fiber.nextC (-2, 0) (-1, 1) = (1, 1) ∧\n          Fiber.code (Fiber.reading true (-2, 0) (-1, 1)) = 1 ∧ Fiber.code (Fiber.reading false (-2, 0) (-1, 1)) = 6) ∧\n        (Fiber.nextC (-2, 0) (0, -1) = (-3, -1) ∧\n            Fiber.code (Fiber.reading true (-2, 0) (0, -1)) = 5 ∧\n              Fiber.code (Fiber.reading false (-2, 0) (0, -1)) = 2) ∧\n          (Fiber.nextC (-2, 0) (0, 0) = (-1, -1) ∧\n              Fiber.code (Fiber.reading true (-2, 0) (0, 0)) = 5 ∧\n                Fiber.code (Fiber.reading false (-2, 0) (0, 0)) = 4) ∧\n            (Fiber.nextC (-2, 0) (0, 1) = (1, -1) ∧\n                Fiber.code (Fiber.reading true (-2, 0) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (-2, 0) (0, 1)) = 6) ∧\n              (Fiber.nextC (-2, 0) (1, -1) = (-2, 0) ∧\n                  Fiber.code (Fiber.reading true (-2, 0) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (-2, 0) (1, -1)) = 2) ∧\n                (Fiber.nextC (-2, 0) (1, 0) = (0, 0) ∧\n                    Fiber.code (Fiber.reading true (-2, 0) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (-2, 0) (1, 0)) = 4) ∧\n                  Fiber.nextC (-2, 0) (1, 1) = (2, 0) ∧\n                    Fiber.code (Fiber.reading true (-2, 0) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (-2, 0) (1, 1)) = 6",
+  "audit": "'Fiber.row4' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row5",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row5 :\n  (Fiber.nextC (2, 0) (-1, -1) = (-2, 0) ∧\n      Fiber.code (Fiber.reading true (2, 0) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (2, 0) (-1, -1)) = 2) ∧\n    (Fiber.nextC (2, 0) (-1, 0) = (0, 0) ∧\n        Fiber.code (Fiber.reading true (2, 0) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (2, 0) (-1, 0)) = 4) ∧\n      (Fiber.nextC (2, 0) (-1, 1) = (2, 0) ∧\n          Fiber.code (Fiber.reading true (2, 0) (-1, 1)) = 2 ∧ Fiber.code (Fiber.reading false (2, 0) (-1, 1)) = 6) ∧\n        (Fiber.nextC (2, 0) (0, -1) = (-1, 1) ∧\n            Fiber.code (Fiber.reading true (2, 0) (0, -1)) = 3 ∧ Fiber.code (Fiber.reading false (2, 0) (0, -1)) = 2) ∧\n          (Fiber.nextC (2, 0) (0, 0) = (1, 1) ∧\n              Fiber.code (Fiber.reading true (2, 0) (0, 0)) = 3 ∧ Fiber.code (Fiber.reading false (2, 0) (0, 0)) = 4) ∧\n            (Fiber.nextC (2, 0) (0, 1) = (3, 1) ∧\n                Fiber.code (Fiber.reading true (2, 0) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (2, 0) (0, 1)) = 6) ∧\n              (Fiber.nextC (2, 0) (1, -1) = (-1, -1) ∧\n                  Fiber.code (Fiber.reading true (2, 0) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (2, 0) (1, -1)) = 2) ∧\n                (Fiber.nextC (2, 0) (1, 0) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (2, 0) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (2, 0) (1, 0)) = 4) ∧\n                  Fiber.nextC (2, 0) (1, 1) = (3, -1) ∧\n                    Fiber.code (Fiber.reading true (2, 0) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (2, 0) (1, 1)) = 6",
+  "audit": "'Fiber.row5' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row6",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row6 :\n  (Fiber.nextC (-2, -2) (-1, -1) = (-2, 0) ∧\n      Fiber.code (Fiber.reading true (-2, -2) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (-2, -2) (-1, -1)) = 1) ∧\n    (Fiber.nextC (-2, -2) (-1, 0) = (0, 0) ∧\n        Fiber.code (Fiber.reading true (-2, -2) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (-2, -2) (-1, 0)) = 3) ∧\n      (Fiber.nextC (-2, -2) (-1, 1) = (-1, 1) ∧\n          Fiber.code (Fiber.reading true (-2, -2) (-1, 1)) = 1 ∧\n            Fiber.code (Fiber.reading false (-2, -2) (-1, 1)) = 8) ∧\n        (Fiber.nextC (-2, -2) (0, -1) = (-2, -2) ∧\n            Fiber.code (Fiber.reading true (-2, -2) (0, -1)) = 5 ∧\n              Fiber.code (Fiber.reading false (-2, -2) (0, -1)) = 1) ∧\n          (Fiber.nextC (-2, -2) (0, 0) = (0, -2) ∧\n              Fiber.code (Fiber.reading true (-2, -2) (0, 0)) = 5 ∧\n                Fiber.code (Fiber.reading false (-2, -2) (0, 0)) = 3) ∧\n            (Fiber.nextC (-2, -2) (0, 1) = (-1, -1) ∧\n                Fiber.code (Fiber.reading true (-2, -2) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (-2, -2) (0, 1)) = 8) ∧\n              (Fiber.nextC (-2, -2) (1, -1) = (-1, -1) ∧\n                  Fiber.code (Fiber.reading true (-2, -2) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (-2, -2) (1, -1)) = 1) ∧\n                (Fiber.nextC (-2, -2) (1, 0) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (-2, -2) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (-2, -2) (1, 0)) = 3) ∧\n                  Fiber.nextC (-2, -2) (1, 1) = (0, 0) ∧\n                    Fiber.code (Fiber.reading true (-2, -2) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (-2, -2) (1, 1)) = 8",
+  "audit": "'Fiber.row6' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row7",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row7 :\n  (Fiber.nextC (0, -2) (-1, -1) = (-1, 1) ∧\n      Fiber.code (Fiber.reading true (0, -2) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (0, -2) (-1, -1)) = 1) ∧\n    (Fiber.nextC (0, -2) (-1, 0) = (1, 1) ∧\n        Fiber.code (Fiber.reading true (0, -2) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (0, -2) (-1, 0)) = 3) ∧\n      (Fiber.nextC (0, -2) (-1, 1) = (0, 2) ∧\n          Fiber.code (Fiber.reading true (0, -2) (-1, 1)) = 0 ∧ Fiber.code (Fiber.reading false (0, -2) (-1, 1)) = 8) ∧\n        (Fiber.nextC (0, -2) (0, -1) = (-1, -1) ∧\n            Fiber.code (Fiber.reading true (0, -2) (0, -1)) = 4 ∧\n              Fiber.code (Fiber.reading false (0, -2) (0, -1)) = 1) ∧\n          (Fiber.nextC (0, -2) (0, 0) = (1, -1) ∧\n              Fiber.code (Fiber.reading true (0, -2) (0, 0)) = 4 ∧\n                Fiber.code (Fiber.reading false (0, -2) (0, 0)) = 3) ∧\n            (Fiber.nextC (0, -2) (0, 1) = (0, 0) ∧\n                Fiber.code (Fiber.reading true (0, -2) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (0, -2) (0, 1)) = 8) ∧\n              (Fiber.nextC (0, -2) (1, -1) = (-1, -3) ∧\n                  Fiber.code (Fiber.reading true (0, -2) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (0, -2) (1, -1)) = 1) ∧\n                (Fiber.nextC (0, -2) (1, 0) = (1, -3) ∧\n                    Fiber.code (Fiber.reading true (0, -2) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (0, -2) (1, 0)) = 3) ∧\n                  Fiber.nextC (0, -2) (1, 1) = (0, -2) ∧\n                    Fiber.code (Fiber.reading true (0, -2) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (0, -2) (1, 1)) = 8",
+  "audit": "'Fiber.row7' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row8",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row8 :\n  (Fiber.nextC (2, -2) (-1, -1) = (-1, -1) ∧\n      Fiber.code (Fiber.reading true (2, -2) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (2, -2) (-1, -1)) = 1) ∧\n    (Fiber.nextC (2, -2) (-1, 0) = (1, -1) ∧\n        Fiber.code (Fiber.reading true (2, -2) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (2, -2) (-1, 0)) = 3) ∧\n      (Fiber.nextC (2, -2) (-1, 1) = (0, 0) ∧\n          Fiber.code (Fiber.reading true (2, -2) (-1, 1)) = 2 ∧ Fiber.code (Fiber.reading false (2, -2) (-1, 1)) = 8) ∧\n        (Fiber.nextC (2, -2) (0, -1) = (0, 0) ∧\n            Fiber.code (Fiber.reading true (2, -2) (0, -1)) = 3 ∧\n              Fiber.code (Fiber.reading false (2, -2) (0, -1)) = 1) ∧\n          (Fiber.nextC (2, -2) (0, 0) = (2, 0) ∧\n              Fiber.code (Fiber.reading true (2, -2) (0, 0)) = 3 ∧\n                Fiber.code (Fiber.reading false (2, -2) (0, 0)) = 3) ∧\n            (Fiber.nextC (2, -2) (0, 1) = (1, 1) ∧\n                Fiber.code (Fiber.reading true (2, -2) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (2, -2) (0, 1)) = 8) ∧\n              (Fiber.nextC (2, -2) (1, -1) = (0, -2) ∧\n                  Fiber.code (Fiber.reading true (2, -2) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (2, -2) (1, -1)) = 1) ∧\n                (Fiber.nextC (2, -2) (1, 0) = (2, -2) ∧\n                    Fiber.code (Fiber.reading true (2, -2) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (2, -2) (1, 0)) = 3) ∧\n                  Fiber.nextC (2, -2) (1, 1) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (2, -2) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (2, -2) (1, 1)) = 8",
+  "audit": "'Fiber.row8' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row9",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row9 :\n  (Fiber.nextC (-1, 1) (-1, -1) = (-2, 0) ∧\n      Fiber.code (Fiber.reading true (-1, 1) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (-1, 1) (-1, -1)) = 1) ∧\n    (Fiber.nextC (-1, 1) (-1, 0) = (0, 0) ∧\n        Fiber.code (Fiber.reading true (-1, 1) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (-1, 1) (-1, 0)) = 3) ∧\n      (Fiber.nextC (-1, 1) (-1, 1) = (-1, 1) ∧\n          Fiber.code (Fiber.reading true (-1, 1) (-1, 1)) = 2 ∧ Fiber.code (Fiber.reading false (-1, 1) (-1, 1)) = 8) ∧\n        (Fiber.nextC (-1, 1) (0, -1) = (-1, 1) ∧\n            Fiber.code (Fiber.reading true (-1, 1) (0, -1)) = 3 ∧\n              Fiber.code (Fiber.reading false (-1, 1) (0, -1)) = 1) ∧\n          (Fiber.nextC (-1, 1) (0, 0) = (1, 1) ∧\n              Fiber.code (Fiber.reading true (-1, 1) (0, 0)) = 3 ∧\n                Fiber.code (Fiber.reading false (-1, 1) (0, 0)) = 3) ∧\n            (Fiber.nextC (-1, 1) (0, 1) = (0, 2) ∧\n                Fiber.code (Fiber.reading true (-1, 1) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (-1, 1) (0, 1)) = 8) ∧\n              (Fiber.nextC (-1, 1) (1, -1) = (-1, -1) ∧\n                  Fiber.code (Fiber.reading true (-1, 1) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (-1, 1) (1, -1)) = 1) ∧\n                (Fiber.nextC (-1, 1) (1, 0) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (-1, 1) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, 1) (1, 0)) = 3) ∧\n                  Fiber.nextC (-1, 1) (1, 1) = (0, 0) ∧\n                    Fiber.code (Fiber.reading true (-1, 1) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, 1) (1, 1)) = 8",
+  "audit": "'Fiber.row9' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row10",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row10 :\n  (Fiber.nextC (-1, -1) (-1, -1) = (-1, -1) ∧\n      Fiber.code (Fiber.reading true (-1, -1) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (-1, -1) (-1, -1)) = 0) ∧\n    (Fiber.nextC (-1, -1) (-1, 0) = (-2, 0) ∧\n        Fiber.code (Fiber.reading true (-1, -1) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (-1, -1) (-1, 0)) = 5) ∧\n      (Fiber.nextC (-1, -1) (-1, 1) = (0, 0) ∧\n          Fiber.code (Fiber.reading true (-1, -1) (-1, 1)) = 2 ∧\n            Fiber.code (Fiber.reading false (-1, -1) (-1, 1)) = 7) ∧\n        (Fiber.nextC (-1, -1) (0, -1) = (0, 0) ∧\n            Fiber.code (Fiber.reading true (-1, -1) (0, -1)) = 3 ∧\n              Fiber.code (Fiber.reading false (-1, -1) (0, -1)) = 0) ∧\n          (Fiber.nextC (-1, -1) (0, 0) = (-1, 1) ∧\n              Fiber.code (Fiber.reading true (-1, -1) (0, 0)) = 3 ∧\n                Fiber.code (Fiber.reading false (-1, -1) (0, 0)) = 5) ∧\n            (Fiber.nextC (-1, -1) (0, 1) = (1, 1) ∧\n                Fiber.code (Fiber.reading true (-1, -1) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (-1, -1) (0, 1)) = 7) ∧\n              (Fiber.nextC (-1, -1) (1, -1) = (0, -2) ∧\n                  Fiber.code (Fiber.reading true (-1, -1) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (-1, -1) (1, -1)) = 0) ∧\n                (Fiber.nextC (-1, -1) (1, 0) = (-1, -1) ∧\n                    Fiber.code (Fiber.reading true (-1, -1) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, -1) (1, 0)) = 5) ∧\n                  Fiber.nextC (-1, -1) (1, 1) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (-1, -1) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, -1) (1, 1)) = 7",
+  "audit": "'Fiber.row10' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row11",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row11 :\n  (Fiber.nextC (1, 1) (-1, -1) = (-1, 1) ∧\n      Fiber.code (Fiber.reading true (1, 1) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (1, 1) (-1, -1)) = 1) ∧\n    (Fiber.nextC (1, 1) (-1, 0) = (1, 1) ∧\n        Fiber.code (Fiber.reading true (1, 1) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (1, 1) (-1, 0)) = 3) ∧\n      (Fiber.nextC (1, 1) (-1, 1) = (0, 2) ∧\n          Fiber.code (Fiber.reading true (1, 1) (-1, 1)) = 1 ∧ Fiber.code (Fiber.reading false (1, 1) (-1, 1)) = 8) ∧\n        (Fiber.nextC (1, 1) (0, -1) = (-1, -1) ∧\n            Fiber.code (Fiber.reading true (1, 1) (0, -1)) = 5 ∧ Fiber.code (Fiber.reading false (1, 1) (0, -1)) = 1) ∧\n          (Fiber.nextC (1, 1) (0, 0) = (1, -1) ∧\n              Fiber.code (Fiber.reading true (1, 1) (0, 0)) = 5 ∧ Fiber.code (Fiber.reading false (1, 1) (0, 0)) = 3) ∧\n            (Fiber.nextC (1, 1) (0, 1) = (0, 0) ∧\n                Fiber.code (Fiber.reading true (1, 1) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (1, 1) (0, 1)) = 8) ∧\n              (Fiber.nextC (1, 1) (1, -1) = (0, 0) ∧\n                  Fiber.code (Fiber.reading true (1, 1) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (1, 1) (1, -1)) = 1) ∧\n                (Fiber.nextC (1, 1) (1, 0) = (2, 0) ∧\n                    Fiber.code (Fiber.reading true (1, 1) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, 1) (1, 0)) = 3) ∧\n                  Fiber.nextC (1, 1) (1, 1) = (1, 1) ∧\n                    Fiber.code (Fiber.reading true (1, 1) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, 1) (1, 1)) = 8",
+  "audit": "'Fiber.row11' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row12",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row12 :\n  (Fiber.nextC (-1, 3) (-1, -1) = (-3, 1) ∧\n      Fiber.code (Fiber.reading true (-1, 3) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (-1, 3) (-1, -1)) = 2) ∧\n    (Fiber.nextC (-1, 3) (-1, 0) = (-1, 1) ∧\n        Fiber.code (Fiber.reading true (-1, 3) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (-1, 3) (-1, 0)) = 4) ∧\n      (Fiber.nextC (-1, 3) (-1, 1) = (1, 1) ∧\n          Fiber.code (Fiber.reading true (-1, 3) (-1, 1)) = 2 ∧ Fiber.code (Fiber.reading false (-1, 3) (-1, 1)) = 6) ∧\n        (Fiber.nextC (-1, 3) (0, -1) = (-2, 2) ∧\n            Fiber.code (Fiber.reading true (-1, 3) (0, -1)) = 3 ∧\n              Fiber.code (Fiber.reading false (-1, 3) (0, -1)) = 2) ∧\n          (Fiber.nextC (-1, 3) (0, 0) = (0, 2) ∧\n              Fiber.code (Fiber.reading true (-1, 3) (0, 0)) = 3 ∧\n                Fiber.code (Fiber.reading false (-1, 3) (0, 0)) = 4) ∧\n            (Fiber.nextC (-1, 3) (0, 1) = (2, 2) ∧\n                Fiber.code (Fiber.reading true (-1, 3) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (-1, 3) (0, 1)) = 6) ∧\n              (Fiber.nextC (-1, 3) (1, -1) = (-2, 0) ∧\n                  Fiber.code (Fiber.reading true (-1, 3) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (-1, 3) (1, -1)) = 2) ∧\n                (Fiber.nextC (-1, 3) (1, 0) = (0, 0) ∧\n                    Fiber.code (Fiber.reading true (-1, 3) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, 3) (1, 0)) = 4) ∧\n                  Fiber.nextC (-1, 3) (1, 1) = (2, 0) ∧\n                    Fiber.code (Fiber.reading true (-1, 3) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, 3) (1, 1)) = 6",
+  "audit": "'Fiber.row12' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row13",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row13 :\n  (Fiber.nextC (1, 3) (-1, -1) = (-2, 2) ∧\n      Fiber.code (Fiber.reading true (1, 3) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (1, 3) (-1, -1)) = 2) ∧\n    (Fiber.nextC (1, 3) (-1, 0) = (0, 2) ∧\n        Fiber.code (Fiber.reading true (1, 3) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (1, 3) (-1, 0)) = 4) ∧\n      (Fiber.nextC (1, 3) (-1, 1) = (2, 2) ∧\n          Fiber.code (Fiber.reading true (1, 3) (-1, 1)) = 1 ∧ Fiber.code (Fiber.reading false (1, 3) (-1, 1)) = 6) ∧\n        (Fiber.nextC (1, 3) (0, -1) = (-2, 0) ∧\n            Fiber.code (Fiber.reading true (1, 3) (0, -1)) = 5 ∧ Fiber.code (Fiber.reading false (1, 3) (0, -1)) = 2) ∧\n          (Fiber.nextC (1, 3) (0, 0) = (0, 0) ∧\n              Fiber.code (Fiber.reading true (1, 3) (0, 0)) = 5 ∧ Fiber.code (Fiber.reading false (1, 3) (0, 0)) = 4) ∧\n            (Fiber.nextC (1, 3) (0, 1) = (2, 0) ∧\n                Fiber.code (Fiber.reading true (1, 3) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (1, 3) (0, 1)) = 6) ∧\n              (Fiber.nextC (1, 3) (1, -1) = (-1, 1) ∧\n                  Fiber.code (Fiber.reading true (1, 3) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (1, 3) (1, -1)) = 2) ∧\n                (Fiber.nextC (1, 3) (1, 0) = (1, 1) ∧\n                    Fiber.code (Fiber.reading true (1, 3) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, 3) (1, 0)) = 4) ∧\n                  Fiber.nextC (1, 3) (1, 1) = (3, 1) ∧\n                    Fiber.code (Fiber.reading true (1, 3) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, 3) (1, 1)) = 6",
+  "audit": "'Fiber.row13' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row14",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row14 :\n  (Fiber.nextC (1, -1) (-1, -1) = (0, 0) ∧\n      Fiber.code (Fiber.reading true (1, -1) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (1, -1) (-1, -1)) = 0) ∧\n    (Fiber.nextC (1, -1) (-1, 0) = (-1, 1) ∧\n        Fiber.code (Fiber.reading true (1, -1) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (1, -1) (-1, 0)) = 5) ∧\n      (Fiber.nextC (1, -1) (-1, 1) = (1, 1) ∧\n          Fiber.code (Fiber.reading true (1, -1) (-1, 1)) = 1 ∧ Fiber.code (Fiber.reading false (1, -1) (-1, 1)) = 7) ∧\n        (Fiber.nextC (1, -1) (0, -1) = (0, -2) ∧\n            Fiber.code (Fiber.reading true (1, -1) (0, -1)) = 5 ∧\n              Fiber.code (Fiber.reading false (1, -1) (0, -1)) = 0) ∧\n          (Fiber.nextC (1, -1) (0, 0) = (-1, -1) ∧\n              Fiber.code (Fiber.reading true (1, -1) (0, 0)) = 5 ∧\n                Fiber.code (Fiber.reading false (1, -1) (0, 0)) = 5) ∧\n            (Fiber.nextC (1, -1) (0, 1) = (1, -1) ∧\n                Fiber.code (Fiber.reading true (1, -1) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (1, -1) (0, 1)) = 7) ∧\n              (Fiber.nextC (1, -1) (1, -1) = (1, -1) ∧\n                  Fiber.code (Fiber.reading true (1, -1) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (1, -1) (1, -1)) = 0) ∧\n                (Fiber.nextC (1, -1) (1, 0) = (0, 0) ∧\n                    Fiber.code (Fiber.reading true (1, -1) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, -1) (1, 0)) = 5) ∧\n                  Fiber.nextC (1, -1) (1, 1) = (2, 0) ∧\n                    Fiber.code (Fiber.reading true (1, -1) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, -1) (1, 1)) = 7",
+  "audit": "'Fiber.row14' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row15",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row15 :\n  (Fiber.nextC (-3, 1) (-1, -1) = (-2, 2) ∧\n      Fiber.code (Fiber.reading true (-3, 1) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (-3, 1) (-1, -1)) = 1) ∧\n    (Fiber.nextC (-3, 1) (-1, 0) = (0, 2) ∧\n        Fiber.code (Fiber.reading true (-3, 1) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (-3, 1) (-1, 0)) = 3) ∧\n      (Fiber.nextC (-3, 1) (-1, 1) = (-1, 3) ∧\n          Fiber.code (Fiber.reading true (-3, 1) (-1, 1)) = 0 ∧ Fiber.code (Fiber.reading false (-3, 1) (-1, 1)) = 8) ∧\n        (Fiber.nextC (-3, 1) (0, -1) = (-2, 0) ∧\n            Fiber.code (Fiber.reading true (-3, 1) (0, -1)) = 4 ∧\n              Fiber.code (Fiber.reading false (-3, 1) (0, -1)) = 1) ∧\n          (Fiber.nextC (-3, 1) (0, 0) = (0, 0) ∧\n              Fiber.code (Fiber.reading true (-3, 1) (0, 0)) = 4 ∧\n                Fiber.code (Fiber.reading false (-3, 1) (0, 0)) = 3) ∧\n            (Fiber.nextC (-3, 1) (0, 1) = (-1, 1) ∧\n                Fiber.code (Fiber.reading true (-3, 1) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (-3, 1) (0, 1)) = 8) ∧\n              (Fiber.nextC (-3, 1) (1, -1) = (-2, -2) ∧\n                  Fiber.code (Fiber.reading true (-3, 1) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (-3, 1) (1, -1)) = 1) ∧\n                (Fiber.nextC (-3, 1) (1, 0) = (0, -2) ∧\n                    Fiber.code (Fiber.reading true (-3, 1) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (-3, 1) (1, 0)) = 3) ∧\n                  Fiber.nextC (-3, 1) (1, 1) = (-1, -1) ∧\n                    Fiber.code (Fiber.reading true (-3, 1) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (-3, 1) (1, 1)) = 8",
+  "audit": "'Fiber.row15' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row16",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row16 :\n  (Fiber.nextC (-3, -1) (-1, -1) = (-1, 1) ∧\n      Fiber.code (Fiber.reading true (-3, -1) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (-3, -1) (-1, -1)) = 0) ∧\n    (Fiber.nextC (-3, -1) (-1, 0) = (-2, 2) ∧\n        Fiber.code (Fiber.reading true (-3, -1) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (-3, -1) (-1, 0)) = 5) ∧\n      (Fiber.nextC (-3, -1) (-1, 1) = (0, 2) ∧\n          Fiber.code (Fiber.reading true (-3, -1) (-1, 1)) = 0 ∧\n            Fiber.code (Fiber.reading false (-3, -1) (-1, 1)) = 7) ∧\n        (Fiber.nextC (-3, -1) (0, -1) = (-1, -1) ∧\n            Fiber.code (Fiber.reading true (-3, -1) (0, -1)) = 4 ∧\n              Fiber.code (Fiber.reading false (-3, -1) (0, -1)) = 0) ∧\n          (Fiber.nextC (-3, -1) (0, 0) = (-2, 0) ∧\n              Fiber.code (Fiber.reading true (-3, -1) (0, 0)) = 4 ∧\n                Fiber.code (Fiber.reading false (-3, -1) (0, 0)) = 5) ∧\n            (Fiber.nextC (-3, -1) (0, 1) = (0, 0) ∧\n                Fiber.code (Fiber.reading true (-3, -1) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (-3, -1) (0, 1)) = 7) ∧\n              (Fiber.nextC (-3, -1) (1, -1) = (-1, -3) ∧\n                  Fiber.code (Fiber.reading true (-3, -1) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (-3, -1) (1, -1)) = 0) ∧\n                (Fiber.nextC (-3, -1) (1, 0) = (-2, -2) ∧\n                    Fiber.code (Fiber.reading true (-3, -1) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (-3, -1) (1, 0)) = 5) ∧\n                  Fiber.nextC (-3, -1) (1, 1) = (0, -2) ∧\n                    Fiber.code (Fiber.reading true (-3, -1) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (-3, -1) (1, 1)) = 7",
+  "audit": "'Fiber.row16' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row17",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row17 :\n  (Fiber.nextC (3, 1) (-1, -1) = (0, 2) ∧\n      Fiber.code (Fiber.reading true (3, 1) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (3, 1) (-1, -1)) = 1) ∧\n    (Fiber.nextC (3, 1) (-1, 0) = (2, 2) ∧\n        Fiber.code (Fiber.reading true (3, 1) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (3, 1) (-1, 0)) = 3) ∧\n      (Fiber.nextC (3, 1) (-1, 1) = (1, 3) ∧\n          Fiber.code (Fiber.reading true (3, 1) (-1, 1)) = 0 ∧ Fiber.code (Fiber.reading false (3, 1) (-1, 1)) = 8) ∧\n        (Fiber.nextC (3, 1) (0, -1) = (0, 0) ∧\n            Fiber.code (Fiber.reading true (3, 1) (0, -1)) = 4 ∧ Fiber.code (Fiber.reading false (3, 1) (0, -1)) = 1) ∧\n          (Fiber.nextC (3, 1) (0, 0) = (2, 0) ∧\n              Fiber.code (Fiber.reading true (3, 1) (0, 0)) = 4 ∧ Fiber.code (Fiber.reading false (3, 1) (0, 0)) = 3) ∧\n            (Fiber.nextC (3, 1) (0, 1) = (1, 1) ∧\n                Fiber.code (Fiber.reading true (3, 1) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (3, 1) (0, 1)) = 8) ∧\n              (Fiber.nextC (3, 1) (1, -1) = (0, -2) ∧\n                  Fiber.code (Fiber.reading true (3, 1) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (3, 1) (1, -1)) = 1) ∧\n                (Fiber.nextC (3, 1) (1, 0) = (2, -2) ∧\n                    Fiber.code (Fiber.reading true (3, 1) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (3, 1) (1, 0)) = 3) ∧\n                  Fiber.nextC (3, 1) (1, 1) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (3, 1) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (3, 1) (1, 1)) = 8",
+  "audit": "'Fiber.row17' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row18",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row18 :\n  (Fiber.nextC (3, -1) (-1, -1) = (1, 1) ∧\n      Fiber.code (Fiber.reading true (3, -1) (-1, -1)) = 0 ∧ Fiber.code (Fiber.reading false (3, -1) (-1, -1)) = 0) ∧\n    (Fiber.nextC (3, -1) (-1, 0) = (0, 2) ∧\n        Fiber.code (Fiber.reading true (3, -1) (-1, 0)) = 0 ∧ Fiber.code (Fiber.reading false (3, -1) (-1, 0)) = 5) ∧\n      (Fiber.nextC (3, -1) (-1, 1) = (2, 2) ∧\n          Fiber.code (Fiber.reading true (3, -1) (-1, 1)) = 0 ∧ Fiber.code (Fiber.reading false (3, -1) (-1, 1)) = 7) ∧\n        (Fiber.nextC (3, -1) (0, -1) = (1, -1) ∧\n            Fiber.code (Fiber.reading true (3, -1) (0, -1)) = 4 ∧\n              Fiber.code (Fiber.reading false (3, -1) (0, -1)) = 0) ∧\n          (Fiber.nextC (3, -1) (0, 0) = (0, 0) ∧\n              Fiber.code (Fiber.reading true (3, -1) (0, 0)) = 4 ∧\n                Fiber.code (Fiber.reading false (3, -1) (0, 0)) = 5) ∧\n            (Fiber.nextC (3, -1) (0, 1) = (2, 0) ∧\n                Fiber.code (Fiber.reading true (3, -1) (0, 1)) = 4 ∧\n                  Fiber.code (Fiber.reading false (3, -1) (0, 1)) = 7) ∧\n              (Fiber.nextC (3, -1) (1, -1) = (1, -3) ∧\n                  Fiber.code (Fiber.reading true (3, -1) (1, -1)) = 8 ∧\n                    Fiber.code (Fiber.reading false (3, -1) (1, -1)) = 0) ∧\n                (Fiber.nextC (3, -1) (1, 0) = (0, -2) ∧\n                    Fiber.code (Fiber.reading true (3, -1) (1, 0)) = 8 ∧\n                      Fiber.code (Fiber.reading false (3, -1) (1, 0)) = 5) ∧\n                  Fiber.nextC (3, -1) (1, 1) = (2, -2) ∧\n                    Fiber.code (Fiber.reading true (3, -1) (1, 1)) = 8 ∧\n                      Fiber.code (Fiber.reading false (3, -1) (1, 1)) = 7",
+  "audit": "'Fiber.row18' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row19",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row19 :\n  (Fiber.nextC (-1, -3) (-1, -1) = (-3, -1) ∧\n      Fiber.code (Fiber.reading true (-1, -3) (-1, -1)) = 2 ∧ Fiber.code (Fiber.reading false (-1, -3) (-1, -1)) = 2) ∧\n    (Fiber.nextC (-1, -3) (-1, 0) = (-1, -1) ∧\n        Fiber.code (Fiber.reading true (-1, -3) (-1, 0)) = 2 ∧ Fiber.code (Fiber.reading false (-1, -3) (-1, 0)) = 4) ∧\n      (Fiber.nextC (-1, -3) (-1, 1) = (1, -1) ∧\n          Fiber.code (Fiber.reading true (-1, -3) (-1, 1)) = 2 ∧\n            Fiber.code (Fiber.reading false (-1, -3) (-1, 1)) = 6) ∧\n        (Fiber.nextC (-1, -3) (0, -1) = (-2, 0) ∧\n            Fiber.code (Fiber.reading true (-1, -3) (0, -1)) = 3 ∧\n              Fiber.code (Fiber.reading false (-1, -3) (0, -1)) = 2) ∧\n          (Fiber.nextC (-1, -3) (0, 0) = (0, 0) ∧\n              Fiber.code (Fiber.reading true (-1, -3) (0, 0)) = 3 ∧\n                Fiber.code (Fiber.reading false (-1, -3) (0, 0)) = 4) ∧\n            (Fiber.nextC (-1, -3) (0, 1) = (2, 0) ∧\n                Fiber.code (Fiber.reading true (-1, -3) (0, 1)) = 3 ∧\n                  Fiber.code (Fiber.reading false (-1, -3) (0, 1)) = 6) ∧\n              (Fiber.nextC (-1, -3) (1, -1) = (-2, -2) ∧\n                  Fiber.code (Fiber.reading true (-1, -3) (1, -1)) = 7 ∧\n                    Fiber.code (Fiber.reading false (-1, -3) (1, -1)) = 2) ∧\n                (Fiber.nextC (-1, -3) (1, 0) = (0, -2) ∧\n                    Fiber.code (Fiber.reading true (-1, -3) (1, 0)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, -3) (1, 0)) = 4) ∧\n                  Fiber.nextC (-1, -3) (1, 1) = (2, -2) ∧\n                    Fiber.code (Fiber.reading true (-1, -3) (1, 1)) = 7 ∧\n                      Fiber.code (Fiber.reading false (-1, -3) (1, 1)) = 6",
+  "audit": "'Fiber.row19' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.row20",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "One state per row, nine archived transitions with destination coordinates and both coded readings.",
+  "statement": "Fiber.row20 :\n  (Fiber.nextC (1, -3) (-1, -1) = (-2, 0) ∧\n      Fiber.code (Fiber.reading true (1, -3) (-1, -1)) = 1 ∧ Fiber.code (Fiber.reading false (1, -3) (-1, -1)) = 2) ∧\n    (Fiber.nextC (1, -3) (-1, 0) = (0, 0) ∧\n        Fiber.code (Fiber.reading true (1, -3) (-1, 0)) = 1 ∧ Fiber.code (Fiber.reading false (1, -3) (-1, 0)) = 4) ∧\n      (Fiber.nextC (1, -3) (-1, 1) = (2, 0) ∧\n          Fiber.code (Fiber.reading true (1, -3) (-1, 1)) = 1 ∧ Fiber.code (Fiber.reading false (1, -3) (-1, 1)) = 6) ∧\n        (Fiber.nextC (1, -3) (0, -1) = (-2, -2) ∧\n            Fiber.code (Fiber.reading true (1, -3) (0, -1)) = 5 ∧\n              Fiber.code (Fiber.reading false (1, -3) (0, -1)) = 2) ∧\n          (Fiber.nextC (1, -3) (0, 0) = (0, -2) ∧\n              Fiber.code (Fiber.reading true (1, -3) (0, 0)) = 5 ∧\n                Fiber.code (Fiber.reading false (1, -3) (0, 0)) = 4) ∧\n            (Fiber.nextC (1, -3) (0, 1) = (2, -2) ∧\n                Fiber.code (Fiber.reading true (1, -3) (0, 1)) = 5 ∧\n                  Fiber.code (Fiber.reading false (1, -3) (0, 1)) = 6) ∧\n              (Fiber.nextC (1, -3) (1, -1) = (-1, -1) ∧\n                  Fiber.code (Fiber.reading true (1, -3) (1, -1)) = 6 ∧\n                    Fiber.code (Fiber.reading false (1, -3) (1, -1)) = 2) ∧\n                (Fiber.nextC (1, -3) (1, 0) = (1, -1) ∧\n                    Fiber.code (Fiber.reading true (1, -3) (1, 0)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, -3) (1, 0)) = 4) ∧\n                  Fiber.nextC (1, -3) (1, 1) = (3, -1) ∧\n                    Fiber.code (Fiber.reading true (1, -3) (1, 1)) = 6 ∧\n                      Fiber.code (Fiber.reading false (1, -3) (1, 1)) = 6",
+  "audit": "'Fiber.row20' does not depend on any axioms"
+ },
+ {
+  "name": "Fiber.coordinates",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Integer Gaussian fivefold carry and transformed coordinates, including existence of a successor.",
+  "statement": "Fiber.coordinates (s r u v t q : Fiber.D) (hs : Fiber.represents s r) (ht : Fiber.represents t q) :\n  Fiber.gaussian r u v q ↔ v = Fiber.output s u ∧ t = Fiber.nextC s u",
+  "audit": "'Fiber.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.lift_state",
+  "group": "LM04",
+  "source": "119/TWO-034",
+  "scope": "Integer Gaussian fivefold carry and transformed coordinates, including existence of a successor.",
+  "statement": "Fiber.lift_state (s r u : Fiber.D) (hs : Fiber.represents s r) :\n  ∃ q, Fiber.represents (Fiber.nextC s u) q ∧ Fiber.gaussian r u (Fiber.output s u) q",
+  "audit": "'Fiber.lift_state' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.decodable",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "A schedule-blind code admits a decoder exactly when it separates all transcript clashes.",
+  "statement": "Fiber.decodable {A : Type} (n : ℕ) (enc : List Fiber.D → A) :\n  (∃ dec, Fiber.correct n enc dec) ↔ Fiber.proper (Fiber.clash n) enc",
+  "audit": "'Fiber.decodable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.sparse",
+  "group": "LM04",
+  "source": "119/TWO-047",
+  "scope": "Sparse repair equivalence for a relation given complete parent defects, sibling separation and unchanged labels outside the edits.",
+  "statement": "Fiber.sparse {X P A B : Type} (E : X → X → Prop) (pref : X → P) (old : P → A) (bit : X → B) (child : X → A × B)\n  (edit : X → Prop) (bad : P → P → Prop) (clean : ∀ (x : X), ¬edit x → child x = (old (pref x), bit x))\n  (siblings : ∀ (x y : X), E x y → pref x = pref y → bit x ≠ bit y)\n  (complete : ∀ (x y : X), E x y → pref x ≠ pref y → old (pref x) = old (pref y) → bad (pref x) (pref y)) :\n  Fiber.proper E child ↔ ∀ (x y : X), E x y → Fiber.touched pref edit bad x y → child x ≠ child y",
+  "audit": "'Fiber.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.schedule",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "Schedule elimination by local compatibility and recovery for any realized schedule known to decoder.",
+  "statement": "Fiber.schedule (s t : Fiber.D) (x y : List Fiber.D) (len : x.length = y.length) :\n  Fiber.compatible s t x y ↔ ∃ bs, bs.length = x.length ∧ Fiber.trace s bs x = Fiber.trace t bs y",
+  "audit": "'Fiber.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.exact_graph",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "Schedule elimination by local compatibility and recovery for any realized schedule known to decoder.",
+  "statement": "Fiber.exact_graph (n : ℕ) : Fiber.clash n = Fiber.edge n",
+  "audit": "'Fiber.exact_graph' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.adaptive",
+  "group": "LM04",
+  "source": "119/TWO-054",
+  "scope": "Schedule elimination by local compatibility and recovery for any realized schedule known to decoder.",
+  "statement": "Fiber.adaptive {A : Type} {n : ℕ} {enc : List Fiber.D → A} {dec : List Bool → List Fiber.D → A → List Fiber.D}\n  (ok : Fiber.correct n enc dec) (choose : List Fiber.D → List Bool)\n  (size : ∀ (x : List Fiber.D), Fiber.history n x → (choose x).length = n) (x : List Fiber.D) (hx : Fiber.history n x) :\n  dec (choose x) (Fiber.trace (0, 0) (choose x) x) (enc x) = x",
+  "audit": "'Fiber.adaptive' depends on axioms: [propext, Classical.choice]"
+ },
+ {
+  "name": "Fiber.certificate",
+  "group": "LM04",
+  "source": "119/TWO-047",
+  "scope": "Direct full-history graph certificate under sparse repair hypotheses. The C9 relaxed graph uses the generic sparse theorem instead.",
+  "statement": "Fiber.certificate {P A B : Type} (n : ℕ) (pref : List Fiber.D → P) (old : P → A) (bit : List Fiber.D → B)\n  (child : List Fiber.D → A × B) (edit : List Fiber.D → Prop) (bad : P → P → Prop)\n  (clean : ∀ (x : List Fiber.D), ¬edit x → child x = (old (pref x), bit x))\n  (siblings : ∀ (x y : List Fiber.D), Fiber.edge n x y → pref x = pref y → bit x ≠ bit y)\n  (complete :\n    ∀ (x y : List Fiber.D), Fiber.edge n x y → pref x ≠ pref y → old (pref x) = old (pref y) → bad (pref x) (pref y)) :\n  (∃ dec, Fiber.correct n child dec) ↔\n    ∀ (x y : List Fiber.D), Fiber.edge n x y → Fiber.touched pref edit bad x y → child x ≠ child y",
+  "audit": "'Fiber.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.different",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.different (s t : Fiber.D) (h : Fiber.neighbor s t) : Fiber.tag s ≠ Fiber.tag t",
+  "audit": "'Fiber.different' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.final_pair",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.final_pair (s t u v : Fiber.D) (b : Bool) (hu : Fiber.valid u) (hv : Fiber.valid v)\n  (e : Fiber.reading b s u = Fiber.reading b t v) (f : Fiber.check u = Fiber.check v) : u = v",
+  "audit": "'Fiber.final_pair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.append_one",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.append_one (s : Fiber.D) (bs : List Bool) (us : List Fiber.D) (b : Bool) (u : Fiber.D)\n  (len : bs.length = us.length) :\n  Fiber.trace s (bs ++ [b]) (us ++ [u]) = Fiber.trace s bs us ++ [Fiber.reading b (Fiber.finish s us) u]",
+  "audit": "'Fiber.append_one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.terminal",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.terminal {A : Type} {n : ℕ} (f : List Fiber.D → A) (hf : Fiber.proper (Fiber.relaxed n) f) (x y : List Fiber.D)\n  (hx : Fiber.history n x) (hy : Fiber.history n y) (bs : List Bool) (bl : bs.length = n) (b : Bool) (u v : Fiber.D)\n  (hu : Fiber.valid u) (hv : Fiber.valid v)\n  (obs : Fiber.trace (0, 0) (bs ++ [b]) (x ++ [u]) = Fiber.trace (0, 0) (bs ++ [b]) (y ++ [v])) (label : f x = f y)\n  (bit : Fiber.tag (Fiber.finish (0, 0) x) = Fiber.tag (Fiber.finish (0, 0) y)) (tr : Fiber.check u = Fiber.check v) :\n  x ++ [u] = y ++ [v]",
+  "audit": "'Fiber.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.unsnoc",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.unsnoc {X : Type} (xs : List X) (n : ℕ) (len : xs.length = n + 1) : ∃ ys y, xs = ys ++ [y] ∧ ys.length = n",
+  "audit": "'Fiber.unsnoc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.decoder",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.decoder {A : Type} {n : ℕ} (f : List Fiber.D → A) (hf : Fiber.proper (Fiber.relaxed n) f) :\n  ∃ dec, Fiber.correct (n + 1) (Fiber.finishCode f) dec",
+  "audit": "'Fiber.decoder' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.sixfold",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "Neighbor tag and sum trit turn a proper relaxed opening into a full decoder at the next length.",
+  "statement": "Fiber.sixfold {A : Type} {n : ℕ} (f : List Fiber.D → A) (hf : Fiber.proper (Fiber.relaxed n) f) :\n  ∃ dec, Fiber.correct (n + 1) (Fiber.packed f) dec",
+  "audit": "'Fiber.sixfold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.relaxed_min",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "All-length lower bound for relaxed labels. Seven-step openings need at least 86.",
+  "statement": "Fiber.relaxed_min {A : Type} [Fintype A] {n : ℕ} (f : List Fiber.D → A) (hf : Fiber.proper (Fiber.relaxed n) f) :\n  2 ^ (n + 2) - (-1) ^ n ≤ 6 * ↑(Fintype.card A)",
+  "audit": "'Fiber.relaxed_min' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Fiber.at_seven",
+  "group": "LM04",
+  "source": "119/TWO-046",
+  "scope": "All-length lower bound for relaxed labels. Seven-step openings need at least 86.",
+  "statement": "Fiber.at_seven {A : Type} [Fintype A] (f : List Fiber.D → A) (hf : Fiber.proper (Fiber.relaxed 7) f) :\n  86 ≤ Fintype.card A",
+  "audit": "'Fiber.at_seven' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test0",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test0 : Extension.test (0, 0) = true",
+  "audit": "'Extension.test0' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test1",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test1 : Extension.test (-2, 2) = true",
+  "audit": "'Extension.test1' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test2",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test2 : Extension.test (0, 2) = true",
+  "audit": "'Extension.test2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test3",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test3 : Extension.test (2, 2) = true",
+  "audit": "'Extension.test3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test4",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test4 : Extension.test (-2, 0) = true",
+  "audit": "'Extension.test4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test5",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test5 : Extension.test (2, 0) = true",
+  "audit": "'Extension.test5' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test6",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test6 : Extension.test (-2, -2) = true",
+  "audit": "'Extension.test6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test7",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test7 : Extension.test (0, -2) = true",
+  "audit": "'Extension.test7' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test8",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test8 : Extension.test (2, -2) = true",
+  "audit": "'Extension.test8' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test9",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test9 : Extension.test (-1, 1) = true",
+  "audit": "'Extension.test9' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test10",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test10 : Extension.test (-1, -1) = true",
+  "audit": "'Extension.test10' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test11",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test11 : Extension.test (1, 1) = true",
+  "audit": "'Extension.test11' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test12",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test12 : Extension.test (-1, 3) = true",
+  "audit": "'Extension.test12' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test13",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test13 : Extension.test (1, 3) = true",
+  "audit": "'Extension.test13' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test14",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test14 : Extension.test (1, -1) = true",
+  "audit": "'Extension.test14' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test15",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test15 : Extension.test (-3, 1) = true",
+  "audit": "'Extension.test15' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test16",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test16 : Extension.test (-3, -1) = true",
+  "audit": "'Extension.test16' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test17",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test17 : Extension.test (3, 1) = true",
+  "audit": "'Extension.test17' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test18",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test18 : Extension.test (3, -1) = true",
+  "audit": "'Extension.test18' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test19",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test19 : Extension.test (-1, -3) = true",
+  "audit": "'Extension.test19' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.test20",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.test20 : Extension.test (1, -3) = true",
+  "audit": "'Extension.test20' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.tested",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Kernel evaluation for each entering state and combination over the 21-state list. Archived bits in base-nine input order.",
+  "statement": "Extension.tested (s : Fiber.D) (hs : s ∈ Extension.states) : Extension.test s = true",
+  "audit": "'Extension.tested' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.input_mem",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Input enumeration, reachable-state closure, necessary residue condition and one-bit extension invariant.",
+  "statement": "Extension.input_mem (u : Fiber.D) (h : Fiber.valid u) : u ∈ Extension.inputs",
+  "audit": "'Extension.input_mem' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.closed",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Input enumeration, reachable-state closure, necessary residue condition and one-bit extension invariant.",
+  "statement": "Extension.closed (s u : Fiber.D) (hs : s ∈ Extension.states) (hu : Fiber.valid u) : Fiber.nextC s u ∈ Extension.states",
+  "audit": "'Extension.closed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.reachable",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Input enumeration, reachable-state closure, necessary residue condition and one-bit extension invariant.",
+  "statement": "Extension.reachable (s : Fiber.D) (x : List Fiber.D) (hs : s ∈ Extension.states) (h : ∀ a ∈ x, Fiber.valid a) :\n  Fiber.finish s x ∈ Extension.states",
+  "audit": "'Extension.reachable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.future",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Input enumeration, reachable-state closure, necessary residue condition and one-bit extension invariant.",
+  "statement": "Extension.future (s t u v : Fiber.D) (b : Bool) (h : Fiber.reading b s u = Fiber.reading b t v) :\n  Extension.possible s t = true",
+  "audit": "'Extension.future' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.rule",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Input enumeration, reachable-state closure, necessary residue condition and one-bit extension invariant.",
+  "statement": "Extension.rule (s t u v : Fiber.D) (hs : s ∈ Extension.states) (ht : t ∈ Extension.states) (hu : Fiber.valid u)\n  (hv : Fiber.valid v) (old : s = t ∨ Fiber.neighbor s t) (b : Bool) (obs : Fiber.reading b s u = Fiber.reading b t v)\n  (fut : Extension.possible (Fiber.nextC s u) (Fiber.nextC t v) = true) (same : Extension.bit s u = Extension.bit t v)\n  (hn : ¬Fiber.neighbor (Fiber.nextC s u) (Fiber.nextC t v)) : s = t ∧ u = v",
+  "audit": "'Extension.rule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.last_state",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Equal-bit child conflicts descend to relaxed parent conflicts. Proper openings extend by one bit.",
+  "statement": "Extension.last_state (s : Fiber.D) (x : List Fiber.D) (u : Fiber.D) :\n  Fiber.finish s (x ++ [u]) = Fiber.nextC (Fiber.finish s x) u",
+  "audit": "'Extension.last_state' does not depend on any axioms"
+ },
+ {
+  "name": "Extension.inherit_edge",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Equal-bit child conflicts descend to relaxed parent conflicts. Proper openings extend by one bit.",
+  "statement": "Extension.inherit_edge {n : ℕ} (x y : List Fiber.D) (h : Fiber.relaxed (n + 1) x y)\n  (hb : Extension.extra x = Extension.extra y) : Fiber.relaxed n x.dropLast y.dropLast",
+  "audit": "'Extension.inherit_edge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.one_more",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "Equal-bit child conflicts descend to relaxed parent conflicts. Proper openings extend by one bit.",
+  "statement": "Extension.one_more {A : Type} {n : ℕ} {f : List Fiber.D → A} (good : Fiber.proper (Fiber.relaxed n) f) :\n  Fiber.proper (Fiber.relaxed (n + 1)) (Extension.extend f)",
+  "audit": "'Extension.one_more' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.sparse_iff",
+  "group": "LM05",
+  "source": "119/TWO-047",
+  "scope": "Sparse verification equivalence on the relaxed graph. Requires the stated defect coverage and unchanged labels elsewhere.",
+  "statement": "Extension.sparse_iff {A : Type} (n : ℕ) (f : List Fiber.D → A) (child : List Fiber.D → A × Bool)\n  (edit : List Fiber.D → Prop) (bad : List Fiber.D → List Fiber.D → Prop)\n  (unchanged : ∀ (x : List Fiber.D), ¬edit x → child x = Extension.extend f x)\n  (cover : ∀ (p q : List Fiber.D), Fiber.relaxed n p q → f p = f q → bad p q) :\n  Fiber.proper (Fiber.relaxed (n + 1)) child ↔\n    ∀ (x y : List Fiber.D), Fiber.relaxed (n + 1) x y → Fiber.touched List.dropLast edit bad x y → child x ≠ child y",
+  "audit": "'Extension.sparse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.repeat_bit",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "A proper opening of length seven with 86 labels yields 516 times two to the k messages at length 8+k.",
+  "statement": "Extension.repeat_bit {A : Type} {n : ℕ} {f : List Fiber.D → A} (hf : Fiber.proper (Fiber.relaxed n) f) (k : ℕ) :\n  ∃ g, Fiber.proper (Fiber.relaxed (n + k)) g",
+  "audit": "'Extension.repeat_bit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.upper",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "A proper opening of length seven with 86 labels yields 516 times two to the k messages at length 8+k.",
+  "statement": "Extension.upper {A : Type} [Fintype A] {n : ℕ} {f : List Fiber.D → A} (hf : Fiber.proper (Fiber.relaxed n) f) (k : ℕ) :\n  Extension.admits (n + k + 1) (Fintype.card A * 2 ^ k * 6)",
+  "audit": "'Extension.upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.from_seven",
+  "group": "LM05",
+  "source": "119/TWO-046",
+  "scope": "A proper opening of length seven with 86 labels yields 516 times two to the k messages at length 8+k.",
+  "statement": "Extension.from_seven (f : List Fiber.D → Fin 43 × Bool) (hf : Fiber.proper (Fiber.relaxed 7) f) (k : ℕ) :\n  Extension.admits (8 + k) (516 * 2 ^ k)",
+  "audit": "'Extension.from_seven' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Extension.repaired",
+  "group": "LM05",
+  "source": "119/TWO-047",
+  "scope": "Construction from sparse certificate hypotheses. Concrete arrays checked by compiled Replay.lean separately.",
+  "statement": "Extension.repaired (base : List Fiber.D → Fin 43) (child : List Fiber.D → Fin 43 × Bool) (edit : List Fiber.D → Prop)\n  (bad : List Fiber.D → List Fiber.D → Prop)\n  (unchanged : ∀ (x : List Fiber.D), ¬edit x → child x = Extension.extend base x)\n  (cover : ∀ (p q : List Fiber.D), Fiber.relaxed 6 p q → base p = base q → bad p q)\n  (checked : ∀ (x y : List Fiber.D), Fiber.relaxed 7 x y → Fiber.touched List.dropLast edit bad x y → child x ≠ child y)\n  (k : ℕ) : Extension.admits (8 + k) (516 * 2 ^ k)",
+  "audit": "'Extension.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.restrict",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.restrict {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s t : Set I} (st : s ⊆ t) {x y : W}\n  (h : m.view t x = m.view t y) : m.view s x = m.view s y",
+  "audit": "'Planner.Table.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.repr",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.repr {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) (s : Set I) (a : Fin (Fintype.card Q ^ m.r s)) :\n  m.view s (m.rep s a) = a",
+  "audit": "'Planner.Table.repr' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.rank_mono",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.rank_mono {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s t : Set I} (st : s ⊆ t) : m.r s ≤ m.r t",
+  "audit": "'Planner.Table.rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.recover",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.recover {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s t : Set I} (st : s ⊆ t)\n  (eq : m.r t = m.r s) {x y : W} (h : m.view s x = m.view s y) : m.view t x = m.view t y",
+  "audit": "'Planner.Table.recover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.join",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.join {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) (s : Set I) (i : I) (x y : W) :\n  m.view (insert i s) x = m.view (insert i s) y ↔ m.view s x = m.view s y ∧ m.read x i = m.read y i",
+  "audit": "'Planner.Table.join' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.fixed",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.fixed {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) (s : Set I) (i : I)\n  (eq : m.r (insert i s) = m.r s) {x y : W} (h : m.view s x = m.view s y) : m.read x i = m.read y i",
+  "audit": "'Planner.Table.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.growth",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Numbered projections. Monotonicity, rank increments, forced answers and free extensions.",
+  "statement": "Planner.Table.growth {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) (s : Set I) (i : I) :\n  m.r (insert i s) ≤ m.r s + 1 ∧\n    (m.r (insert i s) ≠ m.r s → ∀ (x : W) (a : Q), ∃ y, m.view s y = m.view s x ∧ m.read y i = a)",
+  "audit": "'Planner.Table.growth' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.equal_view",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.equal_view {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {x y : W}\n  (hx : m.fits s a x) (hy : m.fits s a y) : m.view s x = m.view s y",
+  "audit": "'Planner.Table.equal_view' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.keep",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.keep {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {x y : W}\n  (hx : m.fits s a x) (e : m.view s y = m.view s x) : m.fits s a y",
+  "audit": "'Planner.Table.keep' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.restore",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.restore {I : Type} (s : Set I) {i : I} (hi : i ∈ s) : insert i (s \\ {i}) = s",
+  "audit": "'Planner.Table.restore' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.clean_stop",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.clean_stop {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {w : W}\n  (hw : m.fits s a w) (z : I) :\n  m.stop s a z ↔ m.r (insert z s) = m.r s ∧ ∀ i ∈ s, m.r (insert z (s \\ {i})) = m.r (s \\ {i})",
+  "audit": "'Planner.Table.clean_stop' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.full_delete",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.full_delete {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} (h : m.dirty s a)\n  {i : I} (li : m.live s a i) : m.r (s \\ {i}) = m.r s",
+  "audit": "'Planner.Table.full_delete' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.wrong",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.wrong {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} (h : m.dirty s a)\n  {i : I} {x : W} (hx : m.fits (s \\ {i}) a x) : m.read x i ≠ a i",
+  "audit": "'Planner.Table.wrong' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.one_prediction",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Clean stopping and full rank after deleting a candidate error.",
+  "statement": "Planner.Table.one_prediction {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q}\n  (h : m.dirty s a) {i : I} (hi : i ∈ s) {x y : W} (hx : m.fits (s \\ {i}) a x) (hy : m.fits (s \\ {i}) a y) :\n  m.view s x = m.view s y",
+  "audit": "'Planner.Table.one_prediction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.partition",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Pair-deletion prediction test and stopping with a known discrepancy.",
+  "statement": "Planner.Table.partition {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} (h : m.dirty s a)\n  {i j z : I} (hi : i ∈ s) (hj : j ∈ s) (ne : i ≠ j) {x y : W} (hx : m.fits (s \\ {i}) a x) (hy : m.fits (s \\ {j}) a y)\n  (hz : m.r (insert z s) = m.r s) :\n  m.read x z = m.read y z ↔ m.r (insert z (Planner.Table.cut s i j)) = m.r (Planner.Table.cut s i j)",
+  "audit": "'Planner.Table.partition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.dirty_stop",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Pair-deletion prediction test and stopping with a known discrepancy.",
+  "statement": "Planner.Table.dirty_stop {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} (h : m.dirty s a)\n  (alive : ∃ i, m.live s a i) (z : I) :\n  m.stop s a z ↔\n    m.r (insert z s) = m.r s ∧\n      ∀ (i j : I),\n        m.live s a i → m.live s a j → i ≠ j → m.r (insert z (Planner.Table.cut s i j)) = m.r (Planner.Table.cut s i j)",
+  "audit": "'Planner.Table.dirty_stop' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.fits_put",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.fits_put {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e : I}\n  (fresh : e ∉ s) (v : Q) (x : W) : m.fits (insert e s) (Planner.Table.put a e v) x ↔ m.fits s a x ∧ m.read x e = v",
+  "audit": "'Planner.Table.fits_put' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.new_live",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.new_live {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e : I}\n  (fresh : e ∉ s) (v : Q) : m.live (insert e s) (Planner.Table.put a e v) e ↔ ∃ x, m.fits s a x",
+  "audit": "'Planner.Table.new_live' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.old_live",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.old_live {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e i : I}\n  (fresh : e ∉ s) (hi : i ∈ s) (v : Q) :\n  m.live (insert e s) (Planner.Table.put a e v) i ↔ ∃ x, m.fits (s \\ {i}) a x ∧ m.read x e = v",
+  "audit": "'Planner.Table.old_live' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.predict",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.predict {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e : I}\n  (fresh : e ∉ s) {x : W} (hx : m.fits s a x) (v : Q) :\n  m.dirty (insert e s) (Planner.Table.put a e v) ↔ m.r (insert e s) = m.r s ∧ m.read x e ≠ v",
+  "audit": "'Planner.Table.predict' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.mismatch",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.mismatch {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e i : I}\n  (fresh : e ∉ s) (hi : i ∈ s) {x : W} (hx : m.fits s a x) {v : Q} (ne : m.read x e ≠ v) :\n  m.live (insert e s) (Planner.Table.put a e v) i ↔ m.r (insert e (s \\ {i})) ≠ m.r (s \\ {i})",
+  "audit": "'Planner.Table.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.dirty_stays",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.dirty_stays {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e : I}\n  (fresh : e ∉ s) (h : m.dirty s a) (v : Q) : m.dirty (insert e s) (Planner.Table.put a e v)",
+  "audit": "'Planner.Table.dirty_stays' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Table.survivors",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Live candidates after a new probe in clean and discrepant states.",
+  "statement": "Planner.Table.survivors {W I Q : Type} [Fintype Q] (m : Planner.Table W I Q) {s : Set I} {a : I → Q} {e i : I}\n  (fresh : e ∉ s) (h : m.dirty s a) (hi : i ∈ s) {x : W} (hx : m.fits (s \\ {i}) a x) (j : I) :\n  m.live (insert e s) (Planner.Table.put a e (m.read x e)) j ↔\n    m.live s a j ∧\n      (j = i ∨ m.r (insert e s) ≠ m.r s ∨ m.r (insert e (Planner.Table.cut s i j)) = m.r (Planner.Table.cut s i j))",
+  "audit": "'Planner.Table.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Sync.sym",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Equal ranks, phases and live candidates preserve stopping and allow matching successor states.",
+  "statement": "Planner.Sync.sym {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  {s : Set I} {a : I → Q} {b : I → R} (h : Planner.Sync m t s a b) : Planner.Sync t m s b a",
+  "audit": "'Planner.Sync.sym' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Sync.finished",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Equal ranks, phases and live candidates preserve stopping and allow matching successor states.",
+  "statement": "Planner.Sync.finished {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  {s : Set I} {a : I → Q} {b : I → R} (h : Planner.Sync m t s a b) (z : I) : m.stop s a z ↔ t.stop s b z",
+  "audit": "'Planner.Sync.finished' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.Sync.advance",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Equal ranks, phases and live candidates preserve stopping and allow matching successor states.",
+  "statement": "Planner.Sync.advance {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  {s : Set I} {a : I → Q} {b : I → R} (h : Planner.Sync m t s a b) {e : I} (fresh : e ∉ s) (v : Q)\n  (hv : ∃ x, m.viable (insert e s) (Planner.Table.put a e v) x) :\n  ∃ w, Planner.Sync m t (insert e s) (Planner.Table.put a e v) (Planner.Table.put b e w)",
+  "audit": "'Planner.Sync.advance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.transport",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "All natural budgets, least costs and impossibility agree under shared rules.",
+  "statement": "Planner.transport {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  {s : Set I} {a : I → Q} {b : I → R} {g : Planner.Game I} {budget : ℕ} (h : Planner.Sync m t s a b)\n  (p : Planner.Can m g s a budget) : Planner.Can t g s b budget",
+  "audit": "'Planner.transport' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.budgets",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "All natural budgets, least costs and impossibility agree under shared rules.",
+  "statement": "Planner.budgets {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  {s : Set I} {a : I → Q} {b : I → R} (g : Planner.Game I) (h : Planner.Sync m t s a b) (budget : ℕ) :\n  Planner.Can m g s a budget ↔ Planner.Can t g s b budget",
+  "audit": "'Planner.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.initial",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "All natural budgets, least costs and impossibility agree under shared rules.",
+  "statement": "Planner.initial {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  (r : m.r = t.r) (a : I → Q) (b : I → R) [Nonempty W] [Nonempty V] : Planner.Sync m t ∅ a b",
+  "audit": "'Planner.initial' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.same_game",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "All natural budgets, least costs and impossibility agree under shared rules.",
+  "statement": "Planner.same_game {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  [Nonempty W] [Nonempty V] (r : m.r = t.r) (g : Planner.Game I) (a : I → Q) (b : I → R) :\n  {n | Planner.Can m g ∅ a n} = {n | Planner.Can t g ∅ b n}",
+  "audit": "'Planner.same_game' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.same_optimum",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "All natural budgets, least costs and impossibility agree under shared rules.",
+  "statement": "Planner.same_optimum {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  [Nonempty W] [Nonempty V] (r : m.r = t.r) (g : Planner.Game I) (a : I → Q) (b : I → R) (k : ℕ) :\n  IsLeast {n | Planner.Can m g ∅ a n} k ↔ IsLeast {n | Planner.Can t g ∅ b n} k",
+  "audit": "'Planner.same_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.same_impossible",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "All natural budgets, least costs and impossibility agree under shared rules.",
+  "statement": "Planner.same_impossible {W V I Q R : Type} [Fintype Q] [Fintype R] {m : Planner.Table W I Q} {t : Planner.Table V I R}\n  [Nonempty W] [Nonempty V] (r : m.r = t.r) (g : Planner.Game I) (a : I → Q) (b : I → R) :\n  (¬∃ n, Planner.Can m g ∅ a n) ↔ ¬∃ n, Planner.Can t g ∅ b n",
+  "audit": "'Planner.same_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.project_eq",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Projection cardinalities alone suffice, including repeated copies and different alphabet sizes.",
+  "statement": "Planner.project_eq {W I Q : Type} (f : W → I → Q) (s : Set I) (x y : W) :\n  Planner.project f s x = Planner.project f s y ↔ ∀ i ∈ s, f x i = f y i",
+  "audit": "'Planner.project_eq' depends on axioms: [Quot.sound]"
+ },
+ {
+  "name": "Planner.raw_game",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Projection cardinalities alone suffice, including repeated copies and different alphabet sizes.",
+  "statement": "Planner.raw_game {W V I J Q R : Type} [Fintype Q] [Fintype R] [Finite W] [Finite V] [Nonempty W] [Nonempty V]\n  (f : W → I → Q) (g : V → I → R) (r : Set I → ℕ) (q : 1 < Fintype.card Q) (u : 1 < Fintype.card R)\n  (p : Planner.profile f r) (v : Planner.profile g r) (k : J → I) (rules : Planner.Game J) (a : J → Q) (b : J → R) :\n  {n | Planner.Can ((Planner.fromRows f r q p).copies k) rules ∅ a n} =\n    {n | Planner.Can ((Planner.fromRows g r u v).copies k) rules ∅ b n}",
+  "audit": "'Planner.raw_game' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Planner.profile_unique",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "Projection cardinalities alone suffice, including repeated copies and different alphabet sizes.",
+  "statement": "Planner.profile_unique {W I Q : Type} [Fintype Q] (f : W → I → Q) (q : 1 < Fintype.card Q) {r t : Set I → ℕ}\n  (p : Planner.profile f r) (h : Planner.profile f t) : r = t",
+  "audit": "'Planner.profile_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.equal_counts",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.equal_counts (mask : Boundary.Row) : Boundary.size Boundary.star mask = Boundary.size Boundary.chain mask",
+  "audit": "'Boundary.equal_counts' does not depend on any axioms"
+ },
+ {
+  "name": "Boundary.outside",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.outside :\n  Boundary.size Boundary.star (true, true, false) = 3 ∧ Boundary.size Boundary.chain (true, true, false) = 3",
+  "audit": "'Boundary.outside' does not depend on any axioms"
+ },
+ {
+  "name": "Boundary.check",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.check (n : ℕ) (s : Boundary.State) : Boundary.feasible n s = true ↔ Boundary.Win n s",
+  "audit": "'Boundary.check' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.star_yes",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.star_yes : Boundary.Win 7 (Boundary.initial Boundary.star)",
+  "audit": "'Boundary.star_yes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.star_no",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.star_no : ¬Boundary.Win 6 (Boundary.initial Boundary.star)",
+  "audit": "'Boundary.star_no' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.chain_yes",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.chain_yes : Boundary.Win 5 (Boundary.initial Boundary.chain)",
+  "audit": "'Boundary.chain_yes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.chain_no",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.chain_no : ¬Boundary.Win 4 (Boundary.initial Boundary.chain)",
+  "audit": "'Boundary.chain_no' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.monotone",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.monotone {n : ℕ} {s : Boundary.State} (h : Boundary.Win n s) (m : ℕ) : m ≥ n → Boundary.Win m s",
+  "audit": "'Boundary.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.exact_costs",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.exact_costs (n : ℕ) :\n  (Boundary.Win n (Boundary.initial Boundary.star) ↔ 7 ≤ n) ∧ (Boundary.Win n (Boundary.initial Boundary.chain) ↔ 5 ≤ n)",
+  "audit": "'Boundary.exact_costs' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Boundary.survivors",
+  "group": "LM06",
+  "source": "119/FOUR-025",
+  "scope": "LM-06 derived control outside the power-size condition. Identical counts with one-error minima seven and five.",
+  "statement": "Boundary.survivors (rs : List Boundary.Row) (t : Boundary.Log) (r : Boundary.Row) (b : Bool) :\n  (r, b) ∈ Boundary.replay rs t ↔ r ∈ rs ∧ Boundary.errors r t = if b = true then 1 else 0",
+  "audit": "'Boundary.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.full",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Triangular Fourier expansion",
+  "statement": "Quarter.full (x : ℝ) (a : 0 ≤ x) (b : x ≤ 1) : HasSum (fun n => Quarter.wave n x) (Real.pi ^ 2 * (x ^ 2 - x + 1 / 6))",
+  "audit": "'Quarter.full' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.firstHalf",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Triangular Fourier expansion",
+  "statement": "Quarter.firstHalf (x : ℝ) (a : 0 ≤ x) (b : x ≤ 1 / 2) :\n  HasSum (fun j => Quarter.wave (2 * j + 1) x) (Real.pi ^ 2 / 4 * (1 - 2 * x - 1 / 2))",
+  "audit": "'Quarter.firstHalf' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.reflect",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Triangular Fourier expansion",
+  "statement": "Quarter.reflect (n : ℕ) (x : ℝ) : Quarter.wave n (Quarter.dist x) = Quarter.wave n x",
+  "audit": "'Quarter.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.series",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Triangular Fourier expansion",
+  "statement": "Quarter.series (x : ℝ) : HasSum (fun j => Quarter.wave (2 * j + 1) x) (Real.pi ^ 2 / 4 * (Quarter.h x - 1 / 2))",
+  "audit": "'Quarter.series' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.bounds",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Integrated readings",
+  "statement": "Quarter.bounds (x : ℝ) : 0 ≤ Quarter.h x ∧ Quarter.h x ≤ 1",
+  "audit": "'Quarter.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.int_h",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Integrated readings",
+  "statement": "Quarter.int_h (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) (δ : ℝ) :\n  MeasureTheory.Integrable (fun x => Quarter.h (↑k * x + δ)) μ",
+  "audit": "'Quarter.int_h' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.average",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Integrated readings",
+  "statement": "Quarter.average (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) (δ : ℝ) :\n  HasSum (fun j => ∫ (x : ℝ), Quarter.wave (2 * j + 1) (↑k * x + δ) ∂μ) (Real.pi ^ 2 / 4 * (Quarter.prob μ k δ - 1 / 2))",
+  "audit": "'Quarter.average' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.aligned",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Integrated readings",
+  "statement": "Quarter.aligned (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) :\n  HasSum (fun j => Quarter.weight j * Quarter.C μ (k * (2 * j + 1))) (Real.pi ^ 2 / 4 * (Quarter.prob μ k 0 - 1 / 2))",
+  "audit": "'Quarter.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.phase",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Integrated readings",
+  "statement": "Quarter.phase (k j : ℕ) (x : ℝ) :\n  Real.cos (2 * Real.pi * (2 * ↑j + 1) * (↑k * x + 1 / 4)) =\n    (-1) ^ j * -Real.sin (2 * Real.pi * (↑k * (2 * ↑j + 1)) * x)",
+  "audit": "'Quarter.phase' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.offset",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Integrated readings",
+  "statement": "Quarter.offset (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) :\n  HasSum (fun j => (-1) ^ j * Quarter.weight j * Quarter.S μ (k * (2 * j + 1)))\n    (Real.pi ^ 2 / 4 * (1 / 2 - Quarter.prob μ k (1 / 4)))",
+  "audit": "'Quarter.offset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.rotate",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Half-label geometry",
+  "statement": "Quarter.rotate (v d : ℝ) (a : 0 ≤ v) (b : v < 1) :\n  Int.fract (v + d) = if v + Int.fract d < 1 then v + Int.fract d else v + Int.fract d - 1",
+  "audit": "'Quarter.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.low",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Half-label geometry",
+  "statement": "Quarter.low (d : ℝ) (h : Int.fract d ≤ 1 / 2) :\n  Quarter.agreeSet d = Set.Ico 0 (1 / 2 - Int.fract d) ∪ Set.Ico (1 / 2) (1 - Int.fract d)",
+  "audit": "'Quarter.low' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.high",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Half-label geometry",
+  "statement": "Quarter.high (d : ℝ) (h : 1 / 2 ≤ Int.fract d) :\n  Quarter.agreeSet d = Set.Ico (1 - Int.fract d) (1 / 2) ∪ Set.Ico (3 / 2 - Int.fract d) 1",
+  "audit": "'Quarter.high' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.length_union",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Half-label geometry",
+  "statement": "Quarter.length_union (a b c d : ℝ) (u : a ≤ b) (v : b ≤ c) (w : c ≤ d) :\n  MeasureTheory.volume.real (Set.Ico a b ∪ Set.Ico c d) = b - a + (d - c)",
+  "audit": "'Quarter.length_union' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.agreement",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Half-label geometry",
+  "statement": "Quarter.agreement (d : ℝ) : MeasureTheory.volume.real (Quarter.agreeSet d) = Quarter.h d",
+  "audit": "'Quarter.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.observation",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Half-label geometry",
+  "statement": "Quarter.observation (μ : MeasureTheory.Measure ℝ) (k : ℕ) (δ : ℝ) :\n  ∫ (u : ℝ), MeasureTheory.volume.real (Quarter.agreeSet (↑k * u + δ)) ∂μ = Quarter.prob μ k δ",
+  "audit": "'Quarter.observation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.invert",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Uniform moment stability",
+  "statement": "Quarter.invert (x y w p q : ℕ → ℝ) (ε : ℝ) (hx : ∀ (k : ℕ), |x k| ≤ 1) (hy : ∀ (k : ℕ), |y k| ≤ 1) (w0 : w 0 = 1)\n  (hw : ∀ (j : ℕ), |w j| ≤ Quarter.weight j) (a : ∀ (k : ℕ), HasSum (fun j => w j * x (k * (2 * j + 1))) (p k))\n  (b : ∀ (k : ℕ), HasSum (fun j => w j * y (k * (2 * j + 1))) (q k)) (noise : ∀ (k : ℕ), |p k - q k| ≤ ε) (k : ℕ) :\n  |x k - y k| ≤ 4 * ε / 3",
+  "audit": "'Quarter.invert' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.C_bound",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Uniform moment stability",
+  "statement": "Quarter.C_bound (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) : |Quarter.C μ k| ≤ 1",
+  "audit": "'Quarter.C_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.S_bound",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Uniform moment stability",
+  "statement": "Quarter.S_bound (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) : |Quarter.S μ k| ≤ 1",
+  "audit": "'Quarter.S_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.stable_C",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Uniform moment stability",
+  "statement": "Quarter.stable_C (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (ε : ℝ) (err : ∀ (k : ℕ), |Quarter.prob μ k 0 - Quarter.prob ν k 0| ≤ ε)\n  (k : ℕ) : |Quarter.C μ k - Quarter.C ν k| ≤ Real.pi ^ 2 * ε / 3",
+  "audit": "'Quarter.stable_C' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.stable_S",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Uniform moment stability",
+  "statement": "Quarter.stable_S (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (ε : ℝ)\n  (err : ∀ (k : ℕ), |Quarter.prob μ k (1 / 4) - Quarter.prob ν k (1 / 4)| ≤ ε) (k : ℕ) :\n  |Quarter.S μ k - Quarter.S ν k| ≤ Real.pi ^ 2 * ε / 3",
+  "audit": "'Quarter.stable_S' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.wrap_cont",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Probability law modulo one",
+  "statement": "Quarter.wrap_cont : Continuous Quarter.wrap",
+  "audit": "'Quarter.wrap_cont' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.integ",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Probability law modulo one",
+  "statement": "Quarter.integ {E : Type} [NormedAddCommGroup E] [SecondCountableTopology E] {X : Type} [TopologicalSpace X]\n  [MeasurableSpace X] [OpensMeasurableSpace X] (μ : MeasureTheory.Measure X) [MeasureTheory.IsFiniteMeasure μ]\n  (f : X → E) (hf : Continuous f) (c : ℝ) (b : ∀ (x : X), ‖f x‖ ≤ c) : MeasureTheory.Integrable f μ",
+  "audit": "'Quarter.integ' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.unique",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Probability law modulo one",
+  "statement": "Quarter.unique (μ ν : MeasureTheory.Measure Quarter.Turn) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν]\n  (eq : ∀ (n : ℤ), (Quarter.avg μ) (AddCircle.fourier n) = (Quarter.avg ν) (AddCircle.fourier n)) : μ = ν",
+  "audit": "'Quarter.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.coeff",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Probability law modulo one",
+  "statement": "Quarter.coeff (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (n : ℕ) :\n  (Quarter.avg (MeasureTheory.Measure.map Quarter.wrap μ)) (AddCircle.fourier ↑n) =\n    ↑(Quarter.C μ n) + ↑(Quarter.S μ n) * Complex.I",
+  "audit": "'Quarter.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.identify",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Probability law modulo one",
+  "statement": "Quarter.identify (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (a : ∀ (k : ℕ), Quarter.prob μ k 0 = Quarter.prob ν k 0)\n  (b : ∀ (k : ℕ), Quarter.prob μ k (1 / 4) = Quarter.prob ν k (1 / 4)) :\n  MeasureTheory.Measure.map Quarter.wrap μ = MeasureTheory.Measure.map Quarter.wrap ν",
+  "audit": "'Quarter.identify' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.recovery",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Probability law modulo one",
+  "statement": "Quarter.recovery (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν]\n  (a :\n    ∀ (k : ℕ),\n      0 < k →\n        ∀ (δ : ℝ),\n          δ = 0 ∨ δ = 1 / 4 →\n            ∫ (u : ℝ), MeasureTheory.volume.real (Quarter.agreeSet (↑k * u + δ)) ∂μ =\n              ∫ (u : ℝ), MeasureTheory.volume.real (Quarter.agreeSet (↑k * u + δ)) ∂ν) :\n  MeasureTheory.Measure.map Quarter.wrap μ = MeasureTheory.Measure.map Quarter.wrap ν",
+  "audit": "'Quarter.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.even_h",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Opposite rates",
+  "statement": "Quarter.even_h (x : ℝ) : Quarter.h (-x) = Quarter.h x",
+  "audit": "'Quarter.even_h' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.contrast",
+  "group": "LM07",
+  "source": "116/ONE-338 116R/R-TWO-066",
+  "scope": "Opposite rates",
+  "statement": "Quarter.contrast :\n  (∀ (k : ℕ),\n      Quarter.prob (MeasureTheory.Measure.dirac (1 / 4)) k 0 =\n        Quarter.prob (MeasureTheory.Measure.dirac (-(1 / 4))) k 0) ∧\n    Quarter.prob (MeasureTheory.Measure.dirac (1 / 4)) 1 (1 / 4) = 0 ∧\n      Quarter.prob (MeasureTheory.Measure.dirac (-(1 / 4))) 1 (1 / 4) = 1",
+  "audit": "'Quarter.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.settings",
+  "group": "LM07",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Setting count, necessary dimension and four-bin example",
+  "statement": "Quarter.settings (n : ℕ) : (n - 1) / 2 + n / 2 = n - 1",
+  "audit": "'Quarter.settings' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.necessary",
+  "group": "LM07",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Setting count, necessary dimension and four-bin example",
+  "statement": "Quarter.necessary {n m : ℕ} (hn : 0 < n) (f : (Fin n → ℝ) →ₗ[ℝ] Fin m → ℝ)\n  (inj :\n    ∀ (x y : Fin n → ℝ),\n      (∀ (i : Fin n), 0 < x i) → (∀ (i : Fin n), 0 < y i) → ∑ i, x i = 1 → ∑ i, y i = 1 → f x = f y → x = y) :\n  n - 1 ≤ m",
+  "audit": "'Quarter.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Quarter.four",
+  "group": "LM07",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Setting count, necessary dimension and four-bin example",
+  "statement": "Quarter.four (a b c d : ℝ) :\n  a + b + c + d = 4 ∧\n      (3 * a + b + c + 3 * d) / 16 = 1 / 2 ∧\n        (a + b + 3 * c + 3 * d) / 16 = 5 / 8 ∧ (a + 3 * b + c + 3 * d) / 16 = 9 / 16 ↔\n    a = 1 / 4 ∧ b = 3 / 4 ∧ c = 5 / 4 ∧ d = 7 / 4",
+  "audit": "'Quarter.four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Grid.folds",
+  "group": "LM08",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Bin integrals and harmonic folding",
+  "statement": "Grid.folds {N : ℕ} (p : 0 < N) (d : ℕ → ℝ) (a : Fin N → ℝ) (g : ℝ → ℝ) (σ : ℝ)\n  (shift : ∀ (x : ℝ) (i : ℕ), g (x + ↑i * (2 * Real.pi)) = g x) (flip : ∀ (x : ℝ), g (-x) = σ * g x)\n  (e : ∀ (k : ℕ), 2 * Real.pi * ↑k * d k = Grid.edge N a g k) : Grid.cyclic N d σ",
+  "audit": "'Grid.folds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Grid.cfold",
+  "group": "LM08",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Bin integrals and harmonic folding",
+  "statement": "Grid.cfold {N : ℕ} {μ : MeasureTheory.Measure ℝ} (p : 0 < N) (b : Grid.bins N μ) : Grid.cyclic N (Quarter.C μ) (-1)",
+  "audit": "'Grid.cfold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Grid.sfold",
+  "group": "LM08",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Bin integrals and harmonic folding",
+  "statement": "Grid.sfold {N : ℕ} {μ : MeasureTheory.Measure ℝ} (p : 0 < N) (b : Grid.bins N μ) : Grid.cyclic N (Quarter.S μ) 1",
+  "audit": "'Grid.sfold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Grid.shrink",
+  "group": "LM08",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Finite contraction",
+  "statement": "Grid.shrink {N : ℕ} {σ : ℝ} {d : ℕ → ℝ} (p : 0 < N) (s : σ = 1 ∨ σ = -1) (cy : Grid.cyclic N d σ) (z : d 0 = 0) (b : ℝ)\n  (bp : 0 ≤ b) (low : ∀ (k : ℕ), 0 < k → 2 * k < N ∨ σ = 1 ∧ 2 * k = N → |d k| ≤ b) (k : ℕ) : |d k| ≤ b",
+  "audit": "'Grid.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Grid.compressed",
+  "group": "LM08",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Finite contraction",
+  "statement": "Grid.compressed {N : ℕ} {σ : ℝ} {x y : ℕ → ℝ} (p : 0 < N) (s : σ = 1 ∨ σ = -1) (cx : Grid.cyclic N x σ)\n  (cy : Grid.cyclic N y σ) (z : x 0 = y 0) (hx : ∀ (k : ℕ), |x k| ≤ 1) (hy : ∀ (k : ℕ), |y k| ≤ 1) (w : ℕ → ℝ)\n  (w0 : w 0 = 1) (hw : ∀ (j : ℕ), |w j| ≤ Quarter.weight j)\n  (eq :\n    ∀ (k : ℕ),\n      0 < k →\n        2 * k < N ∨ σ = 1 ∧ 2 * k = N →\n          ∃ v, HasSum (fun j => w j * x (k * (2 * j + 1))) v ∧ HasSum (fun j => w j * y (k * (2 * j + 1))) v)\n  (k : ℕ) : x k = y k",
+  "audit": "'Grid.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Grid.sufficient",
+  "group": "LM08",
+  "source": "116/ONE-339 116R/R-TWO-067",
+  "scope": "Full circle identification from the finite schedule",
+  "statement": "Grid.sufficient {N : ℕ} (p : 0 < N) (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (u : Grid.bins N μ) (v : Grid.bins N ν)\n  (a : ∀ (k : ℕ), 0 < k → 2 * k < N → Quarter.prob μ k 0 = Quarter.prob ν k 0)\n  (b : ∀ (k : ℕ), 0 < k → 2 * k ≤ N → Quarter.prob μ k (1 / 4) = Quarter.prob ν k (1 / 4)) :\n  MeasureTheory.Measure.map Quarter.wrap μ = MeasureTheory.Measure.map Quarter.wrap ν",
+  "audit": "'Grid.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.subval",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Impulse.lean",
+  "statement": "BinaryRH.subval (f g : BinaryRH.AF) (n : ℕ) : (f - g) n = f n - g n",
+  "audit": "'BinaryRH.subval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.shift",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Impulse.lean",
+  "statement": "BinaryRH.shift (Y : ℕ) (p : 0 < Y) (g : BinaryRH.AF) (n : ℕ) : (BinaryRH.spike Y * g) n = if Y ∣ n then g (n / Y) else 0",
+  "audit": "'BinaryRH.shift' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.move",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Impulse.lean",
+  "statement": "BinaryRH.move (Y : ℕ) (p : 0 < Y) (g : BinaryRH.AF) (x : ℝ) :\n  BinaryRH.M (BinaryRH.spike Y * g) x = BinaryRH.M g (x / ↑Y)",
+  "audit": "'BinaryRH.move' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.effect",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Impulse.lean",
+  "statement": "BinaryRH.effect (Y : ℕ) (p : 0 < Y) (g : BinaryRH.AF) (x : ℝ) :\n  BinaryRH.M (BinaryRH.delta Y * g) x = BinaryRH.M g (x / ↑Y) - 2 * BinaryRH.M g (x / ↑Y / 2)",
+  "audit": "'BinaryRH.effect' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.count",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Inverse.lean",
+  "statement": "BinaryRH.count (Y : ℕ) (p : 1 < Y) (n : ℕ) (h : 0 < n) :\n  (BinaryRH.plus Y) n = 1 + ((if Y ∣ n then 1 else 0) - 2 * if 2 * Y ∣ n then 1 else 0) ∧\n    (BinaryRH.minus Y) n = 1 - ((if Y ∣ n then 1 else 0) - 2 * if 2 * Y ∣ n then 1 else 0)",
+  "audit": "'BinaryRH.count' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.exist",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Inverse.lean",
+  "statement": "BinaryRH.exist (Y : ℕ) (p : 1 < Y) : (∃ f, BinaryRH.plus Y * f = 1) ∧ ∃ g, BinaryRH.minus Y * g = 1",
+  "audit": "'BinaryRH.exist' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.small",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Inverse.lean",
+  "statement": "BinaryRH.small (g : BinaryRH.AF) {x : ℝ} (h : x < 1) : BinaryRH.M g x = 0",
+  "audit": "'BinaryRH.small' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.vanish",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Inverse.lean",
+  "statement": "BinaryRH.vanish (g : BinaryRH.AF) {Y : ℕ} (p : 0 < Y) {x : ℝ} (h : x < ↑Y) : BinaryRH.M (BinaryRH.delta Y * g) x = 0",
+  "audit": "'BinaryRH.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.before",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Inverse.lean",
+  "statement": "BinaryRH.before {Y : ℕ} (p : 1 < Y) {f g : BinaryRH.AF} (hf : BinaryRH.plus Y * f = 1) (hg : BinaryRH.minus Y * g = 1)\n  {x : ℝ} (h : x < ↑Y ^ 2) :\n  BinaryRH.M f x =\n      BinaryRH.M BinaryRH.base x - (BinaryRH.M BinaryRH.base (x / ↑Y) - 2 * BinaryRH.M BinaryRH.base (x / ↑Y / 2)) ∧\n    BinaryRH.M g x =\n      BinaryRH.M BinaryRH.base x + (BinaryRH.M BinaryRH.base (x / ↑Y) - 2 * BinaryRH.M BinaryRH.base (x / ↑Y / 2))",
+  "audit": "'BinaryRH.before' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.finiteEnergy",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Energy.lean",
+  "statement": "BinaryRH.finiteEnergy (f : BinaryRH.AF) {X : ℝ} (p : 1 ≤ X) :\n  IntervalIntegrable (BinaryRH.den f) MeasureTheory.volume 1 X",
+  "audit": "'BinaryRH.finiteEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.perturbation",
+  "group": "LMRH02",
+  "source": "Companion 9",
+  "scope": "../LMRH02/Energy.lean",
+  "statement": "BinaryRH.perturbation {Y : ℕ} (p : 1 < Y) {f g : BinaryRH.AF} (hf : BinaryRH.plus Y * f = 1)\n  (hg : BinaryRH.minus Y * g = 1) :\n  ↑Y / 2 * (BinaryRH.E f (↑Y ^ 2) + BinaryRH.E g (↑Y ^ 2) - 2 * BinaryRH.E BinaryRH.base (↑Y ^ 2)) =\n    ∫ (v : ℝ) in 1..↑Y, BinaryRH.signal v",
+  "audit": "'BinaryRH.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.moments",
+  "group": "LMRH02",
+  "source": "Companion 3–4",
+  "scope": "../LMRH02/Registers.lean",
+  "statement": "BinaryRH.moments (runs : List ℕ) : 2 * BinaryRH.W runs = BinaryRH.Sp runs 2 + BinaryRH.Sp runs 1",
+  "audit": "'BinaryRH.moments' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.persistence",
+  "group": "LMRH02",
+  "source": "Companion 3–4",
+  "scope": "../LMRH02/Registers.lean",
+  "statement": "BinaryRH.persistence (runs : List ℕ) (n : ℕ) (h : 128 * BinaryRH.W runs ≤ n) : 64 * BinaryRH.Sp runs 2 ≤ n",
+  "audit": "'BinaryRH.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.cap",
+  "group": "LMRH02",
+  "source": "Companion 5",
+  "scope": "../LMRH02/Registers.lean",
+  "statement": "BinaryRH.cap (x : ℕ → ℕ) (N B L : ℕ) (h : ∀ i < N, x i ≤ L) :\n  min B L * ∑ i ∈ Finset.range N, x i ≤ L * ∑ i ∈ Finset.range N, min (x i) B",
+  "audit": "'BinaryRH.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.crossover",
+  "group": "LMRH02",
+  "source": "Companion 10",
+  "scope": "../LMRH02/Registers.lean",
+  "statement": "BinaryRH.crossover (v q : ℝ) (p : 0 ≤ v) (a : |q| < 1) :\n  (v * (v + q) / (1 + 2 * q * v + v ^ 2) = 1 / 2 ↔ v = 1) ∧ (v * (v + q) / (1 + 2 * q * v + v ^ 2) < 1 / 2 ↔ v < 1)",
+  "audit": "'BinaryRH.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "BinaryRH.terminal",
+  "group": "LMRH02",
+  "source": "Companion 10",
+  "scope": "../LMRH02/Registers.lean",
+  "statement": "BinaryRH.terminal (r e w c : ℝ) (hr : 0 ≤ r) (he : 0 < e) (hw : 0 < w) (angle : c ^ 2 < e * w ^ 2) :\n  (r * (c + r * w ^ 2) / (e + 2 * r * c + r ^ 2 * w ^ 2) = 1 / 2 ↔ r = √e / w) ∧\n    (r * (c + r * w ^ 2) / (e + 2 * r * c + r ^ 2 * w ^ 2) < 1 / 2 ↔ r < √e / w)",
+  "audit": "'BinaryRH.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.symmetry",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.symmetry {s : ℂ} (z : Radial.Z s) : Radial.Z (1 - s)",
+  "audit": "'Radial.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.right",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.right : RiemannHypothesis ↔ ∀ (s : ℂ), Radial.Z s → Radial.d s ≤ 0",
+  "audit": "'Radial.right' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.normalized",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.normalized {A : ℝ} (p : 0 < A) (s : ℂ) : Radial.score A s = A * (1 - ‖1 - (s - 1 / 2) / ↑A‖)",
+  "audit": "'Radial.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.upper",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.upper (A : ℝ) (s : ℂ) : Radial.score A s ≤ Radial.d s",
+  "audit": "'Radial.upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.window",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.window (A u : ℝ) (s : ℂ) (p : u < A) :\n  u < Radial.score A s ↔ Radial.d s ^ 2 + s.im ^ 2 - u ^ 2 < 2 * A * (Radial.d s - u)",
+  "audit": "'Radial.window' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.first",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.first (s : ℂ) (A : ℝ) (p : 0 < A) :\n  0 < Radial.score A s ↔ 0 < Radial.d s ∧ (Radial.d s ^ 2 + s.im ^ 2) / (2 * Radial.d s) < A",
+  "audit": "'Radial.first' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.bounded",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.bounded {f : ℂ → ℝ} (h : ∀ (s : ℂ), f s ≤ Radial.d s) : BddAbove (Radial.pool f)",
+  "audit": "'Radial.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.nonneg",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.nonneg (A : ℝ) : 0 ≤ Radial.D A",
+  "audit": "'Radial.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.sample",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.sample (A : ℝ) {s : ℂ} (z : Radial.Z s) : Radial.score A s ≤ Radial.D A",
+  "audit": "'Radial.sample' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.cap",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.cap (A : ℝ) : Radial.D A ≤ Radial.excess",
+  "audit": "'Radial.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.limit",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.limit : Filter.Tendsto Radial.D Filter.atTop (nhds Radial.excess)",
+  "audit": "'Radial.limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.iff_excess",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.iff_excess : RiemannHypothesis ↔ Radial.excess = 0",
+  "audit": "'Radial.iff_excess' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.iff_limit",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Radial.lean",
+  "statement": "Radial.iff_limit : RiemannHypothesis ↔ Filter.Tendsto Radial.D Filter.atTop (nhds 0)",
+  "audit": "'Radial.iff_limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.visible",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Windows.lean",
+  "statement": "Radial.visible {A : ℝ} (p : 0 < A) {s : ℂ} (z : Radial.Z s) (h : 0 < Radial.score A s) : s.im ^ 2 < A",
+  "audit": "'Radial.visible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.localized",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Windows.lean",
+  "statement": "Radial.localized {A : ℝ} (p : 0 < A) : Radial.D A = sSup (insert 0 (Radial.score A '' {s | Radial.Z s ∧ s.im ^ 2 < A}))",
+  "audit": "'Radial.localized' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.zero_all",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Windows.lean",
+  "statement": "Radial.zero_all (rh : RiemannHypothesis) (A : ℝ) : Radial.D A = 0",
+  "audit": "'Radial.zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.sparse",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Windows.lean",
+  "statement": "Radial.sparse {A ε : ℕ → ℝ} (ha : Filter.Tendsto A Filter.atTop Filter.atTop)\n  (he : Filter.Tendsto ε Filter.atTop (nhds 0)) (hp : ∀ᶠ (n : ℕ) in Filter.atTop, 0 ≤ ε n) :\n  RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, Radial.D (A n) ≤ ε n",
+  "audit": "'Radial.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.disks",
+  "group": "LMRH03",
+  "source": "Companion 15",
+  "scope": "../LMRH03/Windows.lean",
+  "statement": "Radial.disks {A : ℕ → ℝ} (ha : Filter.Tendsto A Filter.atTop Filter.atTop) (p : ∀ (n : ℕ), 0 < A n) :\n  RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, ∀ (s : ℂ), Radial.Z s → s.im ^ 2 < A n → A n ≤ ‖↑(A n) - (s - 1 / 2)‖",
+  "audit": "'Radial.disks' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.growth",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.growth : Filter.Tendsto Radial.A Filter.atTop Filter.atTop",
+  "audit": "'Radial.growth' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.resolution",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.resolution (n : ℕ) : Radial.allowance n = 1 / 2 / (↑n + 1) + 2 / 16 ^ n",
+  "audit": "'Radial.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.vanishes",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.vanishes : Filter.Tendsto Radial.allowance Filter.atTop (nhds 0)",
+  "audit": "'Radial.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.dyadic",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.dyadic : RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, Radial.D (Radial.A n) ≤ Radial.allowance n",
+  "audit": "'Radial.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.transfer",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.transfer (pass : ℕ → Prop) (h : Radial.guarantee pass) : RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, pass n",
+  "audit": "'Radial.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.detection",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.detection (pass : ℕ → Prop) (h : Radial.guarantee pass) :\n  ¬RiemannHypothesis ↔ ∀ᶠ (n : ℕ) in Filter.atTop, ¬pass n",
+  "audit": "'Radial.detection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.pass_only",
+  "group": "LMRH04",
+  "source": "Companion 15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.pass_only (pass : ℕ → Prop)\n  (upperBound : ∀ᶠ (n : ℕ) in Filter.atTop, pass n → Radial.D (Radial.A n) ≤ Radial.allowance n)\n  (hits : ∃ᶠ (n : ℕ) in Filter.atTop, pass n) : RiemannHypothesis",
+  "audit": "'Radial.pass_only' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.shared",
+  "group": "LMRH04",
+  "source": "Companion 11,13,15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.shared {r : ℕ → ℝ} (limit_r : Filter.Tendsto r Filter.atTop (nhds Radial.excess)) :\n  RiemannHypothesis ↔ Filter.Tendsto r Filter.atTop (nhds 0)",
+  "audit": "'Radial.shared' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "name": "Radial.run_route",
+  "group": "LMRH04",
+  "source": "Companion 3–4,15",
+  "scope": "../LMRH04/Bridges.lean",
+  "statement": "Radial.run_route (runs : ℕ → List ℕ)\n  (lower : 0 < Radial.excess → ∀ᶠ (n : ℕ) in Filter.atTop, n < 64 * BinaryRH.Sp (runs n) 2)\n  (hits : ∃ᶠ (n : ℕ) in Filter.atTop, 128 * BinaryRH.W (runs n) ≤ n) : RiemannHypothesis",
+  "audit": "'Radial.run_route' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ }
+]

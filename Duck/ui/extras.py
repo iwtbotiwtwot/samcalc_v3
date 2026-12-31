@@ -13,7 +13,7 @@ def guide(t):
         for f in sorted(GUIDES.glob('*.md')):
             p=folder/f.name
             if p.exists() and p.read_bytes()!=f.read_bytes():
-                p=folder/(f.stem+'-0.5.0.md')
+                p=folder/(f.stem+'-0.6.0.md')
                 if p.exists() and p.read_bytes()!=f.read_bytes():p=folder/(f.stem+'-'+str(time.time_ns())+'.md')
             if not p.exists():
                 with p.open('xb') as out:out.write(f.read_bytes())

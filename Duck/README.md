@@ -6,6 +6,16 @@
 
 Duck gives several workers the same question, lets them exchange notes during a timed window and gathers their reports. Each worker is called a **peer**. Duck manages the timing and files. The peers do the investigation.
 
+## Review windows and output limits
+
+Use `--mode review` to give each reviewer one assignment. A normal return with a nonempty REPORT.md finishes that peer. The controller does not send another research or polishing turn. When the last peer returns, Duck closes the clock and proceeds to resource release and report assembly. A deadline interruption still gets the usual closing allowance. Write findings incrementally, reconcile required artifacts before returning, and leave optional discoveries as handoffs.
+
+The default `--mode auto` selects review when the target or output directory is named like `Run_117R` or `DRX-000117R` (uppercase R). Use `--mode discovery` to force the original full window. Replace any review brief's instructions to fill spare time. In review mode the clock is a ceiling on the work window. Reading, interruption closeout and engine shutdown take additional time.
+
+Optional `--peer-output-limit N` stops a local peer when its reported cumulative output reaches N tokens, including reading and reasoning already counted in output. It is disabled by default. The controller samples the current thread's local Codex usage events. It checks completed turns too. Long responses and delayed or stalled telemetry can overshoot. No initial live sample within 60 seconds of peer activity stops a budgeted peer. Remote peers do not support this option. It does not meter input, money or weekly allowance. A budget stop preserves files and skips further paid calls including closing. Inspect `meter_latest` and `output_tokens_observed` in run.json for interrupted turns.
+
+Exit 4 flags unfinished reviews or budget stops after the window opens. Check peer finish reasons and ledgers before treating the review as complete. A successful controller return establishes that peers submitted reports. Mathematical coverage remains a separate check. Completed peers do not reopen for later inbox messages.
+
 ## Start offline
 
 From the repository root on Linux with Python 3.12, run

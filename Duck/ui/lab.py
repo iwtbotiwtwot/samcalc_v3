@@ -19,8 +19,15 @@ EXAMPLES = {
     'sample':'1010 1 2 4', 'update':'0 yes 1/5 | 1 1', 'faults':'3 0 | 0 no ; 1 yes'
 }
 
+import experiments34
+import experiments35
+import experiments36
+EXAMPLES.update(experiments36.EXAMPLES)
+EXAMPLES.update(experiments35.EXAMPLES)
+EXAMPLES.update(experiments34.EXAMPLES)
+
 def menu():
-    print('  SAMcalc 3.2   /   experiments     ·     guide lab for syntax and limits')
+    print('  SAMcalc 3.6.0   /   experiments     ·     guide lab for syntax and limits')
     items=[(k+' '+v).strip() for k,v in EXAMPLES.items()]
     for a,b in zip(items[::2],items[1::2]+['']):
         print(f'    {a:39} {b}')
@@ -56,6 +63,9 @@ def run(text,digits):
     op=parts[0]
     if op not in EXAMPLES or (op=='multiply' and '|' not in text) or op=='trits' and 'width' not in text:return
     raw=parts[1] if len(parts)>1 else ''
+    if op in experiments36.EXAMPLES:return experiments36.run(op,raw,integer)
+    if op in experiments35.EXAMPLES:return experiments35.run(op,raw)
+    if op in experiments34.EXAMPLES:return experiments34.run(op,raw)
     a=raw.split()
     places=min(digits,100)
     scale=max(96,3*places+32)

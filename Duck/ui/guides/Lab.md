@@ -1,4 +1,4 @@
-# Duck experiments | Duck Essentials 0.5.0 • SAMcalc 3.2
+# Duck experiments | Duck Essentials 0.6.0 • SAMcalc 3.6.0
 
 Use these commands at the Duck prompt. Each line is a separate experiment. Supply space-separated inputs, literal vertical bars between groups and semicolons between matrix rows or replies. Indices start at zero. No Python or shell commands. Use a single line under 700 characters. Paste one command at a time. Lab results have their own receipts and leave the last scalar available to ans. Long results display a preview. Ask me to run `export full` for the complete session data, including the full histograms. Large square-root files stay separate.
 
@@ -98,3 +98,77 @@ capacity 49
 - **sensors** takes up to 64 nonnegative counts starting at radius zero. The example pairs one sharp and one radius-seven test. After this simultaneous batch, seven adaptive sharp comparisons distinguish 24 ranks, allowing one wrong bit anywhere. Each sensor can shift independently by up to its radius.
 - **ambiguity** uses 0 for input real/output imaginary and 1 for input imaginary/output real in the U345 carry model starting at zero. Compare the alternating schedule with 0000000000.
 - **capacity** looks up ordered one-lie capacities for 0–49 questions. The strategy game uses `guess` with 3–30 questions. Values 31–49 are computational results from the compact solver.
+
+## Strategies, geometry and arithmetic in SAMcalc 3.6.0
+
+```text
+strategy 4 1
+strategy 4 1 01
+observe 00 01 10 11 | 0 0 1 1 | 1
+weights 1000 17 999999999999
+seven 8
+seven 8 101
+w8 7 63 125
+cyclic 01101001 4 0
+persist 11101 2
+rhword 64 +
+bivar 1 1 | 0 0 1 1 1 2 | 0 0 3 1 1 4
+```
+
+- **strategy** solves parity of 1–5 hidden bits with 0 or 1 false replies. It saves the policy in the receipt, reloads and checks it. Append optional binary replies to replay from the beginning. Read the next zero-based column or target. Use export full to retain the JSON.
+- **observe** takes 2–8 same-width binary rows of 1–5 bits, then one nonnegative integer label per row, then 0 or 1 errors. Compare fixed and adaptive costs for identifying the label. A search limit means unresolved.
+- **weights** takes sites (3–1000000), second weight (2–128, below sites), and permitted false readings. Find the optimal cost for one versus that many lights on. A null price means the formula did not decide.
+- **seven** takes a fault budget and optional binary answer history. One or four of seven lights are on. Check the indicated site and append your answer to the entire history. Site numbering starts at zero.
+- **w8** takes a seed and two masks (0–255 each) and optional faults (0–8). Compare orientation classes under all rotations and test independence for uniform orientations.
+- **cyclic** takes a binary word, positive window width and nonnegative fault budget. It reports the common phase classes for every translated window.
+- **persist** takes a binary word, optional repetition count and optional cap. Counts trailing ones across block boundaries. The cap applies to each trailing count.
+- **rhword** takes a prefix length (1–256) and + or - for the base-54 persistence word. The result measures only this finite prefix. It cannot settle RH.
+- **bivar** takes a degree pair and two sparse polynomials. Enter each term as x degree, y degree and signed integer coefficient, separated by spaces. The example extracts 10 from (1+2xy)(3+4xy).
+- Binary words and reply strings above take up to 256 bits. Use plain integers of magnitude at most 10^18 for the new commands, subject to narrower bounds above.
+
+## Computing information with SAMcalc 3.6.0
+
+```text
+sumcost 5 1 2
+settings 4
+quarter 1/2 5/8 9/16
+carrymap
+lemmas Grid.sufficient
+```
+
+- sumcost q a b minimizes worst-case cost to recover (x+y) modulo q with one possible false reply. Reads of x and y cost a and b. Use q from 2 to 9 and positive integer costs up to 10000. Verification checks the expanded strategy achieves the cost. Try changing q alone.
+- settings n lists the n−1 (lag, offset in turns) pairs for 2–4096 equal bins.
+- quarter takes 1–15 exact rational readings in settings order. Supply no normalization row. Divide heights by the number of bins for masses. Rounded measurements entered as decimals are treated as exact.
+- carrymap counts entries in each default carry observation table.
+- lemmas searches the local Lean catalog by terms and returns up to ten matches. A lookup does not run Lean.
+
+## Optimal decisions with SAMcalc 3.6.0
+
+Start with a small question. How many readings guarantee the correct answer if two replies can be false?
+
+```text
+certify 2
+controller 2
+controller 2 | 0
+controller 10^100
+lemmas LM09.Table.exactBill
+```
+
+Four possible identities are numbered 0 through 3. Each of six sensors merges one pair, returning the smaller number for both, and leaves the other two numbers distinct. Sensors cost one and can repeat. Each false reply must belong to that sensor's alphabet.
+
+- certify b searches for the exact minimum worst-case price at b = 0–5. It checks a winning strategy and evidence that every cheaper strategy can be blocked. For two errors expect six. Use export full for the complete JSON in the receipt.
+- controller b uses one ten-state query rule for any nonnegative b. Its lower and upper bounds give the initial worst-case price 2b+2. Large b evaluates the formula without simulating all questions. This example has a separate Lean proof. Duck checks the controller numerically. It does not run Lean.
+- To play, choose a hidden identity. Read its entry in “reply by identity” starting at index zero. Append your answer to the full list after | on the next controller command. For example, the first sensor gives 0 for identity 1. Repeat the whole reply history each time. Each line is independent.
+- lemmas searches 334 local Lean declarations. Use the exact hypotheses in the result.
+
+### Design your own problem
+
+```text
+certify 1 | 00 10 01 11 | 0 1 1 0 | 1 2
+cube 0110
+resonance 1 100 0
+```
+
+- certify b | rows | targets | costs takes 0–2 false replies, 2–8 space-separated rows of equal width (1–6 digits), one space-separated target per row, and one integer price from 1 to 10000 per column. Use digit targets to avoid case folding. Each digit of a row is the truthful answer to that column. The example asks for parity and should cost seven. Sensor numbers start at zero. Search is capped at 12000 states. A limit is inconclusive. Custom receipts are checked in Python.
+- cube takes one target digit per vertex in binary index order. Length must be a power of two up to 512. Equal-target neighbors belong to the same component. Compare 0110 with 0011.
+- resonance c b slack gives the budget and feedback rounds for two independent sensors priced c and 2c, full reconstruction, positive integer c and b, and optional nonnegative integer slack. Try increasing slack by one.

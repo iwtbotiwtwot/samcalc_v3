@@ -1,4 +1,4 @@
-# Duck Essentials 0.5.0
+# Duck Essentials 0.6.0
 
 Run `duck` to open the interactive calculator. Try `help`, `guess 30`, or `guide save`. See the [interface and local DI walkthrough](../README.md#duck-essentials-040). Use `duck --help` for the runner and `duck ui --help` for calculator options.
 
@@ -11,17 +11,17 @@ Start with the example. You need a Linux machine with Python 3.12 or newer. The 
 **One file.** In the folder containing the download, run
 
 ```sh
-python3 Duck-Essential-0.5.0.pyz demo
+python3 Duck-Essential-0.6.0.pyz demo
 ```
 
-For any command below, replace `duck` with `python3 Duck-Essential-0.5.0.pyz`. You can move or delete the file. Your saved investigations stay in your workspace.
+For any command below, replace `duck` with `python3 Duck-Essential-0.6.0.pyz`. You can move or delete the file. Your saved investigations stay in your workspace.
 
 **Installed commands.** If you have Python's venv and pip available, create a dedicated environment so your other tools keep their names.
 
 ```sh
 python3 -m venv .duck-env
 . .duck-env/bin/activate
-python3 -m pip install --no-index ./sam_duck-0.5.0-py3-none-any.whl
+python3 -m pip install --no-index ./sam_duck-0.6.0-py3-none-any.whl
 duck demo
 ```
 
@@ -80,3 +80,16 @@ Open the timestamped folder inside your workspace (by default `~/Duck`). Start w
 | The model is rejected | Specify a supported model with `--model`. Essential requests high reasoning effort. |
 | PDF search is unavailable | Install Poppler's `pdftotext` or share a text file. |
 | The workspace is unwritable | Run `duck setup --workspace ~/Duck --defaults`. |
+
+## Try a decision with one unreliable answer
+
+At the Duck prompt, paste these lines separately.
+
+```text
+certify 1 | 00 10 01 11 | 0 1 1 0 | 1 2
+export full
+```
+
+Four possible states have two observable bits. Learn whether the bits differ. Reading the first costs one unit and reading the second costs two. One reply may be wrong. The minimum worst-case cost is **7**. The full receipt includes a strategy and a certificate that a smaller budget cannot suffice.
+
+Use `guide save` to share Duck.md with your LLM. Ask it to vary the reading costs, predict the effect and give you another Duck command. Use `guide lab` for all 51 experiments.

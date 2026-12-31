@@ -44,6 +44,9 @@ def options(native):
     start.add_argument("--target", help="read the question from this file")
     start.add_argument("--workspace")
     start.add_argument("--peers", type=int, default=2)
+    start.add_argument("--mode", choices=("auto","review","discovery"), default="auto",
+                       help="Review stops when peers finish. Auto recognizes Run_117R and DRX-000117R folders.")
+    start.add_argument("--peer-output-limit", type=int, help="Stop each local peer at this observed output token threshold")
     start.add_argument("--seconds", type=int, default=300)
     start.add_argument("--grace", type=int, default=300, help="seconds for closing reports")
     start.add_argument("--role", action="append", default=[], metavar="ONE=FOCUS")
@@ -83,6 +86,10 @@ def prepare(args, native):
         question = essential.ask("What would you like to investigate?")
     if not question.strip() or not 1 <= args.peers <= 12 or args.seconds < 10 or args.grace < 1:
         raise ValueError("Supply a question, 1–12 peers, at least 10 seconds and positive closing time.")
+    if args.peer_output_limit is not None and args.peer_output_limit <= 0:
+        raise ValueError("Supply a positive per-peer output limit.")
+    import runpy
+    mode = runpy.run_path(str(essential.RUNNER))["select_mode"](args.mode,args.target,workspace)
     names = NAMES[:args.peers]
     roles = {}
     for spec in args.role:
@@ -102,6 +109,7 @@ def prepare(args, native):
         engine = dict(root=str(Path(root).expanduser().resolve()) if root else None,
                       memory=args.engine_memory, helper=args.helper_memory, namespace=args.namespace)
     return workspace, dict(edition="Native" if native else "Research", peers=names, roles=roles,
+        mode=mode, peer_output_limit=args.peer_output_limit,
         seconds=args.seconds, grace=args.grace, model=args.model or model, effort=args.effort, web=args.web,
         question=question.strip(), files=files, readings=[str(file(f)) for f in args.read], engine=engine)
 
@@ -116,6 +124,9 @@ def execute(workspace, study, demo):
            "-t", str(job / "target.md"), "-a", str(essential.BASE / "AGENTS.starter.md"),
            "-s", str(study["seconds"]), "-p", str(len(study["peers"])), "--grace", str(study["grace"]),
            "-m", study["model"], "-e", study["effort"], "-y"]
+    cmd.extend(["--mode",study.get("mode","discovery")])
+    if study.get("peer_output_limit"):
+        cmd.extend(["--peer-output-limit",str(study["peer_output_limit"])])
     if not study["web"]:
         cmd.append("--no-web")
     for key, source in study["files"].items():
@@ -178,7 +189,7 @@ def main(argv=None, native=False):
     args = p.parse_args(argv)
     try:
         if args.action == "replay":
-            archive.replay(args.folder.expanduser().resolve(), essential.CALC / "samcalc_v3_2.py")
+            archive.replay(args.folder.expanduser().resolve(), essential.CALC / "samcalc_v3_6.py")
             return 0
         if args.action == "verify":
             archive.verify(args.folder.expanduser().resolve())
