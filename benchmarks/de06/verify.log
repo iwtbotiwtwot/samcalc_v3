@@ -1,0 +1,6 @@
+'Four36.exactPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four36.allPairs' depends on axioms: [propext, Quot.sound]
+'stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'uniqueFloorRoot' depends on axioms: [propext]
+'fixedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'strictAdaptive' depends on axioms: [propext, Classical.choice, Quot.sound]

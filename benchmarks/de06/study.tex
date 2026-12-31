@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,booktabs,xcolor,hyperref}
+\definecolor{teal}{HTML}{006C65}
+\definecolor{ink}{HTML}{162F44}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={From numbers to decisions},pdfauthor={Sean Brady}}
+\setlength\parindent{0pt}\setlength\parskip{7pt}
+\newcommand{\tagline}[1]{{\color{teal}\sffamily\bfseries\small #1}\par\vspace{-7pt}{\color{teal}\hrule}\vspace{10pt}}
+\newcommand{\titleline}[1]{{\color{ink}\sffamily\bfseries\LARGE #1}\par}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\color{teal}\sffamily\bfseries\large #1}\par\nopagebreak}
+\newcommand{\repo}{\href{https://github.com/iwtbotiwtwot/samcalc_v3/tree/main/benchmarks/de06}{Evidence, code and all 51 examples}}
+\begin{document}\color{ink}
+\tagline{01\quad MATHEMATICAL SOFTWARE\qquad /\qquad CAPABILITY STUDY}
+\titleline{From numbers to decisions}
+{\large Duck Essentials 0.6.0, gmpy2 2.2.1 and y-cruncher 0.8.7.9547}
+
+Sean Brady \quad $\cdot$ \quad December 30, 2026 \quad $\cdot$ \quad \repo
+
+\sub{What can a researcher obtain without writing a solver?}
+Consider a measuring instrument that sometimes lies. A researcher needs to know which measurement to make next, how many readings to budget, and whether any cheaper strategy could guarantee the same result.
+
+In the four-identity experiment, Duck supplied an adaptive rule that works for every nonnegative error allowance. For five false replies, it guarantees identification in \textbf{12 readings}. Even the best schedule chosen in advance needs \textbf{14}. The saving is in measurements made in the world. It survives a change of processor.
+
+\sub{Three different units of comparison}
+\begin{tabular*}{\linewidth}{@{}p{.25\linewidth}@{\extracolsep{\fill}}p{.69\linewidth}@{}}
+\toprule
+Question & Finding \\ \midrule
+Available methods & All 51 Duck lab examples returned results. For 50 tasks, the other two products had no dedicated counterpart identified in the interfaces examined.\\[5pt]
+Shared work & All three agreed on 11 decimal targets. The gmpy2 programs had the shortest median elapsed times on all 11.\\[5pt]
+Quality of a method & A ten-state controller reaches the optimal worst-case price. At 100 allowed errors it saves 40 of 242 fixed readings.\\
+\bottomrule
+\end{tabular*}
+
+\sub{How to interpret the count}
+The 51 examples exhaust Duck's lab menu. They include related commands, one table lookup and a catalog search. They demonstrate the range of work packaged for a user. They cannot estimate the fraction of all mathematics covered by any product. The direct overlap was the two-argument angle function, with different rounding interfaces.
+
+Starting from the other menus, we also ran 21 gmpy2 functions and obtained nine y-cruncher constant files. For example, gmpy2 offers Bessel functions and bit operations, while y-cruncher provides a dedicated lemniscate constant computation. The accompanying inventory retains these advantages.
+
+\newpage
+\tagline{02\quad DECISIONS\qquad /\qquad A WORKED COMPARISON}
+\titleline{How much can choosing the next question save?}
+There are four identities, numbered 0 through 3. Each sensor merges a different pair. It reports the smaller label for both members and reports every other identity correctly. A false reply may replace an answer by another label. Each query costs one unit. Identify the hidden identity despite at most $b$ false replies.
+
+\sub{The best fixed schedule}
+In $k$ predetermined queries, let $c_i$ count uses of the sensor merging pair $i$. Two truthful answer words for that pair differ in $k-c_i$ places. They are distinguishable precisely when $k-c_i\ge 2b+1$. Indeed, if they differ in at most $2b$ places, split the disagreements into two sets of size at most $b$ and choose one word's answers on each set. Both identities can produce that transcript. Conversely, the triangle inequality excludes a shared transcript at greater distance.
+
+Since $\sum c_i=k$, some pair loses at least $\lceil k/6\rceil$ distinctions. Balancing the six counts attains this bound. The optimum fixed and adaptive costs are
+\[
+ F(b)=\left\lceil\frac{6(2b+1)}5\right\rceil,\qquad A(b)=2b+2.
+\]
+\sub{The best adaptive strategy}
+An adversary can give the common answer to the first query's merged pair, leaving both candidates with their entire error budgets. At least $2b+1$ more readings are needed. Duck constructed a controller attaining this lower bound. Its ten states select questions. Decoding also retains mismatch counts. The verification script matches the serialized controller to the Lean tables.
+
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+Allowed errors & Fixed & Adaptive & Saved & Reduction\\\midrule
+0 & 2 & 2 & 0 & 0\%\\
+2 & 6 & 6 & 0 & 0\%\\
+3 & 9 & 8 & 1 & 11.1\%\\
+5 & 14 & 12 & 2 & 14.3\%\\
+100 & 242 & 202 & 40 & 16.5\%\\\bottomrule
+\end{tabular}
+\end{center}
+The strict advantage begins at $b=3$ and approaches one sixth. Lean checks the fixed allocation optimum and the adaptive theorem in the pair model. The distance argument above connects the allocation model to fixed schedules. The result applies to these six sensors. Any implementation can use the mathematics.
+
+\newpage
+\tagline{03\quad EXPERIMENTS\qquad /\qquad REPRODUCIBILITY}
+\titleline{Where the time goes}
+\sub{Generating a decision procedure}
+At $b=5$, median times over six alternating trials were 27.22 ms for an independent Python feasibility search and 0.953 ms to synthesize, serialize, reload and check the uniform Duck controller and price. Rechecking a saved controller and bounds took 0.039 ms. Asking Duck for the larger budget-specific two-sided certificate took 114.53 ms. These outputs differ. The search comparison concerns algorithms for finding the price, not gmpy2 arithmetic. Evaluating the known formula requires only a multiplication and addition.
+
+\sub{Computing the same decimal answer}
+Median milliseconds from launching a process to writing a file and exiting. Three trials per product and target, rotating order. Selected rows follow.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Task and decimal places & Duck engine & gmpy2 & y-cruncher\\\midrule
+$\pi$, 2,000 & 74.85 & 16.75 & 498.46\\
+$\ln 2$, 2,000 & 80.52 & 17.13 & 497.84\\
+$\sqrt{2}$, 100,000 & 66.18 & 24.30 & 503.25\\
+$\sqrt{2}$, 1,000,000 & 751.62 & 107.20 & 524.96\\\bottomrule
+\end{tabular}
+\end{center}
+Duck used its extracted distribution and GMP-backed large-root path. A separate launch of the portable Duck app took 871.01 ms at one million places. Startup dominates some cases. This range does not assess y-cruncher's large-scale throughput. Root checks used integer inequalities. Separate Decimal calculations checked the other targets.
+
+\sub{Separating mathematics from implementation}
+Duck produced the full 1,025-bin distribution of misses over $3^{1024}$ words in a median 2.947 s. A custom gmpy2 port using the same quartic generating function took 0.164 s. All bins agreed. Direct enumeration checked small lengths through ten. The port demonstrates that the algorithm transfers and gives a practical route to accelerate Duck.
+
+\sub{Evidence}
+Ryzen 9 8945HS, Linux, Python 3.12.3, SAMcalc 3.6.0, Lean 4.37.1. This single-host pilot records elapsed time, proofs, controls and reproducible commands. Execution of a lab example establishes availability. Individual correctness checks are listed separately. \repo.
+\end{document}
