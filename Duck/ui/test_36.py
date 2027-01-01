@@ -21,4 +21,4 @@ class Optimal(unittest.TestCase):
             with self.assertRaises(ValueError):get(cmd)
         self.assertEqual(get('resonance 1 100 0')['rounds'],101)
         self.assertEqual(get('cube 0110')['components'],4)
-        self.assertEqual(get('lemmas')['matches'],334)
+        self.assertEqual(get('lemmas')['matches'],766)

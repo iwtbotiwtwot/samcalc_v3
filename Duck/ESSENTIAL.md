@@ -1,4 +1,4 @@
-# Duck Essentials 0.6.0
+# Duck Essentials 1.3.0
 
 Run `duck` to open the interactive calculator. Try `help`, `guess 30`, or `guide save`. See the [interface and local DI walkthrough](../README.md#duck-essentials-040). Use `duck --help` for the runner and `duck ui --help` for calculator options.
 
@@ -11,17 +11,17 @@ Start with the example. You need a Linux machine with Python 3.12 or newer. The 
 **One file.** In the folder containing the download, run
 
 ```sh
-python3 Duck-Essential-0.6.0.pyz demo
+python3 Duck-Essential-1.3.0.pyz demo
 ```
 
-For any command below, replace `duck` with `python3 Duck-Essential-0.6.0.pyz`. You can move or delete the file. Your saved investigations stay in your workspace.
+For any command below, replace `duck` with `python3 Duck-Essential-1.3.0.pyz`. You can move or delete the file. Your saved investigations stay in your workspace.
 
 **Installed commands.** If you have Python's venv and pip available, create a dedicated environment so your other tools keep their names.
 
 ```sh
 python3 -m venv .duck-env
 . .duck-env/bin/activate
-python3 -m pip install --no-index ./sam_duck-0.6.0-py3-none-any.whl
+python3 -m pip install --no-index ./sam_duck-1.3.0-py3-none-any.whl
 duck demo
 ```
 
@@ -92,4 +92,10 @@ export full
 
 Four possible states have two observable bits. Learn whether the bits differ. Reading the first costs one unit and reading the second costs two. One reply may be wrong. The minimum worst-case cost is **7**. The full receipt includes a strategy and a certificate that a smaller budget cannot suffice.
 
-Use `guide save` to share Duck.md with your LLM. Ask it to vary the reading costs, predict the effect and give you another Duck command. Use `guide lab` for all 51 experiments.
+Use `guide save` to share Duck.md with your LLM. Ask it to vary the reading costs, predict the effect and give you another Duck command. Use `guide lab` for all 141 experiments.
+
+## Scientific calculations in 1.0
+
+At the desk use `guide science` for special functions, integer operations and optional GMP modes. Try `gamma 1/3`, `iroot 513 3` and `pihex 1000 64`. Use `export full` to retain long results. The lab has 139 built-in entries and two optional ones. Set DUCK_GMP to a trusted absolute directory containing gmpy2 if needed. The separate `duck yc` shell command invokes a user-supplied y-cruncher executable at DUCK_YC. Neither external engine ships with Duck.
+
+Run `duck pi-job 10000 --workers 2 --dir ./work` in a terminal. Repeat with the same arguments to reuse saved blocks. Use your own trusted working directory. Bounds cover 1 to 1,000,000 decimal places. The program checks unique rounding before writing pi.txt.

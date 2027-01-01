@@ -189,7 +189,7 @@ def main(argv=None, native=False):
     args = p.parse_args(argv)
     try:
         if args.action == "replay":
-            archive.replay(args.folder.expanduser().resolve(), essential.CALC / "samcalc_v3_6.py")
+            archive.replay(args.folder.expanduser().resolve(), essential.CALC / "samcalc_v4_3.py")
             return 0
         if args.action == "verify":
             archive.verify(args.folder.expanduser().resolve())

@@ -13,7 +13,7 @@ BASE = Path(__file__).resolve().parent
 RUNNER = BASE / "duck"
 EXAMPLE = BASE / "example" if (BASE / "example").is_dir() else BASE.parent / "examples/first-investigation"
 CALC = BASE / "calculator" if (BASE / "calculator").is_dir() else BASE.parent / "SAMcalc"
-VERSION = "0.6.0"
+VERSION = "1.3.0"
 
 
 def settings_file():
@@ -59,7 +59,7 @@ def doctor():
         print("This release targets Linux.")
         return 1
     sys.stdout.flush()
-    for tool in (RUNNER, CALC / "samcalc_v3_6.py"):
+    for tool in (RUNNER, CALC / "samcalc_v4_3.py"):
         subprocess.run([sys.executable, str(tool), "--version"], check=True)
     if not all((EXAMPLE / f).is_file() for f in ("demo.py", "measure.py", "target.md", "peer")):
         raise ValueError("Demo files missing. Reinstall the wheel.")
@@ -168,6 +168,14 @@ def investigate(args):
 
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
+    if argv[:1] in (["pi-job"],["disk-mul"]):
+        return subprocess.call([sys.executable,"-IB",str(CALC/"samcalc_v4_3.py"),*argv])
+    if argv[:1] == ["yc"]:
+        import os as env
+        binary=env.environ.get("DUCK_YC","")
+        if not env.path.isabs(binary): raise SystemExit("Set DUCK_YC to the absolute path of your y-cruncher executable.")
+        print("External engine · y-cruncher",file=sys.stderr)
+        return subprocess.call([binary,*argv[1:]])
     if argv and argv[0] in {"publish", "search", "import", "continue"}:
         if __package__:
             from . import exchange
@@ -203,7 +211,7 @@ def main(argv=None):
         rest = argv[1:]
         if rest and not rest[0].startswith("--"):
             rest[0] = "--calc=" + rest[0]
-        return subprocess.call([sys.executable, str(CALC / "samcalc_v3_6.py"), *(rest or ["--help"])])
+        return subprocess.call([sys.executable, str(CALC / "samcalc_v4_3.py"), *(rest or ["--help"])])
     if argv[0] not in sub.choices and not argv[0].startswith("-"):
         argv.insert(0, "start")
     args = parser.parse_args(argv)

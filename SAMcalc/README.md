@@ -1,4 +1,10 @@
-# SAMcalc 3.6.0 · Proving the price of a decision
+# SAMcalc 4.3.0
+
+See [4.2 additions](../UPGRADE42.md).
+See the [release guide](../README.md) for scientific operations, exact integers, parallel jobs, optional backends and verification. Use [API.md](API.md) for the Python library. The following 3.6 examples remain available as compatibility examples.
+
+## Decision certificates
+
 
 What does it cost to learn the answer when some replies can be wrong? SAMcalc can now return a strategy that achieves a price and a counterstrategy showing why less money cannot suffice.
 

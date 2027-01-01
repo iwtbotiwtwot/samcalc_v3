@@ -12,7 +12,7 @@ if Path(sys.argv[0]).name == "calculate":
     parser.add_argument("expression")
     parser.add_argument("--digits", default=24, type=int)
     args = parser.parse_args()
-    command = ["samcalc_v3_6.py", "--calc=" + args.expression, "--digits", str(args.digits)]
+    command = ["samcalc_v4_3.py", "--calc=" + args.expression, "--digits", str(args.digits)]
     result = subprocess.run([sys.executable, *command], cwd=here, capture_output=True, text=True)
     row = dict(command=command, exit_code=result.returncode, output=result.stdout, error=result.stderr)
     with (here / "calculations.jsonl").open("a") as out:

@@ -13,7 +13,7 @@ def guide(t):
         for f in sorted(GUIDES.glob('*.md')):
             p=folder/f.name
             if p.exists() and p.read_bytes()!=f.read_bytes():
-                p=folder/(f.stem+'-0.6.0.md')
+                p=folder/(f.stem+'-1.3.0.md')
                 if p.exists() and p.read_bytes()!=f.read_bytes():p=folder/(f.stem+'-'+str(time.time_ns())+'.md')
             if not p.exists():
                 with p.open('xb') as out:out.write(f.read_bytes())
@@ -21,8 +21,8 @@ def guide(t):
             print(' ',p)
         print('  Attach '+primary.name+' to ChatGPT. Nothing was uploaded.')
         return
-    name={'guide':'Duck','guide lab':'Lab','guide samcalc':'SAMcalc','guide research':'Research'}.get(t)
-    if not name:raise ValueError('Try guide, guide lab, guide samcalc, guide research or guide save.')
+    name={'guide':'Duck','guide science':'Science','guide lab':'Lab','guide samcalc':'SAMcalc','guide research':'Research'}.get(t)
+    if not name:raise ValueError('Try guide, guide science, guide lab, guide samcalc, guide research or guide save.')
     print((GUIDES/(name+'.md')).read_text(),end='')
 
 def export(records,full=False):

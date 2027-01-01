@@ -11,8 +11,12 @@ class LabTests(unittest.TestCase):
             return p.stdout,p.stderr,[f.read_text() for f in (Path(d)/'Duck/Exports').glob('*.md')]
 
     def test_examples(self):
-        self.assertEqual(len(lab.EXAMPLES),51)
+        self.assertEqual(len(lab.EXAMPLES),141)
         for op,args in lab.EXAMPLES.items():
+            if op=='gln' and not (Path(os.environ.get('DUCK_GLN',Path.home()/'SAM_Research_Overflow/LeanMachine/GLnDesk'))/'catalog.sqlite').is_file():continue
+            if op in lab.sc.acc_EXAMPLES:
+                try:lab.sc.acc_lib()
+                except ValueError:continue
             with self.subTest(op=op):
                 data=lab.receipt((op+' '+args).strip(),24)
                 self.assertTrue(json.loads(data['result']))
@@ -29,7 +33,7 @@ class LabTests(unittest.TestCase):
     def test_web(self):
         out,err,files=self.cli('version','1+2','spectrum 96','replay 2','ans*2','export full')
         self.assertFalse(err)
-        for x in ['0.6.0','Result reproduced','→ 6']:self.assertIn(x,out)
+        for x in ['1.3.0','Result reproduced','→ 6']:self.assertIn(x,out)
         self.assertNotIn('abbreviated',files[0])
         data=json.loads(files[0].split('~~~json')[2].split('~~~')[0])
         self.assertEqual(sum(data['result']['counts by misses']),3**96)

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sam-duck"
-version = "0.6.0"
+version = "1.3.0"
 description = "Duck Essential, Research and Native with SAMcalc"
 readme = "Duck/EDITIONS.md"
 requires-python = ">=3.12"
@@ -17,7 +17,7 @@ duck = "duck_essential.essential:main"
 duck-research = "duck_essential.research:main"
 duck-native = "duck_essential.native:main"
 sam-duck = "duck_essential.essential:main"
-samcalc = "duck_essential.calculator.samcalc_v3_6:main"
+samcalc = "duck_essential.calculator.samcalc_v4_3:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -32,4 +32,4 @@ duck_essential = "Duck"
 [tool.setuptools.package-data]
 duck_essential = ["ui/desk.py", "ui/di.py", "ui/assistant_local.py", "ui/extras.py", "ui/guess.py", "ui/large.py", "ui/lab.py", "ui/mathdesk.py", "ui/engine.py", "ui/experiments*.py", "ui/guess.gz", "ui/guess_capacity.txt", "ui/guides/*.md", "ui/catalog/*.*", "ui/catalog/LICENSE", "ui/catalog/studies/*/*", "duck", "README.md", "ESSENTIAL.md", "EDITIONS.md", "AGENTS.starter.md"]
 "duck_essential.example" = ["peer", "target.md", "README.md"]
-"duck_essential.calculator" = ["lean_catalog.json", "lean_catalog_35.json"]
+"duck_essential.calculator" = ["lm12.json", "lean_catalog.json", "lean_catalog_35.json"]

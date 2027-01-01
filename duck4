@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+base=$(cd "$(dirname "$0")" && pwd)
+exec python3 -IB "$base/dist/Duck-Essential-1.3.0.pyz" "$@"
