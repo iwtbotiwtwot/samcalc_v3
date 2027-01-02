@@ -1,0 +1,63 @@
+'LM13.cube_cancel_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.recoverNum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.State.mult' depends on axioms: [propext]
+'LM13.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.value_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.unique_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.value_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.program_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.factor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.cache_safe' does not depend on any axioms
+'LM13.teaching_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.policy_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.positive_unique' depends on axioms: [propext]
+'LM13.three_lessons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.two_with_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.choice_unresolved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.minimal_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.raw_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.fixed_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.stage_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.eight_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.six_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM13.no_uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.Consensus.one' depends on axioms: [propext]
+'LM14.Consensus.zero' depends on axioms: [propext]
+'LM14.Consensus.hidden' depends on axioms: [propext]
+'LM14.Diagnostic.distinguish' does not depend on any axioms
+'LM14.Diagnostic.collision' does not depend on any axioms
+'LM14.Diagnostic.need_both' does not depend on any axioms
+'LM14.Diagnostic.trace_distinguish' depends on axioms: [propext, Classical.choice]
+'LM14.Fiber.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.Fiber.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.Fiber.slice_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.Erasure.fourSolutions' does not depend on any axioms
+'LM14.Erasure.threeSolutions' does not depend on any axioms
+'LM14.Erasure.fourCounts' does not depend on any axioms
+'LM14.Erasure.threeCounts' does not depend on any axioms
+'LM14.Erasure.noDecoder' does not depend on any axioms
+'LM14.consensus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.none_blocks' depends on axioms: [propext]
+'LM14.coverage_mono' does not depend on any axioms
+'LM14.erase_unseen' depends on axioms: [propext]
+'LM14.append_hidden' depends on axioms: [propext]
+'LM14.trace_stable' depends on axioms: [propext]
+'LM14.erase_trace' depends on axioms: [propext]
+'LM14.append_trace' depends on axioms: [propext]
+'LM14.zero_modal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.no_decoder' does not depend on any axioms
+'LM14.Budget.minimum_one' depends on axioms: [propext, Quot.sound]
+'LM14.Budget.same_nearest' does not depend on any axioms
+'LM14.Budget.different_decision' does not depend on any axioms
+'LM14.Budget.witness_insufficient' depends on axioms: [propext]
+'LM14.trace_length' depends on axioms: [propext]
+'LM14.adaptive_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LM14.next_fresh' depends on axioms: [propext, Quot.sound]
+'LM14.adaptive_read' depends on axioms: [propext, Quot.sound]
+'LM14.adaptive_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

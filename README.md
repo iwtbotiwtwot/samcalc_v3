@@ -5,6 +5,8 @@
 Both tools grew out of the Substrate Accumulation Model (SAM), a research project that asks how local interactions can store and transmit information. You can start with ordinary arithmetic.
 
 [**Duck Research Exchange**](research/README.md) · [Browse studies](https://github.com/SAMresearchproject/Duck-Research-Exchange) · [Submit research](https://github.com/SAMresearchproject/Duck-Research-Exchange/blob/main/CONTRIBUTING.md)
+[Lean Machine · Teaching and adaptive decisions](research/LeanMachine/README.md) — replay 63 Lean declarations from Runs 125 and 126.
+
 
 [Play the Rényi–Ulam one-lie game and verify the exact 30-question limit](R%C3%A9nyi%E2%80%93Ulam%20liar%20game/README.md)
 
